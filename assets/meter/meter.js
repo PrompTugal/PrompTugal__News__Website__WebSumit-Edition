@@ -328,8 +328,7 @@
             var fig = readingGraph(log, { W: 300, H: 240, cap: 40, quiet: true })
             el.append(h('h2', { class: 'fe-h' }, el.dataset.title), h('p', { class: 'fe-rd-note' }, el.dataset.note))
             if (!fig) {
-                el.append(h('p', { class: 'fe-rd-empty' }, el.dataset.empty), h('svg', { class: 'nr-graph fe-rd-sample', viewBox: '0 0 300 120', 'aria-hidden': 'true' }))
-                var NS = 'http://www.w3.org/2000/svg', sam = el.querySelector('.fe-rd-sample'); [[60, 60], [150, 30], [150, 90], [240, 60], [110, 60]].forEach(function (c, i) { var e = document.createElementNS(NS, i < 4 ? 'circle' : 'circle'); e.setAttribute('cx', c[0]); e.setAttribute('cy', c[1]); e.setAttribute('r', i === 4 ? 9 : 6); sam.append(e) })
+                el.append(h('p', { class: 'fe-rd-empty' }, el.dataset.empty))
                 return
             }
             var st = fig.stats, top = h('ol', { class: 'fe-rd-top' }, st.top.map(function (t) { return h('li', {}, t.title + ' (' + t.n + ')') }))

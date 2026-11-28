@@ -76,7 +76,7 @@
 .fe-st.big h3 { font-size: 32px; }
 .fe-thumb { position: relative; display: block; align-self: start; }
 .fe-thumb img { display: block; width: 100%; height: auto; border: 1px solid var(--hair); }
-.fe-thumb span { position: absolute; left: 4px; bottom: 4px; font: 500 12px var(--mono); background: rgba(18, 19, 23, .78); color: #fff; padding: 1px 5px; border-radius: 3px; }
+.fe-thumb span { display: block; font: 500 12px var(--mono); color: var(--ink-3); padding: 3px 0 0; }  /* under the picture, never over it (cl-6.synthetic N9) */
 .fe-nx li { padding: 10px 0; border-bottom: 1px solid var(--hair); font: 15px/1.3 var(--serif); }
 .fe-nx time { display: table; font: 700 11px var(--mono); background: var(--fe-band); color: var(--fe-on-band); padding: 2px 6px; border-radius: 3px; margin-bottom: 4px; }
 .fe-more { font: 500 13px var(--sans); margin: 10px 0 0; color: var(--ink-3); }
@@ -258,7 +258,7 @@
 
 /* "Your reading" (spec c): the reader's own graph, drawn in this browser; empty state with a faint sample */
 .fe-reading:empty { display: none; } .fe-reading { margin: 0 0 20px; } .fe-rd-note { font: 13px/1.4 var(--sans); color: var(--ink-3); margin: 0 0 8px; } .fe-rd-count { font: 600 13px var(--sans); margin: 6px 0; }
-.fe-reading .nr-graph { width: 100%; height: auto; max-height: 280px; } .fe-rd-sample { opacity: .35; } .fe-rd-sample circle { fill: none; stroke: var(--ink-3); stroke-width: 2; } .fe-rd-empty { font: 600 14px var(--sans); margin: 4px 0; }
+.fe-reading .nr-graph { width: 100%; height: auto; max-height: 280px; } .fe-rd-empty { font: 600 14px var(--sans); margin: 4px 0; }
 .fe-rd-top { margin: 4px 0 8px; padding-inline-start: 20px; font: 13px/1.4 var(--sans); } .fe-rd-acts { font: 13px var(--sans); margin: 4px 0; } .fe-rd-acts .btn { font-size: 13px; }
 
 /* licensed pictures (spec b): the credit is 12 px mono under the image; a picture keeps its own proportions (resized, never cropped) */
@@ -270,3 +270,10 @@
 .fe-cr { font: 12px/1.4 var(--mono); }
 .fe-cr a { color: inherit; }
 .fe-st.big .fe-pthumb { max-width: 360px; margin-top: 10px; }
+
+/* the briefing column is only what "Top stories" does not already show (cl-6.synthetic N7); with none left it goes and the other two share the row */
+.fe-brf:has(ol:empty) { display: none; }
+.fe-cols:has(.fe-brf ol:empty) { grid-template-columns: minmax(0, 1fr) 300px; }
+.fe-cols:has(.fe-brf ol:empty) > section + section { border-left: 0; }
+.fe-cols:has(.fe-brf ol:empty) > .fe-stories { padding-left: 0; border-left: 0; }
+@media (max-width: 1000px) { .fe-cols:has(.fe-brf ol:empty) { grid-template-columns: minmax(0, 1fr); } }
