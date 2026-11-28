@@ -533,83 +533,83 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-28T07:37Z",
+  "read_at": "2026-11-28T18:39Z",
   "by": "place.castelo-branco@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "O movimento contra mega-projetos",
-   "url": "https://www.beirabaixatv.pt/o-movimento-contra-mega-projetos-como-parques-eolicos-e-minas-de-litio-anuncio/",
+   "title": "EM DIRETO: BEIRA BAIXA TV",
+   "url": "https://www.beirabaixatv.pt/em-direto-beira-baixa-tv-1274/",
    "source": "Beira Baixa TV",
-   "date": "2026-11-27",
-   "read_at": "2026-11-28T07:27:39Z",
+   "date": "2026-11-28",
+   "read_at": "2026-11-28T18:27:20Z",
    "names_place": false
   },
   "items": [
    {
-    "title": "O movimento contra mega-projetos",
-    "url": "https://www.beirabaixatv.pt/o-movimento-contra-mega-projetos-como-parques-eolicos-e-minas-de-litio-anuncio/",
-    "published": "2026-11-27T21:10Z",
+    "title": "EM DIRETO: BEIRA BAIXA TV",
+    "url": "https://www.beirabaixatv.pt/em-direto-beira-baixa-tv-1274/",
+    "published": "2026-11-28T18:20Z",
     "source": "Beira Baixa TV",
     "source_site": "http://beirabaixatv.pt",
     "feed": "http://beirabaixatv.pt/feed/",
-    "read_at": "2026-11-28T07:27:39Z",
+    "read_at": "2026-11-28T18:27:20Z",
     "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "O Agrupamento de Escolas da Sertã fez chegar à redação da Beira Baixa TV um comu",
-    "url": "https://www.beirabaixatv.pt/o-agrupamento-de-escolas-da-serta-fez-chegar-a-redacao-da-beira-baixa-tv-um-comu/",
-    "published": "2026-11-27T20:40Z",
-    "source": "Beira Baixa TV",
-    "source_site": "http://beirabaixatv.pt",
-    "feed": "http://beirabaixatv.pt/feed/",
-    "read_at": "2026-11-28T07:27:39Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
+    "date": "2026-11-28"
    },
    {
     "title": "EM DIRETO: BEIRA BAIXA TV",
-    "url": "https://www.beirabaixatv.pt/em-direto-beira-baixa-tv-1271/",
-    "published": "2026-11-27T20:10Z",
+    "url": "https://www.beirabaixatv.pt/em-direto-beira-baixa-tv-1273/",
+    "published": "2026-11-28T17:56Z",
     "source": "Beira Baixa TV",
     "source_site": "http://beirabaixatv.pt",
     "feed": "http://beirabaixatv.pt/feed/",
-    "read_at": "2026-11-28T07:27:39Z",
+    "read_at": "2026-11-28T18:27:20Z",
     "mentions_place": false,
-    "date": "2026-11-27"
+    "date": "2026-11-28"
    },
    {
-    "title": "A idade da reforma deverá subir para 67 anos em 2028",
-    "url": "https://www.beirabaixatv.pt/a-idade-da-reforma-devera-subir-para-67-anos-em-2028-de-acordo-com-os-calculos/",
-    "published": "2026-11-27T19:40Z",
+    "title": "A ministra do Ambiente e Energia defendeu hoje que a serra da Estrela “é priorid",
+    "url": "https://www.beirabaixatv.pt/a-ministra-do-ambiente-e-energia-defendeu-hoje-que-a-serra-da-estrela-e-priorid/",
+    "published": "2026-11-28T17:40Z",
     "source": "Beira Baixa TV",
     "source_site": "http://beirabaixatv.pt",
     "feed": "http://beirabaixatv.pt/feed/",
-    "read_at": "2026-11-28T07:27:39Z",
+    "read_at": "2026-11-28T18:27:20Z",
     "mentions_place": false,
-    "date": "2026-11-27"
+    "date": "2026-11-28"
    },
    {
-    "title": "A Câmara de Belmonte aprovou hoje",
-    "url": "https://www.beirabaixatv.pt/a-camara-de-belmonte-aprovou-hoje-por-unanimidade-na-reuniao-publica-do-execut/",
-    "published": "2026-11-27T19:10Z",
+    "title": "EM DIRETO: BEIRA BAIXA TV",
+    "url": "https://www.beirabaixatv.pt/em-direto-beira-baixa-tv-1272/",
+    "published": "2026-11-28T17:14Z",
     "source": "Beira Baixa TV",
     "source_site": "http://beirabaixatv.pt",
     "feed": "http://beirabaixatv.pt/feed/",
-    "read_at": "2026-11-28T07:27:39Z",
+    "read_at": "2026-11-28T18:27:20Z",
     "mentions_place": false,
-    "date": "2026-11-27"
+    "date": "2026-11-28"
    },
    {
-    "title": "Faleceu o Dr. Jorge Manuel Pereira Marques, aos 60 anos",
-    "url": "https://www.beirabaixatv.pt/faleceu-o-dr-jorge-manuel-pereira-marques-aos-60-anos-residente-no-barco-cov/",
-    "published": "2026-11-27T18:40Z",
+    "title": "A Soprei",
+    "url": "https://www.beirabaixatv.pt/a-soprei-cooperativa-de-comercializacao-grossista-de-produtos-alimentares-bebi/",
+    "published": "2026-11-28T17:10Z",
     "source": "Beira Baixa TV",
     "source_site": "http://beirabaixatv.pt",
     "feed": "http://beirabaixatv.pt/feed/",
-    "read_at": "2026-11-28T07:27:39Z",
+    "read_at": "2026-11-28T18:27:20Z",
     "mentions_place": false,
-    "date": "2026-11-27"
+    "date": "2026-11-28"
+   },
+   {
+    "title": "Ficou em prisão preventiva o homem de 23 anos",
+    "url": "https://www.beirabaixatv.pt/ficou-em-prisao-preventiva-o-homem-de-23-anos-suspeito-da-autoria-da-agressao-c/",
+    "published": "2026-11-28T16:39Z",
+    "source": "Beira Baixa TV",
+    "source_site": "http://beirabaixatv.pt",
+    "feed": "http://beirabaixatv.pt/feed/",
+    "read_at": "2026-11-28T18:27:20Z",
+    "mentions_place": false,
+    "date": "2026-11-28"
    },
    {
     "title": "Natal, literatura, ballet e dinamarqueses em dezembro no TMC",
@@ -618,7 +618,7 @@
     "source": "Notícias da Covilhã",
     "source_site": "https://noticiasdacovilha.pt",
     "feed": "https://noticiasdacovilha.pt/feed/",
-    "read_at": "2026-11-28T07:27:41Z",
+    "read_at": "2026-11-28T18:27:22Z",
     "mentions_place": false,
     "date": "2026-11-26"
    },
@@ -629,7 +629,7 @@
     "source": "Notícias da Covilhã",
     "source_site": "https://noticiasdacovilha.pt",
     "feed": "https://noticiasdacovilha.pt/feed/",
-    "read_at": "2026-11-28T07:27:41Z",
+    "read_at": "2026-11-28T18:27:22Z",
     "mentions_place": false,
     "date": "2026-11-26"
    },
@@ -640,7 +640,7 @@
     "source": "Notícias da Covilhã",
     "source_site": "https://noticiasdacovilha.pt",
     "feed": "https://noticiasdacovilha.pt/feed/",
-    "read_at": "2026-11-28T07:27:41Z",
+    "read_at": "2026-11-28T18:27:22Z",
     "mentions_place": false,
     "date": "2026-11-23"
    },
@@ -651,7 +651,7 @@
     "source": "Notícias da Covilhã",
     "source_site": "https://noticiasdacovilha.pt",
     "feed": "https://noticiasdacovilha.pt/feed/",
-    "read_at": "2026-11-28T07:27:41Z",
+    "read_at": "2026-11-28T18:27:22Z",
     "mentions_place": false,
     "date": "2026-11-19"
    },
@@ -662,7 +662,7 @@
     "source": "Notícias da Covilhã",
     "source_site": "https://noticiasdacovilha.pt",
     "feed": "https://noticiasdacovilha.pt/feed/",
-    "read_at": "2026-11-28T07:27:41Z",
+    "read_at": "2026-11-28T18:27:22Z",
     "mentions_place": false,
     "date": "2026-11-19"
    },
@@ -673,7 +673,7 @@
     "source": "Notícias da Covilhã",
     "source_site": "https://noticiasdacovilha.pt",
     "feed": "https://noticiasdacovilha.pt/feed/",
-    "read_at": "2026-11-28T07:27:41Z",
+    "read_at": "2026-11-28T18:27:22Z",
     "mentions_place": false,
     "date": "2026-11-18"
    },
@@ -684,7 +684,7 @@
     "source": "A Voz de Castelo Branco",
     "source_site": "https://avozdecastelobranco.sapo.pt/",
     "feed": "https://avozdecastelobranco.sapo.pt/feed/",
-    "read_at": "2026-11-28T07:27:36Z",
+    "read_at": "2026-11-28T18:27:17Z",
     "mentions_place": false,
     "date": null
    },
@@ -695,7 +695,7 @@
     "source": "A Voz de Castelo Branco",
     "source_site": "https://avozdecastelobranco.sapo.pt/",
     "feed": "https://avozdecastelobranco.sapo.pt/feed/",
-    "read_at": "2026-11-28T07:27:36Z",
+    "read_at": "2026-11-28T18:27:17Z",
     "mentions_place": true,
     "date": null
    },
@@ -706,7 +706,7 @@
     "source": "A Voz de Castelo Branco",
     "source_site": "https://avozdecastelobranco.sapo.pt/",
     "feed": "https://avozdecastelobranco.sapo.pt/feed/",
-    "read_at": "2026-11-28T07:27:36Z",
+    "read_at": "2026-11-28T18:27:17Z",
     "mentions_place": true,
     "date": null
    },
@@ -717,7 +717,7 @@
     "source": "A Voz de Castelo Branco",
     "source_site": "https://avozdecastelobranco.sapo.pt/",
     "feed": "https://avozdecastelobranco.sapo.pt/feed/",
-    "read_at": "2026-11-28T07:27:36Z",
+    "read_at": "2026-11-28T18:27:17Z",
     "mentions_place": false,
     "date": null
    },
@@ -728,7 +728,7 @@
     "source": "A Voz de Castelo Branco",
     "source_site": "https://avozdecastelobranco.sapo.pt/",
     "feed": "https://avozdecastelobranco.sapo.pt/feed/",
-    "read_at": "2026-11-28T07:27:36Z",
+    "read_at": "2026-11-28T18:27:17Z",
     "mentions_place": false,
     "date": null
    },
@@ -739,7 +739,7 @@
     "source": "A Voz de Castelo Branco",
     "source_site": "https://avozdecastelobranco.sapo.pt/",
     "feed": "https://avozdecastelobranco.sapo.pt/feed/",
-    "read_at": "2026-11-28T07:27:36Z",
+    "read_at": "2026-11-28T18:27:17Z",
     "mentions_place": true,
     "date": null
    }

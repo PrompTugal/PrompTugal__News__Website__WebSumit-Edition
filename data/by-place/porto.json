@@ -1328,83 +1328,94 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-28T07:37:37Z",
+  "read_at": "2026-11-28T18:39:32Z",
   "by": "place.porto@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "Pai Natal dos Oceanos regressa ao SEA LIFE Porto com mergulhos, contos e poesia",
-   "url": "https://24noticias.sapo.pt/vida/artigos/pai-natal-dos-oceanos-regressa-ao-sea-life-porto-com-mergulhos-contos-e-poesia",
-   "source": "24 Notícias",
-   "date": "2026-11-27",
-   "read_at": "2026-11-28T07:25:39Z",
+   "title": "Grande Ecrã Especial Porto/Post/Doc 2026",
+   "url": "https://www.jpn.up.pt/2026/11/28/grande-ecra-especial-porto-post-doc-2026/",
+   "source": "JPN - JornalismoPortoNet",
+   "date": "2026-11-28",
+   "read_at": "2026-11-28T18:25:29Z",
    "names_place": true
   },
   "items": [
    {
-    "title": "Presidente da República faz surpresa no Banco Alimentar",
-    "url": "https://24noticias.sapo.pt/atualidade/artigos/presidente-da-republica-faz-surpresa-no-banco-alimentar",
-    "published": "2026-11-27T23:59Z",
+    "title": "Isaltino Morais apresenta partido em Lisboa",
+    "url": "https://24noticias.sapo.pt/atualidade/artigos/isaltino-morais-apresenta-partido-em-oeiras",
+    "published": "2026-11-28T18:24Z",
     "source": "24 Notícias",
     "source_site": "https://24noticias.sapo.pt/",
     "feed": "https://24noticias.sapo.pt/feed",
-    "read_at": "2026-11-28T07:25:39Z",
+    "read_at": "2026-11-28T18:25:10Z",
     "mentions_place": false,
-    "date": "2026-11-27"
+    "date": "2026-11-28"
    },
    {
-    "title": "Plataforma da Câmara de Oeiras alvo de ciberataque que obteve dados de utilizadores",
-    "url": "https://24noticias.sapo.pt/atualidade/artigos/plataforma-da-camara-de-oeiras-alvo-de-ciberataque-que-obteve-dados-de-utilizadores",
-    "published": "2026-11-27T22:48Z",
-    "source": "24 Notícias",
-    "source_site": "https://24noticias.sapo.pt/",
-    "feed": "https://24noticias.sapo.pt/feed",
-    "read_at": "2026-11-28T07:25:39Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Videovigilância reforçada em Coimbra",
-    "url": "https://24noticias.sapo.pt/atualidade/artigos/videovigilancia-reforcada-em-coimbra",
-    "published": "2026-11-27T21:48Z",
-    "source": "24 Notícias",
-    "source_site": "https://24noticias.sapo.pt/",
-    "feed": "https://24noticias.sapo.pt/feed",
-    "read_at": "2026-11-28T07:25:39Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Quatro pessoas detidas em São Miguel. Transportavam bezerros roubados dentro de uma viatura",
-    "url": "https://24noticias.sapo.pt/atualidade/artigos/quatro-pessoas-detidas-em-sao-miguel-transportavam-bezerros-roubados-dentro-de-uma-viatura",
-    "published": "2026-11-27T20:45Z",
-    "source": "24 Notícias",
-    "source_site": "https://24noticias.sapo.pt/",
-    "feed": "https://24noticias.sapo.pt/feed",
-    "read_at": "2026-11-28T07:25:39Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Já começou as compras natalícias? 1.º prémio do Euromilhões, 59 milhões de euros, pode ajudar",
-    "url": "https://24noticias.sapo.pt/atualidade/artigos/ja-comecou-as-compras-natalicias1-o-premio-do-euromilhoes-59-milhoes-de-euros-pode-ajudar",
-    "published": "2026-11-27T20:29Z",
-    "source": "24 Notícias",
-    "source_site": "https://24noticias.sapo.pt/",
-    "feed": "https://24noticias.sapo.pt/feed",
-    "read_at": "2026-11-28T07:25:39Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Pai Natal dos Oceanos regressa ao SEA LIFE Porto com mergulhos, contos e poesia",
-    "url": "https://24noticias.sapo.pt/vida/artigos/pai-natal-dos-oceanos-regressa-ao-sea-life-porto-com-mergulhos-contos-e-poesia",
-    "published": "2026-11-27T19:16Z",
-    "source": "24 Notícias",
-    "source_site": "https://24noticias.sapo.pt/",
-    "feed": "https://24noticias.sapo.pt/feed",
-    "read_at": "2026-11-28T07:25:39Z",
+    "title": "Grande Ecrã Especial Porto/Post/Doc 2026",
+    "url": "https://www.jpn.up.pt/2026/11/28/grande-ecra-especial-porto-post-doc-2026/",
+    "published": "2026-11-28T17:06Z",
+    "source": "JPN - JornalismoPortoNet",
+    "source_site": "https://www.jpn.up.pt/",
+    "feed": "https://www.jpn.up.pt/feed/",
+    "read_at": "2026-11-28T18:25:29Z",
     "mentions_place": true,
-    "date": "2026-11-27"
+    "date": "2026-11-28"
+   },
+   {
+    "title": "“Calladita”, o conto de Atwood e o Vox na televisão: as três polémicas que incendiaram a campanha em Espanha",
+    "url": "https://24noticias.sapo.pt/atualidade/artigos/calladita-o-conto-de-atwood-e-o-vox-na-televisao-as-tres-polemicas-que-incendiaram-a-campanha-em-espanha",
+    "published": "2026-11-28T15:35Z",
+    "source": "24 Notícias",
+    "source_site": "https://24noticias.sapo.pt/",
+    "feed": "https://24noticias.sapo.pt/feed",
+    "read_at": "2026-11-28T18:25:10Z",
+    "mentions_place": false,
+    "date": "2026-11-28"
+   },
+   {
+    "title": "O Reino Unido continua sem saber o que fazer quanto ao Brexit",
+    "url": "https://24noticias.sapo.pt/opiniao/artigos/o-reino-unido-continua-sem-saber-o-que-fazer-quanto-ao-brexit",
+    "published": "2026-11-28T15:12Z",
+    "source": "24 Notícias",
+    "source_site": "https://24noticias.sapo.pt/",
+    "feed": "https://24noticias.sapo.pt/feed",
+    "read_at": "2026-11-28T18:25:10Z",
+    "mentions_place": false,
+    "date": "2026-11-28"
+   },
+   {
+    "title": "O “usted, calladita” pode mexer algumas intenções de voto em Espanha?",
+    "url": "https://24noticias.sapo.pt/opiniao/artigos/o-usted-calladita-pode-mexer-algumas-intencoes-de-voto-em-espanha",
+    "published": "2026-11-28T14:44Z",
+    "source": "24 Notícias",
+    "source_site": "https://24noticias.sapo.pt/",
+    "feed": "https://24noticias.sapo.pt/feed",
+    "read_at": "2026-11-28T18:25:10Z",
+    "mentions_place": false,
+    "date": "2026-11-28"
+   },
+   {
+    "title": "Espanha reforça segurança e combate à desinformação antes de eleições que podem afastar Sánchez do poder",
+    "url": "https://24noticias.sapo.pt/atualidade/artigos/espanha-reforca-seguranca-e-combate-a-desinformacao-antes-de-eleicoes-que-podem-afastar-sanchez-do-poder",
+    "published": "2026-11-28T14:37Z",
+    "source": "24 Notícias",
+    "source_site": "https://24noticias.sapo.pt/",
+    "feed": "https://24noticias.sapo.pt/feed",
+    "read_at": "2026-11-28T18:25:10Z",
+    "mentions_place": false,
+    "date": "2026-11-28"
+   },
+   {
+    "title": "Carneiro rejeita erro do PS no IVA zero e responsabiliza Montenegro pelo impasse",
+    "url": "https://24noticias.sapo.pt/atualidade/artigos/carneiro-rejeita-erro-do-ps-no-iva-zero-e-responsabiliza-montenegro-pelo-impasse",
+    "published": "2026-11-28T13:54Z",
+    "source": "24 Notícias",
+    "source_site": "https://24noticias.sapo.pt/",
+    "feed": "https://24noticias.sapo.pt/feed",
+    "read_at": "2026-11-28T18:25:10Z",
+    "mentions_place": false,
+    "date": "2026-11-28"
    },
    {
     "title": "OE 2027: 15 propostas aprovadas que vão mexer no bolso dos portugueses (ou talvez não)",
@@ -1413,7 +1424,7 @@
     "source": "JPN - JornalismoPortoNet",
     "source_site": "https://www.jpn.up.pt/",
     "feed": "https://www.jpn.up.pt/feed/",
-    "read_at": "2026-11-28T07:25:58Z",
+    "read_at": "2026-11-28T18:25:29Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -1424,7 +1435,18 @@
     "source": "JPN - JornalismoPortoNet",
     "source_site": "https://www.jpn.up.pt/",
     "feed": "https://www.jpn.up.pt/feed/",
-    "read_at": "2026-11-28T07:25:58Z",
+    "read_at": "2026-11-28T18:25:29Z",
+    "mentions_place": false,
+    "date": "2026-11-27"
+   },
+   {
+    "title": "Black Friday: que produtos vale a pena comprar para cuidar do cabelo?",
+    "url": "https://globalnews.pt/sociedade/black-friday-que-produtos-vale-a-pena-comprar-para-cuidar-do-cabelo/",
+    "published": "2026-11-27T10:53Z",
+    "source": "Global News",
+    "source_site": "http://globalnews.pt",
+    "feed": "http://globalnews.pt/feed/",
+    "read_at": "2026-11-28T18:25:15Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -1436,7 +1458,7 @@
     "source": "Câmara Municipal do Porto (official site)",
     "source_site": "https://www.cm-porto.pt/",
     "feed": "https://www.cm-porto.pt/",
-    "read_at": "2026-11-28T07:36:13Z",
+    "read_at": "2026-11-28T18:38:16Z",
     "mentions_place": true
    },
    {
@@ -1447,7 +1469,7 @@
     "source": "Câmara Municipal do Porto (official site)",
     "source_site": "https://www.cm-porto.pt/",
     "feed": "https://www.cm-porto.pt/",
-    "read_at": "2026-11-28T07:36:16Z",
+    "read_at": "2026-11-28T18:38:19Z",
     "mentions_place": true
    },
    {
@@ -1458,7 +1480,7 @@
     "source": "Câmara Municipal do Porto (official site)",
     "source_site": "https://www.cm-porto.pt/",
     "feed": "https://www.cm-porto.pt/",
-    "read_at": "2026-11-28T07:36:19Z",
+    "read_at": "2026-11-28T18:38:21Z",
     "mentions_place": true
    },
    {
@@ -1469,8 +1491,19 @@
     "source": "Câmara Municipal do Porto (official site)",
     "source_site": "https://www.cm-porto.pt/",
     "feed": "https://www.cm-porto.pt/",
-    "read_at": "2026-11-28T07:36:21Z",
+    "read_at": "2026-11-28T18:38:24Z",
     "mentions_place": true
+   },
+   {
+    "title": "Novo Chefe, nova carta. Sempre Exuberante!",
+    "url": "https://globalnews.pt/especiais/passeios-gourmet/novo-chefe-nova-carta-sempre-exuberante/",
+    "published": "2026-11-26T18:45Z",
+    "source": "Global News",
+    "source_site": "http://globalnews.pt",
+    "feed": "http://globalnews.pt/feed/",
+    "read_at": "2026-11-28T18:25:15Z",
+    "mentions_place": false,
+    "date": "2026-11-26"
    },
    {
     "title": "Montenegro acusa PS e Chega de “arranjo político”, oposição fala em “mau orçamento”, mas documento recebe luz verde",
@@ -1479,7 +1512,7 @@
     "source": "JPN - JornalismoPortoNet",
     "source_site": "https://www.jpn.up.pt/",
     "feed": "https://www.jpn.up.pt/feed/",
-    "read_at": "2026-11-28T07:25:58Z",
+    "read_at": "2026-11-28T18:25:29Z",
     "mentions_place": false,
     "date": "2026-11-26"
    },
@@ -1490,7 +1523,7 @@
     "source": "JPN - JornalismoPortoNet",
     "source_site": "https://www.jpn.up.pt/",
     "feed": "https://www.jpn.up.pt/feed/",
-    "read_at": "2026-11-28T07:25:58Z",
+    "read_at": "2026-11-28T18:25:29Z",
     "mentions_place": false,
     "date": "2026-11-26"
    },
@@ -1501,18 +1534,18 @@
     "source": "JPN - JornalismoPortoNet",
     "source_site": "https://www.jpn.up.pt/",
     "feed": "https://www.jpn.up.pt/feed/",
-    "read_at": "2026-11-28T07:25:58Z",
+    "read_at": "2026-11-28T18:25:29Z",
     "mentions_place": false,
     "date": "2026-11-26"
    },
    {
-    "title": "Lufthansa Technik ajuda Feira a “diversificar tecido industrial”",
-    "url": "https://www.jpn.up.pt/2026/11/25/lufthansa-technik-ajuda-feira-a-diversificar-tecido-industrial/",
-    "published": "2026-11-25T18:18Z",
-    "source": "JPN - JornalismoPortoNet",
-    "source_site": "https://www.jpn.up.pt/",
-    "feed": "https://www.jpn.up.pt/feed/",
-    "read_at": "2026-11-28T07:25:58Z",
+    "title": "POST PUNK STRIKES BACK AGAIN PELA 7ª VEZ JÁ ESTE FIM-DE-SEMANA",
+    "url": "https://globalnews.pt/cultura/post-punk-strikes-back-again-pela-7a-vez-ja-este-fim-de-semana/",
+    "published": "2026-11-25T19:56Z",
+    "source": "Global News",
+    "source_site": "http://globalnews.pt",
+    "feed": "http://globalnews.pt/feed/",
+    "read_at": "2026-11-28T18:25:15Z",
     "mentions_place": false,
     "date": "2026-11-25"
    },
@@ -1523,8 +1556,19 @@
     "source": "Quinzenário A Defesa",
     "source_site": "https://adefesa.org/",
     "feed": "https://adefesa.org/feed/",
-    "read_at": "2026-11-28T07:25:42Z",
+    "read_at": "2026-11-28T18:25:12Z",
     "mentions_place": false,
+    "date": "2026-11-25"
+   },
+   {
+    "title": "Palácio da Bolsa junta-se à magia do Natal do Porto com a maior iluminação de sempre",
+    "url": "https://globalnews.pt/sociedade/palacio-da-bolsa-junta-se-a-magia-do-natal-do-porto-com-a-maior-iluminacao-de-sempre/",
+    "published": "2026-11-25T11:36Z",
+    "source": "Global News",
+    "source_site": "http://globalnews.pt",
+    "feed": "http://globalnews.pt/feed/",
+    "read_at": "2026-11-28T18:25:15Z",
+    "mentions_place": true,
     "date": "2026-11-25"
    },
    {
@@ -1534,7 +1578,7 @@
     "source": "Quinzenário A Defesa",
     "source_site": "https://adefesa.org/",
     "feed": "https://adefesa.org/feed/",
-    "read_at": "2026-11-28T07:25:42Z",
+    "read_at": "2026-11-28T18:25:12Z",
     "mentions_place": false,
     "date": "2026-11-25"
    },
@@ -1545,7 +1589,7 @@
     "source": "Quinzenário A Defesa",
     "source_site": "https://adefesa.org/",
     "feed": "https://adefesa.org/feed/",
-    "read_at": "2026-11-28T07:25:42Z",
+    "read_at": "2026-11-28T18:25:12Z",
     "mentions_place": false,
     "date": "2026-11-25"
    },
@@ -1556,7 +1600,7 @@
     "source": "Quinzenário A Defesa",
     "source_site": "https://adefesa.org/",
     "feed": "https://adefesa.org/feed/",
-    "read_at": "2026-11-28T07:25:42Z",
+    "read_at": "2026-11-28T18:25:12Z",
     "mentions_place": false,
     "date": "2026-11-25"
    },
@@ -1567,7 +1611,7 @@
     "source": "Quinzenário A Defesa",
     "source_site": "https://adefesa.org/",
     "feed": "https://adefesa.org/feed/",
-    "read_at": "2026-11-28T07:25:42Z",
+    "read_at": "2026-11-28T18:25:12Z",
     "mentions_place": false,
     "date": "2026-11-24"
    },
@@ -1578,9 +1622,31 @@
     "source": "Quinzenário A Defesa",
     "source_site": "https://adefesa.org/",
     "feed": "https://adefesa.org/feed/",
-    "read_at": "2026-11-28T07:25:42Z",
+    "read_at": "2026-11-28T18:25:12Z",
     "mentions_place": false,
     "date": "2026-11-24"
+   },
+   {
+    "title": "“Sozinho em Casa” entra no Natal da McDonald’s",
+    "url": "https://globalnews.pt/sociedade/sozinho-em-casa-entra-no-natal-da-mcdonalds/",
+    "published": "2026-11-24T14:00Z",
+    "source": "Global News",
+    "source_site": "http://globalnews.pt",
+    "feed": "http://globalnews.pt/feed/",
+    "read_at": "2026-11-28T18:25:15Z",
+    "mentions_place": false,
+    "date": "2026-11-24"
+   },
+   {
+    "title": "De D. Dinis a Kurt Cobain: Pedro Lima desafia fronteiras musicais em “1994”",
+    "url": "https://globalnews.pt/cultura/de-d-dinis-a-kurt-cobain-pedro-lima-desafia-fronteiras-musicais-em-1994/",
+    "published": "2026-11-23T11:44Z",
+    "source": "Global News",
+    "source_site": "http://globalnews.pt",
+    "feed": "http://globalnews.pt/feed/",
+    "read_at": "2026-11-28T18:25:15Z",
+    "mentions_place": false,
+    "date": "2026-11-23"
    }
   ]
  }

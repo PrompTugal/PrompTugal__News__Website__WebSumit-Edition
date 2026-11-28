@@ -530,7 +530,7 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-28T07:37:37Z",
+  "read_at": "2026-11-28T18:39:32Z",
   "by": "place.castro-marim@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
@@ -538,7 +538,7 @@
    "url": "https://www.barlavento.pt/congresso-alzheimer-outras-demencias-castro-marim/",
    "source": "Barlavento",
    "date": "2026-11-10",
-   "read_at": "2026-11-28T07:31:04Z",
+   "read_at": "2026-11-28T18:31:07Z",
    "names_place": true
   },
   "items": [
@@ -550,7 +550,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Castro Marim&feed=rss2",
-    "read_at": "2026-11-28T07:31:04Z",
+    "read_at": "2026-11-28T18:31:07Z",
     "mentions_place": true
    }
   ]

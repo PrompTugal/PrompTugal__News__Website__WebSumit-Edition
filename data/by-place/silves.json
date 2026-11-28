@@ -226,39 +226,50 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-28T07:37:37Z",
+  "read_at": "2026-11-28T18:39:32Z",
   "by": "place.silves@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "Rejeição do orçamento de Silves leva presidente da Câmara a alertar para obras e apoios que poderão ficar comprometidos",
-   "url": "https://postal.pt/algarve/rejeicao-do-orcamento-de-silves-leva-presidente-da-camara-a-alertar-para-obras-e-apoios-que-poderao-ficar-comprometidos/",
+   "title": "Casal trocou os Países Baixos por Silves com os três filhos e deram-se dois anos para decidir: ao fim de seis meses, queriam ficar",
+   "url": "https://postal.pt/algarve/casal-trocou-os-paises-baixos-por-silves-com-os-tres-filhos-e-deram-se-dois-anos-para-decidir-ao-fim-de-seis-meses-queriam-ficar/",
    "source": "Postal do Algarve",
-   "date": "2026-11-27",
-   "read_at": "2026-11-28T07:25:21Z",
+   "date": "2026-11-28",
+   "read_at": "2026-11-28T18:24:48Z",
    "names_place": true
   },
   "items": [
    {
-    "title": "Rejeição do orçamento de Silves leva presidente da Câmara a alertar para obras e apoios que poderão ficar comprometidos",
-    "url": "https://postal.pt/algarve/rejeicao-do-orcamento-de-silves-leva-presidente-da-camara-a-alertar-para-obras-e-apoios-que-poderao-ficar-comprometidos/",
-    "published": "2026-11-27T18:28Z",
+    "title": "Casal trocou os Países Baixos por Silves com os três filhos e deram-se dois anos para decidir: ao fim de seis meses, queriam ficar",
+    "url": "https://postal.pt/algarve/casal-trocou-os-paises-baixos-por-silves-com-os-tres-filhos-e-deram-se-dois-anos-para-decidir-ao-fim-de-seis-meses-queriam-ficar/",
+    "published": "2026-11-28T11:00Z",
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/feed/",
-    "read_at": "2026-11-28T07:25:21Z",
+    "read_at": "2026-11-28T18:24:48Z",
     "mentions_place": true,
-    "date": "2026-11-27"
+    "date": "2026-11-28"
+   },
+   {
+    "title": "Rejeição do orçamento de Silves leva presidente da Câmara a alertar para obras e apoios que poderão ficar comprometidos",
+    "url": "https://postal.pt/algarve/rejeicao-do-orcamento-de-silves-leva-presidente-da-camara-a-alertar-para-obras-e-apoios-que-poderao-ficar-comprometidos/",
+    "published": "2026-11-27T18:28Z",
+    "date": "2026-11-27",
+    "source": "Postal do Algarve",
+    "source_site": "https://postal.pt/",
+    "feed": "https://postal.pt/?s=Silves&feed=rss2",
+    "read_at": "2026-11-28T18:35:32Z",
+    "mentions_place": true
    },
    {
     "title": "São Silvestre de Vila Real de Santo António – Monte Gordo bate recorde com mais de 1.500 inscritos",
     "url": "https://postal.pt/algarve/sao-silvestre-de-vila-real-de-santo-antonio-monte-gordo-bate-recorde-com-mais-de-1-500-inscritos/",
     "published": "2026-11-27T16:30Z",
+    "date": "2026-11-27",
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
-    "feed": "https://postal.pt/feed/",
-    "read_at": "2026-11-28T07:25:21Z",
-    "mentions_place": true,
-    "date": "2026-11-27"
+    "feed": "https://postal.pt/?s=Silves&feed=rss2",
+    "read_at": "2026-11-28T18:35:32Z",
+    "mentions_place": true
    },
    {
     "title": "Silves procura adquirir até 47 casas para responder às necessidades habitacionais do concelho",
@@ -268,7 +279,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Silves&feed=rss2",
-    "read_at": "2026-11-28T07:34:34Z",
+    "read_at": "2026-11-28T18:35:32Z",
     "mentions_place": true
    },
    {
@@ -278,7 +289,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/feed/",
-    "read_at": "2026-11-28T07:25:19Z",
+    "read_at": "2026-11-28T18:24:46Z",
     "mentions_place": true,
     "date": "2026-11-26"
    },
@@ -290,7 +301,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Silves&feed=rss2",
-    "read_at": "2026-11-28T07:34:34Z",
+    "read_at": "2026-11-28T18:35:32Z",
     "mentions_place": true
    },
    {
@@ -301,7 +312,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Silves&feed=rss2",
-    "read_at": "2026-11-28T07:34:34Z",
+    "read_at": "2026-11-28T18:35:32Z",
     "mentions_place": true
    },
    {
@@ -312,7 +323,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Silves&feed=rss2",
-    "read_at": "2026-11-28T07:34:29Z",
+    "read_at": "2026-11-28T18:35:26Z",
     "mentions_place": true
    },
    {
@@ -323,7 +334,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Silves&feed=rss2",
-    "read_at": "2026-11-28T07:34:29Z",
+    "read_at": "2026-11-28T18:35:26Z",
     "mentions_place": true
    },
    {
@@ -334,18 +345,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Silves&feed=rss2",
-    "read_at": "2026-11-28T07:34:34Z",
-    "mentions_place": true
-   },
-   {
-    "title": "Atleta de Silves vence prova de corta-mato em Espanha e clube algarvio conquista sete pódios",
-    "url": "https://postal.pt/algarve/atleta-de-silves-vence-prova-de-corta-mato-em-espanha-e-clube-algarvio-conquista-sete-podios/",
-    "published": "2026-11-23T12:08Z",
-    "date": "2026-11-23",
-    "source": "Postal do Algarve",
-    "source_site": "https://postal.pt/",
-    "feed": "https://postal.pt/?s=Silves&feed=rss2",
-    "read_at": "2026-11-28T07:34:34Z",
+    "read_at": "2026-11-28T18:35:32Z",
     "mentions_place": true
    }
   ]

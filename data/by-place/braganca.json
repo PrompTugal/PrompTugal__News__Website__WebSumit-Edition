@@ -580,18 +580,29 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-28T07:37Z",
+  "read_at": "2026-11-28T18:39Z",
   "by": "place.braganca@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "Universidade Notícias de 27 de novembro | Edição Marcos Vilaça",
-   "url": "https://www.universidade.fm/universidade-noticias-de-27-de-novembro-edicao-marcos-vilaca/",
+   "title": "“Efeitos Secundários” – Manuela Tender – 28 novembro",
+   "url": "https://www.universidade.fm/efeitos-secundarios-manuela-tender-28-novembro/",
    "source": "Universidade FM",
-   "date": "2026-11-27",
-   "read_at": "2026-11-28T07:26:29Z",
+   "date": "2026-11-28",
+   "read_at": "2026-11-28T18:26:02Z",
    "names_place": false
   },
   "items": [
+   {
+    "title": "“Efeitos Secundários” – Manuela Tender – 28 novembro",
+    "url": "https://www.universidade.fm/efeitos-secundarios-manuela-tender-28-novembro/",
+    "published": "2026-11-28T12:17Z",
+    "source": "Universidade FM",
+    "source_site": "https://www.universidade.fm/",
+    "feed": "https://www.universidade.fm/feed/",
+    "read_at": "2026-11-28T18:26:02Z",
+    "mentions_place": false,
+    "date": "2026-11-28"
+   },
    {
     "title": "Universidade Notícias de 27 de novembro | Edição Marcos Vilaça",
     "url": "https://www.universidade.fm/universidade-noticias-de-27-de-novembro-edicao-marcos-vilaca/",
@@ -599,7 +610,7 @@
     "source": "Universidade FM",
     "source_site": "https://www.universidade.fm/",
     "feed": "https://www.universidade.fm/feed/",
-    "read_at": "2026-11-28T07:26:29Z",
+    "read_at": "2026-11-28T18:26:02Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -610,7 +621,7 @@
     "source": "Universidade FM",
     "source_site": "https://www.universidade.fm/",
     "feed": "https://www.universidade.fm/feed/",
-    "read_at": "2026-11-28T07:26:29Z",
+    "read_at": "2026-11-28T18:26:02Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -621,7 +632,7 @@
     "source": "Universidade FM",
     "source_site": "https://www.universidade.fm/",
     "feed": "https://www.universidade.fm/feed/",
-    "read_at": "2026-11-28T07:26:29Z",
+    "read_at": "2026-11-28T18:26:02Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -632,7 +643,7 @@
     "source": "Universidade FM",
     "source_site": "https://www.universidade.fm/",
     "feed": "https://www.universidade.fm/feed/",
-    "read_at": "2026-11-28T07:26:29Z",
+    "read_at": "2026-11-28T18:26:02Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -643,18 +654,7 @@
     "source": "Universidade FM",
     "source_site": "https://www.universidade.fm/",
     "feed": "https://www.universidade.fm/feed/",
-    "read_at": "2026-11-28T07:26:29Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "“Ficar na escola é fixe” iniciativa da autarquia de Vila Real vai decorrer de 16 a 18 de dezembro",
-    "url": "https://www.universidade.fm/ficar-na-escola-e-fixe-iniciativa-da-autarquia-de-vila-real-vai-decorrer-de-16-a-18-de-dezembro/",
-    "published": "2026-11-27T10:55Z",
-    "source": "Universidade FM",
-    "source_site": "https://www.universidade.fm/",
-    "feed": "https://www.universidade.fm/feed/",
-    "read_at": "2026-11-28T07:26:29Z",
+    "read_at": "2026-11-28T18:26:02Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -665,7 +665,7 @@
     "source": "A Voz de Bragança",
     "source_site": "https://avozdebraganca.sapo.pt/",
     "feed": "https://avozdebraganca.sapo.pt/feed/",
-    "read_at": "2026-11-28T07:26:26Z",
+    "read_at": "2026-11-28T18:25:58Z",
     "mentions_place": true,
     "date": null
    },
@@ -676,7 +676,7 @@
     "source": "A Voz de Bragança",
     "source_site": "https://avozdebraganca.sapo.pt/",
     "feed": "https://avozdebraganca.sapo.pt/feed/",
-    "read_at": "2026-11-28T07:26:26Z",
+    "read_at": "2026-11-28T18:25:58Z",
     "mentions_place": true,
     "date": null
    },
@@ -687,7 +687,7 @@
     "source": "A Voz de Bragança",
     "source_site": "https://avozdebraganca.sapo.pt/",
     "feed": "https://avozdebraganca.sapo.pt/feed/",
-    "read_at": "2026-11-28T07:26:26Z",
+    "read_at": "2026-11-28T18:25:58Z",
     "mentions_place": true,
     "date": null
    },
@@ -698,7 +698,7 @@
     "source": "A Voz de Bragança",
     "source_site": "https://avozdebraganca.sapo.pt/",
     "feed": "https://avozdebraganca.sapo.pt/feed/",
-    "read_at": "2026-11-28T07:26:26Z",
+    "read_at": "2026-11-28T18:25:58Z",
     "mentions_place": false,
     "date": null
    },
@@ -709,7 +709,7 @@
     "source": "A Voz de Bragança",
     "source_site": "https://avozdebraganca.sapo.pt/",
     "feed": "https://avozdebraganca.sapo.pt/feed/",
-    "read_at": "2026-11-28T07:26:26Z",
+    "read_at": "2026-11-28T18:25:58Z",
     "mentions_place": true,
     "date": null
    },
@@ -720,7 +720,7 @@
     "source": "A Voz de Bragança",
     "source_site": "https://avozdebraganca.sapo.pt/",
     "feed": "https://avozdebraganca.sapo.pt/feed/",
-    "read_at": "2026-11-28T07:26:26Z",
+    "read_at": "2026-11-28T18:25:58Z",
     "mentions_place": false,
     "date": null
    }

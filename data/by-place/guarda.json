@@ -435,18 +435,106 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-28T07:37Z",
+  "read_at": "2026-11-28T18:39Z",
   "by": "place.guarda@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "Sons do novo órgão de tubos já se fazem ouvir na Sé Catedral da Guarda",
-   "url": "https://todasasbeiras.pt/2026/11/27/sons-do-novo-orgao-de-tubos-ja-se-fazem-ouvir-na-se-catedral-da-guarda/",
-   "source": "TB - Todas As Beiras",
-   "date": "2026-11-27",
-   "read_at": "2026-11-28T07:27:57Z",
+   "title": "«Sempre quis compreender a origem dos balcões e a formação da Praça Velha, na Guarda»",
+   "url": "https://www.ointerior.pt/cara-a-cara/sempre-quis-compreender-a-origem-dos-balcoes-e-a-formacao-da-praca-velha-na-guarda/",
+   "source": "O Interior",
+   "date": "2026-11-28",
+   "read_at": "2026-11-28T18:27:32Z",
    "names_place": true
   },
   "items": [
+   {
+    "title": "Opinião de Pedro Fonseca: Custo de vida à portuguesa",
+    "url": "https://www.ointerior.pt/opiniao/opiniao-de-pedro-fonseca-custo-de-vida-a-portuguesa/",
+    "published": "2026-11-28T18:00Z",
+    "source": "O Interior",
+    "source_site": "https://www.ointerior.pt",
+    "feed": "https://www.ointerior.pt/feed/",
+    "read_at": "2026-11-28T18:27:32Z",
+    "mentions_place": false,
+    "date": "2026-11-28"
+   },
+   {
+    "title": "Opinião de Diana Santos: A Cidade de Vigia que já não vê ao longe",
+    "url": "https://www.ointerior.pt/opiniao/opiniao-de-diana-santos-a-cidade-de-vigia-que-ja-nao-ve-ao-longe/",
+    "published": "2026-11-28T16:00Z",
+    "source": "O Interior",
+    "source_site": "https://www.ointerior.pt",
+    "feed": "https://www.ointerior.pt/feed/",
+    "read_at": "2026-11-28T18:27:32Z",
+    "mentions_place": false,
+    "date": "2026-11-28"
+   },
+   {
+    "title": "2º Encontro de Coros Infantojuvenis no domingo no Paço da Cultura",
+    "url": "https://www.ointerior.pt/cultura/2o-encontro-de-coros-infantojuvenis-no-domingo-no-paco-da-cultura/",
+    "published": "2026-11-28T15:30Z",
+    "source": "O Interior",
+    "source_site": "https://www.ointerior.pt",
+    "feed": "https://www.ointerior.pt/feed/",
+    "read_at": "2026-11-28T18:27:32Z",
+    "mentions_place": false,
+    "date": "2026-11-28"
+   },
+   {
+    "title": "«Sempre quis compreender a origem dos balcões e a formação da Praça Velha, na Guarda»",
+    "url": "https://www.ointerior.pt/cara-a-cara/sempre-quis-compreender-a-origem-dos-balcoes-e-a-formacao-da-praca-velha-na-guarda/",
+    "published": "2026-11-28T15:00Z",
+    "source": "O Interior",
+    "source_site": "https://www.ointerior.pt",
+    "feed": "https://www.ointerior.pt/feed/",
+    "read_at": "2026-11-28T18:27:32Z",
+    "mentions_place": true,
+    "date": "2026-11-28"
+   },
+   {
+    "title": "Trinta empresas do distrito da Guarda distinguidas com o estatuto “PME Excelência 2025”",
+    "url": "https://todasasbeiras.pt/2026/11/28/trinta-empresas-do-distrito-da-guarda-distinguidas-com-o-estatuto-pme-excelencia-2025/",
+    "published": "2026-11-28T14:55Z",
+    "source": "TB - Todas As Beiras",
+    "source_site": "http://www.todasasbeiras.pt",
+    "feed": "http://www.todasasbeiras.pt/feed/",
+    "read_at": "2026-11-28T18:27:43Z",
+    "mentions_place": true,
+    "date": "2026-11-28"
+   },
+   {
+    "title": "Crónica Parlamentar de Nuno Simões de Melo: Convenção do partido Chega – Um rápido balanço",
+    "url": "https://www.ointerior.pt/opiniao/cronica-parlamentar-de-nuno-simoes-de-melo-convencao-do-partido-chega-um-rapido-balanco/",
+    "published": "2026-11-28T14:00Z",
+    "source": "O Interior",
+    "source_site": "https://www.ointerior.pt",
+    "feed": "https://www.ointerior.pt/feed/",
+    "read_at": "2026-11-28T18:27:32Z",
+    "mentions_place": false,
+    "date": "2026-11-28"
+   },
+   {
+    "title": "Invernal de BTT da Guarda com 827 inscritos",
+    "url": "https://www.ointerior.pt/sem-categoria/invernal-de-btt-da-guarda-com-827-inscritos/",
+    "published": "2026-11-28T13:30Z",
+    "source": "O Interior",
+    "source_site": "https://www.ointerior.pt",
+    "feed": "https://www.ointerior.pt/feed/",
+    "read_at": "2026-11-28T18:27:32Z",
+    "mentions_place": true,
+    "date": "2026-11-28"
+   },
+   {
+    "title": "Ouça o noticiário deste sábado, 28 de novembro",
+    "url": "https://www.altitude.fm/actualidade/ouca-o-noticiario-deste-sabado-28-de-novembro/",
+    "published": "2026-11-28T09:20Z",
+    "source": "Rádio Altitude",
+    "source_site": "https://www.altitude.fm/",
+    "feed": "https://www.altitude.fm/feed/",
+    "read_at": "2026-11-28T18:27:34Z",
+    "mentions_place": false,
+    "date": "2026-11-28"
+   },
    {
     "title": "Sons do novo órgão de tubos já se fazem ouvir na Sé Catedral da Guarda",
     "url": "https://todasasbeiras.pt/2026/11/27/sons-do-novo-orgao-de-tubos-ja-se-fazem-ouvir-na-se-catedral-da-guarda/",
@@ -454,18 +542,7 @@
     "source": "TB - Todas As Beiras",
     "source_site": "http://www.todasasbeiras.pt",
     "feed": "http://www.todasasbeiras.pt/feed/",
-    "read_at": "2026-11-28T07:27:57Z",
-    "mentions_place": true,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Órgão de Tubos da Sé da Guarda já foi inaugurado",
-    "url": "https://www.ointerior.pt/sociedade/orgao-de-tubos-da-se-da-guarda-ja-foi-inaugurado/",
-    "published": "2026-11-27T19:55Z",
-    "source": "O Interior",
-    "source_site": "https://www.ointerior.pt",
-    "feed": "https://www.ointerior.pt/feed/",
-    "read_at": "2026-11-28T07:27:47Z",
+    "read_at": "2026-11-28T18:27:43Z",
     "mentions_place": true,
     "date": "2026-11-27"
    },
@@ -476,7 +553,7 @@
     "source": "Rádio Altitude",
     "source_site": "https://www.altitude.fm/",
     "feed": "https://www.altitude.fm/feed/",
-    "read_at": "2026-11-28T07:27:48Z",
+    "read_at": "2026-11-28T18:27:34Z",
     "mentions_place": true,
     "date": "2026-11-27"
    },
@@ -487,18 +564,7 @@
     "source": "Rádio Fronteira",
     "source_site": "https://radiofronteira.pt",
     "feed": "https://radiofronteira.pt/feed/",
-    "read_at": "2026-11-28T07:27:51Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Personalidades e instituições homenageadas nos 827 anos da cidade mais alta",
-    "url": "https://www.ointerior.pt/sociedade/personalidades-e-instituicoes-homenageadas-nos-827-anos-da-cidade-mais-alta/",
-    "published": "2026-11-27T16:41Z",
-    "source": "O Interior",
-    "source_site": "https://www.ointerior.pt",
-    "feed": "https://www.ointerior.pt/feed/",
-    "read_at": "2026-11-28T07:27:47Z",
+    "read_at": "2026-11-28T18:27:37Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -509,51 +575,7 @@
     "source": "Rádio Altitude",
     "source_site": "https://www.altitude.fm/",
     "feed": "https://www.altitude.fm/feed/",
-    "read_at": "2026-11-28T07:27:48Z",
-    "mentions_place": true,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Câmara do Sabugal garante 400 mil euros para terceira fase da praia fluvial da Devesa",
-    "url": "https://www.ointerior.pt/regiao/camara-do-sabugal-garante-400-mil-euros-para-terceira-fase-da-praia-fluvial-da-devesa/",
-    "published": "2026-11-27T16:30Z",
-    "source": "O Interior",
-    "source_site": "https://www.ointerior.pt",
-    "feed": "https://www.ointerior.pt/feed/",
-    "read_at": "2026-11-28T07:27:47Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Black Friday: o que vale a pena comprar antes da próxima viagem",
-    "url": "https://www.ointerior.pt/atualidade/black-friday-o-que-vale-a-pena-comprar-antes-da-proxima-viagem/",
-    "published": "2026-11-27T16:10Z",
-    "source": "O Interior",
-    "source_site": "https://www.ointerior.pt",
-    "feed": "https://www.ointerior.pt/feed/",
-    "read_at": "2026-11-28T07:27:47Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Guardense Daniela Pereira vence Prémio Academia Portuguesa da História",
-    "url": "https://www.ointerior.pt/sociedade/guardense-daniela-pereira-vence-premio-academia-portuguesa-da-historia/",
-    "published": "2026-11-27T15:30Z",
-    "source": "O Interior",
-    "source_site": "https://www.ointerior.pt",
-    "feed": "https://www.ointerior.pt/feed/",
-    "read_at": "2026-11-28T07:27:47Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Casa do FC Porto – Guarda abre portas",
-    "url": "https://www.ointerior.pt/desporto/casa-do-fc-porto-guarda-abre-portas/",
-    "published": "2026-11-27T14:30Z",
-    "source": "O Interior",
-    "source_site": "https://www.ointerior.pt",
-    "feed": "https://www.ointerior.pt/feed/",
-    "read_at": "2026-11-28T07:27:47Z",
+    "read_at": "2026-11-28T18:27:34Z",
     "mentions_place": true,
     "date": "2026-11-27"
    },
@@ -564,7 +586,7 @@
     "source": "Rádio Fronteira",
     "source_site": "https://radiofronteira.pt",
     "feed": "https://radiofronteira.pt/feed/",
-    "read_at": "2026-11-28T07:27:51Z",
+    "read_at": "2026-11-28T18:27:37Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -575,7 +597,7 @@
     "source": "Rádio Fronteira",
     "source_site": "https://radiofronteira.pt",
     "feed": "https://radiofronteira.pt/feed/",
-    "read_at": "2026-11-28T07:27:51Z",
+    "read_at": "2026-11-28T18:27:37Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -586,7 +608,7 @@
     "source": "Rádio Fronteira",
     "source_site": "https://radiofronteira.pt",
     "feed": "https://radiofronteira.pt/feed/",
-    "read_at": "2026-11-28T07:27:51Z",
+    "read_at": "2026-11-28T18:27:37Z",
     "mentions_place": true,
     "date": "2026-11-27"
    },
@@ -597,7 +619,7 @@
     "source": "Rádio Fronteira",
     "source_site": "https://radiofronteira.pt",
     "feed": "https://radiofronteira.pt/feed/",
-    "read_at": "2026-11-28T07:27:51Z",
+    "read_at": "2026-11-28T18:27:37Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -608,7 +630,7 @@
     "source": "Rádio Altitude",
     "source_site": "https://www.altitude.fm/",
     "feed": "https://www.altitude.fm/feed/",
-    "read_at": "2026-11-28T07:27:48Z",
+    "read_at": "2026-11-28T18:27:34Z",
     "mentions_place": true,
     "date": "2026-11-27"
    },
@@ -619,7 +641,7 @@
     "source": "Rádio Altitude",
     "source_site": "https://www.altitude.fm/",
     "feed": "https://www.altitude.fm/feed/",
-    "read_at": "2026-11-28T07:27:48Z",
+    "read_at": "2026-11-28T18:27:34Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -630,7 +652,7 @@
     "source": "TB - Todas As Beiras",
     "source_site": "http://www.todasasbeiras.pt",
     "feed": "http://www.todasasbeiras.pt/feed/",
-    "read_at": "2026-11-28T07:27:57Z",
+    "read_at": "2026-11-28T18:27:43Z",
     "mentions_place": true,
     "date": "2026-11-26"
    },
@@ -641,7 +663,7 @@
     "source": "TB - Todas As Beiras",
     "source_site": "http://www.todasasbeiras.pt",
     "feed": "http://www.todasasbeiras.pt/feed/",
-    "read_at": "2026-11-28T07:27:57Z",
+    "read_at": "2026-11-28T18:27:43Z",
     "mentions_place": false,
     "date": "2026-11-26"
    },
@@ -652,7 +674,7 @@
     "source": "Rádio Fronteira",
     "source_site": "https://radiofronteira.pt",
     "feed": "https://radiofronteira.pt/feed/",
-    "read_at": "2026-11-28T07:27:51Z",
+    "read_at": "2026-11-28T18:27:37Z",
     "mentions_place": false,
     "date": "2026-11-26"
    },
@@ -663,19 +685,8 @@
     "source": "Rádio Altitude",
     "source_site": "https://www.altitude.fm/",
     "feed": "https://www.altitude.fm/feed/",
-    "read_at": "2026-11-28T07:27:48Z",
+    "read_at": "2026-11-28T18:27:34Z",
     "mentions_place": false,
-    "date": "2026-11-26"
-   },
-   {
-    "title": "Câmara da Guarda com orçamento de 125 milhões de euros para 2027, oposição diz que está «viciada no crédito bancário»",
-    "url": "https://www.altitude.fm/actualidade/camara-da-guarda-com-orcamento-de-125-milhoes-de-euros-para-2027-oposicao-diz-que-esta-viciada-no-credito-bancario/",
-    "published": "2026-11-26T17:10Z",
-    "source": "Rádio Altitude",
-    "source_site": "https://www.altitude.fm/",
-    "feed": "https://www.altitude.fm/feed/",
-    "read_at": "2026-11-28T07:27:48Z",
-    "mentions_place": true,
     "date": "2026-11-26"
    },
    {
@@ -685,7 +696,7 @@
     "source": "beira.pt",
     "source_site": "https://beira.pt/",
     "feed": "https://beira.pt/feed/",
-    "read_at": "2026-11-28T07:27:42Z",
+    "read_at": "2026-11-28T18:27:23Z",
     "mentions_place": true,
     "date": "2026-11-26"
    },
@@ -696,7 +707,7 @@
     "source": "beira.pt",
     "source_site": "https://beira.pt/",
     "feed": "https://beira.pt/feed/",
-    "read_at": "2026-11-28T07:27:42Z",
+    "read_at": "2026-11-28T18:27:23Z",
     "mentions_place": false,
     "date": "2026-11-26"
    },
@@ -707,7 +718,7 @@
     "source": "beira.pt",
     "source_site": "https://beira.pt/",
     "feed": "https://beira.pt/feed/",
-    "read_at": "2026-11-28T07:27:42Z",
+    "read_at": "2026-11-28T18:27:23Z",
     "mentions_place": false,
     "date": "2026-11-26"
    },
@@ -718,7 +729,7 @@
     "source": "TB - Todas As Beiras",
     "source_site": "http://www.todasasbeiras.pt",
     "feed": "http://www.todasasbeiras.pt/feed/",
-    "read_at": "2026-11-28T07:27:57Z",
+    "read_at": "2026-11-28T18:27:43Z",
     "mentions_place": true,
     "date": "2026-11-26"
    },
@@ -729,20 +740,9 @@
     "source": "TB - Todas As Beiras",
     "source_site": "http://www.todasasbeiras.pt",
     "feed": "http://www.todasasbeiras.pt/feed/",
-    "read_at": "2026-11-28T07:27:57Z",
+    "read_at": "2026-11-28T18:27:43Z",
     "mentions_place": true,
     "date": "2026-11-26"
-   },
-   {
-    "title": "PSP da Guarda deteve sete pessoas suspeitas do crime de tráfico de estupefacientes",
-    "url": "https://todasasbeiras.pt/2026/11/25/psp-da-guarda-deteve-sete-pessoas-suspeitas-do-crime-de-trafico-de-estupefacientes/",
-    "published": "2026-11-25T21:09Z",
-    "source": "TB - Todas As Beiras",
-    "source_site": "http://www.todasasbeiras.pt",
-    "feed": "http://www.todasasbeiras.pt/feed/",
-    "read_at": "2026-11-28T07:27:57Z",
-    "mentions_place": true,
-    "date": "2026-11-25"
    },
    {
     "title": "Guarda recebe cerimónia nacional das celebrações dos 50 anos do Poder Local Democrático",
@@ -751,7 +751,7 @@
     "source": "beira.pt",
     "source_site": "https://beira.pt/",
     "feed": "https://beira.pt/feed/",
-    "read_at": "2026-11-28T07:27:42Z",
+    "read_at": "2026-11-28T18:27:23Z",
     "mentions_place": true,
     "date": "2026-11-25"
    },
@@ -762,7 +762,7 @@
     "source": "beira.pt",
     "source_site": "https://beira.pt/",
     "feed": "https://beira.pt/feed/",
-    "read_at": "2026-11-28T07:27:42Z",
+    "read_at": "2026-11-28T18:27:23Z",
     "mentions_place": false,
     "date": "2026-11-25"
    },
@@ -773,7 +773,7 @@
     "source": "beira.pt",
     "source_site": "https://beira.pt/",
     "feed": "https://beira.pt/feed/",
-    "read_at": "2026-11-28T07:27:42Z",
+    "read_at": "2026-11-28T18:27:23Z",
     "mentions_place": false,
     "date": "2026-11-25"
    }

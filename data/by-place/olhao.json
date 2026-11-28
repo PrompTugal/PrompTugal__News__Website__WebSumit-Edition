@@ -572,18 +572,40 @@
  },
  "contacts": [],
  "latest_news": {
-  "read_at": "2026-11-28T07:37:37Z",
+  "read_at": "2026-11-28T18:39:32Z",
   "by": "place.olhao@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "Olhão apresenta primeira estratégia para a cultura e a criatividade",
-   "url": "https://www.barlavento.pt/estrategia-cultura-criatividade-olhao/",
-   "source": "Barlavento",
-   "date": "2026-11-26",
-   "read_at": "2026-11-28T07:25:19Z",
+   "title": "Três professores de Olhão em formação Erasmus+ na Ilha da Reunião",
+   "url": "https://postal.pt/cultura/ensino/tres-professores-de-olhao-em-formacao-erasmus-na-ilha-da-reuniao/",
+   "source": "Postal do Algarve",
+   "date": "2026-11-28",
+   "read_at": "2026-11-28T18:24:48Z",
    "names_place": true
   },
   "items": [
+   {
+    "title": "Três professores de Olhão em formação Erasmus+ na Ilha da Reunião",
+    "url": "https://postal.pt/cultura/ensino/tres-professores-de-olhao-em-formacao-erasmus-na-ilha-da-reuniao/",
+    "published": "2026-11-28T15:00Z",
+    "source": "Postal do Algarve",
+    "source_site": "https://postal.pt/",
+    "feed": "https://postal.pt/feed/",
+    "read_at": "2026-11-28T18:24:48Z",
+    "mentions_place": true,
+    "date": "2026-11-28"
+   },
+   {
+    "title": "Vive no Algarve e gosta de pintar ou desenhar? A exposição em Olhão que aceita trabalhos de artistas sem experiência profissional",
+    "url": "https://postal.pt/algarve/vive-no-algarve-e-gosta-de-pintar-ou-desenhar-a-exposicao-em-olhao-que-aceita-trabalhos-de-artistas-sem-experiencia-profissional/",
+    "published": "2026-11-26T18:50Z",
+    "date": "2026-11-26",
+    "source": "Postal do Algarve",
+    "source_site": "https://postal.pt/",
+    "feed": "https://postal.pt/?s=Olhão&feed=rss2",
+    "read_at": "2026-11-28T18:32:51Z",
+    "mentions_place": true
+   },
    {
     "title": "Olhão apresenta primeira estratégia para a cultura e a criatividade",
     "url": "https://www.barlavento.pt/estrategia-cultura-criatividade-olhao/",
@@ -591,7 +613,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/feed/",
-    "read_at": "2026-11-28T07:25:19Z",
+    "read_at": "2026-11-28T18:24:46Z",
     "mentions_place": true,
     "date": "2026-11-26"
    },
@@ -603,7 +625,51 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Olhão&feed=rss2",
-    "read_at": "2026-11-28T07:32:24Z",
+    "read_at": "2026-11-28T18:32:45Z",
+    "mentions_place": true
+   },
+   {
+    "title": "Escola de Olhão sensibiliza alunos para a importância dos Direitos Humanos",
+    "url": "https://postal.pt/algarve/escola-de-olhao-sensibiliza-alunos-para-a-importancia-dos-direitos-humanos/",
+    "published": "2026-11-26T07:45Z",
+    "date": "2026-11-26",
+    "source": "Postal do Algarve",
+    "source_site": "https://postal.pt/",
+    "feed": "https://postal.pt/?s=Olhão&feed=rss2",
+    "read_at": "2026-11-28T18:32:51Z",
+    "mentions_place": true
+   },
+   {
+    "title": "Olhão recebe tertúlia sobre autismo e TDAH para combater preconceitos e promover a inclusão",
+    "url": "https://postal.pt/algarve/olhao-recebe-tertulia-sobre-autismo-e-tdah-para-combater-preconceitos-e-promover-a-inclusao/",
+    "published": "2026-11-23T16:30Z",
+    "date": "2026-11-23",
+    "source": "Postal do Algarve",
+    "source_site": "https://postal.pt/",
+    "feed": "https://postal.pt/?s=Olhão&feed=rss2",
+    "read_at": "2026-11-28T18:32:51Z",
+    "mentions_place": true
+   },
+   {
+    "title": "Rituais do Sul leva artesanato algarvio a mercados de Natal em Loulé, Faro e Olhão",
+    "url": "https://postal.pt/cultura/rituais-do-sul-leva-artesanato-algarvio-a-mercados-de-natal-em-loule-faro-e-olhao/",
+    "published": "2026-11-23T07:00Z",
+    "date": "2026-11-23",
+    "source": "Postal do Algarve",
+    "source_site": "https://postal.pt/",
+    "feed": "https://postal.pt/?s=Olhão&feed=rss2",
+    "read_at": "2026-11-28T18:32:51Z",
+    "mentions_place": true
+   },
+   {
+    "title": "Olhão recebe primeiro Mercado de Natal do Ria Market com mais de 40 marcas portuguesas",
+    "url": "https://postal.pt/algarve/olhao-recebe-primeiro-mercado-de-natal-do-ria-market-com-mais-de-40-marcas-portuguesas/",
+    "published": "2026-11-20T16:30Z",
+    "date": "2026-11-20",
+    "source": "Postal do Algarve",
+    "source_site": "https://postal.pt/",
+    "feed": "https://postal.pt/?s=Olhão&feed=rss2",
+    "read_at": "2026-11-28T18:32:51Z",
     "mentions_place": true
    },
    {
@@ -614,7 +680,18 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Olhão&feed=rss2",
-    "read_at": "2026-11-28T07:32:24Z",
+    "read_at": "2026-11-28T18:32:45Z",
+    "mentions_place": true
+   },
+   {
+    "title": "PSP detém dois jovens e apreende três armas proibidas durante fiscalização em Olhão",
+    "url": "https://postal.pt/algarve/psp-detem-dois-jovens-e-apreende-tres-armas-proibidas-durante-fiscalizacao-em-olhao/",
+    "published": "2026-11-20T16:10Z",
+    "date": "2026-11-20",
+    "source": "Postal do Algarve",
+    "source_site": "https://postal.pt/",
+    "feed": "https://postal.pt/?s=Olhão&feed=rss2",
+    "read_at": "2026-11-28T18:32:51Z",
     "mentions_place": true
    }
   ]

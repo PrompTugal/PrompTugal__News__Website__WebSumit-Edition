@@ -768,7 +768,7 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-28T07:37Z",
+  "read_at": "2026-11-28T18:39Z",
   "by": "place.lisboa@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
@@ -776,75 +776,97 @@
    "url": "https://lisboaparapessoas.pt/2026/11/26/dados-abertos-tml/",
    "source": "LPP - Lisboa Para Pessoas",
    "date": "2026-11-26",
-   "read_at": "2026-11-28T07:25:29Z",
+   "read_at": "2026-11-28T18:24:57Z",
    "names_place": true
   },
   "items": [
    {
-    "title": "Lidl e Gleba lançam Bolo Rainha artesanal por 9,99 euros",
-    "url": "https://diariodistrito.sapo.pt/lidl-e-gleba-lancam-bolo-rainha-artesanal-por-999-euros/",
-    "published": "2026-11-28T07:00Z",
+    "title": "Interface de Setúbal poderá ganhar sistema de arrefecimento e mais zonas de sombra",
+    "url": "https://diariodistrito.sapo.pt/interface-de-setubal-podera-ganhar-sistema-de-arrefecimento-e-mais-zonas-de-sombra/",
+    "published": "2026-11-28T18:15Z",
     "source": "Diário do Distrito",
     "source_site": "https://www.diariodistrito.pt",
     "feed": "https://www.diariodistrito.pt/feed/",
-    "read_at": "2026-11-28T07:25:27Z",
+    "read_at": "2026-11-28T18:24:53Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
    {
-    "title": "Homem de 33 anos detido em Coimbra por agredir polícia",
-    "url": "https://diariodistrito.sapo.pt/homem-de-33-anos-detido-em-coimbra-por-agredir-policia/",
-    "published": "2026-11-28T06:00Z",
+    "title": "Cinema gratuito em Setúbal: quatro dias, três filmes e Solveig Nordlund",
+    "url": "https://diariodistrito.sapo.pt/cinema-gratuito-em-setubal-homenageia-solveig-nordlund/",
+    "published": "2026-11-28T18:00Z",
     "source": "Diário do Distrito",
     "source_site": "https://www.diariodistrito.pt",
     "feed": "https://www.diariodistrito.pt/feed/",
-    "read_at": "2026-11-28T07:25:27Z",
+    "read_at": "2026-11-28T18:24:53Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
    {
-    "title": "A poupança dos portugueses soma mais 483 milhões aos Certificados de Aforro",
-    "url": "https://diariodistrito.sapo.pt/certificados-de-aforro-aumentam-483-milhoes-em-outubro/",
-    "published": "2026-11-28T01:00Z",
+    "title": "Farioli apela ao apoio dos adeptos para o clássico: «O Estádio do Dragão será a nossa força extra»",
+    "url": "https://diariodistrito.sapo.pt/farioli-apela-ao-apoio-dos-adeptos-para-o-classico-o-estadio-do-dragao-sera-a-nossa-forca-extra/",
+    "published": "2026-11-28T17:45Z",
     "source": "Diário do Distrito",
     "source_site": "https://www.diariodistrito.pt",
     "feed": "https://www.diariodistrito.pt/feed/",
-    "read_at": "2026-11-28T07:25:27Z",
+    "read_at": "2026-11-28T18:24:53Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
    {
-    "title": "Mais de 500 casas e menos IRS? Grândola apresenta plano de 69 milhões",
-    "url": "https://diariodistrito.sapo.pt/grandola-com-500-novas-habitacoes-e-irs-reduzido/",
-    "published": "2026-11-28T00:00Z",
+    "title": "Natal traz crescimento no setor de comércio e logística",
+    "url": "https://diariodistrito.sapo.pt/natal-traz-crescimento-no-setor-de-comercio-e-logistica/",
+    "published": "2026-11-28T17:30Z",
     "source": "Diário do Distrito",
     "source_site": "https://www.diariodistrito.pt",
     "feed": "https://www.diariodistrito.pt/feed/",
-    "read_at": "2026-11-28T07:25:27Z",
+    "read_at": "2026-11-28T18:24:53Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
    {
-    "title": "Amadora aprova orçamento recorde para 2027",
-    "url": "https://diariodistrito.sapo.pt/amadora-aprova-orcamento-recorde-para-2027/",
-    "published": "2026-11-27T23:45Z",
+    "title": "Paulo Fonseca acredita na vitória no Dragão: «Vejo-me depois do jogo a celebrar os três pontos»",
+    "url": "https://diariodistrito.sapo.pt/paulo-fonseca-acredita-na-vitoria-no-dragao-vejo-me-depois-do-jogo-a-celebrar-os-tres-pontos/",
+    "published": "2026-11-28T17:15Z",
     "source": "Diário do Distrito",
     "source_site": "https://www.diariodistrito.pt",
     "feed": "https://www.diariodistrito.pt/feed/",
-    "read_at": "2026-11-28T07:25:27Z",
+    "read_at": "2026-11-28T18:24:53Z",
     "mentions_place": false,
-    "date": "2026-11-27"
+    "date": "2026-11-28"
    },
    {
-    "title": "Amarello propõe consoada de Natal junto ao mar em Santo André",
-    "url": "https://diariodistrito.sapo.pt/amarello-propoe-consoada-de-natal-junto-ao-mar-em-santo-andre/",
-    "published": "2026-11-27T23:45Z",
+    "title": "Faltam milhões para obras de habitação em Setúbal. Câmara procura solução nos bancos",
+    "url": "https://diariodistrito.sapo.pt/setubal-emprestimo-de-19-milhoes-para-habitacao/",
+    "published": "2026-11-28T17:00Z",
     "source": "Diário do Distrito",
     "source_site": "https://www.diariodistrito.pt",
     "feed": "https://www.diariodistrito.pt/feed/",
-    "read_at": "2026-11-28T07:25:27Z",
+    "read_at": "2026-11-28T18:24:53Z",
     "mentions_place": false,
-    "date": "2026-11-27"
+    "date": "2026-11-28"
+   },
+   {
+    "title": "AbrilAbril hoje: Solidariedade com o povo palestiniano volta às ruas a 29 de Novembro",
+    "url": "https://www.abrilabril.pt/newsletter/abrilabril-hoje-solidariedade-com-o-povo-palestiniano-volta-ruas-29-de-novembro",
+    "published": "2026-11-28T16:29Z",
+    "source": "AbrilAbril",
+    "source_site": "https://www.abrilabril.pt",
+    "feed": "https://www.abrilabril.pt/rss.xml",
+    "read_at": "2026-11-28T18:24:49Z",
+    "mentions_place": false,
+    "date": "2026-11-28"
+   },
+   {
+    "title": "Cada um com o seu tijolo: da acampada às cooperativas",
+    "url": "https://lisboaparapessoas.pt/2026/11/28/acampada-cooperativas/",
+    "published": "2026-11-28T13:58Z",
+    "source": "LPP - Lisboa Para Pessoas",
+    "source_site": "https://lisboaparapessoas.pt/",
+    "feed": "https://lisboaparapessoas.pt/feed/",
+    "read_at": "2026-11-28T18:24:57Z",
+    "mentions_place": false,
+    "date": "2026-11-28"
    },
    {
     "title": "AbrilAbril hoje: Rua até Janeiro: CGTP convoca marcha nacional contra as injustiças",
@@ -853,7 +875,7 @@
     "source": "AbrilAbril",
     "source_site": "https://www.abrilabril.pt",
     "feed": "https://www.abrilabril.pt/rss.xml",
-    "read_at": "2026-11-28T07:25:23Z",
+    "read_at": "2026-11-28T18:24:49Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -864,7 +886,7 @@
     "source": "Mega Hits",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-11-28T07:25:31Z",
+    "read_at": "2026-11-28T18:25:00Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -875,7 +897,7 @@
     "source": "Mega Hits",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-11-28T07:25:31Z",
+    "read_at": "2026-11-28T18:25:00Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -886,7 +908,7 @@
     "source": "Mega Hits",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-11-28T07:25:31Z",
+    "read_at": "2026-11-28T18:25:00Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -897,7 +919,7 @@
     "source": "Mega Hits",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-11-28T07:25:31Z",
+    "read_at": "2026-11-28T18:25:00Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -908,7 +930,7 @@
     "source": "Mega Hits",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-11-28T07:25:31Z",
+    "read_at": "2026-11-28T18:25:00Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -919,7 +941,7 @@
     "source": "Mega Hits",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-11-28T07:25:31Z",
+    "read_at": "2026-11-28T18:25:00Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -930,7 +952,7 @@
     "source": "AbrilAbril",
     "source_site": "https://www.abrilabril.pt",
     "feed": "https://www.abrilabril.pt/rss.xml",
-    "read_at": "2026-11-28T07:25:23Z",
+    "read_at": "2026-11-28T18:24:49Z",
     "mentions_place": false,
     "date": "2026-11-26"
    },
@@ -941,7 +963,7 @@
     "source": "LPP - Lisboa Para Pessoas",
     "source_site": "https://lisboaparapessoas.pt/",
     "feed": "https://lisboaparapessoas.pt/feed/",
-    "read_at": "2026-11-28T07:25:29Z",
+    "read_at": "2026-11-28T18:24:57Z",
     "mentions_place": true,
     "date": "2026-11-26"
    },
@@ -952,20 +974,9 @@
     "source": "LPP - Lisboa Para Pessoas",
     "source_site": "https://lisboaparapessoas.pt/",
     "feed": "https://lisboaparapessoas.pt/feed/",
-    "read_at": "2026-11-28T07:25:29Z",
+    "read_at": "2026-11-28T18:24:57Z",
     "mentions_place": false,
     "date": "2026-11-26"
-   },
-   {
-    "title": "AbrilAbril hoje: STAL: sindicalistas «agredidos» nas instalações da SUMA no Cacém",
-    "url": "https://www.abrilabril.pt/newsletter/abrilabril-hoje-stal-sindicalistas-agredidos-nas-instalacoes-da-suma-no-cacem",
-    "published": "2026-11-25T19:22Z",
-    "source": "AbrilAbril",
-    "source_site": "https://www.abrilabril.pt",
-    "feed": "https://www.abrilabril.pt/rss.xml",
-    "read_at": "2026-11-28T07:25:23Z",
-    "mentions_place": false,
-    "date": "2026-11-25"
    },
    {
     "title": "Isaltino, Plutónio, Japão e os gastos que levantaram dúvidas",
@@ -974,7 +985,7 @@
     "source": "LPP - Lisboa Para Pessoas",
     "source_site": "https://lisboaparapessoas.pt/",
     "feed": "https://lisboaparapessoas.pt/feed/",
-    "read_at": "2026-11-28T07:25:29Z",
+    "read_at": "2026-11-28T18:24:57Z",
     "mentions_place": false,
     "date": "2026-11-25"
    },
@@ -985,7 +996,7 @@
     "source": "LPP - Lisboa Para Pessoas",
     "source_site": "https://lisboaparapessoas.pt/",
     "feed": "https://lisboaparapessoas.pt/feed/",
-    "read_at": "2026-11-28T07:25:29Z",
+    "read_at": "2026-11-28T18:24:57Z",
     "mentions_place": false,
     "date": "2026-11-24"
    },
@@ -996,20 +1007,9 @@
     "source": "LPP - Lisboa Para Pessoas",
     "source_site": "https://lisboaparapessoas.pt/",
     "feed": "https://lisboaparapessoas.pt/feed/",
-    "read_at": "2026-11-28T07:25:29Z",
+    "read_at": "2026-11-28T18:24:57Z",
     "mentions_place": false,
     "date": "2026-11-23"
-   },
-   {
-    "title": "Quatro relatórios, um ano na gaveta: CML não divulgou auditorias aos elevadores históricos de Lisboa",
-    "url": "https://lisboaparapessoas.pt/2026/11/19/relatorios-gloria-elevadores-carris/",
-    "published": "2026-11-19T20:51Z",
-    "source": "LPP - Lisboa Para Pessoas",
-    "source_site": "https://lisboaparapessoas.pt/",
-    "feed": "https://lisboaparapessoas.pt/feed/",
-    "read_at": "2026-11-28T07:25:29Z",
-    "mentions_place": true,
-    "date": "2026-11-19"
    },
    {
     "title": "Casa de Trump revistada pelo FBI",
@@ -1018,7 +1018,7 @@
     "source": "AbrilAbril",
     "source_site": "https://www.abrilabril.pt",
     "feed": "https://www.abrilabril.pt/rss.xml",
-    "read_at": "2026-11-28T07:25:23Z",
+    "read_at": "2026-11-28T18:24:49Z",
     "mentions_place": false,
     "date": "2022-08-09"
    },
@@ -1029,7 +1029,7 @@
     "source": "AbrilAbril",
     "source_site": "https://www.abrilabril.pt",
     "feed": "https://www.abrilabril.pt/rss.xml",
-    "read_at": "2026-11-28T07:25:23Z",
+    "read_at": "2026-11-28T18:24:49Z",
     "mentions_place": false,
     "date": "2022-07-30"
    },
@@ -1040,7 +1040,7 @@
     "source": "AbrilAbril",
     "source_site": "https://www.abrilabril.pt",
     "feed": "https://www.abrilabril.pt/rss.xml",
-    "read_at": "2026-11-28T07:25:23Z",
+    "read_at": "2026-11-28T18:24:49Z",
     "mentions_place": false,
     "date": "2019-10-21"
    },
@@ -1051,7 +1051,7 @@
     "source": "Região de Lisboa",
     "source_site": "https://regiaodelisboa.sapo.pt/",
     "feed": "https://regiaodelisboa.sapo.pt/feed",
-    "read_at": "2026-11-28T07:25:38Z",
+    "read_at": "2026-11-28T18:25:08Z",
     "mentions_place": false,
     "date": null
    },
@@ -1062,7 +1062,7 @@
     "source": "Região de Lisboa",
     "source_site": "https://regiaodelisboa.sapo.pt/",
     "feed": "https://regiaodelisboa.sapo.pt/feed",
-    "read_at": "2026-11-28T07:25:38Z",
+    "read_at": "2026-11-28T18:25:08Z",
     "mentions_place": false,
     "date": null
    },
@@ -1073,7 +1073,7 @@
     "source": "Região de Lisboa",
     "source_site": "https://regiaodelisboa.sapo.pt/",
     "feed": "https://regiaodelisboa.sapo.pt/feed",
-    "read_at": "2026-11-28T07:25:38Z",
+    "read_at": "2026-11-28T18:25:08Z",
     "mentions_place": false,
     "date": null
    },
@@ -1084,7 +1084,7 @@
     "source": "Região de Lisboa",
     "source_site": "https://regiaodelisboa.sapo.pt/",
     "feed": "https://regiaodelisboa.sapo.pt/feed",
-    "read_at": "2026-11-28T07:25:38Z",
+    "read_at": "2026-11-28T18:25:08Z",
     "mentions_place": false,
     "date": null
    },
@@ -1095,7 +1095,7 @@
     "source": "Região de Lisboa",
     "source_site": "https://regiaodelisboa.sapo.pt/",
     "feed": "https://regiaodelisboa.sapo.pt/feed",
-    "read_at": "2026-11-28T07:25:38Z",
+    "read_at": "2026-11-28T18:25:08Z",
     "mentions_place": false,
     "date": null
    },
@@ -1106,7 +1106,7 @@
     "source": "Região de Lisboa",
     "source_site": "https://regiaodelisboa.sapo.pt/",
     "feed": "https://regiaodelisboa.sapo.pt/feed",
-    "read_at": "2026-11-28T07:25:38Z",
+    "read_at": "2026-11-28T18:25:08Z",
     "mentions_place": true,
     "date": null
    }

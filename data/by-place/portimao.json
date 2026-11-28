@@ -537,7 +537,7 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-28T07:37:37Z",
+  "read_at": "2026-11-28T18:39:32Z",
   "by": "place.portimao@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
@@ -545,7 +545,7 @@
    "url": "https://www.barlavento.pt/portimao-conclui-diagnostico-para-definir-estrategia-de-turismo-ate-2035/",
    "source": "Barlavento",
    "date": "2026-11-26",
-   "read_at": "2026-11-28T07:25:19Z",
+   "read_at": "2026-11-28T18:24:46Z",
    "names_place": true
   },
   "items": [
@@ -556,7 +556,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/feed/",
-    "read_at": "2026-11-28T07:25:19Z",
+    "read_at": "2026-11-28T18:24:46Z",
     "mentions_place": true,
     "date": "2026-11-26"
    },
@@ -568,7 +568,51 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Portimão&feed=rss2",
-    "read_at": "2026-11-28T07:32:42Z",
+    "read_at": "2026-11-28T18:33:08Z",
+    "mentions_place": true
+   },
+   {
+    "title": "Portimão celebra o Natal com 37 dias de animação gratuita, pista de gelo e mais de 60 espetáculos",
+    "url": "https://postal.pt/algarve/portimao-celebra-o-natal-com-37-dias-de-animacao-gratuita-pista-de-gelo-e-mais-de-60-espetaculos/",
+    "published": "2026-11-26T09:40Z",
+    "date": "2026-11-26",
+    "source": "Postal do Algarve",
+    "source_site": "https://postal.pt/",
+    "feed": "https://postal.pt/?s=Portimão&feed=rss2",
+    "read_at": "2026-11-28T18:33:14Z",
+    "mentions_place": true
+   },
+   {
+    "title": "Vila do Bispo pede esclarecimentos à ULS Algarve sobre mortes na urgência de Portimão",
+    "url": "https://postal.pt/algarve/vila-do-bispo-pede-esclarecimentos-a-uls-algarve-sobre-mortes-na-urgencia-de-portimao/",
+    "published": "2026-11-25T13:00Z",
+    "date": "2026-11-25",
+    "source": "Postal do Algarve",
+    "source_site": "https://postal.pt/",
+    "feed": "https://postal.pt/?s=Portimão&feed=rss2",
+    "read_at": "2026-11-28T18:33:14Z",
+    "mentions_place": true
+   },
+   {
+    "title": "Mais de metade da receita vem dos imóveis: Loulé, Lagos, Tavira e Portimão entre os seis concelhos do país onde o IMI e o IMT mais pesam",
+    "url": "https://postal.pt/nacional/mais-de-metade-da-receita-vem-dos-imoveis-loule-lagos-tavira-e-portimao-entre-os-seis-concelhos-do-pais-onde-o-imi-e-o-imt-mais-pesam/",
+    "published": "2026-11-24T13:15Z",
+    "date": "2026-11-24",
+    "source": "Postal do Algarve",
+    "source_site": "https://postal.pt/",
+    "feed": "https://postal.pt/?s=Portimão&feed=rss2",
+    "read_at": "2026-11-28T18:33:14Z",
+    "mentions_place": true
+   },
+   {
+    "title": "PSP detém três jovens por roubo com ameaça de faca em Portimão",
+    "url": "https://postal.pt/algarve/psp-detem-tres-jovens-por-roubo-com-ameaca-de-faca-em-portimao/",
+    "published": "2026-11-23T17:50Z",
+    "date": "2026-11-23",
+    "source": "Postal do Algarve",
+    "source_site": "https://postal.pt/",
+    "feed": "https://postal.pt/?s=Portimão&feed=rss2",
+    "read_at": "2026-11-28T18:33:14Z",
     "mentions_place": true
    },
    {
@@ -579,7 +623,18 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Portimão&feed=rss2",
-    "read_at": "2026-11-28T07:32:42Z",
+    "read_at": "2026-11-28T18:33:08Z",
+    "mentions_place": true
+   },
+   {
+    "title": "Márquez dedica aos fãs oitavo título de MotoGP conquistado em Portimão",
+    "url": "https://postal.pt/desporto/marquez-dedica-aos-fas-oitavo-titulo-de-motogp-conquistado-em-portimao/",
+    "published": "2026-11-22T19:25Z",
+    "date": "2026-11-22",
+    "source": "Postal do Algarve",
+    "source_site": "https://postal.pt/",
+    "feed": "https://postal.pt/?s=Portimão&feed=rss2",
+    "read_at": "2026-11-28T18:33:14Z",
     "mentions_place": true
    },
    {
@@ -590,29 +645,18 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Portimão&feed=rss2",
-    "read_at": "2026-11-28T07:32:42Z",
+    "read_at": "2026-11-28T18:33:08Z",
     "mentions_place": true
    },
    {
-    "title": "Bezzecchi vence sprint em Portimão e Márquez cai quando seguia em terceiro",
-    "url": "https://www.barlavento.pt/bezzecchi-vence-sprint-marc-marquez-queda-motogp-portimao/",
-    "published": "2026-11-21T15:57Z",
-    "date": "2026-11-21",
-    "source": "Barlavento",
-    "source_site": "https://www.barlavento.pt/",
-    "feed": "https://www.barlavento.pt/?s=Portimão&feed=rss2",
-    "read_at": "2026-11-28T07:32:42Z",
-    "mentions_place": true
-   },
-   {
-    "title": "GRATO promove em Portimão seminário sobre o papel da família no bem-estar das crianças",
-    "url": "https://www.barlavento.pt/seminario-grato-portimao-apoio-familiar-criancas-capaf-aipar/",
-    "published": "2026-11-21T15:14Z",
-    "date": "2026-11-21",
-    "source": "Barlavento",
-    "source_site": "https://www.barlavento.pt/",
-    "feed": "https://www.barlavento.pt/?s=Portimão&feed=rss2",
-    "read_at": "2026-11-28T07:32:42Z",
+    "title": "Márquez conquista oitavo título de MotoGP em Portimão e iguala Agostini",
+    "url": "https://postal.pt/desporto/marquez-conquista-oitavo-titulo-de-motogp-em-portimao-e-iguala-agostini/",
+    "published": "2026-11-22T14:25Z",
+    "date": "2026-11-22",
+    "source": "Postal do Algarve",
+    "source_site": "https://postal.pt/",
+    "feed": "https://postal.pt/?s=Portimão&feed=rss2",
+    "read_at": "2026-11-28T18:33:14Z",
     "mentions_place": true
    }
   ]
