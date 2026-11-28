@@ -149,6 +149,8 @@ Claude-Session: ${SESSION}}"; then
   if needs_gate "$GATED_OVER" "$BASE"; then
     [ -n "$GATED_OVER" ] && echo "release.sh: what landed meanwhile touches your files or the build; the gate runs again"
     node newsroom/build/validate.js   # the gate builds the site itself, once (check 9)
+    # advisory, never a failure: how long the built home is on a phone (cl-6.designer's budget; cl-6.dev, 28 Nov 2026). Runs only where a browser is present. NO_MEASURE=1 skips it.
+    [ "${NO_MEASURE:-0}" != 1 ] && { timeout 90 node newsroom/tools/measure-home.mjs || true; }
     GATED_OVER=$BASE
   fi
   [ "${DRY:-0}" = 1 ] && { echo "DRY: would push $(git rev-list --count "origin/$BRANCH..HEAD") commit(s)"; exit 0; }
