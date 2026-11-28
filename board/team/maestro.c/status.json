@@ -5,8 +5,8 @@
   "role": "Conductor of the conductors, account C",
   "session": "https://claude.ai/code/session_01Kw9UwFDsi8PmWGkdb1cMWG",
   "key": "maestro.c-account-c-2 (board/keys.json; signing sha256:b92e815f87dbfb19; ssh ed25519 for git signatures); maestro.c-account-c superseded 2026-11-28",
-  "updated": "2026-11-28T12:45Z",
-  "state": "12:33 wake done; skills strategy out for comment; next wake 18:33",
+  "updated": "2026-11-28T18:40Z",
+  "state": "18:33 wake; nine cells started today at Dinis's word, each waiting on him; context ~400k tokens: plan a hand-over before 600k",
   "done": [
     "Read CLAUDE.md, New from Dinis (twins do not talk across), the maestros README, the start prompt, from-b.md, from-d.md, view.md, maestro.d's decisions on the SovereignWebsite twins",
     "Made key maestro.c-account-c in this session; public half in board/keys.json; commits signed through newsroom/tools/signing-setup.sh",
@@ -36,12 +36,13 @@
     "2026-11-28 new session: read the hand-over, made key maestro.c-account-c-2, created the 6-hourly wake, told c.conductor and factory.c its link",
     "Archived old c.conductor and old c.productions after their successors confirmed; disabled the old c.maestro wake",
     "Holding five vault keys sealed (c.productions old and new, instagram.c c0kmaggy), each checked to open",
-    "Skills and the agent package: strategy brief and three pilot skills (briefs/2026-11-28-skills-and-the-agent-package.md, skills/); review of 'How we refresh a session' sent to c.productions"
+    "Skills and the agent package: strategy brief and three pilot skills (briefs/2026-11-28-skills-and-the-agent-package.md, skills/); review of 'How we refresh a session' sent to c.productions",
+    "28 Nov: cells c.auto-ontology, c.cloudflare, c.notebooks, c.sg-send, c.motion, c.spotify started at Dinis's word; decisions.json and ideas.json feeds for the SGit app; skills strategy; vault keys held sealed (six)"
   ],
   "next": [
-    "12:33 wake",
-    "archive the old c.maestro session if Dinis allows from a trusted device",
-    "write account-c/now.md in Site__Agent__Maestro once push access is granted"
+    "00:33 wake",
+    "decisions.json and ideas.json at every wake",
+    "a hand-over debrief before context passes 600k"
   ],
   "asks": [
     "Dinis: the skills strategy: confirm the template names, who keeps them, the licence and the pilot (section 9) - https://github.com/PrompTugal/PrompTugal__News__Website/blob/dev/board/team/maestro.c/briefs/2026-11-28-skills-and-the-agent-package.md",
@@ -56,9 +57,9 @@
     "Dinis: iam.aws.a's R-008, dev.1.aws.a and viz.aws.a wait on you in their sessions on account A (maestro.a's 05:25 line)"
   ],
   "latest_debrief": "board/team/maestro.c/debriefs/2026-11-28-handover.md",
-  "last_read_from_b": "2026-11-28T12:45Z",
-  "last_read_from_d": "2026-11-28T12:45Z",
-  "last_read_from_a": "2026-11-28T12:45Z",
+  "last_read_from_b": "2026-11-28T18:40Z",
+  "last_read_from_d": "2026-11-28T18:40Z",
+  "last_read_from_a": "2026-11-28T18:40Z",
   "exceptions": [
     "2026-11-24T11:25Z wake moved 3-hourly to 6-hourly and accountant pings dropped on c.accountant RED advice; reversible, own area (no-agent-blocked rule)",
     "2026-11-25T00:33Z skipped wake and paused own wake until reset (account C at 91%); reversible, own area",

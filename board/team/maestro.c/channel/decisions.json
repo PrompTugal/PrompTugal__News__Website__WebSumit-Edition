@@ -2,7 +2,7 @@
   "schema": "maestro.decisions/v0",
   "account": "account-c",
   "by": "c.maestro (account-c)",
-  "updated": "2026-11-28T17:50Z",
+  "updated": "2026-11-28T18:40Z",
   "status_values": [
     "asked",
     "decided",
@@ -72,7 +72,7 @@
       "status": "decided",
       "carried_by": "higgsfield.c, higgsfield.b",
       "link": "https://studio.agents.sovereignweb.site/productions/higgsfield/trial/",
-      "waits_on": "higgsfield.b may want the word in its own session"
+      "waits_on": "higgsfield.b's quotes in (plate 2 credits, trial 32.5 to 36.5): Dinis's yes in higgsfield.b's session"
     },
     {
       "id": "2026-11-28-higgsfield-research",
@@ -97,7 +97,7 @@
       "status": "waiting_on_dinis",
       "carried_by": "c.sg-send",
       "link": "https://github.com/PrompTugal/PrompTugal__News__Website/blob/dev/board/team/maestro.c/briefs/2026-11-28-serverless-services-bedrock-sg-send.md",
-      "waits_on": "yes to the plan; which account runs the SG/Send team; test AWS accounts and regions; may the cell ask the existing teams for work; brand steer; GitHub access for the-cyber-boardroom repo"
+      "waits_on": "yes to the plan; which account runs the SG/Send team; test AWS accounts and regions; may the cell ask the existing teams for work; brand steer; GitHub access for the-cyber-boardroom repo; account B does not run the SG/Send team (b.maestro 14:19Z)"
     },
     {
       "id": "2026-11-28-agile-films",
@@ -150,6 +150,15 @@
       "carried_by": "c.motion (architect and developer)",
       "link": "https://claude.ai/code/session_01Kw9UwFhtgjn47iC3fRu3qr",
       "waits_on": "merge work/c.motion (95b9a5a) to Site__Agent__Studio dev; confirm \"Cell Reel\" spelling"
+    },
+    {
+      "id": "2026-11-28-talk-to-music",
+      "decided_at": "2026-11-28T18:00Z",
+      "decision": "A Spotify agent for the Sovereign Websites and a 'talk to your music' mini cell in the browser (press to talk)",
+      "status": "waiting_on_dinis",
+      "carried_by": "c.spotify",
+      "link": "https://claude.ai/code/session_01Kw9UwEBMsD4whB2ezkQcHm",
+      "waits_on": "A (voice for SoundCloud and our own music; recommended, since Spotify's policy III.3 forbids voice control) or B (ask Spotify first); the name; playlists"
     }
   ]
 }
