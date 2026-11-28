@@ -8,7 +8,7 @@ const KEY_RULES = [
     [/sgit_private_(vault|read)_[A-Za-z0-9]/, 'an sgit private key (vault or private read)'],
     // anchored at the start of a run: the same matches as unanchored, but linear on long runs
     [/(?<![A-Za-z0-9_-])[A-Za-z0-9_-]{20,}:[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/, 'a vault-key-shaped string'],
-    [/\b(sk-(ant-)?[A-Za-z0-9_-]{20,}|gh[pos]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16}|xox[abprs]-[A-Za-z0-9-]{10,}|AIza[0-9A-Za-z_-]{35})/, 'an API key or token'],
+    [/(?<![A-Za-z0-9_-])sk-(ant-)?[A-Za-z0-9_-]{20,}|\b(gh[pos]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16}|xox[abprs]-[A-Za-z0-9-]{10,}|AIza[0-9A-Za-z_-]{35})/, 'an API key or token'],
     // a JWK with a private member: "d" in the same object as "kty", either order
     [/"kty"\s*:[^{}]*"d"\s*:\s*"|"d"\s*:\s*"[^"]+"[^{}]*"kty"\s*:/, 'a private JWK'],
 ]
@@ -26,7 +26,7 @@ const FIXTURES = {
     'an API key or token': ['sk-' + 'ant-api03-' + r('a', 30), 'sk-' + r('b', 24), 'ghp' + '_' + r('c', 36), 'gho' + '_' + r('d', 36), 'ghs' + '_' + r('e', 36), 'github' + '_pat_' + r('f', 30), 'AKIA' + r('G', 16), 'xox' + 'b-' + r('1', 12), 'AI' + 'za' + r('h', 35)],
     'a private JWK': ['{"kty' + '":"EC","crv":"P-256","x":"aa","y":"bb","d' + '":"cc"}', '{"d' + '":"cc","kty' + '":"OKP"}'],
 }
-const NOT_SECRETS = ['{"kty":"EC","crv":"P-256","x":"aa","y":"bb"}', 'the risk-mandate-gap video', 'sha256:db7f79fdd87e030a']
+const NOT_SECRETS = ['{"kty":"EC","crv":"P-256","x":"aa","y":"bb"}', 'the risk-mandate-gap video', 'sha256:db7f79fdd87e030a', 'https://example.pt/t1-sk-hynix-garante-157-mil-euros-de-bonus-por-funcionario']
 
 // An SSH public key outside its published field (security@'s ruling, 19 November 2026, via conductor.b@: the entropy rule
 // alone missed about 1 in 75). Published means: the "ssh" field of an entry in board/keys.json (or ssh_signing.public_key);
