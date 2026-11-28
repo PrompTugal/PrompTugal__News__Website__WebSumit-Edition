@@ -277,3 +277,11 @@
 .fe-cols:has(.fe-brf ol:empty) > section + section { border-left: 0; }
 .fe-cols:has(.fe-brf ol:empty) > .fe-stories { padding-left: 0; border-left: 0; }
 @media (max-width: 1000px) { .fe-cols:has(.fe-brf ol:empty) { grid-template-columns: minmax(0, 1fr); } }
+
+/* spec b, addendum (cl-6.designer, 28 Nov): on a phone a top story's picture is a 96 px thumbnail beside the headline, never full width, and the lead picture is at most 210 px tall.
+   A picture keeps its own proportions (cl-6.rights: the CC BY-SA photo is shown resized only, never cropped), so the thumbnail is 96 px wide at its own height. */
+.fe-photo img { max-height: 210px; width: auto; max-width: 100%; }
+@media (max-width: 600px) {
+    .fe-st.big { grid-template-columns: minmax(0, 1fr) 96px; }
+    .fe-st.big .fe-pthumb { max-width: none; margin-top: 0; }
+}
