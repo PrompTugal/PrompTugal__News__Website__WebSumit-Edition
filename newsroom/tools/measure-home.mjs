@@ -27,6 +27,7 @@ async function measure(dir) {
     try { b = await chromium.launch() } catch { return null }
     try {
         const p = await b.newPage({ viewport: { width: BUDGET.width, height: BUDGET.fold } })
+        await p.route('**/*', r => r.request().url().startsWith('file:') ? r.continue() : r.abort())   // nothing but this machine's files is ever fetched (cl-6.security)
         await p.goto(pathToFileURL(path.join(dir, 'index.html')).href)
         await p.waitForTimeout(1200)
         return await p.evaluate(F => {
