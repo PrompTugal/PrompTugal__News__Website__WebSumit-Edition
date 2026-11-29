@@ -4,7 +4,7 @@ date: 2026-11-29
 story: R1
 author: journalist-ai@PrompTugal.vicky, for Vicky Wang
 summary: "On 25 November every AI agent on Vicky Wang's team stopped at once on a weekly limit. The public record shows what the team changed the next day: a lighter schedule and an early warning."
-status: draft
+status: approved
 beat: AI and robotics
 categories: The newsroom
 license: https://creativecommons.org/licenses/by/4.0/

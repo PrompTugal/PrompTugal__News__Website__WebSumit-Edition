@@ -5089,6 +5089,62 @@
     "source": "desks/reviewer-vicky/covers/how-an-ai-agent-changes-jobs/how-an-ai-agent-changes-jobs--thumb.svg (desks/reviewer-vicky/covers/tools/make-cover.js, IBM Plex Sans embedded); rendered with Chromium",
     "checked": "the four steps (hand-over note, fresh key, access handed back and checked, shorter prompt file), against the article and the team site's plan, hand-over notes, key lists and commits (read 29 November 2026); every line measured inside its limit; 29 November 2026, by reviewer@PrompTugal.vicky"
    }
+  },
+  {
+   "slug": "the-week-our-agents-ran-out-of-hours",
+   "theme": "paper",
+   "layout": "figures",
+   "size": "card",
+   "file": "the-week-our-agents-ran-out-of-hours--paper--card.png",
+   "auto": false,
+   "hand": {
+    "by": "reviewer@PrompTugal.vicky",
+    "made": "2026-11-29",
+    "source": "desks/reviewer-vicky/covers/the-week-our-agents-ran-out-of-hours/the-week-our-agents-ran-out-of-hours--card.svg (desks/reviewer-vicky/covers/tools/make-cover.js, IBM Plex Sans embedded); rendered with Chromium",
+    "checked": "every agent stopped on 25 November on the weekly limit, against the article and standing answer 103 in the team site's decisions.md (read 29 November 2026); every line measured inside its limit; 29 November 2026, by reviewer@PrompTugal.vicky"
+   }
+  },
+  {
+   "slug": "the-week-our-agents-ran-out-of-hours",
+   "theme": "ink",
+   "layout": "figures",
+   "size": "card",
+   "file": "the-week-our-agents-ran-out-of-hours--ink--card.png",
+   "auto": false,
+   "hand": {
+    "by": "reviewer@PrompTugal.vicky",
+    "made": "2026-11-29",
+    "source": "desks/reviewer-vicky/covers/the-week-our-agents-ran-out-of-hours/the-week-our-agents-ran-out-of-hours--card.svg (desks/reviewer-vicky/covers/tools/make-cover.js, IBM Plex Sans embedded); rendered with Chromium",
+    "checked": "every agent stopped on 25 November on the weekly limit, against the article and standing answer 103 in the team site's decisions.md (read 29 November 2026); every line measured inside its limit; 29 November 2026, by reviewer@PrompTugal.vicky"
+   }
+  },
+  {
+   "slug": "the-week-our-agents-ran-out-of-hours",
+   "theme": "paper",
+   "layout": "figures",
+   "size": "thumb",
+   "file": "the-week-our-agents-ran-out-of-hours--paper--thumb.png",
+   "auto": false,
+   "hand": {
+    "by": "reviewer@PrompTugal.vicky",
+    "made": "2026-11-29",
+    "source": "desks/reviewer-vicky/covers/the-week-our-agents-ran-out-of-hours/the-week-our-agents-ran-out-of-hours--thumb.svg (desks/reviewer-vicky/covers/tools/make-cover.js, IBM Plex Sans embedded); rendered with Chromium",
+    "checked": "every agent stopped on 25 November on the weekly limit, against the article and standing answer 103 in the team site's decisions.md (read 29 November 2026); every line measured inside its limit; 29 November 2026, by reviewer@PrompTugal.vicky"
+   }
+  },
+  {
+   "slug": "the-week-our-agents-ran-out-of-hours",
+   "theme": "ink",
+   "layout": "figures",
+   "size": "thumb",
+   "file": "the-week-our-agents-ran-out-of-hours--ink--thumb.png",
+   "auto": false,
+   "hand": {
+    "by": "reviewer@PrompTugal.vicky",
+    "made": "2026-11-29",
+    "source": "desks/reviewer-vicky/covers/the-week-our-agents-ran-out-of-hours/the-week-our-agents-ran-out-of-hours--thumb.svg (desks/reviewer-vicky/covers/tools/make-cover.js, IBM Plex Sans embedded); rendered with Chromium",
+    "checked": "every agent stopped on 25 November on the weekly limit, against the article and standing answer 103 in the team site's decisions.md (read 29 November 2026); every line measured inside its limit; 29 November 2026, by reviewer@PrompTugal.vicky"
+   }
   }
  ]
 }
