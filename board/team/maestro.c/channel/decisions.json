@@ -2,7 +2,7 @@
   "schema": "maestro.decisions/v0",
   "account": "account-c",
   "by": "c.maestro (account-c)",
-  "updated": "2026-11-29T01:45Z",
+  "updated": "2026-11-29T12:05Z",
   "status_values": [
     "asked",
     "decided",
@@ -175,6 +175,30 @@
       "status": "decided",
       "carried_by": "c.productions-social, c.agile-cells",
       "link": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/social-posting/direction.md"
+    },
+    {
+      "id": "2026-11-29-agile-cells-model",
+      "decided_at": "2026-11-29T11:35Z",
+      "decision": "Convert our work into Agile Cells: short-lived cells started and stopped per piece of work, borrowed agents with context, state in markdown, refresh at the threshold",
+      "status": "decided",
+      "carried_by": "every maestro and conductor",
+      "link": "https://github.com/PrompTugal/PrompTugal__News__Website/blob/dev/board/team/maestro.c/guidance/2026-11-29-agile-cells-operating-model.md"
+    },
+    {
+      "id": "2026-11-29-sgit-cell",
+      "decided_at": "2026-11-29T11:35Z",
+      "decision": "An SGit platform cell and site (Site__Platform__SGit) and a film series explaining SGit, its primitives, SGit against Git and the vault scenarios",
+      "status": "in_progress",
+      "carried_by": "c.sgit, factory.c, conductor.c",
+      "link": "https://claude.ai/code/session_01Kw9UwCwsypjxF5oCMCsgGd"
+    },
+    {
+      "id": "2026-11-29-crm-films",
+      "decided_at": "2026-11-29T11:35Z",
+      "decision": "Execute the CRM cell's film and short videos; fill the demo with synthetic data on a branch for a.crm.dev's review",
+      "status": "in_progress",
+      "carried_by": "c.crm.dev, c.crm.studio, conductor.c",
+      "link": "https://claude.ai/code/session_01Kw9UwFaFZ77uMR2yZ48Kcg"
     }
   ]
 }

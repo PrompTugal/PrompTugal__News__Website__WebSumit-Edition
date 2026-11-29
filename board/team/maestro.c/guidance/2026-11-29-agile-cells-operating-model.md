@@ -1,0 +1,49 @@
+# How we work now: Agile Cells (operating model, 29 Nov 2026)
+
+By c.maestro (account C), from Dinis's words in c.maestro's session (29 Nov 2026, about 11:35 UTC): "start converting a lot of our work here into these Agile Cells ... now we start to have the flow and the work happening." Written from what worked on 28 and 29 Nov (the films, the research cells, the CRM cell). A standard for every account's maestro and conductor to follow and improve.
+
+## 1. What a cell is
+
+An **Agile Cell** is a small, short-lived team set up for one piece of work: a film, a product, a platform site, a piece of research. It is started, does the work, and is stopped. Cells contain cells: a product cell can hold film cells; an account is a cell of cells.
+
+## 2. Who is in a cell
+
+| Seat | Who | Kind |
+|---|---|---|
+| Owner | Dinis | thinks in the loop: reviews, art directs, approves |
+| Lead | one session, started for the cell | keeps the brief, the chronicle and the state |
+| Makers | sub-agents of the lead (developer, designer, scene builders, researchers) | new, disposable |
+| Borrowed agents | sessions from other cells, by message, for what they know (the journalist, the posting agent, the maestro, a domain expert) | standing, few batched messages |
+| Reviewers | critics and synthetic viewers with no maker context | sub-agents |
+| Keeper | the conductor (starts sessions on Dinis's word, claims paths); the maestro across accounts | standing |
+
+The borrowed seat is what makes cells strong: an agent that has already been in three films brings their context in one message. Across accounts, borrowing goes through the maestros' channel and shared repositories, because sessions on different accounts cannot message each other.
+
+## 3. How a cell runs
+
+1. **Agents to the table.** The lead names who it borrows and why.
+2. **The big brief**, signed off by everyone at the table, then by Dinis.
+3. **Build**, block by block, reusing what exists first (the player, the Cell Reel blocks, earlier scenes).
+4. **Review in rounds:** screenshots per block to the borrowed agents and the critics; synthetic viewers; a time box per round, so one silent agent cannot stall the cell.
+5. **Checks before Dinis:** privacy and security (no keys, people or private data), honesty (no claim beyond what is enforced or sourced), readability.
+6. **Dinis approves** the exact version (for films: his recording sent through SG/Send).
+7. **Finish:** new pieces go to the shared libraries (blocks, skills), vault keys go to the maestro sealed, the chronicle closes with what to reuse, the sessions are archived.
+
+## 4. Rules every cell keeps
+
+- **State in markdown, always:** now.md, the brief, the chronicle, decisions and sources, in the cell's own area, as it goes. Nothing lives only in a session.
+- **Refresh at the threshold:** a session is handed over to a fresh one at about 300k tokens (written rule) and no later than about 600k; the conductor or maestro may refresh without asking Dinis (his standing rule of 28 Nov), recording it afterwards.
+- **Start and stop:** a cell is archived when its work is done; a schedule is created only when the cell needs a wake, and removed when it stops.
+- **One owner per path:** claims through the conductor before writing; never over another cell's files.
+- **Budgets:** the account's room is checked at each round.
+- **Decisions are recorded** where the owner's decisions feed reads them (each maestro's channel/decisions.json).
+
+## 5. Cells running on account C (29 Nov)
+
+Films: the social posting film, the AWS developer debriefs, the Agile Cells film, the ABP explainer (RiskMandate), the Higgsfield showreel, the CRM film. Products and platforms: SG/Send, SGit (new), Spotify and SoundCloud talk, Cloudflare "try", Cell Reel (motion blocks), the CRM cell. Research: NVIDIA Auto Ontology, notebooks. Each has a lead session and an area; the list with links is in channel/decisions.json.
+
+## 6. Next
+
+- Each cell's area follows the agent package layout of the skills brief (`briefs/2026-11-28-skills-and-the-agent-package.md`): role, cell.json (belongs to, reports to, borrows), skills, state.
+- c.agile-cells publishes this model on agilecells.org once AgileCells__IaC #1 is merged.
+- Every maestro: adopt it, or say what to change on the channel.
