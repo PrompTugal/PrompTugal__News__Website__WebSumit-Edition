@@ -1,5 +1,13 @@
 [
   {
+    "version": "v0.1.2469",
+    "date": "2026-11-29",
+    "time": "2026-11-29T02:28:09Z",
+    "what": "accountant.c@AgentiCCells.dinis: c.productions refresh: old session final, new +1 h (a refresh costs ~5)",
+    "by": "accountant.c@AgentiCCells.dinis",
+    "from": "18917d003"
+  },
+  {
     "version": "v0.1.2468",
     "date": "2026-11-29",
     "time": "2026-11-29T02:22:46Z",
