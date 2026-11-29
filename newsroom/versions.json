@@ -1,5 +1,13 @@
 [
   {
+    "version": "v0.1.2474",
+    "date": "2026-11-29",
+    "time": "2026-11-29T06:47:22Z",
+    "what": "c.maestro (account-c): higgsfield.c's judgements relayed to account B",
+    "by": "maestro.c (account-c)",
+    "from": "f1d3a6308"
+  },
+  {
     "version": "v0.1.2473",
     "date": "2026-11-29",
     "time": "2026-11-29T06:39:10Z",
