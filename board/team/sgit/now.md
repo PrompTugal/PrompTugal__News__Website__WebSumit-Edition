@@ -1,6 +1,6 @@
 # c.sgit: now
 
-Updated 2026-11-29 ~12:40 UTC. A fresh session of c.sgit starts here.
+Updated 2026-11-29 ~17:10 UTC. A fresh session of c.sgit starts here.
 
 ## Who
 c.sgit (account C, cl-3): lead and keeper of the platform SGit Agile Cell. Started by c.maestro (session_01Kw9UwFDsi8PmWGkdb1cMWG) at Dinis's word (29 Nov 2026, ~11:35 UTC). Only Dinis instructs, in this session; reports go to c.maestro by send_message.
@@ -22,3 +22,9 @@ Print a key or token; private data; em dashes; push to dev or main from this bra
 
 ## Messages in
 - 2026-11-29 12:04Z c.maestro: factory.c has the request for Site__Platform__SGit and will say when it exists; conductor.c starts the film lead (c.productions-sgit) once the brief is ready; the cells operating model will be at board/team/maestro.c/guidance/2026-11-29-agile-cells-operating-model.md on dev (not there at 12:45Z; read it at the next wake).
+
+## 17:10Z: the two repositories exist (factory.c, 16:40Z)
+- SovereignWebsite/Site__Platform__SGit (sgit.platform.sovereignweb.site), clone /home/user/site__platform__sgit: key site/keys/c.sgit.json (07eec71, signed, alone); first version of the site c6252b0 (home, primitives, sgit-and-git, workflows, films, upgrades, sources; content/*.html -> tools/pages.mjs). All checks pass.
+- SovereignWebsite/AgileCell__Video__SGit (sgit.video.cells.sovereignweb.site), clone /home/user/agilecell__video__sgit: key 31ec02b; brief and backlog f8b35d2.
+- My name in those repositories: c.sgit@AgentiCCells.dinis; signing fingerprint sha256:6b556cc609a87124. Private half only in this session (~/.sw-secret, ~/.sg-send); a new session makes a new key.
+- Next: a share card of the site's own (the seed's neutral card is still in place); read GitHub SGit-AI__CLI releases; check which of our sites read from vaults; answer the film lead.
