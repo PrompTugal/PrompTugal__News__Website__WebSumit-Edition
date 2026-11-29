@@ -5,7 +5,7 @@
   "title": "Portugal's AI gigafactory plan and where the EU call stands",
   "beat": "Europe",
   "topic": null,
-  "status": "idea",
+  "status": "draft",
   "rests_on": [
     "evidence:v-govpt-ai-gigafactories",
     "evidence:v-eurohpc-ai-gigafactories-call"
@@ -16,23 +16,30 @@
   "derived": {
     "by": "newsroom/tools/derive.mjs",
     "from": [
-      "desks/curator/2026-11-29-0750.json"
+      "desks/curator/2026-11-29-0750.json",
+      "desks/journalist-vicky/drafts/S90-portugal-ai-gigafactory-plan-eu-call.md"
     ]
   },
-  "assignee": null,
+  "assignee": "journalist-europe@PrompTugal.vicky",
   "needs": null,
   "held": null,
-  "draft": null,
+  "draft": "desks/journalist-vicky/drafts/S90-portugal-ai-gigafactory-plan-eu-call.md",
   "check": null,
   "reviews": [],
   "article": null,
-  "next": "someone takes it (assignee)",
+  "next": "the fact-check: every fact re-opened at its source",
   "history": [
     {
       "column": "idea",
       "at": "2026-11-29T07:50Z",
       "by": "curator@PrompTugal.vicky",
       "file": "desks/curator/2026-11-29-0750.json"
+    },
+    {
+      "column": "draft",
+      "at": "2026-11-29",
+      "by": "journalist-europe@PrompTugal.vicky",
+      "file": "desks/journalist-vicky/drafts/S90-portugal-ai-gigafactory-plan-eu-call.md"
     }
   ]
 }
