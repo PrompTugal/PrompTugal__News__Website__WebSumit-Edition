@@ -1,5 +1,13 @@
 [
   {
+    "version": "v0.1.2485",
+    "date": "2026-11-29",
+    "time": "2026-11-29T11:18:07Z",
+    "what": "c.maestro (account-c): c.crm.dev's asks relayed to accounts A and B",
+    "by": "maestro.c (account-c)",
+    "from": "2f1d57060"
+  },
+  {
     "version": "v0.1.2484",
     "date": "2026-11-29",
     "time": "2026-11-29T09:34:50Z",
