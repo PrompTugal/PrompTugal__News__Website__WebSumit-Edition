@@ -279,7 +279,7 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-29T07:38:25Z",
+  "read_at": "2026-11-29T18:39:07Z",
   "by": "place.vila-do-bispo@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
@@ -287,7 +287,7 @@
    "url": "https://postal.pt/algarve/vila-do-bispo-pede-esclarecimentos-a-uls-algarve-sobre-mortes-na-urgencia-de-portimao/",
    "source": "Postal do Algarve",
    "date": "2026-11-25",
-   "read_at": "2026-11-29T07:34:31Z",
+   "read_at": "2026-11-29T18:34:02Z",
    "names_place": true
   },
   "items": [
@@ -299,7 +299,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Vila do Bispo&feed=rss2",
-    "read_at": "2026-11-29T07:34:31Z",
+    "read_at": "2026-11-29T18:34:02Z",
     "mentions_place": true
    },
    {
@@ -310,7 +310,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Vila do Bispo&feed=rss2",
-    "read_at": "2026-11-29T07:34:31Z",
+    "read_at": "2026-11-29T18:34:02Z",
     "mentions_place": true
    },
    {
@@ -321,7 +321,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Vila do Bispo&feed=rss2",
-    "read_at": "2026-11-29T07:34:25Z",
+    "read_at": "2026-11-29T18:33:57Z",
     "mentions_place": true
    },
    {
@@ -332,7 +332,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Vila do Bispo&feed=rss2",
-    "read_at": "2026-11-29T07:34:31Z",
+    "read_at": "2026-11-29T18:34:02Z",
     "mentions_place": true
    },
    {
@@ -343,7 +343,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Vila do Bispo&feed=rss2",
-    "read_at": "2026-11-29T07:34:31Z",
+    "read_at": "2026-11-29T18:34:02Z",
     "mentions_place": true
    }
   ]

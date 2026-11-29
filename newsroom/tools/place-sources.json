@@ -3,24 +3,24 @@
  "places": {
   "portugal": {
    "repo": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Portugal",
-   "head": "cf54b1e1b9a0fd5999e8c53bbb705ab9c94718b4",
+   "head": "98452feb6bb8daf8b1cc567eef9c5da6c2f7c0fc",
    "files": {
     "data/by-place/portugal.json": {
-     "commit": "cf54b1e1b9a0fd5999e8c53bbb705ab9c94718b4",
-     "sha256": "29bc90eb6e21ea752e611e70c5d553798740912ee545a78df49610b1e8f1d12b"
+     "commit": "98452feb6bb8daf8b1cc567eef9c5da6c2f7c0fc",
+     "sha256": "21b86d2bb1e3752039d5812e18b16725f8f4a660084f1e7b83cf8c2cd34b48d9"
     }
    },
    "signed_by": "cl-6.places@PrompTugal.dinis",
    "key": "SHA256:xSUBWx9MZBhggV5fKfu8HSvSqD03ounn5o3R/6kasVA",
-   "synced": "2026-11-29T07:38Z"
+   "synced": "2026-11-29T18:40Z"
   },
   "algarve": {
    "repo": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Algarve",
-   "head": "cb7ecaaa5145693d3dcf17bfb4fa33e16169eda5",
+   "head": "02496d4eb9166f6620a4010a2e43133bc9de9095",
    "files": {
     "data/by-place/algarve.json": {
-     "commit": "cb7ecaaa5145693d3dcf17bfb4fa33e16169eda5",
-     "sha256": "dbd63d1482a6cbb11f4d8b97a750858ada0a9bdcc73b26d92c9a0210459d6f6f"
+     "commit": "10fa4ad3616255d8a8d8f7ae9a2bcc2b20f7087c",
+     "sha256": "3d2800bf4cd7b3f843bbb4c494f680f1e4ac315f01ebf3e81b289ebef1865cf9"
     },
     "data/by-place/now/algarve.json": {
      "commit": "e47b82cf0f65948e24ed89cb27668f7cacdbca35",
@@ -29,15 +29,15 @@
    },
    "signed_by": "cl-6.places@PrompTugal.dinis",
    "key": "SHA256:xSUBWx9MZBhggV5fKfu8HSvSqD03ounn5o3R/6kasVA",
-   "synced": "2026-11-29T07:38Z"
+   "synced": "2026-11-29T18:40Z"
   },
   "faro": {
    "repo": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Faro",
-   "head": "3f47bf46990864ab123abac529e41909e005640c",
+   "head": "246eee0e505aa5f9fc5808208eb8d260aff24665",
    "files": {
     "data/by-place/faro.json": {
-     "commit": "3f47bf46990864ab123abac529e41909e005640c",
-     "sha256": "9fdfba43350d4ee4129e5f421a6b521429b4935d4567d2503e01fc6b8fda801d"
+     "commit": "246eee0e505aa5f9fc5808208eb8d260aff24665",
+     "sha256": "c2482fb17a740834517cde13166f120b617fd9008037798e9ad77e9d1cb153f4"
     },
     "data/by-place/now/faro.json": {
      "commit": "1fe4ef55cce16c1bde7ea3f186363362dacb5be4",
@@ -46,15 +46,15 @@
    },
    "signed_by": "cl-6.places@PrompTugal.dinis",
    "key": "SHA256:xSUBWx9MZBhggV5fKfu8HSvSqD03ounn5o3R/6kasVA",
-   "synced": "2026-11-29T07:38Z"
+   "synced": "2026-11-29T18:40Z"
   },
   "loule": {
    "repo": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Loule",
-   "head": "9071744ba7ae3b81bd15157107671b6cee464688",
+   "head": "04b888d60c50536cbba8e5cee77290ebae6a090e",
    "files": {
     "data/by-place/loule.json": {
-     "commit": "9071744ba7ae3b81bd15157107671b6cee464688",
-     "sha256": "3128ba24eb406fa08f446f2affdb45b763c46b752667db44df8f00862e9fdae1"
+     "commit": "04b888d60c50536cbba8e5cee77290ebae6a090e",
+     "sha256": "92be6e823a74cb95ffa6799610dbc305c63860bc3a885b2e0bc4f7c0494c35c4"
     },
     "data/by-place/now/loule.json": {
      "commit": "5c270d630bef0c8c7af2dd6ee0997b311b5574ef",
@@ -63,15 +63,15 @@
    },
    "signed_by": "cl-6.places@PrompTugal.dinis",
    "key": "SHA256:xSUBWx9MZBhggV5fKfu8HSvSqD03ounn5o3R/6kasVA",
-   "synced": "2026-11-29T07:38Z"
+   "synced": "2026-11-29T18:40Z"
   },
   "quarteira": {
    "repo": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Quarteira",
-   "head": "9296500858d1dab0ade9ec875e6d8c820c24a7d4",
+   "head": "4a4f2bc068479ccd22e6bb56ae9fbf795a11ba37",
    "files": {
     "data/by-place/quarteira.json": {
-     "commit": "9296500858d1dab0ade9ec875e6d8c820c24a7d4",
-     "sha256": "96300c7f2026cc6b7ace2bf1e227c87e8bb0aef0d376af1f282e21e975816b9b"
+     "commit": "4a4f2bc068479ccd22e6bb56ae9fbf795a11ba37",
+     "sha256": "fbde4c8d2e49af0f6e5cfee9d3a3d67b28c3f2084417baccf30547c299cdcfd9"
     },
     "data/by-place/now/quarteira.json": {
      "commit": "26bb18787d340b50ad64248576e2b502e91809e7",
@@ -80,15 +80,15 @@
    },
    "signed_by": "cl-6.places@PrompTugal.dinis",
    "key": "SHA256:xSUBWx9MZBhggV5fKfu8HSvSqD03ounn5o3R/6kasVA",
-   "synced": "2026-11-29T07:39Z"
+   "synced": "2026-11-29T18:40Z"
   },
   "silves": {
    "repo": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Silves",
-   "head": "75415aecd8532a1ee07a76b19abb14b0e3896d50",
+   "head": "810f7a2e1cf7c1696f709a3f68173da1bd9ce88c",
    "files": {
     "data/by-place/silves.json": {
-     "commit": "75415aecd8532a1ee07a76b19abb14b0e3896d50",
-     "sha256": "d2100a2eb5da35100b69fadd6a0aae829d2c6c13709836eb8e3bd782e128e444"
+     "commit": "810f7a2e1cf7c1696f709a3f68173da1bd9ce88c",
+     "sha256": "be82321591269e2eb8d0df11430ebb720e9939bc544d64432edab6d39996a32d"
     },
     "data/by-place/now/silves.json": {
      "commit": "1a331506067f4bf04f9182920081e8fa49dabccb",
@@ -97,15 +97,15 @@
    },
    "signed_by": "cl-6.places@PrompTugal.dinis",
    "key": "SHA256:xSUBWx9MZBhggV5fKfu8HSvSqD03ounn5o3R/6kasVA",
-   "synced": "2026-11-29T07:39Z"
+   "synced": "2026-11-29T18:40Z"
   },
   "tavira": {
    "repo": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Tavira",
-   "head": "8794979995c20a88c4ee66cb9f28575900385891",
+   "head": "1fa16c3ab1510f06abf8d472cf5fbf9dad3b6f3e",
    "files": {
     "data/by-place/tavira.json": {
-     "commit": "8794979995c20a88c4ee66cb9f28575900385891",
-     "sha256": "5fbb7a930a8c8dd6a3575b7c1bf9aed1a40e7d5a539b48455c831c6d79d9e286"
+     "commit": "1fa16c3ab1510f06abf8d472cf5fbf9dad3b6f3e",
+     "sha256": "bb07ef2e8d55250379bc4a5c55da3f15a65a0173e82d92781e035778bbe38540"
     },
     "data/by-place/now/tavira.json": {
      "commit": "4ae624cbe1e15f5ef4bdbd821e5f30df2342311d",
@@ -114,15 +114,15 @@
    },
    "signed_by": "cl-6.places@PrompTugal.dinis",
    "key": "SHA256:xSUBWx9MZBhggV5fKfu8HSvSqD03ounn5o3R/6kasVA",
-   "synced": "2026-11-29T07:39Z"
+   "synced": "2026-11-29T18:40Z"
   },
   "vila-real-de-santo-antonio": {
    "repo": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Vila-Real-de-Santo-Antonio",
-   "head": "f85f8438bbb8d700ac584f8a5cce08805eea6236",
+   "head": "6bc1903412bf0fc1dc74836aeef5e99ac2d254fd",
    "files": {
     "data/by-place/vila-real-de-santo-antonio.json": {
-     "commit": "f85f8438bbb8d700ac584f8a5cce08805eea6236",
-     "sha256": "a29c853424a6306a7477b9ea418671b0ca68c26ee509d5ad2477df522e6d4f05"
+     "commit": "6bc1903412bf0fc1dc74836aeef5e99ac2d254fd",
+     "sha256": "490c02f44e2982d3c64ec2474fa588520b3d5693cf9c917bb0aacd984649e838"
     },
     "data/by-place/now/vila-real-de-santo-antonio.json": {
      "commit": "d1d85dbbe8afa60c0e8af7478072c259680a1e24",
@@ -131,15 +131,15 @@
    },
    "signed_by": "cl-6.places@PrompTugal.dinis",
    "key": "SHA256:xSUBWx9MZBhggV5fKfu8HSvSqD03ounn5o3R/6kasVA",
-   "synced": "2026-11-29T07:39Z"
+   "synced": "2026-11-29T18:40Z"
   },
   "portimao": {
    "repo": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Portimao",
-   "head": "9e240a4ee16ae9bbd74650841bb626f9468b0a06",
+   "head": "cfc305e4dd839cd4813480a1c49f6bf8d9edae7b",
    "files": {
     "data/by-place/portimao.json": {
-     "commit": "9e240a4ee16ae9bbd74650841bb626f9468b0a06",
-     "sha256": "640ce4878978cd2955f977b2d13ba170b9981dfaca635e5dc98d46437c196018"
+     "commit": "cfc305e4dd839cd4813480a1c49f6bf8d9edae7b",
+     "sha256": "72a316fe598e61929ba31c2553626fe245c1992dbdda6a4147e9b22547d0d313"
     },
     "data/by-place/now/portimao.json": {
      "commit": "fc942c282f9f65b8f1dd2bd653daa9728dfc5624",
@@ -148,15 +148,15 @@
    },
    "signed_by": "cl-6.places@PrompTugal.dinis",
    "key": "SHA256:xSUBWx9MZBhggV5fKfu8HSvSqD03ounn5o3R/6kasVA",
-   "synced": "2026-11-29T07:39Z"
+   "synced": "2026-11-29T18:40Z"
   },
   "lagos": {
    "repo": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Lagos",
-   "head": "c1bcb7752a18fef94391e7fe761ca4bf2691e010",
+   "head": "af712fad5e6e6bc52280ff7543833f4bad551f5d",
    "files": {
     "data/by-place/lagos.json": {
-     "commit": "c1bcb7752a18fef94391e7fe761ca4bf2691e010",
-     "sha256": "68c2f8cf48737e139bb3ec226302f92d3978d6ea76b77baae13423d8d1105365"
+     "commit": "af712fad5e6e6bc52280ff7543833f4bad551f5d",
+     "sha256": "d336bab73b601c30762df5d37344056b444875bb1a690cb8999d8b2866de8d69"
     },
     "data/by-place/now/lagos.json": {
      "commit": "fc31c65cf795e795120ca52e3f17af4f40cf94d2",
@@ -165,15 +165,15 @@
    },
    "signed_by": "cl-6.places@PrompTugal.dinis",
    "key": "SHA256:xSUBWx9MZBhggV5fKfu8HSvSqD03ounn5o3R/6kasVA",
-   "synced": "2026-11-29T07:39Z"
+   "synced": "2026-11-29T18:40Z"
   },
   "olhao": {
    "repo": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Olhao",
-   "head": "1e8bacb9eac735dc25547863cc68a0d0413c51c7",
+   "head": "e0825d8c02d0cee647295bfde5d1ee18139ad5ae",
    "files": {
     "data/by-place/olhao.json": {
-     "commit": "1e8bacb9eac735dc25547863cc68a0d0413c51c7",
-     "sha256": "e6fb33b0870afba59759d313312d6babc28c4470a61b555d7731e423d9af6200"
+     "commit": "e0825d8c02d0cee647295bfde5d1ee18139ad5ae",
+     "sha256": "fa7e8aaab60845a13ed914990793ff385a4c85dd7a01c55f8195eb771991e4e7"
     },
     "data/by-place/now/olhao.json": {
      "commit": "7eae1c29e980d5577e972789fe3d5b88bcbecebf",
@@ -182,15 +182,15 @@
    },
    "signed_by": "cl-6.places@PrompTugal.dinis",
    "key": "SHA256:xSUBWx9MZBhggV5fKfu8HSvSqD03ounn5o3R/6kasVA",
-   "synced": "2026-11-29T07:39Z"
+   "synced": "2026-11-29T18:40Z"
   },
   "albufeira": {
    "repo": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Albufeira",
-   "head": "fe7abcf3e21a5020ebc3a99b9fb525ea741b9ccd",
+   "head": "d928f221a8fd3487499d528c82ec365a6f0992ae",
    "files": {
     "data/by-place/albufeira.json": {
-     "commit": "fe7abcf3e21a5020ebc3a99b9fb525ea741b9ccd",
-     "sha256": "bee76527ece4870fabe1dc5164286705c863d07f9e8d07926be30ba7c1ca47c3"
+     "commit": "d928f221a8fd3487499d528c82ec365a6f0992ae",
+     "sha256": "cb72d966289a789c2a4a58b68673d81b3ded5e52a5cae5bbef2617a9cd44548e"
     },
     "data/by-place/now/albufeira.json": {
      "commit": "700f26cf7034613bc8e8f18b69e11b720bcff827",
@@ -199,15 +199,15 @@
    },
    "signed_by": "cl-6.places@PrompTugal.dinis",
    "key": "SHA256:xSUBWx9MZBhggV5fKfu8HSvSqD03ounn5o3R/6kasVA",
-   "synced": "2026-11-29T07:39Z"
+   "synced": "2026-11-29T18:40Z"
   },
   "lagoa": {
    "repo": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Lagoa",
-   "head": "500388adc70bdc2368672e50a12a4795b27a65dd",
+   "head": "5d61ed7c540b23dcba938a8f64faaa8dd7908edf",
    "files": {
     "data/by-place/lagoa.json": {
-     "commit": "500388adc70bdc2368672e50a12a4795b27a65dd",
-     "sha256": "606f753f3b5faab2b2a3e641485d831aac204587348f6f13c867221a71b49a11"
+     "commit": "5d61ed7c540b23dcba938a8f64faaa8dd7908edf",
+     "sha256": "7b2ede5c89a6f56e302009e84b0cc09a3a297fddb514334964a4389972573774"
     },
     "data/by-place/now/lagoa.json": {
      "commit": "a94135c88689b250997e96e00f5614002089421f",
@@ -216,15 +216,15 @@
    },
    "signed_by": "cl-6.places@PrompTugal.dinis",
    "key": "SHA256:xSUBWx9MZBhggV5fKfu8HSvSqD03ounn5o3R/6kasVA",
-   "synced": "2026-11-29T07:39Z"
+   "synced": "2026-11-29T18:40Z"
   },
   "monchique": {
    "repo": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Monchique",
-   "head": "4b46ea291fbe790b668ddcd23e384d518b043aa9",
+   "head": "de59d98efe1b6e6c990dad4a5a1d3a8195737c35",
    "files": {
     "data/by-place/monchique.json": {
-     "commit": "4b46ea291fbe790b668ddcd23e384d518b043aa9",
-     "sha256": "46d1d7a9234f5712af839a515239cc46a00aa97caac1c6e4d56827b2807bc19e"
+     "commit": "de59d98efe1b6e6c990dad4a5a1d3a8195737c35",
+     "sha256": "883ab7052a2ed46b56f8acf56309588ea956a0f2c678c9c19415f1d16d3eb0c4"
     },
     "data/by-place/now/monchique.json": {
      "commit": "3b59c510e2af6e9b6a084270d73f7b966f92533b",
@@ -233,15 +233,15 @@
    },
    "signed_by": "cl-6.places@PrompTugal.dinis",
    "key": "SHA256:xSUBWx9MZBhggV5fKfu8HSvSqD03ounn5o3R/6kasVA",
-   "synced": "2026-11-29T07:39Z"
+   "synced": "2026-11-29T18:40Z"
   },
   "aljezur": {
    "repo": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Aljezur",
-   "head": "f7ddbb96a12b6b26e9e1a205e53226f6908c0d86",
+   "head": "2c1a2852f5813e62f901006e189263108da785c0",
    "files": {
     "data/by-place/aljezur.json": {
-     "commit": "f7ddbb96a12b6b26e9e1a205e53226f6908c0d86",
-     "sha256": "a75f4cdcbcf2b5870781d099ecaebec99468827a0d1adc4cbe2bde32732f17e6"
+     "commit": "2c1a2852f5813e62f901006e189263108da785c0",
+     "sha256": "dd8ae034389f891bad46ce0ff22bd8d4da239a0e208177590bf05748dcf17579"
     },
     "data/by-place/now/aljezur.json": {
      "commit": "b54f474e990c1d5af4a74f2a00984308b3c11e6a",
@@ -250,15 +250,15 @@
    },
    "signed_by": "cl-6.places@PrompTugal.dinis",
    "key": "SHA256:xSUBWx9MZBhggV5fKfu8HSvSqD03ounn5o3R/6kasVA",
-   "synced": "2026-11-29T07:39Z"
+   "synced": "2026-11-29T18:40Z"
   },
   "vila-do-bispo": {
    "repo": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Vila-do-Bispo",
-   "head": "524345f6de6a0fc47f9162a20b83590d73db9d7f",
+   "head": "69dc508e76d98a964bb93bc1c231712077b3f08d",
    "files": {
     "data/by-place/vila-do-bispo.json": {
-     "commit": "524345f6de6a0fc47f9162a20b83590d73db9d7f",
-     "sha256": "a4d3e63a7069359f8ed2f67d76a245a80a0dec67feafb68830936eace56126f4"
+     "commit": "69dc508e76d98a964bb93bc1c231712077b3f08d",
+     "sha256": "ce1a6a8833b00400ebf30eff0077300735d150b29b65c63c3b60bfd0fed0e165"
     },
     "data/by-place/now/vila-do-bispo.json": {
      "commit": "4e6a0f580402506fad57fab901bdc8a3ff3884b7",
@@ -267,15 +267,15 @@
    },
    "signed_by": "cl-6.places@PrompTugal.dinis",
    "key": "SHA256:xSUBWx9MZBhggV5fKfu8HSvSqD03ounn5o3R/6kasVA",
-   "synced": "2026-11-29T07:39Z"
+   "synced": "2026-11-29T18:40Z"
   },
   "castro-marim": {
    "repo": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Castro-Marim",
-   "head": "1eb24d5e31b57658f5b4c0fe333caf18c3423c28",
+   "head": "d9d4eca5691bc635d0a3ca034abfe8d90ed1da21",
    "files": {
     "data/by-place/castro-marim.json": {
-     "commit": "1eb24d5e31b57658f5b4c0fe333caf18c3423c28",
-     "sha256": "dcd93a4c456c8126be8fd2809735fd24298a72b6f6d2081863e1f39368877bfa"
+     "commit": "d9d4eca5691bc635d0a3ca034abfe8d90ed1da21",
+     "sha256": "4d47bca0f0f5e844ef6247c4ead7d0389180cc17320f3e126f045014be230256"
     },
     "data/by-place/now/castro-marim.json": {
      "commit": "eeb1dc44fcffd8eb6b48f67eb19c847ebf9d5649",
@@ -284,15 +284,15 @@
    },
    "signed_by": "cl-6.places@PrompTugal.dinis",
    "key": "SHA256:xSUBWx9MZBhggV5fKfu8HSvSqD03ounn5o3R/6kasVA",
-   "synced": "2026-11-29T07:39Z"
+   "synced": "2026-11-29T18:40Z"
   },
   "alcoutim": {
    "repo": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Alcoutim",
-   "head": "94394abbdf829a7903605066b898fd8f7c59f675",
+   "head": "29bf864230cf835f1674672f25d08feed3be104b",
    "files": {
     "data/by-place/alcoutim.json": {
-     "commit": "94394abbdf829a7903605066b898fd8f7c59f675",
-     "sha256": "85acc8d276bf694f1b873956d73a22a12c753c5c81102f4cd617ad6080d9d4c1"
+     "commit": "29bf864230cf835f1674672f25d08feed3be104b",
+     "sha256": "4a5bd529c13d9eb6373068741675e3ca7f9938dddfae4b9465edaf61e95481e1"
     },
     "data/by-place/now/alcoutim.json": {
      "commit": "f4c1624d15984066bbdc9c8af3f4a48ce6334030",
@@ -301,15 +301,15 @@
    },
    "signed_by": "cl-6.places@PrompTugal.dinis",
    "key": "SHA256:xSUBWx9MZBhggV5fKfu8HSvSqD03ounn5o3R/6kasVA",
-   "synced": "2026-11-29T07:39Z"
+   "synced": "2026-11-29T18:40Z"
   },
   "sao-bras-de-alportel": {
    "repo": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Sao-Bras-de-Alportel",
-   "head": "0175e5d6685d74dc433eb4828f234dac266867ef",
+   "head": "49f7874459e0436d1d6e214c79e24347b55e6b2c",
    "files": {
     "data/by-place/sao-bras-de-alportel.json": {
-     "commit": "0175e5d6685d74dc433eb4828f234dac266867ef",
-     "sha256": "137622a110d824a647076816473bb8e0352bce8411364b17e23ac9a990aa7963"
+     "commit": "49f7874459e0436d1d6e214c79e24347b55e6b2c",
+     "sha256": "2d6525acfd4519e55c659c0b2385b6968c6edfcd4af20d9734c72c9a8ad8c6d4"
     },
     "data/by-place/now/sao-bras-de-alportel.json": {
      "commit": "77271adfa048e66b027f7292d955e7587253ed45",
@@ -318,228 +318,228 @@
    },
    "signed_by": "cl-6.places@PrompTugal.dinis",
    "key": "SHA256:xSUBWx9MZBhggV5fKfu8HSvSqD03ounn5o3R/6kasVA",
-   "synced": "2026-11-29T07:39Z"
+   "synced": "2026-11-29T18:40Z"
   },
   "porto": {
    "repo": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Porto",
-   "head": "1a7530aee48d0ecd6770affc21d6ca70dd285092",
+   "head": "01b959462c6e5d7285f52cfc31eda4d0451e6c90",
    "files": {
     "data/by-place/porto.json": {
-     "commit": "1a7530aee48d0ecd6770affc21d6ca70dd285092",
-     "sha256": "f22d1a6e35b4688f8a6d56270f29d875439798ba20feb0ba43eee571d4d7fe18"
+     "commit": "01b959462c6e5d7285f52cfc31eda4d0451e6c90",
+     "sha256": "b4154def73601ebb6f0353619214f8e2e8fc3658f2c9f39dcc3510083f916f89"
     }
    },
    "signed_by": "cl-6.places@PrompTugal.dinis",
    "key": "SHA256:xSUBWx9MZBhggV5fKfu8HSvSqD03ounn5o3R/6kasVA",
-   "synced": "2026-11-29T07:39Z"
+   "synced": "2026-11-29T18:40Z"
   },
   "aveiro": {
    "repo": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Aveiro",
-   "head": "f861ca6b603bf888490908973b8962a00519fd7a",
+   "head": "b2480316cd4e6941c4880a1a9afb9165405ccb4b",
    "files": {
     "data/by-place/aveiro.json": {
-     "commit": "f861ca6b603bf888490908973b8962a00519fd7a",
-     "sha256": "f8965d2692beb415a97da7154cff6c4f932228d4967891902d6c7204e76c9c56"
+     "commit": "b2480316cd4e6941c4880a1a9afb9165405ccb4b",
+     "sha256": "b55d894332ba53baae26a0d487afeb3aaf2074c3fbb9ef4125c9d60be4eb5387"
     }
    },
    "signed_by": "cl-6.places@PrompTugal.dinis",
    "key": "SHA256:xSUBWx9MZBhggV5fKfu8HSvSqD03ounn5o3R/6kasVA",
-   "synced": "2026-11-29T07:39Z"
+   "synced": "2026-11-29T18:40Z"
   },
   "viana-do-castelo": {
    "repo": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Viana-do-Castelo",
-   "head": "3cb6e3a8b827284ba3df98a728041e516d889e48",
+   "head": "18831f04511dc9a35cce49a5b6398406d5c61cbc",
    "files": {
     "data/by-place/viana-do-castelo.json": {
-     "commit": "3cb6e3a8b827284ba3df98a728041e516d889e48",
-     "sha256": "c7815e6eed2b44d8a77557af2c2db5bc66f9d6ebbdafe56ce211091b59d6ab79"
+     "commit": "18831f04511dc9a35cce49a5b6398406d5c61cbc",
+     "sha256": "ee124029585c1102f7929da4ebaf461f6b53f4cfcdaea679d6d0e35eba2e7b9f"
     }
    },
    "signed_by": "cl-6.places@PrompTugal.dinis",
    "key": "SHA256:xSUBWx9MZBhggV5fKfu8HSvSqD03ounn5o3R/6kasVA",
-   "synced": "2026-11-29T07:39Z"
+   "synced": "2026-11-29T18:40Z"
   },
   "braga": {
    "repo": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Braga",
-   "head": "39fbcc5ff3c7818ad4f7125cae8945e20fda6ae2",
+   "head": "f4827a1d8493577888a0bf6b5c590e4adb087828",
    "files": {
     "data/by-place/braga.json": {
-     "commit": "39fbcc5ff3c7818ad4f7125cae8945e20fda6ae2",
-     "sha256": "d809ad24f5d22f81710c8d6396f3489ef64772d05b59cdbc72d851bc9708cb6a"
+     "commit": "f4827a1d8493577888a0bf6b5c590e4adb087828",
+     "sha256": "3227e86d6a7332d5a88ec599c26afd24835693831b0fda70525dc76d6e353ce3"
     }
    },
    "signed_by": "cl-6.places@PrompTugal.dinis",
    "key": "SHA256:xSUBWx9MZBhggV5fKfu8HSvSqD03ounn5o3R/6kasVA",
-   "synced": "2026-11-29T07:39Z"
+   "synced": "2026-11-29T18:40Z"
   },
   "coimbra": {
    "repo": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Coimbra",
-   "head": "2f05da0922529a6ef9cdc821c47873f1fffc72a3",
+   "head": "73f6080635d858f629c60e2a67c6a79813898bf5",
    "files": {
     "data/by-place/coimbra.json": {
-     "commit": "2f05da0922529a6ef9cdc821c47873f1fffc72a3",
-     "sha256": "69b3a05576d2f2fa77d06b54e7b8f287a31bd24e7116020bac6cdf7d9aa5e9f3"
+     "commit": "73f6080635d858f629c60e2a67c6a79813898bf5",
+     "sha256": "0cf72d717cfa0bec1901bbf2e23b7ce448505533ee5efa210e9723beb5d8c773"
     }
    },
    "signed_by": "cl-6.places@PrompTugal.dinis",
    "key": "SHA256:xSUBWx9MZBhggV5fKfu8HSvSqD03ounn5o3R/6kasVA",
-   "synced": "2026-11-29T07:39Z"
+   "synced": "2026-11-29T18:40Z"
   },
   "guarda": {
    "repo": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Guarda",
-   "head": "100b81d0d64555161a8ee2fef25f55097d32a313",
+   "head": "c3dabd8e4c1927d3d5a1c842d942e45b21178947",
    "files": {
     "data/by-place/guarda.json": {
-     "commit": "100b81d0d64555161a8ee2fef25f55097d32a313",
-     "sha256": "5db10c5b8785c038b66e2045e6bb1ca16a185170b0e3cab30563e6dde8d76474"
+     "commit": "c3dabd8e4c1927d3d5a1c842d942e45b21178947",
+     "sha256": "eca1b4259249397a408e76a753d94f4b2b7785d5a86e9d06a4a91f61dc9a1144"
     }
    },
    "signed_by": "cl-6.places@PrompTugal.dinis",
    "key": "SHA256:xSUBWx9MZBhggV5fKfu8HSvSqD03ounn5o3R/6kasVA",
-   "synced": "2026-11-29T07:39Z"
+   "synced": "2026-11-29T18:40Z"
   },
   "viseu": {
    "repo": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Viseu",
-   "head": "e36a288077899d8dd4dd63d60708c19d8e07fd4c",
+   "head": "d70c2fedec853848f219ca988a661bc93d87dbb2",
    "files": {
     "data/by-place/viseu.json": {
-     "commit": "e36a288077899d8dd4dd63d60708c19d8e07fd4c",
-     "sha256": "73942bb23a86fba7c4844f402b46f04c0a12e34cb9d64008974d95637d4924e8"
+     "commit": "d70c2fedec853848f219ca988a661bc93d87dbb2",
+     "sha256": "138d6b10d9b13f4e065e790ce2bba18957bae21c95ef79eb04a6ff4f8222305d"
     }
    },
    "signed_by": "cl-6.places@PrompTugal.dinis",
    "key": "SHA256:xSUBWx9MZBhggV5fKfu8HSvSqD03ounn5o3R/6kasVA",
-   "synced": "2026-11-29T07:39Z"
+   "synced": "2026-11-29T18:40Z"
   },
   "leiria": {
    "repo": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Leiria",
-   "head": "b81f61b1fc39b4000ed46c3bc1bfaad1d01c8472",
+   "head": "bcf12b62077240996782f1d9753e4943902b9625",
    "files": {
     "data/by-place/leiria.json": {
-     "commit": "b81f61b1fc39b4000ed46c3bc1bfaad1d01c8472",
-     "sha256": "7cf01c4242a73c370111f36edbae99d2d3b40bfd85b49f3548c74504d8bcc52d"
+     "commit": "bcf12b62077240996782f1d9753e4943902b9625",
+     "sha256": "9d897f8d917271a01c1e312edda46ad9a4d6a97dd61164cddbe599a8b7393c2d"
     }
    },
    "signed_by": "cl-6.places@PrompTugal.dinis",
    "key": "SHA256:xSUBWx9MZBhggV5fKfu8HSvSqD03ounn5o3R/6kasVA",
-   "synced": "2026-11-29T07:39Z"
+   "synced": "2026-11-29T18:40Z"
   },
   "evora": {
    "repo": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Evora",
-   "head": "249c2c4f3c26d761a8e733b3780a5540c8be02f7",
+   "head": "e2976b0b4254690cfc9b391c4c9cc540e91abdf7",
    "files": {
     "data/by-place/evora.json": {
-     "commit": "249c2c4f3c26d761a8e733b3780a5540c8be02f7",
-     "sha256": "14f4b8c3543885d6df867836aa46e3207d4583cada4215b725d161164893a9fc"
+     "commit": "e2976b0b4254690cfc9b391c4c9cc540e91abdf7",
+     "sha256": "28d6bbece252234a612f3e36b4d3c6ad786584757ffd2ca85c77d99522c4a736"
     }
    },
    "signed_by": "cl-6.places@PrompTugal.dinis",
    "key": "SHA256:xSUBWx9MZBhggV5fKfu8HSvSqD03ounn5o3R/6kasVA",
-   "synced": "2026-11-29T07:39Z"
+   "synced": "2026-11-29T18:40Z"
   },
   "lisboa": {
    "repo": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Lisboa",
-   "head": "bd074b64bfd4e481add6b47a955384317f9e77a8",
+   "head": "86423ae547ec6afd3f8d051fb1e56678481d93f0",
    "files": {
     "data/by-place/lisboa.json": {
-     "commit": "bd074b64bfd4e481add6b47a955384317f9e77a8",
-     "sha256": "9d9bbaf46cc8fe9d197d726517d6ac8a7926cd4b8e4ccc0622b4ca35c510c43a"
+     "commit": "86423ae547ec6afd3f8d051fb1e56678481d93f0",
+     "sha256": "f383e9a6a54d40dde01782f0caa19889fc7dc628b394ac158281f0e809b7bbcd"
     }
    },
    "signed_by": "cl-6.places@PrompTugal.dinis",
    "key": "SHA256:xSUBWx9MZBhggV5fKfu8HSvSqD03ounn5o3R/6kasVA",
-   "synced": "2026-11-29T07:39Z"
+   "synced": "2026-11-29T18:40Z"
   },
   "vila-real": {
    "repo": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Vila-Real",
-   "head": "018033827f592e91498de16357830e69a701aed6",
+   "head": "a7441a8bc101001126732f9e85438239efc2235e",
    "files": {
     "data/by-place/vila-real.json": {
-     "commit": "018033827f592e91498de16357830e69a701aed6",
-     "sha256": "febd9b3c7a209037596ea06af83e638ac63fee85a9117e62e76f6eeee4735a00"
+     "commit": "a7441a8bc101001126732f9e85438239efc2235e",
+     "sha256": "d04058fa7f06fcae72dbc54d562b209e436a602a2b135db0d8b96f1a14c86af6"
     }
    },
    "signed_by": "cl-6.places@PrompTugal.dinis",
    "key": "SHA256:xSUBWx9MZBhggV5fKfu8HSvSqD03ounn5o3R/6kasVA",
-   "synced": "2026-11-29T07:39Z"
+   "synced": "2026-11-29T18:40Z"
   },
   "braganca": {
    "repo": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Braganca",
-   "head": "897326c35441277f4cb24638d3fc50fb771377a8",
+   "head": "d7877f9c2dc458d209ff635f3f302a9a8e99a31b",
    "files": {
     "data/by-place/braganca.json": {
-     "commit": "897326c35441277f4cb24638d3fc50fb771377a8",
-     "sha256": "8e9d0299d7873672ac299fb14fe6e926db139d1d6bec0f87e8cc41b9aa012631"
+     "commit": "d7877f9c2dc458d209ff635f3f302a9a8e99a31b",
+     "sha256": "989f3fcb20b6a5ff96fc39a4ded734f9c31a68462410e95deceb1e9d93ea2ce5"
     }
    },
    "signed_by": "cl-6.places@PrompTugal.dinis",
    "key": "SHA256:xSUBWx9MZBhggV5fKfu8HSvSqD03ounn5o3R/6kasVA",
-   "synced": "2026-11-29T07:39Z"
+   "synced": "2026-11-29T18:40Z"
   },
   "castelo-branco": {
    "repo": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Castelo-Branco",
-   "head": "abe747b81047caaddb324d70f3410f6d64bf130a",
+   "head": "ee8d375fd6f13ae222e7e233e0282bb50e71d2af",
    "files": {
     "data/by-place/castelo-branco.json": {
-     "commit": "abe747b81047caaddb324d70f3410f6d64bf130a",
-     "sha256": "01a5bd0ffb4901ef0f8b18ed2e749fad70b46ed357c624bbc0971efafe45c5f0"
+     "commit": "ee8d375fd6f13ae222e7e233e0282bb50e71d2af",
+     "sha256": "fce94c61f2421a73e2129e009bf9a884460ba75ea8ac0ecd97b5f5f1c9286e71"
     }
    },
    "signed_by": "cl-6.places@PrompTugal.dinis",
    "key": "SHA256:xSUBWx9MZBhggV5fKfu8HSvSqD03ounn5o3R/6kasVA",
-   "synced": "2026-11-29T07:39Z"
+   "synced": "2026-11-29T18:40Z"
   },
   "santarem": {
    "repo": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Santarem",
-   "head": "f5fd5d5ac4aa5f86d637d38b40cfa2e2b993f9ce",
+   "head": "d4ddbe11ce0d129536905a3b4a6a8aa3b66ebc3b",
    "files": {
     "data/by-place/santarem.json": {
-     "commit": "f5fd5d5ac4aa5f86d637d38b40cfa2e2b993f9ce",
-     "sha256": "5518052c8f542b75a65603e1b2d1ae18cc5c23c06412451884de373a82ff4143"
+     "commit": "d4ddbe11ce0d129536905a3b4a6a8aa3b66ebc3b",
+     "sha256": "fa34b9188729e28a449781d5ef3a964fe483a7d57b0fc02ede799680c01c74b8"
     }
    },
    "signed_by": "cl-6.places@PrompTugal.dinis",
    "key": "SHA256:xSUBWx9MZBhggV5fKfu8HSvSqD03ounn5o3R/6kasVA",
-   "synced": "2026-11-29T07:39Z"
+   "synced": "2026-11-29T18:40Z"
   },
   "portalegre": {
    "repo": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Portalegre",
-   "head": "e25393f6caba2cc500e59791ea6db6ca81a3cc9f",
+   "head": "634946e1b20fe38c370737ea8e5335ceac4527e0",
    "files": {
     "data/by-place/portalegre.json": {
-     "commit": "e25393f6caba2cc500e59791ea6db6ca81a3cc9f",
-     "sha256": "fc3bf980da5d2214d4dfb5084fe996102e2baa4b4ce8802372d7f2689f9a5aa6"
+     "commit": "634946e1b20fe38c370737ea8e5335ceac4527e0",
+     "sha256": "a7bceb1e41b2662c7f79f5e9db738f2779606c5024cb3a1075e46d671f1d860b"
     }
    },
    "signed_by": "cl-6.places@PrompTugal.dinis",
    "key": "SHA256:xSUBWx9MZBhggV5fKfu8HSvSqD03ounn5o3R/6kasVA",
-   "synced": "2026-11-29T07:39Z"
+   "synced": "2026-11-29T18:40Z"
   },
   "setubal": {
    "repo": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Setubal",
-   "head": "28520d726054e07e3cd0dbc9c73664d4a2e83611",
+   "head": "a4c7df077b8b36cf15386cbf686c336bdf5997cb",
    "files": {
     "data/by-place/setubal.json": {
-     "commit": "28520d726054e07e3cd0dbc9c73664d4a2e83611",
-     "sha256": "3045bdcbd6df68e663731b57ea9d93b725794d23aa963df7053b2fc7fda88660"
+     "commit": "a4c7df077b8b36cf15386cbf686c336bdf5997cb",
+     "sha256": "698107ec0ec724adcc8731ab9eedab0820b25f0e600bb19b2febaba860925f72"
     }
    },
    "signed_by": "cl-6.places@PrompTugal.dinis",
    "key": "SHA256:xSUBWx9MZBhggV5fKfu8HSvSqD03ounn5o3R/6kasVA",
-   "synced": "2026-11-29T07:39Z"
+   "synced": "2026-11-29T18:40Z"
   },
   "beja": {
    "repo": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Beja",
-   "head": "dc3ab162888f9841cc7695bc38355a84eb5185f5",
+   "head": "5df2a3d89686fe340f5d0384f15d4bf22a92520a",
    "files": {
     "data/by-place/beja.json": {
-     "commit": "dc3ab162888f9841cc7695bc38355a84eb5185f5",
-     "sha256": "cee6767b9f64bc379ce6edb0d305044e3c2d947885b52a21571a58f1ee332a94"
+     "commit": "5df2a3d89686fe340f5d0384f15d4bf22a92520a",
+     "sha256": "af3dd436cbf82d1eeaf34627c006043229c8deaae00e41a86acce389b4c0469c"
     }
    },
    "signed_by": "cl-6.places@PrompTugal.dinis",
    "key": "SHA256:xSUBWx9MZBhggV5fKfu8HSvSqD03ounn5o3R/6kasVA",
-   "synced": "2026-11-29T07:39Z"
+   "synced": "2026-11-29T18:40Z"
   }
  }
 }

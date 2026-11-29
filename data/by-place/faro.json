@@ -1239,10 +1239,84 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-29T07:37Z",
+  "read_at": "2026-11-29T18:38Z",
   "by": "place.faro@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
-  "main_headline": null,
-  "items": []
+  "main_headline": {
+   "title": "SINTARQ propõe recuperar imóveis desocupados e reforçar a oferta de habitação pública",
+   "url": "https://www.barlavento.pt/sintarq-habitacao-publica-imoveis-desocupados/",
+   "source": "Barlavento",
+   "date": "2026-11-29",
+   "read_at": "2026-11-29T18:24:47Z",
+   "names_place": false
+  },
+  "items": [
+   {
+    "title": "SINTARQ propõe recuperar imóveis desocupados e reforçar a oferta de habitação pública",
+    "url": "https://www.barlavento.pt/sintarq-habitacao-publica-imoveis-desocupados/",
+    "published": "2026-11-29T18:01Z",
+    "source": "Barlavento",
+    "source_site": "https://www.barlavento.pt/",
+    "feed": "https://www.barlavento.pt/feed/",
+    "read_at": "2026-11-29T18:24:47Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Plantar Água conclui terceira edição no Algarve com cerca de 100 mil árvores e arbustos autóctones plantados desde 2019",
+    "url": "https://www.barlavento.pt/plantar-agua-algarve-terceira-edicao/",
+    "published": "2026-11-29T17:12Z",
+    "source": "Barlavento",
+    "source_site": "https://www.barlavento.pt/",
+    "feed": "https://www.barlavento.pt/feed/",
+    "read_at": "2026-11-29T18:24:47Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Câmara de Silves diz que rejeição do orçamento compromete apoios a alunos e bombeiros",
+    "url": "https://www.barlavento.pt/orcamento-silves-2027-apoios-alunos-bombeiros/",
+    "published": "2026-11-29T16:51Z",
+    "source": "Barlavento",
+    "source_site": "https://www.barlavento.pt/",
+    "feed": "https://www.barlavento.pt/feed/",
+    "read_at": "2026-11-29T18:24:47Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "São Silvestre VRSA – Monte Gordo bate recorde com mais de 1500 inscritos",
+    "url": "https://www.barlavento.pt/sao-silvestre-vila-real-santo-antonio-vrsa-monte-gordo/",
+    "published": "2026-11-29T16:09Z",
+    "source": "Barlavento",
+    "source_site": "https://www.barlavento.pt/",
+    "feed": "https://www.barlavento.pt/feed/",
+    "read_at": "2026-11-29T18:24:47Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Loulé quer atrair mais jovens para o voluntariado com nova plataforma digital",
+    "url": "https://www.barlavento.pt/plataforma-voluntariado-loule/",
+    "published": "2026-11-29T15:33Z",
+    "source": "Barlavento",
+    "source_site": "https://www.barlavento.pt/",
+    "feed": "https://www.barlavento.pt/feed/",
+    "read_at": "2026-11-29T18:24:47Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "PS de Aljezur acusa Câmara de desrespeitar direito de oposição na preparação do orçamento",
+    "url": "https://www.barlavento.pt/ps-aljezur-direito-oposicao-orcamento/",
+    "published": "2026-11-29T13:06Z",
+    "source": "Barlavento",
+    "source_site": "https://www.barlavento.pt/",
+    "feed": "https://www.barlavento.pt/feed/",
+    "read_at": "2026-11-29T18:24:47Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   }
+  ]
  }
 }

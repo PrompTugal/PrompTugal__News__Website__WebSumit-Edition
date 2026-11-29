@@ -768,7 +768,7 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-29T07:37Z",
+  "read_at": "2026-11-29T18:38Z",
   "by": "place.lisboa@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
@@ -776,73 +776,73 @@
    "url": "https://lisboaparapessoas.pt/2026/11/26/dados-abertos-tml/",
    "source": "LPP - Lisboa Para Pessoas",
    "date": "2026-11-26",
-   "read_at": "2026-11-29T07:25:44Z",
+   "read_at": "2026-11-29T18:24:57Z",
    "names_place": true
   },
   "items": [
    {
-    "title": "Vai abastecer? Gasóleo pode cair abaixo dos dois euros na segunda-feira",
-    "url": "https://diariodistrito.sapo.pt/gasoleo-abaixo-de-dois-euros-com-nova-taxa-isp/",
-    "published": "2026-11-29T07:00Z",
+    "title": "Natal em Beja – Onde captar as melhores memórias em fotografia",
+    "url": "https://diariodistrito.sapo.pt/natal-em-beja-onde-captar-as-melhores-memorias-em-fotografia/",
+    "published": "2026-11-29T18:22Z",
     "source": "Diário do Distrito",
     "source_site": "https://www.diariodistrito.pt",
     "feed": "https://www.diariodistrito.pt/feed/",
-    "read_at": "2026-11-29T07:25:41Z",
+    "read_at": "2026-11-29T18:24:55Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
    {
-    "title": "Tem crianças em casa? Setúbal oferece cinco dias de atividades gratuitas",
-    "url": "https://diariodistrito.sapo.pt/atividades-gratuitas-em-setubal-para-criancas/",
-    "published": "2026-11-29T06:00Z",
+    "title": "Governo e forças de segurança selam acordo histórico",
+    "url": "https://diariodistrito.sapo.pt/governo-e-forcas-de-seguranca-selam-acordo-historico/",
+    "published": "2026-11-29T18:15Z",
     "source": "Diário do Distrito",
     "source_site": "https://www.diariodistrito.pt",
     "feed": "https://www.diariodistrito.pt/feed/",
-    "read_at": "2026-11-29T07:25:41Z",
+    "read_at": "2026-11-29T18:24:55Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
    {
-    "title": "França em alerta: perspetiva financeira revista para negativa",
-    "url": "https://diariodistrito.sapo.pt/franca-enfrenta-alerta-financeiro-divida-publica-em-risco/",
-    "published": "2026-11-29T05:00Z",
+    "title": "Concerto de Natal ilumina Sarilhos Grandes com clássicos",
+    "url": "https://diariodistrito.sapo.pt/concerto-de-natal-em-sarilhos-grandes-com-violoncelos/",
+    "published": "2026-11-29T18:00Z",
     "source": "Diário do Distrito",
     "source_site": "https://www.diariodistrito.pt",
     "feed": "https://www.diariodistrito.pt/feed/",
-    "read_at": "2026-11-29T07:25:41Z",
+    "read_at": "2026-11-29T18:24:55Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
    {
-    "title": "Aldeia de Santo André: quatro ruas condicionadas a partir de domingo",
-    "url": "https://diariodistrito.sapo.pt/feira-anual-santo-andre-transforma-ruas-em-festa/",
-    "published": "2026-11-29T01:00Z",
+    "title": "Passageiro vindo do Brasil pediu ajuda a polícia português em Paris, mas sinais estranhos acabaram por revelar cocaína na mala",
+    "url": "https://diariodistrito.sapo.pt/agente-da-psp-trava-371-kg-de-cocaina-no-aeroporto-de-paris/",
+    "published": "2026-11-29T17:30Z",
     "source": "Diário do Distrito",
     "source_site": "https://www.diariodistrito.pt",
     "feed": "https://www.diariodistrito.pt/feed/",
-    "read_at": "2026-11-29T07:25:41Z",
+    "read_at": "2026-11-29T18:24:55Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
    {
-    "title": "Isaltino Morais apresenta Fazemos perante centenas de apoiantes e promete desbloquear Portugal",
-    "url": "https://diariodistrito.sapo.pt/isaltino-morais-apresenta-fazemos-perante-centenas-de-apoiantes-e-promete-desbloquear-portugal/",
-    "published": "2026-11-29T00:15Z",
+    "title": "Incerteza persiste: CDU pressiona por solução para ponte pedonal",
+    "url": "https://diariodistrito.sapo.pt/cdu-exige-solucao-para-ponte-da-verderena/",
+    "published": "2026-11-29T17:00Z",
     "source": "Diário do Distrito",
     "source_site": "https://www.diariodistrito.pt",
     "feed": "https://www.diariodistrito.pt/feed/",
-    "read_at": "2026-11-29T07:25:41Z",
+    "read_at": "2026-11-29T18:24:55Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
    {
-    "title": "Câmara de Sesimbra reforça recomendações para prevenir a gripe aviária",
-    "url": "https://diariodistrito.sapo.pt/sesimbra-alerta-para-medidas-contra-gripe-aviaria/",
-    "published": "2026-11-29T00:00Z",
+    "title": "Montijo prepara homenagem às voluntárias da Loja Social",
+    "url": "https://diariodistrito.sapo.pt/montijo-homenageia-voluntarias-da-loja-social/",
+    "published": "2026-11-29T16:30Z",
     "source": "Diário do Distrito",
     "source_site": "https://www.diariodistrito.pt",
     "feed": "https://www.diariodistrito.pt/feed/",
-    "read_at": "2026-11-29T07:25:41Z",
+    "read_at": "2026-11-29T18:24:55Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -853,7 +853,7 @@
     "source": "AbrilAbril",
     "source_site": "https://www.abrilabril.pt",
     "feed": "https://www.abrilabril.pt/rss.xml",
-    "read_at": "2026-11-29T07:25:37Z",
+    "read_at": "2026-11-29T18:24:51Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -864,7 +864,7 @@
     "source": "LPP - Lisboa Para Pessoas",
     "source_site": "https://lisboaparapessoas.pt/",
     "feed": "https://lisboaparapessoas.pt/feed/",
-    "read_at": "2026-11-29T07:25:44Z",
+    "read_at": "2026-11-29T18:24:57Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -875,7 +875,7 @@
     "source": "AbrilAbril",
     "source_site": "https://www.abrilabril.pt",
     "feed": "https://www.abrilabril.pt/rss.xml",
-    "read_at": "2026-11-29T07:25:37Z",
+    "read_at": "2026-11-29T18:24:51Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -886,7 +886,7 @@
     "source": "Mega Hits",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-11-29T07:25:47Z",
+    "read_at": "2026-11-29T18:24:59Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -897,7 +897,7 @@
     "source": "Mega Hits",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-11-29T07:25:47Z",
+    "read_at": "2026-11-29T18:24:59Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -908,7 +908,7 @@
     "source": "Mega Hits",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-11-29T07:25:47Z",
+    "read_at": "2026-11-29T18:24:59Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -919,7 +919,7 @@
     "source": "Mega Hits",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-11-29T07:25:47Z",
+    "read_at": "2026-11-29T18:24:59Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -930,7 +930,7 @@
     "source": "Mega Hits",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-11-29T07:25:47Z",
+    "read_at": "2026-11-29T18:24:59Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -941,7 +941,7 @@
     "source": "Mega Hits",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-11-29T07:25:47Z",
+    "read_at": "2026-11-29T18:24:59Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -952,7 +952,7 @@
     "source": "AbrilAbril",
     "source_site": "https://www.abrilabril.pt",
     "feed": "https://www.abrilabril.pt/rss.xml",
-    "read_at": "2026-11-29T07:25:37Z",
+    "read_at": "2026-11-29T18:24:51Z",
     "mentions_place": false,
     "date": "2026-11-26"
    },
@@ -963,7 +963,7 @@
     "source": "LPP - Lisboa Para Pessoas",
     "source_site": "https://lisboaparapessoas.pt/",
     "feed": "https://lisboaparapessoas.pt/feed/",
-    "read_at": "2026-11-29T07:25:44Z",
+    "read_at": "2026-11-29T18:24:57Z",
     "mentions_place": true,
     "date": "2026-11-26"
    },
@@ -974,7 +974,7 @@
     "source": "LPP - Lisboa Para Pessoas",
     "source_site": "https://lisboaparapessoas.pt/",
     "feed": "https://lisboaparapessoas.pt/feed/",
-    "read_at": "2026-11-29T07:25:44Z",
+    "read_at": "2026-11-29T18:24:57Z",
     "mentions_place": false,
     "date": "2026-11-26"
    },
@@ -985,7 +985,7 @@
     "source": "LPP - Lisboa Para Pessoas",
     "source_site": "https://lisboaparapessoas.pt/",
     "feed": "https://lisboaparapessoas.pt/feed/",
-    "read_at": "2026-11-29T07:25:44Z",
+    "read_at": "2026-11-29T18:24:57Z",
     "mentions_place": false,
     "date": "2026-11-25"
    },
@@ -996,7 +996,7 @@
     "source": "LPP - Lisboa Para Pessoas",
     "source_site": "https://lisboaparapessoas.pt/",
     "feed": "https://lisboaparapessoas.pt/feed/",
-    "read_at": "2026-11-29T07:25:44Z",
+    "read_at": "2026-11-29T18:24:57Z",
     "mentions_place": false,
     "date": "2026-11-24"
    },
@@ -1007,7 +1007,7 @@
     "source": "LPP - Lisboa Para Pessoas",
     "source_site": "https://lisboaparapessoas.pt/",
     "feed": "https://lisboaparapessoas.pt/feed/",
-    "read_at": "2026-11-29T07:25:44Z",
+    "read_at": "2026-11-29T18:24:57Z",
     "mentions_place": false,
     "date": "2026-11-23"
    },
@@ -1018,7 +1018,7 @@
     "source": "AbrilAbril",
     "source_site": "https://www.abrilabril.pt",
     "feed": "https://www.abrilabril.pt/rss.xml",
-    "read_at": "2026-11-29T07:25:37Z",
+    "read_at": "2026-11-29T18:24:51Z",
     "mentions_place": false,
     "date": "2022-08-09"
    },
@@ -1029,7 +1029,7 @@
     "source": "AbrilAbril",
     "source_site": "https://www.abrilabril.pt",
     "feed": "https://www.abrilabril.pt/rss.xml",
-    "read_at": "2026-11-29T07:25:37Z",
+    "read_at": "2026-11-29T18:24:51Z",
     "mentions_place": false,
     "date": "2022-07-30"
    },
@@ -1040,7 +1040,7 @@
     "source": "AbrilAbril",
     "source_site": "https://www.abrilabril.pt",
     "feed": "https://www.abrilabril.pt/rss.xml",
-    "read_at": "2026-11-29T07:25:37Z",
+    "read_at": "2026-11-29T18:24:51Z",
     "mentions_place": false,
     "date": "2019-10-21"
    },
@@ -1051,7 +1051,7 @@
     "source": "Região de Lisboa",
     "source_site": "https://regiaodelisboa.sapo.pt/",
     "feed": "https://regiaodelisboa.sapo.pt/feed",
-    "read_at": "2026-11-29T07:25:53Z",
+    "read_at": "2026-11-29T18:25:06Z",
     "mentions_place": false,
     "date": null
    },
@@ -1062,7 +1062,7 @@
     "source": "Região de Lisboa",
     "source_site": "https://regiaodelisboa.sapo.pt/",
     "feed": "https://regiaodelisboa.sapo.pt/feed",
-    "read_at": "2026-11-29T07:25:53Z",
+    "read_at": "2026-11-29T18:25:06Z",
     "mentions_place": false,
     "date": null
    },
@@ -1073,7 +1073,7 @@
     "source": "Região de Lisboa",
     "source_site": "https://regiaodelisboa.sapo.pt/",
     "feed": "https://regiaodelisboa.sapo.pt/feed",
-    "read_at": "2026-11-29T07:25:53Z",
+    "read_at": "2026-11-29T18:25:06Z",
     "mentions_place": false,
     "date": null
    },
@@ -1084,7 +1084,7 @@
     "source": "Região de Lisboa",
     "source_site": "https://regiaodelisboa.sapo.pt/",
     "feed": "https://regiaodelisboa.sapo.pt/feed",
-    "read_at": "2026-11-29T07:25:53Z",
+    "read_at": "2026-11-29T18:25:06Z",
     "mentions_place": false,
     "date": null
    },
@@ -1095,7 +1095,7 @@
     "source": "Região de Lisboa",
     "source_site": "https://regiaodelisboa.sapo.pt/",
     "feed": "https://regiaodelisboa.sapo.pt/feed",
-    "read_at": "2026-11-29T07:25:53Z",
+    "read_at": "2026-11-29T18:25:06Z",
     "mentions_place": false,
     "date": null
    },
@@ -1106,7 +1106,7 @@
     "source": "Região de Lisboa",
     "source_site": "https://regiaodelisboa.sapo.pt/",
     "feed": "https://regiaodelisboa.sapo.pt/feed",
-    "read_at": "2026-11-29T07:25:53Z",
+    "read_at": "2026-11-29T18:25:06Z",
     "mentions_place": true,
     "date": null
    }

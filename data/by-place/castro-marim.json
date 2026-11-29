@@ -530,7 +530,7 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-29T07:38:25Z",
+  "read_at": "2026-11-29T18:39:07Z",
   "by": "place.castro-marim@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
@@ -538,7 +538,7 @@
    "url": "https://postal.pt/algarve/castro-marim-ultima-rede-de-rega-de-odeleite-que-vai-beneficiar-130-hectares-agricolas/",
    "source": "Postal do Algarve",
    "date": "2026-11-24",
-   "read_at": "2026-11-29T07:31:35Z",
+   "read_at": "2026-11-29T18:31:01Z",
    "names_place": true
   },
   "items": [
@@ -550,7 +550,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Castro Marim&feed=rss2",
-    "read_at": "2026-11-29T07:31:35Z",
+    "read_at": "2026-11-29T18:31:01Z",
     "mentions_place": true
    },
    {
@@ -561,7 +561,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Castro Marim&feed=rss2",
-    "read_at": "2026-11-29T07:31:35Z",
+    "read_at": "2026-11-29T18:31:01Z",
     "mentions_place": true
    },
    {
@@ -572,7 +572,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Castro Marim&feed=rss2",
-    "read_at": "2026-11-29T07:31:35Z",
+    "read_at": "2026-11-29T18:31:01Z",
     "mentions_place": true
    },
    {
@@ -583,7 +583,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Castro Marim&feed=rss2",
-    "read_at": "2026-11-29T07:31:35Z",
+    "read_at": "2026-11-29T18:31:01Z",
     "mentions_place": true
    },
    {
@@ -594,7 +594,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Castro Marim&feed=rss2",
-    "read_at": "2026-11-29T07:31:35Z",
+    "read_at": "2026-11-29T18:31:01Z",
     "mentions_place": true
    },
    {
@@ -605,7 +605,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Castro Marim&feed=rss2",
-    "read_at": "2026-11-29T07:31:35Z",
+    "read_at": "2026-11-29T18:31:01Z",
     "mentions_place": true
    },
    {
@@ -616,7 +616,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Castro Marim&feed=rss2",
-    "read_at": "2026-11-29T07:31:29Z",
+    "read_at": "2026-11-29T18:30:56Z",
     "mentions_place": true
    },
    {
@@ -627,7 +627,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Castro Marim&feed=rss2",
-    "read_at": "2026-11-29T07:31:35Z",
+    "read_at": "2026-11-29T18:31:01Z",
     "mentions_place": true
    },
    {
@@ -638,7 +638,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Castro Marim&feed=rss2",
-    "read_at": "2026-11-29T07:31:35Z",
+    "read_at": "2026-11-29T18:31:01Z",
     "mentions_place": true
    },
    {
@@ -649,7 +649,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Castro Marim&feed=rss2",
-    "read_at": "2026-11-29T07:31:35Z",
+    "read_at": "2026-11-29T18:31:01Z",
     "mentions_place": true
    }
   ]

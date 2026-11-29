@@ -533,83 +533,83 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-29T07:38Z",
+  "read_at": "2026-11-29T18:38Z",
   "by": "place.castelo-branco@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "Álbum: Latada UPCB 2026",
-   "url": "https://www.beirabaixatv.pt/beira-baixa-tv-a-ajoute-des-photos-a-lalbum-latada-upcb-2026/",
+   "title": "EM DIRETO: BEIRA BAIXA TV",
+   "url": "https://www.beirabaixatv.pt/em-direto-beira-baixa-tv-1276/",
    "source": "Beira Baixa TV",
-   "date": "2026-11-28",
-   "read_at": "2026-11-29T07:27:51Z",
+   "date": "2026-11-29",
+   "read_at": "2026-11-29T18:27:09Z",
    "names_place": false
   },
   "items": [
    {
-    "title": "Álbum: Latada UPCB 2026",
-    "url": "https://www.beirabaixatv.pt/beira-baixa-tv-a-ajoute-des-photos-a-lalbum-latada-upcb-2026/",
-    "published": "2026-11-28T23:38Z",
-    "source": "Beira Baixa TV",
-    "source_site": "http://beirabaixatv.pt",
-    "feed": "http://beirabaixatv.pt/feed/",
-    "read_at": "2026-11-29T07:27:51Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Isaltino Morais, que hoje lançou um novo partido",
-    "url": "https://www.beirabaixatv.pt/isaltino-morais-que-hoje-lancou-um-novo-partido-o-fazemos-prometeu-que-cumpri/",
-    "published": "2026-11-28T21:26Z",
-    "source": "Beira Baixa TV",
-    "source_site": "http://beirabaixatv.pt",
-    "feed": "http://beirabaixatv.pt/feed/",
-    "read_at": "2026-11-29T07:27:51Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
     "title": "EM DIRETO: BEIRA BAIXA TV",
-    "url": "https://www.beirabaixatv.pt/em-direto-beira-baixa-tv-1275/",
-    "published": "2026-11-28T21:14Z",
+    "url": "https://www.beirabaixatv.pt/em-direto-beira-baixa-tv-1276/",
+    "published": "2026-11-29T16:36Z",
     "source": "Beira Baixa TV",
     "source_site": "http://beirabaixatv.pt",
     "feed": "http://beirabaixatv.pt/feed/",
-    "read_at": "2026-11-29T07:27:51Z",
+    "read_at": "2026-11-29T18:27:09Z",
     "mentions_place": false,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
    },
    {
-    "title": "“As tranças da ´Doce Lar´",
-    "url": "https://www.beirabaixatv.pt/as-trancas-da-doce-lar-os-cheiros-do-parque-da-cidade-as-vistas-do-castelo/",
-    "published": "2026-11-28T21:10Z",
+    "title": "Um título de campeão nacional e três de vice-campeão nacional foi o balanço alca",
+    "url": "https://www.beirabaixatv.pt/um-titulo-de-campeao-nacional-e-tres-de-vice-campeao-nacional-foi-o-balanco-alca/",
+    "published": "2026-11-29T16:26Z",
     "source": "Beira Baixa TV",
     "source_site": "http://beirabaixatv.pt",
     "feed": "http://beirabaixatv.pt/feed/",
-    "read_at": "2026-11-29T07:27:51Z",
+    "read_at": "2026-11-29T18:27:09Z",
     "mentions_place": false,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
    },
    {
-    "title": "Faleceu Francisco Manuel da Silva Lopes",
-    "url": "https://www.beirabaixatv.pt/faleceu-francisco-manuel-da-silva-lopes-aos-68-anos-natural-de-santo-antonio-d/",
-    "published": "2026-11-28T20:10Z",
+    "title": "O jovem piloto de Idanha-a-Nova",
+    "url": "https://www.beirabaixatv.pt/o-jovem-piloto-de-idanha-a-nova-afonso-palha-figueiredo-sagrou-se-vice-campeao/",
+    "published": "2026-11-29T15:56Z",
     "source": "Beira Baixa TV",
     "source_site": "http://beirabaixatv.pt",
     "feed": "http://beirabaixatv.pt/feed/",
-    "read_at": "2026-11-29T07:27:51Z",
+    "read_at": "2026-11-29T18:27:09Z",
     "mentions_place": false,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
    },
    {
-    "title": "O alerta para um incêndio habitacional na cidade da Covilhã",
-    "url": "https://www.beirabaixatv.pt/o-alerta-para-um-incendio-habitacional-na-cidade-da-covilha-foi-dado-pelas-13h4/",
-    "published": "2026-11-28T19:10Z",
+    "title": "Ricardo Machado recorda 25 anos em campo no Bate Bola",
+    "url": "https://www.beirabaixatv.pt/ricardo-machado-recorda-25-anos-em-campo-no-bate-bola-2/",
+    "published": "2026-11-29T14:05Z",
     "source": "Beira Baixa TV",
     "source_site": "http://beirabaixatv.pt",
     "feed": "http://beirabaixatv.pt/feed/",
-    "read_at": "2026-11-29T07:27:51Z",
+    "read_at": "2026-11-29T18:27:09Z",
     "mentions_place": false,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
+   },
+   {
+    "title": "A construção do IC31 e o reforço das ligações entre Portugal e Espanha estiveram",
+    "url": "https://www.beirabaixatv.pt/a-construcao-do-ic31-e-o-reforco-das-ligacoes-entre-portugal-e-espanha-estiveram/",
+    "published": "2026-11-29T13:10Z",
+    "source": "Beira Baixa TV",
+    "source_site": "http://beirabaixatv.pt",
+    "feed": "http://beirabaixatv.pt/feed/",
+    "read_at": "2026-11-29T18:27:09Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Cláudio Coimbra",
+    "url": "https://www.beirabaixatv.pt/claudio-coimbra-o-ex-fuzileiro-condenado-pelo-homicidio-do-agente-da-psp-fabio/",
+    "published": "2026-11-29T12:25Z",
+    "source": "Beira Baixa TV",
+    "source_site": "http://beirabaixatv.pt",
+    "feed": "http://beirabaixatv.pt/feed/",
+    "read_at": "2026-11-29T18:27:09Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
    },
    {
     "title": "Natal, literatura, ballet e dinamarqueses em dezembro no TMC",
@@ -618,7 +618,7 @@
     "source": "Notícias da Covilhã",
     "source_site": "https://noticiasdacovilha.pt",
     "feed": "https://noticiasdacovilha.pt/feed/",
-    "read_at": "2026-11-29T07:27:53Z",
+    "read_at": "2026-11-29T18:27:11Z",
     "mentions_place": false,
     "date": "2026-11-26"
    },
@@ -629,7 +629,7 @@
     "source": "Notícias da Covilhã",
     "source_site": "https://noticiasdacovilha.pt",
     "feed": "https://noticiasdacovilha.pt/feed/",
-    "read_at": "2026-11-29T07:27:53Z",
+    "read_at": "2026-11-29T18:27:11Z",
     "mentions_place": false,
     "date": "2026-11-26"
    },
@@ -640,7 +640,7 @@
     "source": "Notícias da Covilhã",
     "source_site": "https://noticiasdacovilha.pt",
     "feed": "https://noticiasdacovilha.pt/feed/",
-    "read_at": "2026-11-29T07:27:53Z",
+    "read_at": "2026-11-29T18:27:11Z",
     "mentions_place": false,
     "date": "2026-11-23"
    },
@@ -651,7 +651,7 @@
     "source": "Notícias da Covilhã",
     "source_site": "https://noticiasdacovilha.pt",
     "feed": "https://noticiasdacovilha.pt/feed/",
-    "read_at": "2026-11-29T07:27:53Z",
+    "read_at": "2026-11-29T18:27:11Z",
     "mentions_place": false,
     "date": "2026-11-19"
    },
@@ -662,7 +662,7 @@
     "source": "Notícias da Covilhã",
     "source_site": "https://noticiasdacovilha.pt",
     "feed": "https://noticiasdacovilha.pt/feed/",
-    "read_at": "2026-11-29T07:27:53Z",
+    "read_at": "2026-11-29T18:27:11Z",
     "mentions_place": false,
     "date": "2026-11-19"
    },
@@ -673,7 +673,7 @@
     "source": "Notícias da Covilhã",
     "source_site": "https://noticiasdacovilha.pt",
     "feed": "https://noticiasdacovilha.pt/feed/",
-    "read_at": "2026-11-29T07:27:53Z",
+    "read_at": "2026-11-29T18:27:11Z",
     "mentions_place": false,
     "date": "2026-11-18"
    },
@@ -684,7 +684,7 @@
     "source": "A Voz de Castelo Branco",
     "source_site": "https://avozdecastelobranco.sapo.pt/",
     "feed": "https://avozdecastelobranco.sapo.pt/feed/",
-    "read_at": "2026-11-29T07:27:48Z",
+    "read_at": "2026-11-29T18:27:06Z",
     "mentions_place": false,
     "date": null
    },
@@ -695,7 +695,7 @@
     "source": "A Voz de Castelo Branco",
     "source_site": "https://avozdecastelobranco.sapo.pt/",
     "feed": "https://avozdecastelobranco.sapo.pt/feed/",
-    "read_at": "2026-11-29T07:27:48Z",
+    "read_at": "2026-11-29T18:27:06Z",
     "mentions_place": true,
     "date": null
    },
@@ -706,7 +706,7 @@
     "source": "A Voz de Castelo Branco",
     "source_site": "https://avozdecastelobranco.sapo.pt/",
     "feed": "https://avozdecastelobranco.sapo.pt/feed/",
-    "read_at": "2026-11-29T07:27:48Z",
+    "read_at": "2026-11-29T18:27:06Z",
     "mentions_place": true,
     "date": null
    },
@@ -717,7 +717,7 @@
     "source": "A Voz de Castelo Branco",
     "source_site": "https://avozdecastelobranco.sapo.pt/",
     "feed": "https://avozdecastelobranco.sapo.pt/feed/",
-    "read_at": "2026-11-29T07:27:48Z",
+    "read_at": "2026-11-29T18:27:06Z",
     "mentions_place": false,
     "date": null
    },
@@ -728,7 +728,7 @@
     "source": "A Voz de Castelo Branco",
     "source_site": "https://avozdecastelobranco.sapo.pt/",
     "feed": "https://avozdecastelobranco.sapo.pt/feed/",
-    "read_at": "2026-11-29T07:27:48Z",
+    "read_at": "2026-11-29T18:27:06Z",
     "mentions_place": false,
     "date": null
    },
@@ -739,7 +739,7 @@
     "source": "A Voz de Castelo Branco",
     "source_site": "https://avozdecastelobranco.sapo.pt/",
     "feed": "https://avozdecastelobranco.sapo.pt/feed/",
-    "read_at": "2026-11-29T07:27:48Z",
+    "read_at": "2026-11-29T18:27:06Z",
     "mentions_place": true,
     "date": null
    }

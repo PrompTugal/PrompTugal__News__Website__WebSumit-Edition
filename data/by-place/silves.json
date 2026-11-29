@@ -226,28 +226,50 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-29T07:38:25Z",
+  "read_at": "2026-11-29T18:39:07Z",
   "by": "place.silves@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "Casal trocou os Países Baixos por Silves com os três filhos e deram-se dois anos para decidir: ao fim de seis meses, queriam ficar",
-   "url": "https://postal.pt/algarve/casal-trocou-os-paises-baixos-por-silves-com-os-tres-filhos-e-deram-se-dois-anos-para-decidir-ao-fim-de-seis-meses-queriam-ficar/",
-   "source": "Postal do Algarve",
-   "date": "2026-11-28",
-   "read_at": "2026-11-29T07:25:35Z",
+   "title": "Câmara de Silves diz que rejeição do orçamento compromete apoios a alunos e bombeiros",
+   "url": "https://www.barlavento.pt/orcamento-silves-2027-apoios-alunos-bombeiros/",
+   "source": "Barlavento",
+   "date": "2026-11-29",
+   "read_at": "2026-11-29T18:24:47Z",
    "names_place": true
   },
   "items": [
    {
+    "title": "Câmara de Silves diz que rejeição do orçamento compromete apoios a alunos e bombeiros",
+    "url": "https://www.barlavento.pt/orcamento-silves-2027-apoios-alunos-bombeiros/",
+    "published": "2026-11-29T16:51Z",
+    "source": "Barlavento",
+    "source_site": "https://www.barlavento.pt/",
+    "feed": "https://www.barlavento.pt/feed/",
+    "read_at": "2026-11-29T18:24:47Z",
+    "mentions_place": true,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "São Silvestre VRSA – Monte Gordo bate recorde com mais de 1500 inscritos",
+    "url": "https://www.barlavento.pt/sao-silvestre-vila-real-santo-antonio-vrsa-monte-gordo/",
+    "published": "2026-11-29T16:09Z",
+    "source": "Barlavento",
+    "source_site": "https://www.barlavento.pt/",
+    "feed": "https://www.barlavento.pt/feed/",
+    "read_at": "2026-11-29T18:24:47Z",
+    "mentions_place": true,
+    "date": "2026-11-29"
+   },
+   {
     "title": "Casal trocou os Países Baixos por Silves com os três filhos e deram-se dois anos para decidir: ao fim de seis meses, queriam ficar",
     "url": "https://postal.pt/algarve/casal-trocou-os-paises-baixos-por-silves-com-os-tres-filhos-e-deram-se-dois-anos-para-decidir-ao-fim-de-seis-meses-queriam-ficar/",
     "published": "2026-11-28T11:00Z",
+    "date": "2026-11-28",
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
-    "feed": "https://postal.pt/feed/",
-    "read_at": "2026-11-29T07:25:35Z",
-    "mentions_place": true,
-    "date": "2026-11-28"
+    "feed": "https://postal.pt/?s=Silves&feed=rss2",
+    "read_at": "2026-11-29T18:35:22Z",
+    "mentions_place": true
    },
    {
     "title": "Rejeição do orçamento de Silves leva presidente da Câmara a alertar para obras e apoios que poderão ficar comprometidos",
@@ -257,7 +279,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Silves&feed=rss2",
-    "read_at": "2026-11-29T07:35:49Z",
+    "read_at": "2026-11-29T18:35:22Z",
     "mentions_place": true
    },
    {
@@ -268,7 +290,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Silves&feed=rss2",
-    "read_at": "2026-11-29T07:35:49Z",
+    "read_at": "2026-11-29T18:35:22Z",
     "mentions_place": true
    },
    {
@@ -279,7 +301,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Silves&feed=rss2",
-    "read_at": "2026-11-29T07:35:49Z",
+    "read_at": "2026-11-29T18:35:22Z",
     "mentions_place": true
    },
    {
@@ -290,7 +312,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Silves&feed=rss2",
-    "read_at": "2026-11-29T07:35:43Z",
+    "read_at": "2026-11-29T18:35:17Z",
     "mentions_place": true
    },
    {
@@ -301,7 +323,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Silves&feed=rss2",
-    "read_at": "2026-11-29T07:35:49Z",
+    "read_at": "2026-11-29T18:35:22Z",
     "mentions_place": true
    },
    {
@@ -312,7 +334,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Silves&feed=rss2",
-    "read_at": "2026-11-29T07:35:49Z",
+    "read_at": "2026-11-29T18:35:22Z",
     "mentions_place": true
    },
    {
@@ -323,7 +345,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Silves&feed=rss2",
-    "read_at": "2026-11-29T07:35:43Z",
+    "read_at": "2026-11-29T18:35:17Z",
     "mentions_place": true
    },
    {
@@ -334,18 +356,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Silves&feed=rss2",
-    "read_at": "2026-11-29T07:35:43Z",
-    "mentions_place": true
-   },
-   {
-    "title": "Aguardente de medronho avaliada em 210 mil euros apreendida pela GNR em Silves",
-    "url": "https://postal.pt/algarve/aguardente-de-medronho-avaliada-em-210-mil-euros-apreendida-pela-gnr-em-silves/",
-    "published": "2026-11-24T14:40Z",
-    "date": "2026-11-24",
-    "source": "Postal do Algarve",
-    "source_site": "https://postal.pt/",
-    "feed": "https://postal.pt/?s=Silves&feed=rss2",
-    "read_at": "2026-11-29T07:35:49Z",
+    "read_at": "2026-11-29T18:35:17Z",
     "mentions_place": true
    }
   ]

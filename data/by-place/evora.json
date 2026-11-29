@@ -471,83 +471,149 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-29T07:38Z",
+  "read_at": "2026-11-29T18:39Z",
   "by": "place.evora@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "Projeto da Universidade de Évora que valoriza resíduos da produção de azeite distinguido com prémio de inovação",
-   "url": "https://odigital.sapo.pt/universidade-evora-premio-inovacao-agricultura-setor-oleicola/",
+   "title": "Em Évora, Ordem dos Biólogos defende equipas permanentes nos municípios e novas medidas ambientais",
+   "url": "https://odigital.sapo.pt/carta-evora-2026-ordem-biologos-cinco-compromissos/",
    "source": "ODigital",
    "date": "2026-11-29",
-   "read_at": "2026-11-29T07:29:56Z",
+   "read_at": "2026-11-29T18:29:17Z",
    "names_place": true
   },
   "items": [
    {
-    "title": "Redondo: Câmara investiu 150 mil euros na modernização do Centro Cultural",
-    "url": "https://odigital.sapo.pt/redondo-investimento-modernizacao-centro-cultural/",
-    "published": "2026-11-29T07:00Z",
+    "title": "Vila Viçosa: Inês cresceu com a Callipole em casa e tornou-se a primeira mulher na direção-adjunta",
+    "url": "https://odigital.sapo.pt/ines-borroes-direcao-callipole-mulher/",
+    "published": "2026-11-29T18:19Z",
     "source": "ODigital",
     "source_site": "https://odigital.sapo.pt/",
     "feed": "https://odigital.sapo.pt/feed/",
-    "read_at": "2026-11-29T07:29:56Z",
+    "read_at": "2026-11-29T18:29:17Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
    {
-    "title": "Projeto da Universidade de Évora que valoriza resíduos da produção de azeite distinguido com prémio de inovação",
-    "url": "https://odigital.sapo.pt/universidade-evora-premio-inovacao-agricultura-setor-oleicola/",
-    "published": "2026-11-29T00:00Z",
+    "title": "Vila Viçosa apresenta novo número da Callipole dedicado à padroeira de Portugal (c/fotos)",
+    "url": "https://odigital.sapo.pt/vila-vicosa-callipole-numero-32-padroeira-portugal/",
+    "published": "2026-11-29T17:59Z",
     "source": "ODigital",
     "source_site": "https://odigital.sapo.pt/",
     "feed": "https://odigital.sapo.pt/feed/",
-    "read_at": "2026-11-29T07:29:56Z",
+    "read_at": "2026-11-29T18:29:17Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Comporta vai ter novo empreendimento turístico de 50 milhões de euros com 66 moradias",
+    "url": "https://odigital.sapo.pt/comporta-novo-empreendimento-turistico-50-milhoes-euros/",
+    "published": "2026-11-29T17:00Z",
+    "source": "ODigital",
+    "source_site": "https://odigital.sapo.pt/",
+    "feed": "https://odigital.sapo.pt/feed/",
+    "read_at": "2026-11-29T18:29:17Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Há um novo movimento no Alentejo que quer defender toda a rede ferroviária",
+    "url": "https://odigital.sapo.pt/movimento-alentejo-nos-carris-ferrovia/",
+    "published": "2026-11-29T16:00Z",
+    "source": "ODigital",
+    "source_site": "https://odigital.sapo.pt/",
+    "feed": "https://odigital.sapo.pt/feed/",
+    "read_at": "2026-11-29T18:29:17Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "ODigital.pt lança página de ocorrências da Proteção Civil no Alentejo",
+    "url": "https://odigital.sapo.pt/odigital-lanca-pagina-ocorrencias-alentejo/",
+    "published": "2026-11-29T15:29Z",
+    "source": "ODigital",
+    "source_site": "https://odigital.sapo.pt/",
+    "feed": "https://odigital.sapo.pt/feed/",
+    "read_at": "2026-11-29T18:29:17Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Em Évora, Ordem dos Biólogos defende equipas permanentes nos municípios e novas medidas ambientais",
+    "url": "https://odigital.sapo.pt/carta-evora-2026-ordem-biologos-cinco-compromissos/",
+    "published": "2026-11-29T15:00Z",
+    "source": "ODigital",
+    "source_site": "https://odigital.sapo.pt/",
+    "feed": "https://odigital.sapo.pt/feed/",
+    "read_at": "2026-11-29T18:29:17Z",
     "mentions_place": true,
     "date": "2026-11-29"
    },
    {
-    "title": "CNA rejeita alterações à Lei dos Baldios aprovadas no âmbito do Orçamento do Estado para 2027",
-    "url": "https://odigital.sapo.pt/cna-rejeita-alteracoes-lei-baldios-oe2027/",
-    "published": "2026-11-28T23:00Z",
-    "source": "ODigital",
-    "source_site": "https://odigital.sapo.pt/",
-    "feed": "https://odigital.sapo.pt/feed/",
-    "read_at": "2026-11-29T07:29:56Z",
+    "title": "Portalegre ganha mais 82 camas para alojamento estudantil",
+    "url": "https://www.tribunaalentejo.pt/artigos/portalegre-ganha-mais-82-camas-para-alojamento-estudantil",
+    "published": "2026-11-29T14:45Z",
+    "source": "Tribuna Alentejo",
+    "source_site": "https://www.tribunaalentejo.pt/",
+    "feed": "https://www.tribunaalentejo.pt/feed/",
+    "read_at": "2026-11-29T18:29:27Z",
     "mentions_place": false,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
    },
    {
-    "title": "Vidigueira: Município aprova adesão ao Conservatório Regional do Baixo Alentejo",
-    "url": "https://odigital.sapo.pt/vidigueira-regresso-conservatorio-regional-baixo-alentejo/",
-    "published": "2026-11-28T22:00Z",
-    "source": "ODigital",
-    "source_site": "https://odigital.sapo.pt/",
-    "feed": "https://odigital.sapo.pt/feed/",
-    "read_at": "2026-11-29T07:29:56Z",
+    "title": "Cozinha dos Ganhões encerra este domingo com música tradicional, folclore e sabores alentejanos",
+    "url": "https://www.perspetiva.com/regional/cozinha-dos-ganhoes-encerra-este-domingo-com-musica-tradicional-folclore-e-sabores-alentejanos",
+    "published": "2026-11-29T13:21Z",
+    "source": "Perspetiva",
+    "source_site": "https://www.perspetiva.com/",
+    "feed": "https://www.perspetiva.com/feed/",
+    "read_at": "2026-11-29T18:29:20Z",
     "mentions_place": false,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
    },
    {
-    "title": "Évora: Câmara recupera estrada entre Torre de Coelheiros e São Manços após danos provocados pelo mau tempo",
-    "url": "https://odigital.sapo.pt/evora-recuperacao-estrada-torre-coelheiros-sao-mancos/",
-    "published": "2026-11-28T21:00Z",
-    "source": "ODigital",
-    "source_site": "https://odigital.sapo.pt/",
-    "feed": "https://odigital.sapo.pt/feed/",
-    "read_at": "2026-11-29T07:29:56Z",
+    "title": "Iémen: LIFE apela ao reforço da ajuda humanitária às famílias deslocadas",
+    "url": "https://www.tribunaalentejo.pt/artigos/iemen-life-apela-ao-reforco-da-ajuda-humanitaria-as-familias-deslocadas",
+    "published": "2026-11-29T12:40Z",
+    "source": "Tribuna Alentejo",
+    "source_site": "https://www.tribunaalentejo.pt/",
+    "feed": "https://www.tribunaalentejo.pt/feed/",
+    "read_at": "2026-11-29T18:29:27Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Estremoz inaugura 20.ª exposição de presépios de artesãos locais",
+    "url": "https://www.tribunaalentejo.pt/artigos/estremoz-inaugura-20-a-exposicao-de-presepios-de-artesaos-locais",
+    "published": "2026-11-29T11:49Z",
+    "source": "Tribuna Alentejo",
+    "source_site": "https://www.tribunaalentejo.pt/",
+    "feed": "https://www.tribunaalentejo.pt/feed/",
+    "read_at": "2026-11-29T18:29:27Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Universidade de Évora formaliza parceria para missão de simulação de Marte",
+    "url": "https://www.tribunaalentejo.pt/artigos/universidade-de-evora-formaliza-parceria-para-missao-de-simulacao-de-marte",
+    "published": "2026-11-29T11:42Z",
+    "source": "Tribuna Alentejo",
+    "source_site": "https://www.tribunaalentejo.pt/",
+    "feed": "https://www.tribunaalentejo.pt/feed/",
+    "read_at": "2026-11-29T18:29:27Z",
     "mentions_place": true,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
    },
    {
-    "title": "Segurança Social: Pensionistas já podem alterar a retenção de IRS pela Internet",
-    "url": "https://odigital.sapo.pt/seguranca-social-pensionistas-alterar-retencao-irs/",
-    "published": "2026-11-28T20:00Z",
-    "source": "ODigital",
-    "source_site": "https://odigital.sapo.pt/",
-    "feed": "https://odigital.sapo.pt/feed/",
-    "read_at": "2026-11-29T07:29:56Z",
+    "title": "ULS Alentejo Central cria consulta de enfermagem em Cirurgia Plástica",
+    "url": "https://www.tribunaalentejo.pt/artigos/uls-alentejo-central-cria-consulta-de-enfermagem-em-cirurgia-plastica",
+    "published": "2026-11-29T11:32Z",
+    "source": "Tribuna Alentejo",
+    "source_site": "https://www.tribunaalentejo.pt/",
+    "feed": "https://www.tribunaalentejo.pt/feed/",
+    "read_at": "2026-11-29T18:29:27Z",
     "mentions_place": false,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
    },
    {
     "title": "Radioterapia do Hospital de Évora recebeu 4 milhões de euros e fechou. Doentes desesperam.",
@@ -556,7 +622,7 @@
     "source": "TDS (Televisão do Sul)",
     "source_site": "https://televisaodosul.pt/",
     "feed": "https://televisaodosul.pt/feed/",
-    "read_at": "2026-11-29T07:30:00Z",
+    "read_at": "2026-11-29T18:29:21Z",
     "mentions_place": true,
     "date": "2026-11-28"
    },
@@ -567,7 +633,7 @@
     "source": "TDS (Televisão do Sul)",
     "source_site": "https://televisaodosul.pt/",
     "feed": "https://televisaodosul.pt/feed/",
-    "read_at": "2026-11-29T07:30:00Z",
+    "read_at": "2026-11-29T18:29:21Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -578,7 +644,7 @@
     "source": "TDS (Televisão do Sul)",
     "source_site": "https://televisaodosul.pt/",
     "feed": "https://televisaodosul.pt/feed/",
-    "read_at": "2026-11-29T07:30:00Z",
+    "read_at": "2026-11-29T18:29:21Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -589,7 +655,7 @@
     "source": "TDS (Televisão do Sul)",
     "source_site": "https://televisaodosul.pt/",
     "feed": "https://televisaodosul.pt/feed/",
-    "read_at": "2026-11-29T07:30:00Z",
+    "read_at": "2026-11-29T18:29:21Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -600,7 +666,7 @@
     "source": "TDS (Televisão do Sul)",
     "source_site": "https://televisaodosul.pt/",
     "feed": "https://televisaodosul.pt/feed/",
-    "read_at": "2026-11-29T07:30:00Z",
+    "read_at": "2026-11-29T18:29:21Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -611,7 +677,7 @@
     "source": "TDS (Televisão do Sul)",
     "source_site": "https://televisaodosul.pt/",
     "feed": "https://televisaodosul.pt/feed/",
-    "read_at": "2026-11-29T07:30:00Z",
+    "read_at": "2026-11-29T18:29:21Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -622,7 +688,7 @@
     "source": "Tribuna Alentejo",
     "source_site": "https://www.tribunaalentejo.pt/",
     "feed": "https://www.tribunaalentejo.pt/feed/",
-    "read_at": "2026-11-29T07:30:10Z",
+    "read_at": "2026-11-29T18:29:27Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -633,7 +699,7 @@
     "source": "Perspetiva",
     "source_site": "https://www.perspetiva.com/",
     "feed": "https://www.perspetiva.com/feed/",
-    "read_at": "2026-11-29T07:29:59Z",
+    "read_at": "2026-11-29T18:29:20Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -644,7 +710,7 @@
     "source": "Perspetiva",
     "source_site": "https://www.perspetiva.com/",
     "feed": "https://www.perspetiva.com/feed/",
-    "read_at": "2026-11-29T07:29:59Z",
+    "read_at": "2026-11-29T18:29:20Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -655,63 +721,8 @@
     "source": "Perspetiva",
     "source_site": "https://www.perspetiva.com/",
     "feed": "https://www.perspetiva.com/feed/",
-    "read_at": "2026-11-29T07:29:59Z",
+    "read_at": "2026-11-29T18:29:20Z",
     "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "PS exige respostas sobre suspensão da radioterapia em Évora",
-    "url": "https://www.tribunaalentejo.pt/artigos/ps-exige-respostas-sobre-suspensao-da-radioterapia-em-evora",
-    "published": "2026-11-28T10:34Z",
-    "source": "Tribuna Alentejo",
-    "source_site": "https://www.tribunaalentejo.pt/",
-    "feed": "https://www.tribunaalentejo.pt/feed/",
-    "read_at": "2026-11-29T07:30:10Z",
-    "mentions_place": true,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Sines ganha alfândega própria a 1 de janeiro de 2027",
-    "url": "https://www.tribunaalentejo.pt/artigos/sines-ganha-alfandega-propria-a-1-de-janeiro-de-2027",
-    "published": "2026-11-28T10:25Z",
-    "source": "Tribuna Alentejo",
-    "source_site": "https://www.tribunaalentejo.pt/",
-    "feed": "https://www.tribunaalentejo.pt/feed/",
-    "read_at": "2026-11-29T07:30:10Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "O Estado e a arte de perder a confiança dos Cidadãos",
-    "url": "https://www.tribunaalentejo.pt/artigos/o-estado-e-a-arte-de-perder-a-confianca-dos-cidadaos",
-    "published": "2026-11-28T10:02Z",
-    "source": "Tribuna Alentejo",
-    "source_site": "https://www.tribunaalentejo.pt/",
-    "feed": "https://www.tribunaalentejo.pt/feed/",
-    "read_at": "2026-11-29T07:30:10Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "MP recorre da libertação de arguido no desaparecimento de uma adolescente em Vendas Novas",
-    "url": "https://www.tribunaalentejo.pt/artigos/mp-recorre-da-libertacao-de-arguido-no-desaparecimento-de-uma-adolescente-em-vendas-novas",
-    "published": "2026-11-28T09:57Z",
-    "source": "Tribuna Alentejo",
-    "source_site": "https://www.tribunaalentejo.pt/",
-    "feed": "https://www.tribunaalentejo.pt/feed/",
-    "read_at": "2026-11-29T07:30:10Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Universidade de Évora homenageia investigador dos mármores alentejanos",
-    "url": "https://www.tribunaalentejo.pt/artigos/universidade-de-evora-homenageia-investigador-dos-marmores-alentejanos",
-    "published": "2026-11-28T09:57Z",
-    "source": "Tribuna Alentejo",
-    "source_site": "https://www.tribunaalentejo.pt/",
-    "feed": "https://www.tribunaalentejo.pt/feed/",
-    "read_at": "2026-11-29T07:30:10Z",
-    "mentions_place": true,
     "date": "2026-11-28"
    },
    {
@@ -721,7 +732,7 @@
     "source": "Correio Alentejo",
     "source_site": "https://correioalentejo.com/",
     "feed": "https://correioalentejo.com/feed/",
-    "read_at": "2026-11-29T07:29:52Z",
+    "read_at": "2026-11-29T18:29:12Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -732,7 +743,7 @@
     "source": "Correio Alentejo",
     "source_site": "https://correioalentejo.com/",
     "feed": "https://correioalentejo.com/feed/",
-    "read_at": "2026-11-29T07:29:52Z",
+    "read_at": "2026-11-29T18:29:12Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -743,7 +754,7 @@
     "source": "Correio Alentejo",
     "source_site": "https://correioalentejo.com/",
     "feed": "https://correioalentejo.com/feed/",
-    "read_at": "2026-11-29T07:29:52Z",
+    "read_at": "2026-11-29T18:29:12Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -754,7 +765,7 @@
     "source": "Perspetiva",
     "source_site": "https://www.perspetiva.com/",
     "feed": "https://www.perspetiva.com/feed/",
-    "read_at": "2026-11-29T07:29:59Z",
+    "read_at": "2026-11-29T18:29:20Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -765,7 +776,7 @@
     "source": "Correio Alentejo",
     "source_site": "https://correioalentejo.com/",
     "feed": "https://correioalentejo.com/feed/",
-    "read_at": "2026-11-29T07:29:52Z",
+    "read_at": "2026-11-29T18:29:12Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -776,7 +787,7 @@
     "source": "Correio Alentejo",
     "source_site": "https://correioalentejo.com/",
     "feed": "https://correioalentejo.com/feed/",
-    "read_at": "2026-11-29T07:29:52Z",
+    "read_at": "2026-11-29T18:29:12Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -787,7 +798,7 @@
     "source": "Diário do Sul",
     "source_site": "https://diariodosul.pt/",
     "feed": "https://diariodosul.pt/feed/",
-    "read_at": "2026-11-29T07:29:54Z",
+    "read_at": "2026-11-29T18:29:14Z",
     "mentions_place": true,
     "date": "2026-11-27"
    },
@@ -798,18 +809,7 @@
     "source": "Perspetiva",
     "source_site": "https://www.perspetiva.com/",
     "feed": "https://www.perspetiva.com/feed/",
-    "read_at": "2026-11-29T07:29:59Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Moura: Pinheiros de Natal no comércio local",
-    "url": "https://diariodosul.pt/2026/11/27/moura-pinheiros-de-natal-no-comercio-local-3/",
-    "published": "2026-11-27T11:01Z",
-    "source": "Diário do Sul",
-    "source_site": "https://diariodosul.pt/",
-    "feed": "https://diariodosul.pt/feed/",
-    "read_at": "2026-11-29T07:29:54Z",
+    "read_at": "2026-11-29T18:29:20Z",
     "mentions_place": false,
     "date": "2026-11-27"
    }

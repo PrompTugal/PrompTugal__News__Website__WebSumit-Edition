@@ -424,7 +424,7 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-29T07:38Z",
+  "read_at": "2026-11-29T18:39Z",
   "by": "place.beja@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
@@ -432,10 +432,43 @@
    "url": "https://www.radiopax.com/psp-de-beja-promove-formacao-para-detentores-de-caes-potencialmente-perigosos/",
    "source": "Rádio Pax",
    "date": "2026-11-29",
-   "read_at": "2026-11-29T07:30:23Z",
+   "read_at": "2026-11-29T18:29:39Z",
    "names_place": true
   },
   "items": [
+   {
+    "title": "TURISMO DO ALENTEJO É MEMBRO FUNDADOR DA ALIANÇA INTERNACIONAL DE OLIVOTURISMO",
+    "url": "https://www.oatual.pt/noticias/turismo-do-alentejo-e-membro-fundador-da-alianca-internacional-de-olivoturismo",
+    "published": "2026-11-29T16:13Z",
+    "source": "Alentejo Atual (O Atual)",
+    "source_site": "https://www.oatual.pt/",
+    "feed": "https://www.oatual.pt/feed/",
+    "read_at": "2026-11-29T18:29:28Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Palmas e Olés 29-11-2026",
+    "url": "https://www.radiopax.com/palmas-e-oles-29-11-2026/",
+    "published": "2026-11-29T12:10Z",
+    "source": "Rádio Pax",
+    "source_site": "https://www.radiopax.com/",
+    "feed": "https://www.radiopax.com/feed/",
+    "read_at": "2026-11-29T18:29:39Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "NOTICIÁRIO 29-11-2026",
+    "url": "https://www.radiopax.com/noticiario-29-11-2026/",
+    "published": "2026-11-29T10:30Z",
+    "source": "Rádio Pax",
+    "source_site": "https://www.radiopax.com/",
+    "feed": "https://www.radiopax.com/feed/",
+    "read_at": "2026-11-29T18:29:39Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
    {
     "title": "Ferrovia: Automotoras Stadler “descarrilam” para o final do próximo ano.",
     "url": "https://lidadornoticias.pt/ferrovia-automotoras-stadler-descarrilam-para-o-final-do-proximo-ano/",
@@ -443,7 +476,7 @@
     "source": "Lidador Notícias",
     "source_site": "https://lidadornoticias.pt/",
     "feed": "https://lidadornoticias.pt/feed/",
-    "read_at": "2026-11-29T07:30:21Z",
+    "read_at": "2026-11-29T18:29:37Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -454,7 +487,7 @@
     "source": "Lidador Notícias",
     "source_site": "https://lidadornoticias.pt/",
     "feed": "https://lidadornoticias.pt/feed/",
-    "read_at": "2026-11-29T07:30:21Z",
+    "read_at": "2026-11-29T18:29:37Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -465,7 +498,7 @@
     "source": "Lidador Notícias",
     "source_site": "https://lidadornoticias.pt/",
     "feed": "https://lidadornoticias.pt/feed/",
-    "read_at": "2026-11-29T07:30:21Z",
+    "read_at": "2026-11-29T18:29:37Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -476,7 +509,7 @@
     "source": "Rádio Pax",
     "source_site": "https://www.radiopax.com/",
     "feed": "https://www.radiopax.com/feed/",
-    "read_at": "2026-11-29T07:30:23Z",
+    "read_at": "2026-11-29T18:29:39Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -487,7 +520,7 @@
     "source": "Rádio Pax",
     "source_site": "https://www.radiopax.com/",
     "feed": "https://www.radiopax.com/feed/",
-    "read_at": "2026-11-29T07:30:23Z",
+    "read_at": "2026-11-29T18:29:39Z",
     "mentions_place": true,
     "date": "2026-11-29"
    },
@@ -498,7 +531,7 @@
     "source": "Alentejo Atual (O Atual)",
     "source_site": "https://www.oatual.pt/",
     "feed": "https://www.oatual.pt/feed/",
-    "read_at": "2026-11-29T07:30:12Z",
+    "read_at": "2026-11-29T18:29:28Z",
     "mentions_place": true,
     "date": "2026-11-29"
    },
@@ -509,7 +542,7 @@
     "source": "Alentejo Atual (O Atual)",
     "source_site": "https://www.oatual.pt/",
     "feed": "https://www.oatual.pt/feed/",
-    "read_at": "2026-11-29T07:30:12Z",
+    "read_at": "2026-11-29T18:29:28Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -520,7 +553,7 @@
     "source": "Rádio Pax",
     "source_site": "https://www.radiopax.com/",
     "feed": "https://www.radiopax.com/feed/",
-    "read_at": "2026-11-29T07:30:23Z",
+    "read_at": "2026-11-29T18:29:39Z",
     "mentions_place": true,
     "date": "2026-11-29"
    },
@@ -531,7 +564,7 @@
     "source": "Alentejo Atual (O Atual)",
     "source_site": "https://www.oatual.pt/",
     "feed": "https://www.oatual.pt/feed/",
-    "read_at": "2026-11-29T07:30:12Z",
+    "read_at": "2026-11-29T18:29:28Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -542,7 +575,7 @@
     "source": "Rádio Pax",
     "source_site": "https://www.radiopax.com/",
     "feed": "https://www.radiopax.com/feed/",
-    "read_at": "2026-11-29T07:30:23Z",
+    "read_at": "2026-11-29T18:29:39Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -553,7 +586,7 @@
     "source": "Alentejo Atual (O Atual)",
     "source_site": "https://www.oatual.pt/",
     "feed": "https://www.oatual.pt/feed/",
-    "read_at": "2026-11-29T07:30:12Z",
+    "read_at": "2026-11-29T18:29:28Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -564,42 +597,9 @@
     "source": "Alentejo Atual (O Atual)",
     "source_site": "https://www.oatual.pt/",
     "feed": "https://www.oatual.pt/feed/",
-    "read_at": "2026-11-29T07:30:12Z",
+    "read_at": "2026-11-29T18:29:28Z",
     "mentions_place": false,
     "date": "2026-11-29"
-   },
-   {
-    "title": "Pedro Mestre apresenta espetáculo em Ourique comemorativo dos 20 anos de cante nas escolas",
-    "url": "https://www.radiopax.com/pedro-mestre-apresenta-espetaculo-em-ourique-comemorativo-dos-20-anos-de-cante-nas-escolas/",
-    "published": "2026-11-29T00:02Z",
-    "source": "Rádio Pax",
-    "source_site": "https://www.radiopax.com/",
-    "feed": "https://www.radiopax.com/feed/",
-    "read_at": "2026-11-29T07:30:23Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "PORTO DE SINES QUER DUPLICAR QUOTA DE MERCADO NA PENÍNSULA IBÉRICA ATÉ 2030",
-    "url": "https://www.oatual.pt/noticias/porto-de-sines-quer-duplicar-quota-de-mercado-na-peninsula-iberica-ate-2030",
-    "published": "2026-11-29T00:01Z",
-    "source": "Alentejo Atual (O Atual)",
-    "source_site": "https://www.oatual.pt/",
-    "feed": "https://www.oatual.pt/feed/",
-    "read_at": "2026-11-29T07:30:12Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "NOTICIÁRIO 28-11-2026",
-    "url": "https://www.radiopax.com/noticiario-28-11-2026/",
-    "published": "2026-11-28T10:30Z",
-    "source": "Rádio Pax",
-    "source_site": "https://www.radiopax.com/",
-    "feed": "https://www.radiopax.com/feed/",
-    "read_at": "2026-11-29T07:30:23Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
    },
    {
     "title": "Beja: D.A.M.A. na Passagem de Ano no Parque de Feiras.",
@@ -608,7 +608,7 @@
     "source": "Lidador Notícias",
     "source_site": "https://lidadornoticias.pt/",
     "feed": "https://lidadornoticias.pt/feed/",
-    "read_at": "2026-11-29T07:30:21Z",
+    "read_at": "2026-11-29T18:29:37Z",
     "mentions_place": true,
     "date": "2026-11-28"
    },
@@ -619,7 +619,7 @@
     "source": "Lidador Notícias",
     "source_site": "https://lidadornoticias.pt/",
     "feed": "https://lidadornoticias.pt/feed/",
-    "read_at": "2026-11-29T07:30:21Z",
+    "read_at": "2026-11-29T18:29:37Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -630,7 +630,7 @@
     "source": "Lidador Notícias",
     "source_site": "https://lidadornoticias.pt/",
     "feed": "https://lidadornoticias.pt/feed/",
-    "read_at": "2026-11-29T07:30:21Z",
+    "read_at": "2026-11-29T18:29:37Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -641,7 +641,7 @@
     "source": "Jornal de Beja",
     "source_site": "https://jornaldebeja.sapo.pt/",
     "feed": "https://jornaldebeja.sapo.pt/feed/",
-    "read_at": "2026-11-29T07:30:18Z",
+    "read_at": "2026-11-29T18:29:34Z",
     "mentions_place": false,
     "date": null
    },
@@ -652,7 +652,7 @@
     "source": "Jornal de Beja",
     "source_site": "https://jornaldebeja.sapo.pt/",
     "feed": "https://jornaldebeja.sapo.pt/feed/",
-    "read_at": "2026-11-29T07:30:18Z",
+    "read_at": "2026-11-29T18:29:34Z",
     "mentions_place": false,
     "date": null
    },
@@ -663,7 +663,7 @@
     "source": "Jornal de Beja",
     "source_site": "https://jornaldebeja.sapo.pt/",
     "feed": "https://jornaldebeja.sapo.pt/feed/",
-    "read_at": "2026-11-29T07:30:18Z",
+    "read_at": "2026-11-29T18:29:34Z",
     "mentions_place": true,
     "date": null
    },
@@ -674,7 +674,7 @@
     "source": "Jornal de Beja",
     "source_site": "https://jornaldebeja.sapo.pt/",
     "feed": "https://jornaldebeja.sapo.pt/feed/",
-    "read_at": "2026-11-29T07:30:18Z",
+    "read_at": "2026-11-29T18:29:34Z",
     "mentions_place": true,
     "date": null
    },
@@ -685,7 +685,7 @@
     "source": "Jornal de Beja",
     "source_site": "https://jornaldebeja.sapo.pt/",
     "feed": "https://jornaldebeja.sapo.pt/feed/",
-    "read_at": "2026-11-29T07:30:18Z",
+    "read_at": "2026-11-29T18:29:34Z",
     "mentions_place": true,
     "date": null
    },
@@ -696,7 +696,7 @@
     "source": "Jornal de Beja",
     "source_site": "https://jornaldebeja.sapo.pt/",
     "feed": "https://jornaldebeja.sapo.pt/feed/",
-    "read_at": "2026-11-29T07:30:18Z",
+    "read_at": "2026-11-29T18:29:34Z",
     "mentions_place": true,
     "date": null
    }

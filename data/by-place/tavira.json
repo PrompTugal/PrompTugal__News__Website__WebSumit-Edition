@@ -517,7 +517,7 @@
  ],
  "contacts": [],
  "latest_news": {
-  "read_at": "2026-11-29T07:38:25Z",
+  "read_at": "2026-11-29T18:39:07Z",
   "by": "place.tavira@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
@@ -525,7 +525,7 @@
    "url": "https://postal.pt/opiniao/historia-de-tavira-o-periodo-cartagines-tempos-obscuros-parte-7-por-jose-manuel-do-carmo/",
    "source": "Postal do Algarve",
    "date": "2026-11-28",
-   "read_at": "2026-11-29T07:25:35Z",
+   "read_at": "2026-11-29T18:35:47Z",
    "names_place": true
   },
   "items": [
@@ -533,12 +533,12 @@
     "title": "História de Tavira: O período Cartaginês. Tempos obscuros – Parte 7 | Por José Manuel do Carmo",
     "url": "https://postal.pt/opiniao/historia-de-tavira-o-periodo-cartagines-tempos-obscuros-parte-7-por-jose-manuel-do-carmo/",
     "published": "2026-11-28T07:30Z",
+    "date": "2026-11-28",
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
-    "feed": "https://postal.pt/feed/",
-    "read_at": "2026-11-29T07:25:35Z",
-    "mentions_place": true,
-    "date": "2026-11-28"
+    "feed": "https://postal.pt/?s=Tavira&feed=rss2",
+    "read_at": "2026-11-29T18:35:47Z",
+    "mentions_place": true
    },
    {
     "title": "Iniciativa solidária na Luz de Tavira transforma fardamento usado em camas para animais",
@@ -548,7 +548,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Tavira&feed=rss2",
-    "read_at": "2026-11-29T07:36:15Z",
+    "read_at": "2026-11-29T18:35:47Z",
     "mentions_place": true
    },
    {
@@ -559,7 +559,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Tavira&feed=rss2",
-    "read_at": "2026-11-29T07:36:15Z",
+    "read_at": "2026-11-29T18:35:47Z",
     "mentions_place": true
    },
    {
@@ -570,7 +570,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Tavira&feed=rss2",
-    "read_at": "2026-11-29T07:36:15Z",
+    "read_at": "2026-11-29T18:35:47Z",
     "mentions_place": true
    },
    {
@@ -581,7 +581,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Tavira&feed=rss2",
-    "read_at": "2026-11-29T07:36:09Z",
+    "read_at": "2026-11-29T18:35:41Z",
     "mentions_place": true
    },
    {
@@ -592,7 +592,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Tavira&feed=rss2",
-    "read_at": "2026-11-29T07:36:15Z",
+    "read_at": "2026-11-29T18:35:47Z",
     "mentions_place": true
    },
    {
@@ -603,7 +603,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Tavira&feed=rss2",
-    "read_at": "2026-11-29T07:36:15Z",
+    "read_at": "2026-11-29T18:35:47Z",
     "mentions_place": true
    },
    {
@@ -614,7 +614,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Tavira&feed=rss2",
-    "read_at": "2026-11-29T07:36:15Z",
+    "read_at": "2026-11-29T18:35:47Z",
     "mentions_place": true
    },
    {
@@ -625,7 +625,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Tavira&feed=rss2",
-    "read_at": "2026-11-29T07:36:15Z",
+    "read_at": "2026-11-29T18:35:47Z",
     "mentions_place": true
    },
    {
@@ -636,7 +636,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Tavira&feed=rss2",
-    "read_at": "2026-11-29T07:36:15Z",
+    "read_at": "2026-11-29T18:35:47Z",
     "mentions_place": true
    }
   ]

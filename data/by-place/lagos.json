@@ -345,7 +345,7 @@
   "gaps_intro": "Here is what we could not find, and sim, we looked properly:"
  },
  "latest_news": {
-  "read_at": "2026-11-29T07:38:25Z",
+  "read_at": "2026-11-29T18:39:07Z",
   "by": "place.lagos@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
@@ -353,7 +353,7 @@
    "url": "https://postal.pt/algarve/instituicoes-de-lagos-unem-esforcos-para-promover-a-inclusao-atraves-do-xadrez-adaptado/",
    "source": "Postal do Algarve",
    "date": "2026-11-27",
-   "read_at": "2026-11-29T07:32:29Z",
+   "read_at": "2026-11-29T18:31:48Z",
    "names_place": true
   },
   "items": [
@@ -365,7 +365,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Lagos&feed=rss2",
-    "read_at": "2026-11-29T07:32:29Z",
+    "read_at": "2026-11-29T18:31:48Z",
     "mentions_place": true
    },
    {
@@ -376,7 +376,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Lagos&feed=rss2",
-    "read_at": "2026-11-29T07:32:29Z",
+    "read_at": "2026-11-29T18:31:48Z",
     "mentions_place": true
    },
    {
@@ -387,7 +387,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Lagos&feed=rss2",
-    "read_at": "2026-11-29T07:32:29Z",
+    "read_at": "2026-11-29T18:31:48Z",
     "mentions_place": true
    },
    {
@@ -398,7 +398,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Lagos&feed=rss2",
-    "read_at": "2026-11-29T07:32:23Z",
+    "read_at": "2026-11-29T18:31:42Z",
     "mentions_place": true
    },
    {
@@ -409,7 +409,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Lagos&feed=rss2",
-    "read_at": "2026-11-29T07:32:29Z",
+    "read_at": "2026-11-29T18:31:48Z",
     "mentions_place": true
    },
    {
@@ -420,7 +420,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Lagos&feed=rss2",
-    "read_at": "2026-11-29T07:32:23Z",
+    "read_at": "2026-11-29T18:31:42Z",
     "mentions_place": true
    },
    {
@@ -431,7 +431,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Lagos&feed=rss2",
-    "read_at": "2026-11-29T07:32:29Z",
+    "read_at": "2026-11-29T18:31:48Z",
     "mentions_place": true
    },
    {
@@ -442,7 +442,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Lagos&feed=rss2",
-    "read_at": "2026-11-29T07:32:29Z",
+    "read_at": "2026-11-29T18:31:48Z",
     "mentions_place": true
    },
    {
@@ -453,7 +453,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Lagos&feed=rss2",
-    "read_at": "2026-11-29T07:32:23Z",
+    "read_at": "2026-11-29T18:31:42Z",
     "mentions_place": true
    },
    {
@@ -464,7 +464,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Lagos&feed=rss2",
-    "read_at": "2026-11-29T07:32:29Z",
+    "read_at": "2026-11-29T18:31:48Z",
     "mentions_place": true
    }
   ]

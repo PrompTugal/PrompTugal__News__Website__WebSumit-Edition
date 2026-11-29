@@ -312,18 +312,29 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-29T07:38:25Z",
+  "read_at": "2026-11-29T18:39:07Z",
   "by": "place.aljezur@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "Festival da Batata-Doce de Aljezur inclui entrega de veículo aos bombeiros no programa",
-   "url": "https://www.barlavento.pt/festival-batata-doce-aljezur-2026/",
+   "title": "PS de Aljezur acusa Câmara de desrespeitar direito de oposição na preparação do orçamento",
+   "url": "https://www.barlavento.pt/ps-aljezur-direito-oposicao-orcamento/",
    "source": "Barlavento",
-   "date": "2026-11-26",
-   "read_at": "2026-11-29T07:31:05Z",
+   "date": "2026-11-29",
+   "read_at": "2026-11-29T18:24:47Z",
    "names_place": true
   },
   "items": [
+   {
+    "title": "PS de Aljezur acusa Câmara de desrespeitar direito de oposição na preparação do orçamento",
+    "url": "https://www.barlavento.pt/ps-aljezur-direito-oposicao-orcamento/",
+    "published": "2026-11-29T13:06Z",
+    "source": "Barlavento",
+    "source_site": "https://www.barlavento.pt/",
+    "feed": "https://www.barlavento.pt/feed/",
+    "read_at": "2026-11-29T18:24:47Z",
+    "mentions_place": true,
+    "date": "2026-11-29"
+   },
    {
     "title": "Festival da Batata-Doce de Aljezur inclui entrega de veículo aos bombeiros no programa",
     "url": "https://www.barlavento.pt/festival-batata-doce-aljezur-2026/",
@@ -332,7 +343,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Aljezur&feed=rss2",
-    "read_at": "2026-11-29T07:31:05Z",
+    "read_at": "2026-11-29T18:30:32Z",
     "mentions_place": true
    },
    {
@@ -343,7 +354,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Aljezur&feed=rss2",
-    "read_at": "2026-11-29T07:31:11Z",
+    "read_at": "2026-11-29T18:30:38Z",
     "mentions_place": true
    },
    {
@@ -354,7 +365,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Aljezur&feed=rss2",
-    "read_at": "2026-11-29T07:31:11Z",
+    "read_at": "2026-11-29T18:30:38Z",
     "mentions_place": true
    },
    {
@@ -365,7 +376,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Aljezur&feed=rss2",
-    "read_at": "2026-11-29T07:31:11Z",
+    "read_at": "2026-11-29T18:30:38Z",
     "mentions_place": true
    },
    {
@@ -376,7 +387,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Aljezur&feed=rss2",
-    "read_at": "2026-11-29T07:31:11Z",
+    "read_at": "2026-11-29T18:30:38Z",
     "mentions_place": true
    },
    {
@@ -387,7 +398,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Aljezur&feed=rss2",
-    "read_at": "2026-11-29T07:31:11Z",
+    "read_at": "2026-11-29T18:30:38Z",
     "mentions_place": true
    },
    {
@@ -398,7 +409,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Aljezur&feed=rss2",
-    "read_at": "2026-11-29T07:31:11Z",
+    "read_at": "2026-11-29T18:30:38Z",
     "mentions_place": true
    }
   ]

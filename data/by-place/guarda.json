@@ -435,61 +435,182 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-29T07:38Z",
+  "read_at": "2026-11-29T18:38Z",
   "by": "place.guarda@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "«Sempre quis compreender a origem dos balcões e a formação da Praça Velha, na Guarda»",
-   "url": "https://www.ointerior.pt/cara-a-cara/sempre-quis-compreender-a-origem-dos-balcoes-e-a-formacao-da-praca-velha-na-guarda/",
-   "source": "O Interior",
-   "date": "2026-11-28",
-   "read_at": "2026-11-29T07:27:59Z",
+   "title": "Guarda transforma-se em Cidade Natal de 1 de dezembro a 7 de janeiro",
+   "url": "https://beira.pt/portal/noticias/guarda-transforma-se-em-cidade-natal-de-1-de-dezembro-a-7-de-janeiro/",
+   "source": "beira.pt",
+   "date": "2026-11-29",
+   "read_at": "2026-11-29T18:27:13Z",
    "names_place": true
   },
   "items": [
    {
-    "title": "Opinião de Pedro Fonseca: Custo de vida à portuguesa",
-    "url": "https://www.ointerior.pt/opiniao/opiniao-de-pedro-fonseca-custo-de-vida-a-portuguesa/",
-    "published": "2026-11-28T18:00Z",
+    "title": "Mitocôndrias e Quasares de António Costa: “Massa Crítica”: a física da vida em conjunto",
+    "url": "https://www.ointerior.pt/opiniao/mitocondrias-e-quasares-de-antonio-costa-massa-critica-a-fisica-da-vida-em-conjunto/",
+    "published": "2026-11-29T16:00Z",
     "source": "O Interior",
     "source_site": "https://www.ointerior.pt",
     "feed": "https://www.ointerior.pt/feed/",
-    "read_at": "2026-11-29T07:27:59Z",
+    "read_at": "2026-11-29T18:27:21Z",
     "mentions_place": false,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
    },
    {
-    "title": "Opinião de Diana Santos: A Cidade de Vigia que já não vê ao longe",
-    "url": "https://www.ointerior.pt/opiniao/opiniao-de-diana-santos-a-cidade-de-vigia-que-ja-nao-ve-ao-longe/",
-    "published": "2026-11-28T16:00Z",
+    "title": "Oficina de declamação “Pelo Sonho é que Vamos” na Arrifana",
+    "url": "https://www.ointerior.pt/cultura/oficina-de-declamacao-pelo-sonho-e-que-vamos-na-arrifana/",
+    "published": "2026-11-29T14:30Z",
     "source": "O Interior",
     "source_site": "https://www.ointerior.pt",
     "feed": "https://www.ointerior.pt/feed/",
-    "read_at": "2026-11-29T07:27:59Z",
+    "read_at": "2026-11-29T18:27:21Z",
     "mentions_place": false,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
    },
    {
-    "title": "2º Encontro de Coros Infantojuvenis no domingo no Paço da Cultura",
-    "url": "https://www.ointerior.pt/cultura/2o-encontro-de-coros-infantojuvenis-no-domingo-no-paco-da-cultura/",
-    "published": "2026-11-28T15:30Z",
+    "title": "Opinião CUF de Maria Leitão: Cancro da mama: o que importa saber",
+    "url": "https://www.ointerior.pt/opiniao/opiniao-cuf-de-maria-leitao-cancro-da-mama-o-que-importa-saber/",
+    "published": "2026-11-29T14:00Z",
     "source": "O Interior",
     "source_site": "https://www.ointerior.pt",
     "feed": "https://www.ointerior.pt/feed/",
-    "read_at": "2026-11-29T07:27:59Z",
+    "read_at": "2026-11-29T18:27:21Z",
     "mentions_place": false,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
    },
    {
-    "title": "«Sempre quis compreender a origem dos balcões e a formação da Praça Velha, na Guarda»",
-    "url": "https://www.ointerior.pt/cara-a-cara/sempre-quis-compreender-a-origem-dos-balcoes-e-a-formacao-da-praca-velha-na-guarda/",
-    "published": "2026-11-28T15:00Z",
+    "title": "Apresentada plataforma que já permitiu inventariar mais de 20 mil árvores",
+    "url": "https://www.ointerior.pt/regiao/apresentada-plataforma-que-ja-permitiu-inventariar-mais-de-20-mil-arvores/",
+    "published": "2026-11-29T13:30Z",
     "source": "O Interior",
     "source_site": "https://www.ointerior.pt",
     "feed": "https://www.ointerior.pt/feed/",
-    "read_at": "2026-11-29T07:27:59Z",
+    "read_at": "2026-11-29T18:27:21Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Guarda transforma-se em Cidade Natal de 1 de dezembro a 7 de janeiro",
+    "url": "https://beira.pt/portal/noticias/guarda-transforma-se-em-cidade-natal-de-1-de-dezembro-a-7-de-janeiro/",
+    "published": "2026-11-29T12:03Z",
+    "source": "beira.pt",
+    "source_site": "https://beira.pt/",
+    "feed": "https://beira.pt/feed/",
+    "read_at": "2026-11-29T18:27:13Z",
     "mentions_place": true,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Opinião de José Valbom: Hoje, sou de Manteigas",
+    "url": "https://www.ointerior.pt/opiniao/opiniao-de-jose-valbom-hoje-sou-de-manteigas/",
+    "published": "2026-11-29T12:00Z",
+    "source": "O Interior",
+    "source_site": "https://www.ointerior.pt",
+    "feed": "https://www.ointerior.pt/feed/",
+    "read_at": "2026-11-29T18:27:21Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "José Rodrigues dos Santos apresenta o novo romance “O Palácio das Lágrimas” na Guarda",
+    "url": "https://beira.pt/portal/noticias/jose-rodrigues-dos-santos-apresenta-o-novo-romance-o-palacio-das-lagrimas-na-guarda/",
+    "published": "2026-11-29T11:48Z",
+    "source": "beira.pt",
+    "source_site": "https://beira.pt/",
+    "feed": "https://beira.pt/feed/",
+    "read_at": "2026-11-29T18:27:13Z",
+    "mentions_place": true,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Invernal de BTT arrancou na manhã deste domingo na Guarda",
+    "url": "https://www.altitude.fm/actualidade/invernal-de-btt-arrancou-na-manha-deste-domingo-na-guarda/",
+    "published": "2026-11-29T11:45Z",
+    "source": "Rádio Altitude",
+    "source_site": "https://www.altitude.fm/",
+    "feed": "https://www.altitude.fm/feed/",
+    "read_at": "2026-11-29T18:27:23Z",
+    "mentions_place": true,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Concurso de Couves de Natal em Celorico da Beira",
+    "url": "https://beira.pt/portal/noticias/concurso-de-couves-de-natal-em-celorico-da-beira-3/",
+    "published": "2026-11-29T11:41Z",
+    "source": "beira.pt",
+    "source_site": "https://beira.pt/",
+    "feed": "https://beira.pt/feed/",
+    "read_at": "2026-11-29T18:27:13Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Invernal de BTT arrancou esta manhã na Guarda",
+    "url": "https://www.ointerior.pt/desporto/invernal-de-btt-arrancou-esta-manha-na-guarda/",
+    "published": "2026-11-29T11:34Z",
+    "source": "O Interior",
+    "source_site": "https://www.ointerior.pt",
+    "feed": "https://www.ointerior.pt/feed/",
+    "read_at": "2026-11-29T18:27:21Z",
+    "mentions_place": true,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Ministra do Ambiente e Energia diz que serra da Estrela “é prioridade” em projeto de biodiversidade",
+    "url": "https://beira.pt/portal/noticias/ministra-do-ambiente-e-energia-diz-que-serra-da-estrela-e-prioridade-em-projeto-de-biodiversidade/",
+    "published": "2026-11-29T11:33Z",
+    "source": "beira.pt",
+    "source_site": "https://beira.pt/",
+    "feed": "https://beira.pt/feed/",
+    "read_at": "2026-11-29T18:27:13Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "‘Passe único’ e transporte coletivo regular são aposta do plano de mobilidade das Beiras e Serra da Estrela",
+    "url": "https://beira.pt/portal/noticias/passe-unico-e-transporte-coletivo-regular-sao-aposta-do-plano-de-mobilidade-das-beiras-e-serra-da-estrela/",
+    "published": "2026-11-29T11:28Z",
+    "source": "beira.pt",
+    "source_site": "https://beira.pt/",
+    "feed": "https://beira.pt/feed/",
+    "read_at": "2026-11-29T18:27:13Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Rua Manuel Madeira Grilo e Rua Emílio Aragonez já pertencem à toponímia da Guarda",
+    "url": "https://www.altitude.fm/actualidade/rua-manuel-madeira-grilo-e-rua-emilio-aragonez-ja-pertencem-a-toponimia-da-guarda/",
+    "published": "2026-11-29T11:22Z",
+    "source": "Rádio Altitude",
+    "source_site": "https://www.altitude.fm/",
+    "feed": "https://www.altitude.fm/feed/",
+    "read_at": "2026-11-29T18:27:23Z",
+    "mentions_place": true,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "1º Encontro juntou cerca de 80 amigos e colaboradores da Rádio Altitude",
+    "url": "https://www.altitude.fm/actualidade/1o-encontro-juntou-cerca-de-80-amigos-e-colaboradores-da-radio-altitude/",
+    "published": "2026-11-29T10:59Z",
+    "source": "Rádio Altitude",
+    "source_site": "https://www.altitude.fm/",
+    "feed": "https://www.altitude.fm/feed/",
+    "read_at": "2026-11-29T18:27:23Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Paço da Cultura da Guarda recebe este Domingo o Encontro de Coros “Para Ti, Criança”",
+    "url": "https://todasasbeiras.pt/2026/11/29/paco-da-cultura-da-guarda-recebe-este-domingo-o-encontro-de-coros-para-ti-crianca/",
+    "published": "2026-11-29T10:52Z",
+    "source": "TB - Todas As Beiras",
+    "source_site": "http://www.todasasbeiras.pt",
+    "feed": "http://www.todasasbeiras.pt/feed/",
+    "read_at": "2026-11-29T18:27:32Z",
+    "mentions_place": true,
+    "date": "2026-11-29"
    },
    {
     "title": "Trinta empresas do distrito da Guarda distinguidas com o estatuto “PME Excelência 2025”",
@@ -498,29 +619,7 @@
     "source": "TB - Todas As Beiras",
     "source_site": "http://www.todasasbeiras.pt",
     "feed": "http://www.todasasbeiras.pt/feed/",
-    "read_at": "2026-11-29T07:28:09Z",
-    "mentions_place": true,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Crónica Parlamentar de Nuno Simões de Melo: Convenção do partido Chega – Um rápido balanço",
-    "url": "https://www.ointerior.pt/opiniao/cronica-parlamentar-de-nuno-simoes-de-melo-convencao-do-partido-chega-um-rapido-balanco/",
-    "published": "2026-11-28T14:00Z",
-    "source": "O Interior",
-    "source_site": "https://www.ointerior.pt",
-    "feed": "https://www.ointerior.pt/feed/",
-    "read_at": "2026-11-29T07:27:59Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Invernal de BTT da Guarda com 827 inscritos",
-    "url": "https://www.ointerior.pt/sem-categoria/invernal-de-btt-da-guarda-com-827-inscritos/",
-    "published": "2026-11-28T13:30Z",
-    "source": "O Interior",
-    "source_site": "https://www.ointerior.pt",
-    "feed": "https://www.ointerior.pt/feed/",
-    "read_at": "2026-11-29T07:27:59Z",
+    "read_at": "2026-11-29T18:27:32Z",
     "mentions_place": true,
     "date": "2026-11-28"
    },
@@ -531,7 +630,7 @@
     "source": "Rádio Altitude",
     "source_site": "https://www.altitude.fm/",
     "feed": "https://www.altitude.fm/feed/",
-    "read_at": "2026-11-29T07:28:01Z",
+    "read_at": "2026-11-29T18:27:23Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -542,7 +641,7 @@
     "source": "TB - Todas As Beiras",
     "source_site": "http://www.todasasbeiras.pt",
     "feed": "http://www.todasasbeiras.pt/feed/",
-    "read_at": "2026-11-29T07:28:09Z",
+    "read_at": "2026-11-29T18:27:32Z",
     "mentions_place": true,
     "date": "2026-11-27"
    },
@@ -553,7 +652,7 @@
     "source": "Rádio Altitude",
     "source_site": "https://www.altitude.fm/",
     "feed": "https://www.altitude.fm/feed/",
-    "read_at": "2026-11-29T07:28:01Z",
+    "read_at": "2026-11-29T18:27:23Z",
     "mentions_place": true,
     "date": "2026-11-27"
    },
@@ -564,7 +663,7 @@
     "source": "Rádio Fronteira",
     "source_site": "https://radiofronteira.pt",
     "feed": "https://radiofronteira.pt/feed/",
-    "read_at": "2026-11-29T07:28:04Z",
+    "read_at": "2026-11-29T18:27:26Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -575,7 +674,7 @@
     "source": "Rádio Altitude",
     "source_site": "https://www.altitude.fm/",
     "feed": "https://www.altitude.fm/feed/",
-    "read_at": "2026-11-29T07:28:01Z",
+    "read_at": "2026-11-29T18:27:23Z",
     "mentions_place": true,
     "date": "2026-11-27"
    },
@@ -586,7 +685,7 @@
     "source": "Rádio Fronteira",
     "source_site": "https://radiofronteira.pt",
     "feed": "https://radiofronteira.pt/feed/",
-    "read_at": "2026-11-29T07:28:04Z",
+    "read_at": "2026-11-29T18:27:26Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -597,7 +696,7 @@
     "source": "Rádio Fronteira",
     "source_site": "https://radiofronteira.pt",
     "feed": "https://radiofronteira.pt/feed/",
-    "read_at": "2026-11-29T07:28:04Z",
+    "read_at": "2026-11-29T18:27:26Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -608,7 +707,7 @@
     "source": "Rádio Fronteira",
     "source_site": "https://radiofronteira.pt",
     "feed": "https://radiofronteira.pt/feed/",
-    "read_at": "2026-11-29T07:28:04Z",
+    "read_at": "2026-11-29T18:27:26Z",
     "mentions_place": true,
     "date": "2026-11-27"
    },
@@ -619,29 +718,7 @@
     "source": "Rádio Fronteira",
     "source_site": "https://radiofronteira.pt",
     "feed": "https://radiofronteira.pt/feed/",
-    "read_at": "2026-11-29T07:28:04Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Cidade da Guarda comemora 827 anos desde a atribuição do Foral por D. Sancho I",
-    "url": "https://www.altitude.fm/actualidade/cidade-da-guarda-comemora-827-anos-desde-a-atribuicao-do-foral-por-d-sancho-i/",
-    "published": "2026-11-27T08:45Z",
-    "source": "Rádio Altitude",
-    "source_site": "https://www.altitude.fm/",
-    "feed": "https://www.altitude.fm/feed/",
-    "read_at": "2026-11-29T07:28:01Z",
-    "mentions_place": true,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Ouça o noticiário desta sexta-feira, 27 de novembro",
-    "url": "https://www.altitude.fm/actualidade/ouca-noticiario-desta-sexta-feira-27-de-novembro/",
-    "published": "2026-11-27T08:26Z",
-    "source": "Rádio Altitude",
-    "source_site": "https://www.altitude.fm/",
-    "feed": "https://www.altitude.fm/feed/",
-    "read_at": "2026-11-29T07:28:01Z",
+    "read_at": "2026-11-29T18:27:26Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -652,7 +729,7 @@
     "source": "TB - Todas As Beiras",
     "source_site": "http://www.todasasbeiras.pt",
     "feed": "http://www.todasasbeiras.pt/feed/",
-    "read_at": "2026-11-29T07:28:09Z",
+    "read_at": "2026-11-29T18:27:32Z",
     "mentions_place": true,
     "date": "2026-11-26"
    },
@@ -663,7 +740,7 @@
     "source": "TB - Todas As Beiras",
     "source_site": "http://www.todasasbeiras.pt",
     "feed": "http://www.todasasbeiras.pt/feed/",
-    "read_at": "2026-11-29T07:28:09Z",
+    "read_at": "2026-11-29T18:27:32Z",
     "mentions_place": false,
     "date": "2026-11-26"
    },
@@ -674,18 +751,7 @@
     "source": "Rádio Fronteira",
     "source_site": "https://radiofronteira.pt",
     "feed": "https://radiofronteira.pt/feed/",
-    "read_at": "2026-11-29T07:28:04Z",
-    "mentions_place": false,
-    "date": "2026-11-26"
-   },
-   {
-    "title": "Plano de Mobilidade Urbana Sustentável das Beiras e Serra da Estrela apresentado esta manhã",
-    "url": "https://www.altitude.fm/actualidade/plano-de-mobilidade-urbana-sustentavel-das-beiras-e-serra-da-estrela-apresentado-esta-manha/",
-    "published": "2026-11-26T17:17Z",
-    "source": "Rádio Altitude",
-    "source_site": "https://www.altitude.fm/",
-    "feed": "https://www.altitude.fm/feed/",
-    "read_at": "2026-11-29T07:28:01Z",
+    "read_at": "2026-11-29T18:27:26Z",
     "mentions_place": false,
     "date": "2026-11-26"
    },
@@ -696,30 +762,8 @@
     "source": "beira.pt",
     "source_site": "https://beira.pt/",
     "feed": "https://beira.pt/feed/",
-    "read_at": "2026-11-29T07:27:55Z",
+    "read_at": "2026-11-29T18:27:13Z",
     "mentions_place": true,
-    "date": "2026-11-26"
-   },
-   {
-    "title": "Celorico da Beira prepara Natal com programa de atividades",
-    "url": "https://beira.pt/portal/noticias/sociedade/celorico-da-beira-prepara-natal-com-programa-de-atividades/",
-    "published": "2026-11-26T16:02Z",
-    "source": "beira.pt",
-    "source_site": "https://beira.pt/",
-    "feed": "https://beira.pt/feed/",
-    "read_at": "2026-11-29T07:27:55Z",
-    "mentions_place": false,
-    "date": "2026-11-26"
-   },
-   {
-    "title": "Centro Cultural de Celorico da Beira recebe Cantinho de Natal",
-    "url": "https://beira.pt/portal/noticias/centro-cultural-de-celorico-da-beira-recebe-cantinho-de-natal/",
-    "published": "2026-11-26T15:54Z",
-    "source": "beira.pt",
-    "source_site": "https://beira.pt/",
-    "feed": "https://beira.pt/feed/",
-    "read_at": "2026-11-29T07:27:55Z",
-    "mentions_place": false,
     "date": "2026-11-26"
    },
    {
@@ -729,53 +773,9 @@
     "source": "TB - Todas As Beiras",
     "source_site": "http://www.todasasbeiras.pt",
     "feed": "http://www.todasasbeiras.pt/feed/",
-    "read_at": "2026-11-29T07:28:09Z",
+    "read_at": "2026-11-29T18:27:32Z",
     "mentions_place": true,
     "date": "2026-11-26"
-   },
-   {
-    "title": "A Egitúnica – Tuna Feminina da Universidade Politécnica da Guarda suspende actividades por «falta de condições e desgaste de uma transição geracional exigente»",
-    "url": "https://todasasbeiras.pt/2026/11/26/a-egitunica-tuna-feminina-da-universidade-politecnica-da-guarda-suspende-actividades-por-falta-de-condicoes-e-desgaste-de-uma-transicao-geracional-exigente/",
-    "published": "2026-11-26T12:03Z",
-    "source": "TB - Todas As Beiras",
-    "source_site": "http://www.todasasbeiras.pt",
-    "feed": "http://www.todasasbeiras.pt/feed/",
-    "read_at": "2026-11-29T07:28:09Z",
-    "mentions_place": true,
-    "date": "2026-11-26"
-   },
-   {
-    "title": "Guarda recebe cerimónia nacional das celebrações dos 50 anos do Poder Local Democrático",
-    "url": "https://beira.pt/portal/noticias/guarda-recebe-cerimonia-nacional-das-celebracoes-dos-50-anos-do-poder-local-democratico/",
-    "published": "2026-11-25T12:28Z",
-    "source": "beira.pt",
-    "source_site": "https://beira.pt/",
-    "feed": "https://beira.pt/feed/",
-    "read_at": "2026-11-29T07:27:55Z",
-    "mentions_place": true,
-    "date": "2026-11-25"
-   },
-   {
-    "title": "Figueira Terra Natal regressa a Figueira de Castelo Rodrigo em dezembro",
-    "url": "https://beira.pt/portal/noticias/figueira-terra-natal-regressa-a-figueira-de-castelo-rodrigo-em-dezembro/",
-    "published": "2026-11-25T12:12Z",
-    "source": "beira.pt",
-    "source_site": "https://beira.pt/",
-    "feed": "https://beira.pt/feed/",
-    "read_at": "2026-11-29T07:27:55Z",
-    "mentions_place": false,
-    "date": "2026-11-25"
-   },
-   {
-    "title": "Pinhel recebe a magia do Natal entre 1 de dezembro e 1 de janeiro",
-    "url": "https://beira.pt/portal/noticias/pinhel-recebe-a-magia-do-natal-entre-1-de-dezembro-e-1-de-janeiro/",
-    "published": "2026-11-25T11:42Z",
-    "source": "beira.pt",
-    "source_site": "https://beira.pt/",
-    "feed": "https://beira.pt/feed/",
-    "read_at": "2026-11-29T07:27:55Z",
-    "mentions_place": false,
-    "date": "2026-11-25"
    }
   ]
  }

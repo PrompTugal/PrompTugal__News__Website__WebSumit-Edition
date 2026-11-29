@@ -621,18 +621,29 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-29T07:38:25Z",
+  "read_at": "2026-11-29T18:39:07Z",
   "by": "place.alcoutim@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "Alcoutim vai construir quatro habitações sociais com investimento de cerca de 920 mil euros",
-   "url": "https://postal.pt/nacional/alcoutim-vai-construir-quatro-habitacoes-sociais-com-investimento-de-cerca-de-920-mil-euros/",
-   "source": "Postal do Algarve",
-   "date": "2026-11-27",
-   "read_at": "2026-11-29T07:34:56Z",
+   "title": "Alcoutim garante apoio europeu para construir quatro habitações sociais",
+   "url": "https://www.barlavento.pt/habitacoes-sociais-alcoutim/",
+   "source": "Barlavento",
+   "date": "2026-11-29",
+   "read_at": "2026-11-29T18:34:21Z",
    "names_place": true
   },
   "items": [
+   {
+    "title": "Alcoutim garante apoio europeu para construir quatro habitações sociais",
+    "url": "https://www.barlavento.pt/habitacoes-sociais-alcoutim/",
+    "published": "2026-11-29T10:28Z",
+    "date": "2026-11-29",
+    "source": "Barlavento",
+    "source_site": "https://www.barlavento.pt/",
+    "feed": "https://www.barlavento.pt/?s=Alcoutim&feed=rss2",
+    "read_at": "2026-11-29T18:34:21Z",
+    "mentions_place": true
+   },
    {
     "title": "Alcoutim vai construir quatro habitações sociais com investimento de cerca de 920 mil euros",
     "url": "https://postal.pt/nacional/alcoutim-vai-construir-quatro-habitacoes-sociais-com-investimento-de-cerca-de-920-mil-euros/",
@@ -641,7 +652,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Alcoutim&feed=rss2",
-    "read_at": "2026-11-29T07:34:56Z",
+    "read_at": "2026-11-29T18:34:27Z",
     "mentions_place": true
    },
    {
@@ -652,7 +663,18 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Alcoutim&feed=rss2",
-    "read_at": "2026-11-29T07:34:56Z",
+    "read_at": "2026-11-29T18:34:27Z",
+    "mentions_place": true
+   },
+   {
+    "title": "Algarviana Ultra Trail bate recorde com 100 inscritos na travessia de Alcoutim a Sagres",
+    "url": "https://www.barlavento.pt/algarviana-ultra-trail-recorde-inscritos-alcoutim-sagres/",
+    "published": "2026-11-26T09:00Z",
+    "date": "2026-11-26",
+    "source": "Barlavento",
+    "source_site": "https://www.barlavento.pt/",
+    "feed": "https://www.barlavento.pt/?s=Alcoutim&feed=rss2",
+    "read_at": "2026-11-29T18:34:21Z",
     "mentions_place": true
    },
    {
@@ -663,7 +685,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Alcoutim&feed=rss2",
-    "read_at": "2026-11-29T07:34:56Z",
+    "read_at": "2026-11-29T18:34:27Z",
     "mentions_place": true
    },
    {
@@ -674,7 +696,18 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Alcoutim&feed=rss2",
-    "read_at": "2026-11-29T07:34:56Z",
+    "read_at": "2026-11-29T18:34:27Z",
+    "mentions_place": true
+   },
+   {
+    "title": "Alcoutim vai investir quase 5 milhões de euros na rede de abastecimento de água",
+    "url": "https://www.barlavento.pt/alcoutim-investimento-rede-abastecimento-agua/",
+    "published": "2026-11-23T16:07Z",
+    "date": "2026-11-23",
+    "source": "Barlavento",
+    "source_site": "https://www.barlavento.pt/",
+    "feed": "https://www.barlavento.pt/?s=Alcoutim&feed=rss2",
+    "read_at": "2026-11-29T18:34:21Z",
     "mentions_place": true
    },
    {
@@ -685,7 +718,18 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Alcoutim&feed=rss2",
-    "read_at": "2026-11-29T07:34:56Z",
+    "read_at": "2026-11-29T18:34:27Z",
+    "mentions_place": true
+   },
+   {
+    "title": "Rede Regional de Mercados Locais faz três anos e cresce «De Sagres a Alcoutim»",
+    "url": "https://www.barlavento.pt/rede-regional-mercados-locais-sagres-a-alcoutim-tres-anos/",
+    "published": "2026-11-16T14:25Z",
+    "date": "2026-11-16",
+    "source": "Barlavento",
+    "source_site": "https://www.barlavento.pt/",
+    "feed": "https://www.barlavento.pt/?s=Alcoutim&feed=rss2",
+    "read_at": "2026-11-29T18:34:21Z",
     "mentions_place": true
    },
    {
@@ -696,51 +740,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Alcoutim&feed=rss2",
-    "read_at": "2026-11-29T07:34:56Z",
-    "mentions_place": true
-   },
-   {
-    "title": "GNR apreende duas embarcações e 1.120 litros de combustível em Alcoutim",
-    "url": "https://postal.pt/algarve/gnr-apreende-duas-embarcacoes-e-1-120-litros-de-combustivel-em-alcoutim/",
-    "published": "2026-11-12T11:57Z",
-    "date": "2026-11-12",
-    "source": "Postal do Algarve",
-    "source_site": "https://postal.pt/",
-    "feed": "https://postal.pt/?s=Alcoutim&feed=rss2",
-    "read_at": "2026-11-29T07:34:56Z",
-    "mentions_place": true
-   },
-   {
-    "title": "Alcoutim leva arte às ruas e recupera memórias da fronteira com Espanha",
-    "url": "https://postal.pt/algarve/alcoutim-leva-arte-as-ruas-e-recupera-memorias-da-fronteira-com-espanha/",
-    "published": "2026-11-07T10:30Z",
-    "date": "2026-11-07",
-    "source": "Postal do Algarve",
-    "source_site": "https://postal.pt/",
-    "feed": "https://postal.pt/?s=Alcoutim&feed=rss2",
-    "read_at": "2026-11-29T07:34:56Z",
-    "mentions_place": true
-   },
-   {
-    "title": "Alcoutim transforma-se num palco de arte com videomapping, teatro de rua e homenagem ao contrabando",
-    "url": "https://postal.pt/algarve/alcoutim-transforma-se-num-palco-de-arte-com-videomapping-teatro-de-rua-e-homenagem-ao-contrabando/",
-    "published": "2026-11-05T16:22Z",
-    "date": "2026-11-05",
-    "source": "Postal do Algarve",
-    "source_site": "https://postal.pt/",
-    "feed": "https://postal.pt/?s=Alcoutim&feed=rss2",
-    "read_at": "2026-11-29T07:34:56Z",
-    "mentions_place": true
-   },
-   {
-    "title": "Alcoutim recebe Jornadas da Rede de Museus do Algarve dedicadas à arqueologia",
-    "url": "https://postal.pt/algarve/alcoutim-recebe-jornadas-da-rede-de-museus-do-algarve-dedicadas-a-arqueologia/",
-    "published": "2026-10-29T16:25Z",
-    "date": "2026-10-29",
-    "source": "Postal do Algarve",
-    "source_site": "https://postal.pt/",
-    "feed": "https://postal.pt/?s=Alcoutim&feed=rss2",
-    "read_at": "2026-11-29T07:34:56Z",
+    "read_at": "2026-11-29T18:34:27Z",
     "mentions_place": true
    }
   ]

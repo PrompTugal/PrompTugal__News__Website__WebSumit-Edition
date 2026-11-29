@@ -593,7 +593,7 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-29T07:37Z",
+  "read_at": "2026-11-29T18:38Z",
   "by": "place.vila-real@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
@@ -601,10 +601,131 @@
    "url": "https://www.diariodetrasosmontes.com/noticia/vila-real-assinala-10-anos-de-reconhecimento-da-unesco-a-louca-preta-de-bisalhaes",
    "source": "Diário de Trás-os-Montes",
    "date": "2026-11-28",
-   "read_at": "2026-11-29T07:26:07Z",
+   "read_at": "2026-11-29T18:25:21Z",
    "names_place": true
   },
   "items": [
+   {
+    "title": "Câmara de Mogadouro com orçamento de mais de 35,4 ME para 2027",
+    "url": "https://www.diariodetrasosmontes.com/noticia/camara-de-mogadouro-com-orcamento-de-mais-de-354-me-para-2027",
+    "published": "2026-11-29T17:39Z",
+    "source": "Diário de Trás-os-Montes",
+    "source_site": "https://www.diariodetrasosmontes.com/",
+    "feed": "https://www.diariodetrasosmontes.com/feed/rss.xml",
+    "read_at": "2026-11-29T18:25:21Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Atração de investimento e promoção do território: construir o futuro a partir das regiões",
+    "url": "https://www.avozdetrasosmontes.pt/atracao-de-investimento-e-promocao-do-territorio-construir-o-futuro-a-partir-das-regioes/",
+    "published": "2026-11-29T15:36Z",
+    "source": "A Voz de Trás-os-Montes",
+    "source_site": "https://www.avozdetrasosmontes.pt/",
+    "feed": "https://www.avozdetrasosmontes.pt/feed/",
+    "read_at": "2026-11-29T18:25:20Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Movhera é líder absoluto após “evolução positiva dos resultados”",
+    "url": "https://www.avozdetrasosmontes.pt/movhera-e-lider-absoluto-apos-evolucao-positiva-dos-resultados/",
+    "published": "2026-11-29T14:55Z",
+    "source": "A Voz de Trás-os-Montes",
+    "source_site": "https://www.avozdetrasosmontes.pt/",
+    "feed": "https://www.avozdetrasosmontes.pt/feed/",
+    "read_at": "2026-11-29T18:25:20Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Misericórdia de Valpaços assinala 80 anos e inaugura habitação colaborativa para 47 residentes",
+    "url": "https://www.diariodetrasosmontes.com/noticia/misericordia-de-valpacos-assinala-80-anos-e-inaugura-habitacao-colaborativa-para-47-residentes",
+    "published": "2026-11-29T14:03Z",
+    "source": "Diário de Trás-os-Montes",
+    "source_site": "https://www.diariodetrasosmontes.com/",
+    "feed": "https://www.diariodetrasosmontes.com/feed/rss.xml",
+    "read_at": "2026-11-29T18:25:21Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Citrobox adapta estratégia e reforça presença no mercado nacional",
+    "url": "https://www.avozdetrasosmontes.pt/citrobox-adapta-estrategia-e-reforca-presenca-no-mercado-nacional/",
+    "published": "2026-11-29T12:33Z",
+    "source": "A Voz de Trás-os-Montes",
+    "source_site": "https://www.avozdetrasosmontes.pt/",
+    "feed": "https://www.avozdetrasosmontes.pt/feed/",
+    "read_at": "2026-11-29T18:25:20Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Seminário quer mostrar soluções para reduzir desperdícios e valorizar recursos",
+    "url": "https://www.avozdetrasosmontes.pt/seminario-quer-mostrar-solucoes-para-reduzir-desperdicios-e-valorizar-recursos/",
+    "published": "2026-11-29T12:22Z",
+    "source": "A Voz de Trás-os-Montes",
+    "source_site": "https://www.avozdetrasosmontes.pt/",
+    "feed": "https://www.avozdetrasosmontes.pt/feed/",
+    "read_at": "2026-11-29T18:25:20Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Rede Ambiente aposta na expansão nacional sem perder raízes em Chaves",
+    "url": "https://www.avozdetrasosmontes.pt/rede-ambiente-aposta-na-expansao-nacional-sem-perder-raizes-em-chaves/",
+    "published": "2026-11-29T11:13Z",
+    "source": "A Voz de Trás-os-Montes",
+    "source_site": "https://www.avozdetrasosmontes.pt/",
+    "feed": "https://www.avozdetrasosmontes.pt/feed/",
+    "read_at": "2026-11-29T18:25:20Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Dois feridos graves em colisão na zona de Abambres",
+    "url": "https://www.avozdetrasosmontes.pt/dois-feridos-graves-em-colisao-na-zona-de-abambres/",
+    "published": "2026-11-29T11:05Z",
+    "source": "A Voz de Trás-os-Montes",
+    "source_site": "https://www.avozdetrasosmontes.pt/",
+    "feed": "https://www.avozdetrasosmontes.pt/feed/",
+    "read_at": "2026-11-29T18:25:20Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Bragança entre os primeiros municípios a receber rádios SIRESP do Governo",
+    "url": "https://www.diariodetrasosmontes.com/noticia/braganca-entre-os-primeiros-municipios-a-receber-radios-siresp-do-governo",
+    "published": "2026-11-29T10:01Z",
+    "source": "Diário de Trás-os-Montes",
+    "source_site": "https://www.diariodetrasosmontes.com/",
+    "feed": "https://www.diariodetrasosmontes.com/feed/rss.xml",
+    "read_at": "2026-11-29T18:25:21Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Daniel Bastos apresenta em Melbourne livro sobre monumentos ao emigrante",
+    "url": "https://www.diariodetrasosmontes.com/noticia/daniel-bastos-apresenta-em-melbourne-livro-sobre-monumentos-ao-emigrante",
+    "published": "2026-11-29T09:59Z",
+    "source": "Diário de Trás-os-Montes",
+    "source_site": "https://www.diariodetrasosmontes.com/",
+    "feed": "https://www.diariodetrasosmontes.com/feed/rss.xml",
+    "read_at": "2026-11-29T18:25:21Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Louça Preta de Bisalhães assinala dez anos de reconhecimento pela UNESCO com novos oleiros e museu em construção",
+    "url": "https://noticiasdevilareal.sapo.pt/louca-preta-de-bisalhaes-assinala-dez-anos-de-reconhecimento-pela-unesco-com-novos-oleiros-e-museu-em-construcao/",
+    "published": "2026-11-29T09:00Z",
+    "source": "Notícias de Vila Real",
+    "source_site": "https://noticiasdevilareal.sapo.pt/",
+    "feed": "https://noticiasdevilareal.sapo.pt/feed/",
+    "read_at": "2026-11-29T18:25:31Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
    {
     "title": "Chaves celebra o Natal com mercado, pista de gelo, concertos e animação até ao final do ano",
     "url": "https://noticiasdevilareal.sapo.pt/chaves-celebra-o-natal-com-mercado-pista-de-gelo-concertos-e-animacao-ate-ao-final-do-ano/",
@@ -612,7 +733,7 @@
     "source": "Notícias de Vila Real",
     "source_site": "https://noticiasdevilareal.sapo.pt/",
     "feed": "https://noticiasdevilareal.sapo.pt/feed/",
-    "read_at": "2026-11-29T07:26:15Z",
+    "read_at": "2026-11-29T18:25:31Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -623,7 +744,7 @@
     "source": "Diário de Trás-os-Montes",
     "source_site": "https://www.diariodetrasosmontes.com/",
     "feed": "https://www.diariodetrasosmontes.com/feed/rss.xml",
-    "read_at": "2026-11-29T07:26:07Z",
+    "read_at": "2026-11-29T18:25:21Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -634,19 +755,8 @@
     "source": "Diário de Trás-os-Montes",
     "source_site": "https://www.diariodetrasosmontes.com/",
     "feed": "https://www.diariodetrasosmontes.com/feed/rss.xml",
-    "read_at": "2026-11-29T07:26:07Z",
+    "read_at": "2026-11-29T18:25:21Z",
     "mentions_place": true,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Detido em Bragança por roubos a estabelecimentos fica em prisão preventiva",
-    "url": "https://www.diariodetrasosmontes.com/noticia/detido-em-braganca-por-roubos-a-estabelecimentos-fica-em-prisao-preventiva",
-    "published": "2026-11-28T19:47Z",
-    "source": "Diário de Trás-os-Montes",
-    "source_site": "https://www.diariodetrasosmontes.com/",
-    "feed": "https://www.diariodetrasosmontes.com/feed/rss.xml",
-    "read_at": "2026-11-29T07:26:07Z",
-    "mentions_place": false,
     "date": "2026-11-28"
    },
    {
@@ -656,42 +766,9 @@
     "source": "Notícias de Vila Real",
     "source_site": "https://noticiasdevilareal.sapo.pt/",
     "feed": "https://noticiasdevilareal.sapo.pt/feed/",
-    "read_at": "2026-11-29T07:26:15Z",
+    "read_at": "2026-11-29T18:25:31Z",
     "mentions_place": false,
     "date": "2026-11-28"
-   },
-   {
-    "title": "Luís Pais é o novo reitor da Universidade Politécnica de Bragança",
-    "url": "https://www.diariodetrasosmontes.com/noticia/luis-pais-e-o-novo-reitor-da-universidade-politecnica-de-braganca",
-    "published": "2026-11-28T09:41Z",
-    "source": "Diário de Trás-os-Montes",
-    "source_site": "https://www.diariodetrasosmontes.com/",
-    "feed": "https://www.diariodetrasosmontes.com/feed/rss.xml",
-    "read_at": "2026-11-29T07:26:07Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Estudante da UPB vence concurso  internacional e ganha 30 mil euros",
-    "url": "https://www.diariodetrasosmontes.com/noticia/projeto-de-estudante-da-upb-vence-concurso-internacional-e-conquista-financiamento-de-30-mil-euros",
-    "published": "2026-11-27T18:38Z",
-    "source": "Diário de Trás-os-Montes",
-    "source_site": "https://www.diariodetrasosmontes.com/",
-    "feed": "https://www.diariodetrasosmontes.com/feed/rss.xml",
-    "read_at": "2026-11-29T07:26:07Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Centro de Saúde de Mogadouro com consulta descentralizada mensal de cirurgia geral",
-    "url": "https://www.diariodetrasosmontes.com/noticia/centro-de-saude-de-mogadouro-com-consulta-descentralizada-mensal-de-cirurgia-geral",
-    "published": "2026-11-27T18:09Z",
-    "source": "Diário de Trás-os-Montes",
-    "source_site": "https://www.diariodetrasosmontes.com/",
-    "feed": "https://www.diariodetrasosmontes.com/feed/rss.xml",
-    "read_at": "2026-11-29T07:26:07Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
    },
    {
     "title": "Crianças do Pinhão e de Vilarinho de Cotas participaram em experiências científicas",
@@ -700,7 +777,7 @@
     "source": "Notícias de Vila Real",
     "source_site": "https://noticiasdevilareal.sapo.pt/",
     "feed": "https://noticiasdevilareal.sapo.pt/feed/",
-    "read_at": "2026-11-29T07:26:15Z",
+    "read_at": "2026-11-29T18:25:31Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -711,7 +788,7 @@
     "source": "Notícias de Vila Real",
     "source_site": "https://noticiasdevilareal.sapo.pt/",
     "feed": "https://noticiasdevilareal.sapo.pt/feed/",
-    "read_at": "2026-11-29T07:26:15Z",
+    "read_at": "2026-11-29T18:25:31Z",
     "mentions_place": true,
     "date": "2026-11-27"
    },
@@ -722,20 +799,9 @@
     "source": "Notícias de Vila Real",
     "source_site": "https://noticiasdevilareal.sapo.pt/",
     "feed": "https://noticiasdevilareal.sapo.pt/feed/",
-    "read_at": "2026-11-29T07:26:15Z",
+    "read_at": "2026-11-29T18:25:31Z",
     "mentions_place": false,
     "date": "2026-11-27"
-   },
-   {
-    "title": "Alunos do 1.º Ciclo de Alijó participaram no Desafio Bebras 2026",
-    "url": "https://noticiasdevilareal.sapo.pt/alunos-do-1-o-ciclo-de-alijo-participaram-no-desafio-bebras-2026/",
-    "published": "2026-11-26T17:58Z",
-    "source": "Notícias de Vila Real",
-    "source_site": "https://noticiasdevilareal.sapo.pt/",
-    "feed": "https://noticiasdevilareal.sapo.pt/feed/",
-    "read_at": "2026-11-29T07:26:15Z",
-    "mentions_place": false,
-    "date": "2026-11-26"
    },
    {
     "title": "GD Boticas conquista Supertaça de Futsal Sénior Masculino",
@@ -744,7 +810,7 @@
     "source": "Douro Interior Jornal",
     "source_site": "https://www.dourointeriorjornal.pt",
     "feed": "https://www.dourointeriorjornal.pt/feed/",
-    "read_at": "2026-11-29T07:26:13Z",
+    "read_at": "2026-11-29T18:25:28Z",
     "mentions_place": false,
     "date": null
    },
@@ -755,7 +821,7 @@
     "source": "Douro Interior Jornal",
     "source_site": "https://www.dourointeriorjornal.pt",
     "feed": "https://www.dourointeriorjornal.pt/feed/",
-    "read_at": "2026-11-29T07:26:13Z",
+    "read_at": "2026-11-29T18:25:28Z",
     "mentions_place": true,
     "date": null
    },
@@ -766,7 +832,7 @@
     "source": "Douro Interior Jornal",
     "source_site": "https://www.dourointeriorjornal.pt",
     "feed": "https://www.dourointeriorjornal.pt/feed/",
-    "read_at": "2026-11-29T07:26:13Z",
+    "read_at": "2026-11-29T18:25:28Z",
     "mentions_place": true,
     "date": null
    },
@@ -777,7 +843,7 @@
     "source": "Douro Interior Jornal",
     "source_site": "https://www.dourointeriorjornal.pt",
     "feed": "https://www.dourointeriorjornal.pt/feed/",
-    "read_at": "2026-11-29T07:26:13Z",
+    "read_at": "2026-11-29T18:25:28Z",
     "mentions_place": false,
     "date": null
    },
@@ -788,7 +854,7 @@
     "source": "Douro Interior Jornal",
     "source_site": "https://www.dourointeriorjornal.pt",
     "feed": "https://www.dourointeriorjornal.pt/feed/",
-    "read_at": "2026-11-29T07:26:13Z",
+    "read_at": "2026-11-29T18:25:28Z",
     "mentions_place": false,
     "date": null
    },
@@ -799,7 +865,7 @@
     "source": "Douro Interior Jornal",
     "source_site": "https://www.dourointeriorjornal.pt",
     "feed": "https://www.dourointeriorjornal.pt/feed/",
-    "read_at": "2026-11-29T07:26:13Z",
+    "read_at": "2026-11-29T18:25:28Z",
     "mentions_place": false,
     "date": null
    }

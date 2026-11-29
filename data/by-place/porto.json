@@ -1328,105 +1328,94 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-29T07:37Z",
+  "read_at": "2026-11-29T18:39:07Z",
   "by": "place.porto@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "Grande Ecrã Especial Porto/Post/Doc 2026",
-   "url": "https://www.jpn.up.pt/2026/11/28/grande-ecra-especial-porto-post-doc-2026/",
-   "source": "JPN - JornalismoPortoNet",
-   "date": "2026-11-28",
-   "read_at": "2026-11-29T07:26:03Z",
+   "title": "Elétrico de Natal regressa às ruas com programação cultural a bordo",
+   "url": "https://www.porto.pt/pt/noticia/eletrico-de-natal-regressa-as-ruas-com-programacao-cultural-a-bordo/",
+   "source": "Câmara Municipal do Porto (official site)",
+   "date": "2026-11-29",
+   "read_at": "2026-11-29T18:37:48Z",
    "names_place": true
   },
   "items": [
    {
-    "title": "Governo \"perde liberdade\" no desconto do ISP após alterações ao OE",
-    "url": "https://www.jornaldenegocios.pt/empresas/detalhe/governo-perde-liberdade-no-desconto-do-isp-apos-alteracoes-ao-oe",
-    "published": "2026-11-28T21:00Z",
+    "title": "Chega faz aditamento a projeto de revisão constitucional para acesso à reforma aos 65 anos",
+    "url": "https://www.jornaldenegocios.pt/economia/seguranca-social/detalhe/chega-faz-aditamento-a-projeto-de-revisao-constitucional-para-acesso-a-reforma-aos-65-anos",
+    "published": "2026-11-29T18:14Z",
     "source": "Jornal de Negócios",
     "source_site": "https://www.jornaldenegocios.pt/",
     "feed": "https://www.jornaldenegocios.pt/rss",
-    "read_at": "2026-11-29T07:26:01Z",
+    "read_at": "2026-11-29T18:25:15Z",
     "mentions_place": false,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
    },
    {
-    "title": "Daniel Oliveira explica recuo na crítica ao “calladita” de Feijóo: “Fui ouvir e apaguei”",
-    "url": "https://24noticias.sapo.pt/atualidade/artigos/daniel-oliveira-explica-recuo-na-critica-ao-calladita-de-feijoo-fui-ouvir-e-apaguei",
-    "published": "2026-11-28T20:15Z",
-    "source": "24 Notícias",
-    "source_site": "https://24noticias.sapo.pt/",
-    "feed": "https://24noticias.sapo.pt/feed",
-    "read_at": "2026-11-29T07:25:54Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Isaltino promete apresentar em seis meses reformas em áreas essenciais",
-    "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/isaltino-promete-apresentar-em-seis-meses-reformas-em-areas-essenciais",
-    "published": "2026-11-28T19:29Z",
+    "title": "A sua semana dia a dia: Novos dados na Zona Euro, Huang no Senado e emprego nos EUA",
+    "url": "https://www.jornaldenegocios.pt/mercados/detalhe/a-sua-semana-dia-a-dia-novos-dados-na-zona-euro-huang-no-senado-e-emprego-nos-eua",
+    "published": "2026-11-29T18:00Z",
     "source": "Jornal de Negócios",
     "source_site": "https://www.jornaldenegocios.pt/",
     "feed": "https://www.jornaldenegocios.pt/rss",
-    "read_at": "2026-11-29T07:26:01Z",
+    "read_at": "2026-11-29T18:25:15Z",
     "mentions_place": false,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
    },
    {
-    "title": "Mais de 75% do azeite exportado é a granel e não chega às mesas como português. Casa do Azeite quer mudar isso",
-    "url": "https://www.jornaldenegocios.pt/empresas/agricultura-e-pescas/detalhe/mais-de-75-do-azeite-exportado-e-a-granel-e-nao-chega-as-mesas-como-portugues-casa-do-azeite-quer-mudar-isso",
-    "published": "2026-11-28T19:00Z",
+    "title": "“Com problemas de crescimento e limpeza, mas o Volta tem sido um sucesso”",
+    "url": "https://www.jornaldenegocios.pt/economia/detalhe/com-problemas-de-crescimento-e-limpeza-mas-o-volta-tem-sido-um-sucesso",
+    "published": "2026-11-29T17:41Z",
     "source": "Jornal de Negócios",
     "source_site": "https://www.jornaldenegocios.pt/",
     "feed": "https://www.jornaldenegocios.pt/rss",
-    "read_at": "2026-11-29T07:26:01Z",
+    "read_at": "2026-11-29T18:25:15Z",
     "mentions_place": false,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
    },
    {
-    "title": "Polícia retira tendas da Praça dos Restauradores para desfile do 1.º de Dezembro",
-    "url": "https://24noticias.sapo.pt/atualidade/artigos/policia-retira-tendas-na-praca-dos-restauradores-para-desfile-do-1-o-de-dezembro",
-    "published": "2026-11-28T18:44Z",
-    "source": "24 Notícias",
-    "source_site": "https://24noticias.sapo.pt/",
-    "feed": "https://24noticias.sapo.pt/feed",
-    "read_at": "2026-11-29T07:25:54Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Angola ganha primeira fábrica de fertilizantes no maior investimento não petrolífero",
-    "url": "https://www.jornaldenegocios.pt/economia/detalhe/angola-ganha-primeira-fabrica-de-fertilizantes-no-maior-investimento-nao-petrolifero",
-    "published": "2026-11-28T18:29Z",
+    "title": "Participação eleitoral em Espanha regista novo recorde até às 18:00",
+    "url": "https://www.jornaldenegocios.pt/economia/europa/detalhe/participacao-eleitoral-em-espanha-regista-novo-recorde-ate-as-18-00",
+    "published": "2026-11-29T17:27Z",
     "source": "Jornal de Negócios",
     "source_site": "https://www.jornaldenegocios.pt/",
     "feed": "https://www.jornaldenegocios.pt/rss",
-    "read_at": "2026-11-29T07:26:01Z",
+    "read_at": "2026-11-29T18:25:15Z",
     "mentions_place": false,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
    },
    {
-    "title": "“São bem-vindos os que vierem por bem”. Com o partido Fazemos, Isaltino Morais quer recuperar centro político através da regionalização e do reformismo",
-    "url": "https://24noticias.sapo.pt/atualidade/artigos/isaltino-morais-apresenta-partido-em-oeiras",
-    "published": "2026-11-28T18:24Z",
-    "source": "24 Notícias",
-    "source_site": "https://24noticias.sapo.pt/",
-    "feed": "https://24noticias.sapo.pt/feed",
-    "read_at": "2026-11-29T07:25:54Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Explicador: Taxa de IRS das rendas moderadas",
-    "url": "https://www.jornaldenegocios.pt/multimedia/explicadores/detalhe/explicador-taxa-de-irs-das-rendas-moderadas",
-    "published": "2026-11-28T18:00Z",
+    "title": "OPEP+ assinala incerteza e mantém oferta de petróleo no início de 2027",
+    "url": "https://www.jornaldenegocios.pt/mercados/detalhe/opep-assinala-incerteza-e-mantem-oferta-de-petroleo-no-inicio-de-2027",
+    "published": "2026-11-29T17:02Z",
     "source": "Jornal de Negócios",
     "source_site": "https://www.jornaldenegocios.pt/",
     "feed": "https://www.jornaldenegocios.pt/rss",
-    "read_at": "2026-11-29T07:26:01Z",
+    "read_at": "2026-11-29T18:25:15Z",
     "mentions_place": false,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Portugal lidera exposição financeira a incêndios na Zona Euro",
+    "url": "https://www.jornaldenegocios.pt/sustentabilidade/governacao/detalhe/portugal-lidera-exposicao-financeira-a-incendios-na-zona-euro",
+    "published": "2026-11-29T16:31Z",
+    "source": "Jornal de Negócios",
+    "source_site": "https://www.jornaldenegocios.pt/",
+    "feed": "https://www.jornaldenegocios.pt/rss",
+    "read_at": "2026-11-29T18:25:15Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Elétrico de Natal regressa às ruas com programação cultural a bordo",
+    "url": "https://www.porto.pt/pt/noticia/eletrico-de-natal-regressa-as-ruas-com-programacao-cultural-a-bordo/",
+    "published": "2026-11-29",
+    "date": "2026-11-29",
+    "source": "Câmara Municipal do Porto (official site)",
+    "source_site": "https://www.cm-porto.pt/",
+    "feed": "https://www.cm-porto.pt/",
+    "read_at": "2026-11-29T18:37:48Z",
+    "mentions_place": true
    },
    {
     "title": "Grande Ecrã Especial Porto/Post/Doc 2026",
@@ -1435,53 +1424,31 @@
     "source": "JPN - JornalismoPortoNet",
     "source_site": "https://www.jpn.up.pt/",
     "feed": "https://www.jpn.up.pt/feed/",
-    "read_at": "2026-11-29T07:26:03Z",
+    "read_at": "2026-11-29T18:25:17Z",
     "mentions_place": true,
     "date": "2026-11-28"
    },
    {
-    "title": "Empresas portuguesas querem faturar e crescer em Espanha",
-    "url": "https://www.jornaldenegocios.pt/empresas/detalhe/empresas-portuguesas-querem-faturar-e-crescer-em-espanha",
-    "published": "2026-11-28T17:00Z",
-    "source": "Jornal de Negócios",
-    "source_site": "https://www.jornaldenegocios.pt/",
-    "feed": "https://www.jornaldenegocios.pt/rss",
-    "read_at": "2026-11-29T07:26:01Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
+    "title": "Espírito e tradição juntam a comunidade em redor da árvore de Natal dos Aliados",
+    "url": "https://www.porto.pt/pt/noticia/espirito-e-tradicao-juntam-a-comunidade-em-redor-da-arvore-de-natal-dos-aliados/",
+    "published": "2026-11-28",
+    "date": "2026-11-28",
+    "source": "Câmara Municipal do Porto (official site)",
+    "source_site": "https://www.cm-porto.pt/",
+    "feed": "https://www.cm-porto.pt/",
+    "read_at": "2026-11-29T18:37:51Z",
+    "mentions_place": true
    },
    {
-    "title": "“Calladita”, o conto de Atwood e o Vox na televisão: as três polémicas que incendiaram a campanha em Espanha",
-    "url": "https://24noticias.sapo.pt/atualidade/artigos/calladita-o-conto-de-atwood-e-o-vox-na-televisao-as-tres-polemicas-que-incendiaram-a-campanha-em-espanha",
-    "published": "2026-11-28T15:35Z",
-    "source": "24 Notícias",
-    "source_site": "https://24noticias.sapo.pt/",
-    "feed": "https://24noticias.sapo.pt/feed",
-    "read_at": "2026-11-29T07:25:54Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "O Reino Unido continua sem saber o que fazer quanto ao Brexit",
-    "url": "https://24noticias.sapo.pt/opiniao/artigos/o-reino-unido-continua-sem-saber-o-que-fazer-quanto-ao-brexit",
-    "published": "2026-11-28T15:12Z",
-    "source": "24 Notícias",
-    "source_site": "https://24noticias.sapo.pt/",
-    "feed": "https://24noticias.sapo.pt/feed",
-    "read_at": "2026-11-29T07:25:54Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "O “usted, calladita” pode mexer algumas intenções de voto em Espanha?",
-    "url": "https://24noticias.sapo.pt/opiniao/artigos/o-usted-calladita-pode-mexer-algumas-intencoes-de-voto-em-espanha",
-    "published": "2026-11-28T14:44Z",
-    "source": "24 Notícias",
-    "source_site": "https://24noticias.sapo.pt/",
-    "feed": "https://24noticias.sapo.pt/feed",
-    "read_at": "2026-11-29T07:25:54Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
+    "title": "STCP ajusta oferta para inauguração das luzes de Natal e reforça viagens nos feriados de dezembro",
+    "url": "https://www.porto.pt/pt/noticia/stcp-ajusta-oferta-para-inauguracao-das-luzes-de-natal-e-reforca-viagens-nos-feriados-de-dezembro/",
+    "published": "2026-11-28",
+    "date": "2026-11-28",
+    "source": "Câmara Municipal do Porto (official site)",
+    "source_site": "https://www.cm-porto.pt/",
+    "feed": "https://www.cm-porto.pt/",
+    "read_at": "2026-11-29T18:37:54Z",
+    "mentions_place": true
    },
    {
     "title": "OE 2027: 15 propostas aprovadas que vão mexer no bolso dos portugueses (ou talvez não)",
@@ -1490,7 +1457,7 @@
     "source": "JPN - JornalismoPortoNet",
     "source_site": "https://www.jpn.up.pt/",
     "feed": "https://www.jpn.up.pt/feed/",
-    "read_at": "2026-11-29T07:26:03Z",
+    "read_at": "2026-11-29T18:25:17Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -1501,7 +1468,7 @@
     "source": "JPN - JornalismoPortoNet",
     "source_site": "https://www.jpn.up.pt/",
     "feed": "https://www.jpn.up.pt/feed/",
-    "read_at": "2026-11-29T07:26:03Z",
+    "read_at": "2026-11-29T18:25:17Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -1512,9 +1479,31 @@
     "source": "Global News",
     "source_site": "http://globalnews.pt",
     "feed": "http://globalnews.pt/feed/",
-    "read_at": "2026-11-29T07:25:59Z",
+    "read_at": "2026-11-29T18:25:13Z",
     "mentions_place": false,
     "date": "2026-11-27"
+   },
+   {
+    "title": "Potencial transformador da mudança foi tema de debate na 5.ª edição do \"Women on Boards\"",
+    "url": "https://www.porto.pt/pt/noticia/pedro-duarte-sublinha-o-potencial-transformador-da-mudanca-na-5-edicao-do-women-on-boards/",
+    "published": "2026-11-27",
+    "date": "2026-11-27",
+    "source": "Câmara Municipal do Porto (official site)",
+    "source_site": "https://www.cm-porto.pt/",
+    "feed": "https://www.cm-porto.pt/",
+    "read_at": "2026-11-29T18:37:56Z",
+    "mentions_place": true
+   },
+   {
+    "title": "Conselho Metropolitano enaltece alinhamento de estratégias com o Governo na mobilidade na região",
+    "url": "https://www.porto.pt/pt/noticia/conselho-metropolitano-enaltece-alinhamento-de-estrategias-com-o-governo-na-mobilidade-na-regiao/",
+    "published": "2026-11-27",
+    "date": "2026-11-27",
+    "source": "Câmara Municipal do Porto (official site)",
+    "source_site": "https://www.cm-porto.pt/",
+    "feed": "https://www.cm-porto.pt/",
+    "read_at": "2026-11-29T18:37:59Z",
+    "mentions_place": true
    },
    {
     "title": "Novo Chefe, nova carta. Sempre Exuberante!",
@@ -1523,7 +1512,7 @@
     "source": "Global News",
     "source_site": "http://globalnews.pt",
     "feed": "http://globalnews.pt/feed/",
-    "read_at": "2026-11-29T07:25:59Z",
+    "read_at": "2026-11-29T18:25:13Z",
     "mentions_place": false,
     "date": "2026-11-26"
    },
@@ -1534,7 +1523,7 @@
     "source": "JPN - JornalismoPortoNet",
     "source_site": "https://www.jpn.up.pt/",
     "feed": "https://www.jpn.up.pt/feed/",
-    "read_at": "2026-11-29T07:26:03Z",
+    "read_at": "2026-11-29T18:25:17Z",
     "mentions_place": false,
     "date": "2026-11-26"
    },
@@ -1545,7 +1534,7 @@
     "source": "JPN - JornalismoPortoNet",
     "source_site": "https://www.jpn.up.pt/",
     "feed": "https://www.jpn.up.pt/feed/",
-    "read_at": "2026-11-29T07:26:03Z",
+    "read_at": "2026-11-29T18:25:17Z",
     "mentions_place": false,
     "date": "2026-11-26"
    },
@@ -1556,7 +1545,7 @@
     "source": "JPN - JornalismoPortoNet",
     "source_site": "https://www.jpn.up.pt/",
     "feed": "https://www.jpn.up.pt/feed/",
-    "read_at": "2026-11-29T07:26:03Z",
+    "read_at": "2026-11-29T18:25:17Z",
     "mentions_place": false,
     "date": "2026-11-26"
    },
@@ -1567,7 +1556,7 @@
     "source": "Global News",
     "source_site": "http://globalnews.pt",
     "feed": "http://globalnews.pt/feed/",
-    "read_at": "2026-11-29T07:25:59Z",
+    "read_at": "2026-11-29T18:25:13Z",
     "mentions_place": false,
     "date": "2026-11-25"
    },
@@ -1578,7 +1567,7 @@
     "source": "Quinzenário A Defesa",
     "source_site": "https://adefesa.org/",
     "feed": "https://adefesa.org/feed/",
-    "read_at": "2026-11-29T07:25:56Z",
+    "read_at": "2026-11-29T18:25:11Z",
     "mentions_place": false,
     "date": "2026-11-25"
    },
@@ -1589,7 +1578,7 @@
     "source": "Global News",
     "source_site": "http://globalnews.pt",
     "feed": "http://globalnews.pt/feed/",
-    "read_at": "2026-11-29T07:25:59Z",
+    "read_at": "2026-11-29T18:25:13Z",
     "mentions_place": true,
     "date": "2026-11-25"
    },
@@ -1600,7 +1589,7 @@
     "source": "Quinzenário A Defesa",
     "source_site": "https://adefesa.org/",
     "feed": "https://adefesa.org/feed/",
-    "read_at": "2026-11-29T07:25:56Z",
+    "read_at": "2026-11-29T18:25:11Z",
     "mentions_place": false,
     "date": "2026-11-25"
    },
@@ -1611,7 +1600,7 @@
     "source": "Quinzenário A Defesa",
     "source_site": "https://adefesa.org/",
     "feed": "https://adefesa.org/feed/",
-    "read_at": "2026-11-29T07:25:56Z",
+    "read_at": "2026-11-29T18:25:11Z",
     "mentions_place": false,
     "date": "2026-11-25"
    },
@@ -1622,7 +1611,7 @@
     "source": "Quinzenário A Defesa",
     "source_site": "https://adefesa.org/",
     "feed": "https://adefesa.org/feed/",
-    "read_at": "2026-11-29T07:25:56Z",
+    "read_at": "2026-11-29T18:25:11Z",
     "mentions_place": false,
     "date": "2026-11-25"
    },
@@ -1633,7 +1622,7 @@
     "source": "Quinzenário A Defesa",
     "source_site": "https://adefesa.org/",
     "feed": "https://adefesa.org/feed/",
-    "read_at": "2026-11-29T07:25:56Z",
+    "read_at": "2026-11-29T18:25:11Z",
     "mentions_place": false,
     "date": "2026-11-24"
    },
@@ -1644,7 +1633,7 @@
     "source": "Quinzenário A Defesa",
     "source_site": "https://adefesa.org/",
     "feed": "https://adefesa.org/feed/",
-    "read_at": "2026-11-29T07:25:56Z",
+    "read_at": "2026-11-29T18:25:11Z",
     "mentions_place": false,
     "date": "2026-11-24"
    },
@@ -1655,7 +1644,7 @@
     "source": "Global News",
     "source_site": "http://globalnews.pt",
     "feed": "http://globalnews.pt/feed/",
-    "read_at": "2026-11-29T07:25:59Z",
+    "read_at": "2026-11-29T18:25:13Z",
     "mentions_place": false,
     "date": "2026-11-24"
    },
@@ -1666,7 +1655,7 @@
     "source": "Global News",
     "source_site": "http://globalnews.pt",
     "feed": "http://globalnews.pt/feed/",
-    "read_at": "2026-11-29T07:25:59Z",
+    "read_at": "2026-11-29T18:25:13Z",
     "mentions_place": false,
     "date": "2026-11-23"
    }

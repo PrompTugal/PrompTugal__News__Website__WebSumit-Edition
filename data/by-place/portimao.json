@@ -537,18 +537,40 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-29T07:38:25Z",
+  "read_at": "2026-11-29T18:39:07Z",
   "by": "place.portimao@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "Portimão conclui diagnóstico para definir estratégia de turismo até 2035",
-   "url": "https://www.barlavento.pt/portimao-conclui-diagnostico-para-definir-estrategia-de-turismo-ate-2035/",
-   "source": "Barlavento",
-   "date": "2026-11-26",
-   "read_at": "2026-11-29T07:33:36Z",
+   "title": "Portimão prepara 37 dias de magia com um Sonho de Natal renovado, do rio ao centro histórico",
+   "url": "http://www.avozdoalgarve.pt/detalhe.php?id=99299",
+   "source": "A Voz do Algarve",
+   "date": "2026-11-29",
+   "read_at": "2026-11-29T18:24:38Z",
    "names_place": true
   },
   "items": [
+   {
+    "title": "Portimão prepara 37 dias de magia com um Sonho de Natal renovado, do rio ao centro histórico",
+    "url": "http://www.avozdoalgarve.pt/detalhe.php?id=99299",
+    "published": "2026-11-29T18:24Z",
+    "source": "A Voz do Algarve",
+    "source_site": "https://www.avozdoalgarve.pt/",
+    "feed": "https://www.avozdoalgarve.pt/feed/",
+    "read_at": "2026-11-29T18:24:38Z",
+    "mentions_place": true,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Chega abstém-se no orçamento de Portimão mas congratula-se por passes e refeições escolares gratuitas",
+    "url": "https://www.barlavento.pt/orcamento-portimao-2027-chega-passes-refeicoes-escolares/",
+    "published": "2026-11-29T10:56Z",
+    "source": "Barlavento",
+    "source_site": "https://www.barlavento.pt/",
+    "feed": "https://www.barlavento.pt/feed/",
+    "read_at": "2026-11-29T18:24:47Z",
+    "mentions_place": true,
+    "date": "2026-11-29"
+   },
    {
     "title": "Portimão conclui diagnóstico para definir estratégia de turismo até 2035",
     "url": "https://www.barlavento.pt/portimao-conclui-diagnostico-para-definir-estrategia-de-turismo-ate-2035/",
@@ -557,7 +579,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Portimão&feed=rss2",
-    "read_at": "2026-11-29T07:33:36Z",
+    "read_at": "2026-11-29T18:33:00Z",
     "mentions_place": true
    },
    {
@@ -568,7 +590,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Portimão&feed=rss2",
-    "read_at": "2026-11-29T07:33:36Z",
+    "read_at": "2026-11-29T18:33:00Z",
     "mentions_place": true
    },
    {
@@ -579,7 +601,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Portimão&feed=rss2",
-    "read_at": "2026-11-29T07:33:43Z",
+    "read_at": "2026-11-29T18:33:06Z",
     "mentions_place": true
    },
    {
@@ -590,7 +612,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Portimão&feed=rss2",
-    "read_at": "2026-11-29T07:33:43Z",
+    "read_at": "2026-11-29T18:33:06Z",
     "mentions_place": true
    },
    {
@@ -601,7 +623,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Portimão&feed=rss2",
-    "read_at": "2026-11-29T07:33:43Z",
+    "read_at": "2026-11-29T18:33:06Z",
     "mentions_place": true
    },
    {
@@ -612,7 +634,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Portimão&feed=rss2",
-    "read_at": "2026-11-29T07:33:43Z",
+    "read_at": "2026-11-29T18:33:06Z",
     "mentions_place": true
    },
    {
@@ -623,7 +645,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Portimão&feed=rss2",
-    "read_at": "2026-11-29T07:33:36Z",
+    "read_at": "2026-11-29T18:33:00Z",
     "mentions_place": true
    },
    {
@@ -634,7 +656,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Portimão&feed=rss2",
-    "read_at": "2026-11-29T07:33:43Z",
+    "read_at": "2026-11-29T18:33:06Z",
     "mentions_place": true
    },
    {
@@ -645,18 +667,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Portimão&feed=rss2",
-    "read_at": "2026-11-29T07:33:36Z",
-    "mentions_place": true
-   },
-   {
-    "title": "Márquez conquista oitavo título de MotoGP em Portimão e iguala Agostini",
-    "url": "https://postal.pt/desporto/marquez-conquista-oitavo-titulo-de-motogp-em-portimao-e-iguala-agostini/",
-    "published": "2026-11-22T14:25Z",
-    "date": "2026-11-22",
-    "source": "Postal do Algarve",
-    "source_site": "https://postal.pt/",
-    "feed": "https://postal.pt/?s=Portimão&feed=rss2",
-    "read_at": "2026-11-29T07:33:43Z",
+    "read_at": "2026-11-29T18:33:00Z",
     "mentions_place": true
    }
   ]

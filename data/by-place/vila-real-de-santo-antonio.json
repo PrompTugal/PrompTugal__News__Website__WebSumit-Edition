@@ -579,28 +579,39 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-29T07:38:25Z",
+  "read_at": "2026-11-29T18:39:07Z",
   "by": "place.vila-real-de-santo-antonio@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "Vila Real de Santo António celebra o Natal com espetáculos e tradição nas duas margens do Guadiana",
-   "url": "https://postal.pt/algarve/vila-real-de-santo-antonio-celebra-o-natal-com-espetaculos-e-tradicao-nas-duas-margens-do-guadiana/",
+   "title": "Música e fogo de artifício marcam Passagem de Ano em Monte Gordo e Vila Real de Santo António",
+   "url": "https://postal.pt/algarve/musica-e-fogo-de-artificio-marcam-passagem-de-ano-em-monte-gordo-e-vila-real-de-santo-antonio/",
    "source": "Postal do Algarve",
-   "date": "2026-11-28",
-   "read_at": "2026-11-29T07:25:35Z",
+   "date": "2026-11-29",
+   "read_at": "2026-11-29T18:24:49Z",
    "names_place": true
   },
   "items": [
    {
-    "title": "Vila Real de Santo António celebra o Natal com espetáculos e tradição nas duas margens do Guadiana",
-    "url": "https://postal.pt/algarve/vila-real-de-santo-antonio-celebra-o-natal-com-espetaculos-e-tradicao-nas-duas-margens-do-guadiana/",
-    "published": "2026-11-28T09:00Z",
+    "title": "Música e fogo de artifício marcam Passagem de Ano em Monte Gordo e Vila Real de Santo António",
+    "url": "https://postal.pt/algarve/musica-e-fogo-de-artificio-marcam-passagem-de-ano-em-monte-gordo-e-vila-real-de-santo-antonio/",
+    "published": "2026-11-29T08:00Z",
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/feed/",
-    "read_at": "2026-11-29T07:25:35Z",
+    "read_at": "2026-11-29T18:24:49Z",
     "mentions_place": true,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Vila Real de Santo António celebra o Natal com espetáculos e tradição nas duas margens do Guadiana",
+    "url": "https://postal.pt/algarve/vila-real-de-santo-antonio-celebra-o-natal-com-espetaculos-e-tradicao-nas-duas-margens-do-guadiana/",
+    "published": "2026-11-28T09:00Z",
+    "date": "2026-11-28",
+    "source": "Postal do Algarve",
+    "source_site": "https://postal.pt/",
+    "feed": "https://postal.pt/?s=Vila Real de Santo António&feed=rss2",
+    "read_at": "2026-11-29T18:34:53Z",
+    "mentions_place": true
    },
    {
     "title": "São Silvestre de Vila Real de Santo António – Monte Gordo bate recorde com mais de 1.500 inscritos",
@@ -610,7 +621,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Vila Real de Santo António&feed=rss2",
-    "read_at": "2026-11-29T07:35:23Z",
+    "read_at": "2026-11-29T18:34:53Z",
     "mentions_place": true
    },
    {
@@ -621,7 +632,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Vila Real de Santo António&feed=rss2",
-    "read_at": "2026-11-29T07:35:23Z",
+    "read_at": "2026-11-29T18:34:53Z",
     "mentions_place": true
    },
    {
@@ -632,7 +643,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Vila Real de Santo António&feed=rss2",
-    "read_at": "2026-11-29T07:35:23Z",
+    "read_at": "2026-11-29T18:34:53Z",
     "mentions_place": true
    },
    {
@@ -643,7 +654,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Vila Real de Santo António&feed=rss2",
-    "read_at": "2026-11-29T07:35:18Z",
+    "read_at": "2026-11-29T18:34:47Z",
     "mentions_place": true
    },
    {
@@ -654,7 +665,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Vila Real de Santo António&feed=rss2",
-    "read_at": "2026-11-29T07:35:23Z",
+    "read_at": "2026-11-29T18:34:53Z",
     "mentions_place": true
    },
    {
@@ -665,7 +676,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Vila Real de Santo António&feed=rss2",
-    "read_at": "2026-11-29T07:35:23Z",
+    "read_at": "2026-11-29T18:34:53Z",
     "mentions_place": true
    },
    {
@@ -676,7 +687,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Vila Real de Santo António&feed=rss2",
-    "read_at": "2026-11-29T07:35:23Z",
+    "read_at": "2026-11-29T18:34:53Z",
     "mentions_place": true
    },
    {
@@ -687,18 +698,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Vila Real de Santo António&feed=rss2",
-    "read_at": "2026-11-29T07:35:18Z",
-    "mentions_place": true
-   },
-   {
-    "title": "Assalto a estabelecimento em Vila Real de Santo António provoca momentos de pânico",
-    "url": "https://postal.pt/algarve/assalto-a-estabelecimento-em-vila-real-de-santo-antonio-provoca-momentos-de-panico/",
-    "published": "2026-11-20T10:50Z",
-    "date": "2026-11-20",
-    "source": "Postal do Algarve",
-    "source_site": "https://postal.pt/",
-    "feed": "https://postal.pt/?s=Vila Real de Santo António&feed=rss2",
-    "read_at": "2026-11-29T07:35:23Z",
+    "read_at": "2026-11-29T18:34:47Z",
     "mentions_place": true
    }
   ]

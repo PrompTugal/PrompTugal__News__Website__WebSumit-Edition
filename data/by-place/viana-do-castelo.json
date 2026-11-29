@@ -482,18 +482,150 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-29T07:38Z",
+  "read_at": "2026-11-29T18:38Z",
   "by": "place.viana-do-castelo@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "Santa Luzia FC empata em Torres Vedras para a Liga de Futsal Feminino",
-   "url": "https://radiogeice.com/2026/11/santa-luzia-fc-empata-em-torres-vedras-para-a-liga-de-futsal-feminino/",
+   "title": "Resultados do futebol distrital da A.F.V.C.",
+   "url": "https://radiogeice.com/2026/11/resultados-do-futebol-distrital-da-a-f-v-c-2/",
    "source": "Rádio Geice",
    "date": "2026-11-29",
-   "read_at": "2026-11-29T07:26:47Z",
+   "read_at": "2026-11-29T18:26:04Z",
    "names_place": false
   },
   "items": [
+   {
+    "title": "Resultados do futebol distrital da A.F.V.C.",
+    "url": "https://radiogeice.com/2026/11/resultados-do-futebol-distrital-da-a-f-v-c-2/",
+    "published": "2026-11-29T17:58Z",
+    "source": "Rádio Geice",
+    "source_site": "https://radiogeice.com/",
+    "feed": "https://radiogeice.com/feed/",
+    "read_at": "2026-11-29T18:26:04Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "SC Vianense SAD recebe e empata com AD Fafe",
+    "url": "https://radiogeice.com/2026/11/sc-vianense-sad-recebe-e-empata-com-ad-fafe/",
+    "published": "2026-11-29T17:46Z",
+    "source": "Rádio Geice",
+    "source_site": "https://radiogeice.com/",
+    "feed": "https://radiogeice.com/feed/",
+    "read_at": "2026-11-29T18:26:04Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Vianense empata com o Fafe e fecha a jornada em quinto na Liga 3",
+    "url": "https://vianatv.pt/vianense-empata-com-o-fafe-e-fecha-a-jornada-em-quinto-na-liga-3/",
+    "published": "2026-11-29T17:42Z",
+    "source": "Viana TV",
+    "source_site": "https://www.vianatv.pt",
+    "feed": "https://www.vianatv.pt/feed/",
+    "read_at": "2026-11-29T18:26:21Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "SC Vianense SAD empata em casa com AD Fafe",
+    "url": "https://radioaltominho.pt/noticias/sc-vianense-sad-empata-em-casa-com-ad-fafe/",
+    "published": "2026-11-29T17:39Z",
+    "source": "Rádio Alto Minho",
+    "source_site": "https://radioaltominho.pt/",
+    "feed": "https://radioaltominho.pt/feed/?post_type=noticias",
+    "read_at": "2026-11-29T18:26:02Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Santa Luzia fecha primeira volta com empate em casa do Torreense",
+    "url": "https://vianatv.pt/santa-luzia-fecha-primeira-volta-com-empate-em-casa-do-torreense/",
+    "published": "2026-11-29T14:44Z",
+    "source": "Viana TV",
+    "source_site": "https://www.vianatv.pt",
+    "feed": "https://www.vianatv.pt/feed/",
+    "read_at": "2026-11-29T18:26:21Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Atleta da Juventude Viana está estável após ser atingido pela bola no rosto",
+    "url": "https://vianatv.pt/atleta-da-juventude-viana-esta-estavel-apos-ser-atingido-pela-bola-no-rosto/",
+    "published": "2026-11-29T12:50Z",
+    "source": "Viana TV",
+    "source_site": "https://www.vianatv.pt",
+    "feed": "https://www.vianatv.pt/feed/",
+    "read_at": "2026-11-29T18:26:21Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Voleibol Clube de Viana vence em Espinho e soma primeiro triunfo no regresso à I Divisão",
+    "url": "https://vianatv.pt/voleibol-clube-de-viana-vence-em-espinho-e-soma-primeiro-triunfo-no-regresso-a-i-divisao/",
+    "published": "2026-11-29T12:21Z",
+    "source": "Viana TV",
+    "source_site": "https://www.vianatv.pt",
+    "feed": "https://www.vianatv.pt/feed/",
+    "read_at": "2026-11-29T18:26:21Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Vianense recebe Fafe no arranque da segunda volta da Liga 3",
+    "url": "https://vianatv.pt/vianense-recebe-fafe-no-arranque-da-segunda-volta-da-liga-3/",
+    "published": "2026-11-29T12:07Z",
+    "source": "Viana TV",
+    "source_site": "https://www.vianatv.pt",
+    "feed": "https://www.vianatv.pt/feed/",
+    "read_at": "2026-11-29T18:26:21Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "´Marujos` foram a Espinho conquistar primeira vitória",
+    "url": "https://radioaltominho.pt/noticias/marujos-foram-a-espinho-conquistar-primeira-vitoria/",
+    "published": "2026-11-29T10:39Z",
+    "source": "Rádio Alto Minho",
+    "source_site": "https://radioaltominho.pt/",
+    "feed": "https://radioaltominho.pt/feed/?post_type=noticias",
+    "read_at": "2026-11-29T18:26:02Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "VC Viana foi a Espinho vencer por claros 3-0",
+    "url": "https://radiogeice.com/2026/11/vc-viana-foi-a-espinho-vencer-por-claros-3-0/",
+    "published": "2026-11-29T10:25Z",
+    "source": "Rádio Geice",
+    "source_site": "https://radiogeice.com/",
+    "feed": "https://radiogeice.com/feed/",
+    "read_at": "2026-11-29T18:26:04Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "SC Vianense defronta o Fafe no regresso da Liga3",
+    "url": "https://radioaltominho.pt/noticias/sc-vianense-defronta-o-face-no-regresso-da-liga3/",
+    "published": "2026-11-29T09:32Z",
+    "source": "Rádio Alto Minho",
+    "source_site": "https://radioaltominho.pt/",
+    "feed": "https://radioaltominho.pt/feed/?post_type=noticias",
+    "read_at": "2026-11-29T18:26:02Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "SC Vianense recebe o Fafe este domingo",
+    "url": "https://radiogeice.com/2026/11/sc-vianense-recebe-o-fafe-este-domingo/",
+    "published": "2026-11-29T09:26Z",
+    "source": "Rádio Geice",
+    "source_site": "https://radiogeice.com/",
+    "feed": "https://radiogeice.com/feed/",
+    "read_at": "2026-11-29T18:26:04Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
    {
     "title": "Santa Luzia FC empata em Torres Vedras para a Liga de Futsal Feminino",
     "url": "https://radiogeice.com/2026/11/santa-luzia-fc-empata-em-torres-vedras-para-a-liga-de-futsal-feminino/",
@@ -501,7 +633,7 @@
     "source": "Rádio Geice",
     "source_site": "https://radiogeice.com/",
     "feed": "https://radiogeice.com/feed/",
-    "read_at": "2026-11-29T07:26:47Z",
+    "read_at": "2026-11-29T18:26:04Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -512,7 +644,18 @@
     "source": "Rádio Alto Minho",
     "source_site": "https://radioaltominho.pt/",
     "feed": "https://radioaltominho.pt/feed/?post_type=noticias",
-    "read_at": "2026-11-29T07:26:44Z",
+    "read_at": "2026-11-29T18:26:02Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Hóquei em Patins: Juventude Viana perde no recinto do Candelária",
+    "url": "https://vianatv.pt/hoquei-em-patins-juventude-viana-perde-no-recinto-do-candelaria/",
+    "published": "2026-11-29T00:02Z",
+    "source": "Viana TV",
+    "source_site": "https://www.vianatv.pt",
+    "feed": "https://www.vianatv.pt/feed/",
+    "read_at": "2026-11-29T18:26:21Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -523,7 +666,7 @@
     "source": "Rádio Geice",
     "source_site": "https://radiogeice.com/",
     "feed": "https://radiogeice.com/feed/",
-    "read_at": "2026-11-29T07:26:47Z",
+    "read_at": "2026-11-29T18:26:04Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -534,7 +677,7 @@
     "source": "Rádio Alto Minho",
     "source_site": "https://radioaltominho.pt/",
     "feed": "https://radioaltominho.pt/feed/?post_type=noticias",
-    "read_at": "2026-11-29T07:26:44Z",
+    "read_at": "2026-11-29T18:26:02Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -545,7 +688,7 @@
     "source": "Viana ao Minuto",
     "source_site": "https://vianaaominuto.pt",
     "feed": "https://vianaaominuto.pt/feed/",
-    "read_at": "2026-11-29T07:26:59Z",
+    "read_at": "2026-11-29T18:26:17Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -556,7 +699,7 @@
     "source": "Viana ao Minuto",
     "source_site": "https://vianaaominuto.pt",
     "feed": "https://vianaaominuto.pt/feed/",
-    "read_at": "2026-11-29T07:26:59Z",
+    "read_at": "2026-11-29T18:26:17Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -567,7 +710,7 @@
     "source": "Viana ao Minuto",
     "source_site": "https://vianaaominuto.pt",
     "feed": "https://vianaaominuto.pt/feed/",
-    "read_at": "2026-11-29T07:26:59Z",
+    "read_at": "2026-11-29T18:26:17Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -578,18 +721,7 @@
     "source": "Viana ao Minuto",
     "source_site": "https://vianaaominuto.pt",
     "feed": "https://vianaaominuto.pt/feed/",
-    "read_at": "2026-11-29T07:26:59Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Pentacampeã de mundial de parasurf recebida na Câmara Municipal de Viana",
-    "url": "https://radiogeice.com/2026/11/pentacampea-de-mundial-de-parasurf-recebida-na-camara-municipal-de-viana/",
-    "published": "2026-11-28T14:58Z",
-    "source": "Rádio Geice",
-    "source_site": "https://radiogeice.com/",
-    "feed": "https://radiogeice.com/feed/",
-    "read_at": "2026-11-29T07:26:47Z",
+    "read_at": "2026-11-29T18:26:17Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -600,18 +732,7 @@
     "source": "Rádio Alto Minho",
     "source_site": "https://radioaltominho.pt/",
     "feed": "https://radioaltominho.pt/feed/?post_type=noticias",
-    "read_at": "2026-11-29T07:26:44Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Marta Paço recebida na Câmara Municipal depois de se tornar pentacampeã mundial de parasurf",
-    "url": "https://radioaltominho.pt/noticias/marta-paco-recebida-na-camara-municipal-depois-de-se-tornar-pentacampea-mundial-parasurf/",
-    "published": "2026-11-28T14:46Z",
-    "source": "Rádio Alto Minho",
-    "source_site": "https://radioaltominho.pt/",
-    "feed": "https://radioaltominho.pt/feed/?post_type=noticias",
-    "read_at": "2026-11-29T07:26:44Z",
+    "read_at": "2026-11-29T18:26:02Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -622,7 +743,7 @@
     "source": "Rádio Afifense",
     "source_site": "https://radioafifense.pt/",
     "feed": "https://radioafifense.pt/feed/",
-    "read_at": "2026-11-29T07:26:41Z",
+    "read_at": "2026-11-29T18:25:59Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -633,7 +754,7 @@
     "source": "Rádio Afifense",
     "source_site": "https://radioafifense.pt/",
     "feed": "https://radioafifense.pt/feed/",
-    "read_at": "2026-11-29T07:26:41Z",
+    "read_at": "2026-11-29T18:25:59Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -644,7 +765,7 @@
     "source": "Rádio Afifense",
     "source_site": "https://radioafifense.pt/",
     "feed": "https://radioafifense.pt/feed/",
-    "read_at": "2026-11-29T07:26:41Z",
+    "read_at": "2026-11-29T18:25:59Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -655,18 +776,7 @@
     "source": "Rádio Afifense",
     "source_site": "https://radioafifense.pt/",
     "feed": "https://radioafifense.pt/feed/",
-    "read_at": "2026-11-29T07:26:41Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Floresta Encantada da Porta do Mezio abre portas este sábado",
-    "url": "https://radioaltominho.pt/noticias/floresta-encantada-da-porta-do-mezio-abre-portas-este-sabado/",
-    "published": "2026-11-28T08:50Z",
-    "source": "Rádio Alto Minho",
-    "source_site": "https://radioaltominho.pt/",
-    "feed": "https://radioaltominho.pt/feed/?post_type=noticias",
-    "read_at": "2026-11-29T07:26:44Z",
+    "read_at": "2026-11-29T18:25:59Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -677,7 +787,7 @@
     "source": "Viana ao Minuto",
     "source_site": "https://vianaaominuto.pt",
     "feed": "https://vianaaominuto.pt/feed/",
-    "read_at": "2026-11-29T07:26:59Z",
+    "read_at": "2026-11-29T18:26:17Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -688,7 +798,7 @@
     "source": "Viana ao Minuto",
     "source_site": "https://vianaaominuto.pt",
     "feed": "https://vianaaominuto.pt/feed/",
-    "read_at": "2026-11-29T07:26:59Z",
+    "read_at": "2026-11-29T18:26:17Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -699,7 +809,7 @@
     "source": "Rádio Afifense",
     "source_site": "https://radioafifense.pt/",
     "feed": "https://radioafifense.pt/feed/",
-    "read_at": "2026-11-29T07:26:41Z",
+    "read_at": "2026-11-29T18:25:59Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -710,117 +820,7 @@
     "source": "Rádio Afifense",
     "source_site": "https://radioafifense.pt/",
     "feed": "https://radioafifense.pt/feed/",
-    "read_at": "2026-11-29T07:26:41Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Já está totalmente aberto o acesso da A28 ao novo nó da Via do Vale do Neiva",
-    "url": "https://radioaltominho.pt/noticias/ja-esta-totalmente-aberto-o-acesso-da-a28-ao-novo-no-da-via-do-vale-do-neiva/",
-    "published": "2026-11-27T18:15Z",
-    "source": "Rádio Alto Minho",
-    "source_site": "https://radioaltominho.pt/",
-    "feed": "https://radioaltominho.pt/feed/?post_type=noticias",
-    "read_at": "2026-11-29T07:26:44Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Presidente da Câmara convida Ministra da Cultura para assistir ao filme “Viana A Lenda dos Corações de Ouro”",
-    "url": "https://radiogeice.com/2026/11/presidente-da-camara-convida-ministra-da-cultura-para-assistir-ao-filme-viana-a-lenda-dos-coracoes-de-ouro/",
-    "published": "2026-11-27T16:11Z",
-    "source": "Rádio Geice",
-    "source_site": "https://radiogeice.com/",
-    "feed": "https://radiogeice.com/feed/",
-    "read_at": "2026-11-29T07:26:47Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Reclamações contra a CP aumentam em 2026, mas no Alto Minho a tendência é inversa",
-    "url": "https://noticiasdeviana.pt/reclamacoes-contra-a-cp-aumentam-em-2026-mas-no-alto-minho-a-tendencia-e-inversa/",
-    "published": "2026-11-27T15:53Z",
-    "source": "Notícias de Viana",
-    "source_site": "https://noticiasdeviana.pt/",
-    "feed": "https://noticiasdeviana.pt/feed/",
-    "read_at": "2026-11-29T07:26:38Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "UNIPVC conquista 1.º e 2.º prémios com investigação sobre perda gestacional e hemodiálise",
-    "url": "https://radiogeice.com/2026/11/unipvc-conquista-1-o-e-2-o-premios-com-investigacao-sobre-perda-gestacional-e-hemodialise/",
-    "published": "2026-11-27T14:43Z",
-    "source": "Rádio Geice",
-    "source_site": "https://radiogeice.com/",
-    "feed": "https://radiogeice.com/feed/",
-    "read_at": "2026-11-29T07:26:47Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Especialista explica possíveis causas do desnível na ponte de Nogueira e Deocriste. Situação não preocupa autoridades",
-    "url": "https://noticiasdeviana.pt/especialista-explica-possiveis-causas-do-desnivel-na-ponte-de-nogueira-e-deocriste-situacao-nao-preocupa-autoridades/",
-    "published": "2026-11-27T14:37Z",
-    "source": "Notícias de Viana",
-    "source_site": "https://noticiasdeviana.pt/",
-    "feed": "https://noticiasdeviana.pt/feed/",
-    "read_at": "2026-11-29T07:26:38Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Ponte de Lima retoma o projeto “A Psicopedagogia nas Dificuldades de Aprendizagem no 1.º Ciclo”",
-    "url": "https://radiogeice.com/2026/11/ponte-de-lima-retoma-o-projeto-a-psicopedagogia-nas-dificuldades-de-aprendizagem-no-1-o-ciclo/",
-    "published": "2026-11-27T14:21Z",
-    "source": "Rádio Geice",
-    "source_site": "https://radiogeice.com/",
-    "feed": "https://radiogeice.com/feed/",
-    "read_at": "2026-11-29T07:26:47Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Vila Nova de Cerveira aprova orçamento de 24 milhões de euros. Investimentos mais significativos ultrapassam os seis milhões de euros",
-    "url": "https://noticiasdeviana.pt/vila-nova-de-cerveira-aprova-orcamento-de-24-milhoes-de-euros-investimentos-mais-significativos-ultrapassam-os-seis-milhoes-de-euros/",
-    "published": "2026-11-27T12:21Z",
-    "source": "Notícias de Viana",
-    "source_site": "https://noticiasdeviana.pt/",
-    "feed": "https://noticiasdeviana.pt/feed/",
-    "read_at": "2026-11-29T07:26:38Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Falta de habitação dificulta saída de mulheres vítimas de violência e integração de pessoas em situação de sem-abrigo",
-    "url": "https://noticiasdeviana.pt/falta-de-habitacao-dificulta-saida-de-mulheres-vitimas-de-violencia-e-integracao-de-pessoas-em-situacao-de-sem-abrigo/",
-    "published": "2026-11-27T11:18Z",
-    "source": "Notícias de Viana",
-    "source_site": "https://noticiasdeviana.pt/",
-    "feed": "https://noticiasdeviana.pt/feed/",
-    "read_at": "2026-11-29T07:26:38Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "OE27: aprovadas propostas para reforçar cuidados de saúde e melhorar as ligações rodoviárias no Alto Minho",
-    "url": "https://noticiasdeviana.pt/oe27-aprovadas-propostas-para-reforcar-cuidados-de-saude-e-melhorar-as-ligacoes-rodoviarias-no-alto-minho/",
-    "published": "2026-11-27T10:20Z",
-    "source": "Notícias de Viana",
-    "source_site": "https://noticiasdeviana.pt/",
-    "feed": "https://noticiasdeviana.pt/feed/",
-    "read_at": "2026-11-29T07:26:38Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Fingertips atuam hoje em Viana",
-    "url": "https://auroradolima.com/featured/fingertips-atuam-hoje-em-viana/",
-    "published": "2026-11-27T08:58Z",
-    "source": "A Aurora do Lima",
-    "source_site": "https://auroradolima.com/",
-    "feed": "https://auroradolima.com/feed/",
-    "read_at": "2026-11-29T07:26:36Z",
+    "read_at": "2026-11-29T18:25:59Z",
     "mentions_place": false,
     "date": "2026-11-27"
    }

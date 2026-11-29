@@ -470,7 +470,7 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-29T07:38Z",
+  "read_at": "2026-11-29T18:39Z",
   "by": "place.setubal@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
@@ -478,7 +478,7 @@
    "url": "https://osetubalense.com/opiniao/efetivamente-setubal-merece-mais/",
    "source": "O Setubalense",
    "date": "2026-11-28",
-   "read_at": "2026-11-29T07:29:25Z",
+   "read_at": "2026-11-29T18:28:48Z",
    "names_place": true
   },
   "items": [
@@ -489,7 +489,7 @@
     "source": "O Setubalense",
     "source_site": "https://osetubalense.com/",
     "feed": "https://osetubalense.com/feed/",
-    "read_at": "2026-11-29T07:29:25Z",
+    "read_at": "2026-11-29T18:28:48Z",
     "mentions_place": true,
     "date": "2026-11-28"
    },
@@ -500,7 +500,7 @@
     "source": "O Setubalense",
     "source_site": "https://osetubalense.com/",
     "feed": "https://osetubalense.com/feed/",
-    "read_at": "2026-11-29T07:29:25Z",
+    "read_at": "2026-11-29T18:28:48Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -511,7 +511,7 @@
     "source": "O Setubalense",
     "source_site": "https://osetubalense.com/",
     "feed": "https://osetubalense.com/feed/",
-    "read_at": "2026-11-29T07:29:25Z",
+    "read_at": "2026-11-29T18:28:48Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -522,7 +522,7 @@
     "source": "Setúbal Mais",
     "source_site": "https://setubalmais.pt/",
     "feed": "https://setubalmais.pt/feed/",
-    "read_at": "2026-11-29T07:29:43Z",
+    "read_at": "2026-11-29T18:29:04Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -533,7 +533,7 @@
     "source": "O Setubalense",
     "source_site": "https://osetubalense.com/",
     "feed": "https://osetubalense.com/feed/",
-    "read_at": "2026-11-29T07:29:25Z",
+    "read_at": "2026-11-29T18:28:48Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -544,7 +544,7 @@
     "source": "O Setubalense",
     "source_site": "https://osetubalense.com/",
     "feed": "https://osetubalense.com/feed/",
-    "read_at": "2026-11-29T07:29:25Z",
+    "read_at": "2026-11-29T18:28:48Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -555,7 +555,7 @@
     "source": "O Setubalense",
     "source_site": "https://osetubalense.com/",
     "feed": "https://osetubalense.com/feed/",
-    "read_at": "2026-11-29T07:29:25Z",
+    "read_at": "2026-11-29T18:28:48Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -566,7 +566,7 @@
     "source": "Semmais (S+)",
     "source_site": "https://semmais.pt/",
     "feed": "https://semmais.pt/feed/",
-    "read_at": "2026-11-29T07:29:33Z",
+    "read_at": "2026-11-29T18:28:54Z",
     "mentions_place": true,
     "date": "2026-11-27"
    },
@@ -577,7 +577,7 @@
     "source": "Revela Arrábida",
     "source_site": "https://revelaarrabida.pt/",
     "feed": "https://revelaarrabida.pt/feed/",
-    "read_at": "2026-11-29T07:29:31Z",
+    "read_at": "2026-11-29T18:28:52Z",
     "mentions_place": true,
     "date": "2026-11-27"
    },
@@ -588,7 +588,7 @@
     "source": "Semmais (S+)",
     "source_site": "https://semmais.pt/",
     "feed": "https://semmais.pt/feed/",
-    "read_at": "2026-11-29T07:29:33Z",
+    "read_at": "2026-11-29T18:28:54Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -599,7 +599,7 @@
     "source": "Semmais (S+)",
     "source_site": "https://semmais.pt/",
     "feed": "https://semmais.pt/feed/",
-    "read_at": "2026-11-29T07:29:33Z",
+    "read_at": "2026-11-29T18:28:54Z",
     "mentions_place": true,
     "date": "2026-11-27"
    },
@@ -610,7 +610,7 @@
     "source": "Revela Arrábida",
     "source_site": "https://revelaarrabida.pt/",
     "feed": "https://revelaarrabida.pt/feed/",
-    "read_at": "2026-11-29T07:29:31Z",
+    "read_at": "2026-11-29T18:28:52Z",
     "mentions_place": true,
     "date": "2026-11-27"
    },
@@ -621,7 +621,7 @@
     "source": "Semmais (S+)",
     "source_site": "https://semmais.pt/",
     "feed": "https://semmais.pt/feed/",
-    "read_at": "2026-11-29T07:29:33Z",
+    "read_at": "2026-11-29T18:28:54Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -632,7 +632,7 @@
     "source": "Semmais (S+)",
     "source_site": "https://semmais.pt/",
     "feed": "https://semmais.pt/feed/",
-    "read_at": "2026-11-29T07:29:33Z",
+    "read_at": "2026-11-29T18:28:54Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -643,7 +643,7 @@
     "source": "Semmais (S+)",
     "source_site": "https://semmais.pt/",
     "feed": "https://semmais.pt/feed/",
-    "read_at": "2026-11-29T07:29:33Z",
+    "read_at": "2026-11-29T18:28:54Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -654,7 +654,7 @@
     "source": "Revela Arrábida",
     "source_site": "https://revelaarrabida.pt/",
     "feed": "https://revelaarrabida.pt/feed/",
-    "read_at": "2026-11-29T07:29:31Z",
+    "read_at": "2026-11-29T18:28:52Z",
     "mentions_place": true,
     "date": "2026-11-27"
    },
@@ -665,7 +665,7 @@
     "source": "Setúbal Mais",
     "source_site": "https://setubalmais.pt/",
     "feed": "https://setubalmais.pt/feed/",
-    "read_at": "2026-11-29T07:29:43Z",
+    "read_at": "2026-11-29T18:29:04Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -676,7 +676,7 @@
     "source": "Revela Arrábida",
     "source_site": "https://revelaarrabida.pt/",
     "feed": "https://revelaarrabida.pt/feed/",
-    "read_at": "2026-11-29T07:29:31Z",
+    "read_at": "2026-11-29T18:28:52Z",
     "mentions_place": true,
     "date": "2026-11-26"
    },
@@ -687,7 +687,7 @@
     "source": "Revela Arrábida",
     "source_site": "https://revelaarrabida.pt/",
     "feed": "https://revelaarrabida.pt/feed/",
-    "read_at": "2026-11-29T07:29:31Z",
+    "read_at": "2026-11-29T18:28:52Z",
     "mentions_place": false,
     "date": "2026-11-26"
    },
@@ -698,7 +698,7 @@
     "source": "Revela Arrábida",
     "source_site": "https://revelaarrabida.pt/",
     "feed": "https://revelaarrabida.pt/feed/",
-    "read_at": "2026-11-29T07:29:31Z",
+    "read_at": "2026-11-29T18:28:52Z",
     "mentions_place": false,
     "date": "2026-11-26"
    },
@@ -709,7 +709,7 @@
     "source": "Setúbal Mais",
     "source_site": "https://setubalmais.pt/",
     "feed": "https://setubalmais.pt/feed/",
-    "read_at": "2026-11-29T07:29:43Z",
+    "read_at": "2026-11-29T18:29:04Z",
     "mentions_place": false,
     "date": "2026-11-25"
    },
@@ -720,7 +720,7 @@
     "source": "Setúbal Mais",
     "source_site": "https://setubalmais.pt/",
     "feed": "https://setubalmais.pt/feed/",
-    "read_at": "2026-11-29T07:29:43Z",
+    "read_at": "2026-11-29T18:29:04Z",
     "mentions_place": false,
     "date": "2026-11-23"
    },
@@ -731,7 +731,7 @@
     "source": "Setúbal Mais",
     "source_site": "https://setubalmais.pt/",
     "feed": "https://setubalmais.pt/feed/",
-    "read_at": "2026-11-29T07:29:43Z",
+    "read_at": "2026-11-29T18:29:04Z",
     "mentions_place": false,
     "date": "2026-11-18"
    },
@@ -742,7 +742,7 @@
     "source": "Setúbal Mais",
     "source_site": "https://setubalmais.pt/",
     "feed": "https://setubalmais.pt/feed/",
-    "read_at": "2026-11-29T07:29:43Z",
+    "read_at": "2026-11-29T18:29:04Z",
     "mentions_place": true,
     "date": "2026-11-16"
    },
@@ -753,7 +753,7 @@
     "source": "Rádio Azul",
     "source_site": "https://radioazul.pt/",
     "feed": "https://radioazul.pt/feed/",
-    "read_at": "2026-11-29T07:29:27Z",
+    "read_at": "2026-11-29T18:28:50Z",
     "mentions_place": true,
     "date": "2026-07-15"
    },
@@ -764,7 +764,7 @@
     "source": "Rádio Azul",
     "source_site": "https://radioazul.pt/",
     "feed": "https://radioazul.pt/feed/",
-    "read_at": "2026-11-29T07:29:27Z",
+    "read_at": "2026-11-29T18:28:50Z",
     "mentions_place": true,
     "date": "2026-07-15"
    },
@@ -775,7 +775,7 @@
     "source": "Rádio Azul",
     "source_site": "https://radioazul.pt/",
     "feed": "https://radioazul.pt/feed/",
-    "read_at": "2026-11-29T07:29:27Z",
+    "read_at": "2026-11-29T18:28:50Z",
     "mentions_place": false,
     "date": "2026-06-30"
    },
@@ -786,7 +786,7 @@
     "source": "Rádio Azul",
     "source_site": "https://radioazul.pt/",
     "feed": "https://radioazul.pt/feed/",
-    "read_at": "2026-11-29T07:29:27Z",
+    "read_at": "2026-11-29T18:28:50Z",
     "mentions_place": false,
     "date": "2026-06-18"
    },
@@ -797,7 +797,7 @@
     "source": "Setúbal Informação",
     "source_site": "https://setubalinformacao.sapo.pt/",
     "feed": "https://setubalinformacao.sapo.pt/feed/",
-    "read_at": "2026-11-29T07:29:40Z",
+    "read_at": "2026-11-29T18:29:00Z",
     "mentions_place": true,
     "date": null
    },
@@ -808,7 +808,7 @@
     "source": "Setúbal Informação",
     "source_site": "https://setubalinformacao.sapo.pt/",
     "feed": "https://setubalinformacao.sapo.pt/feed/",
-    "read_at": "2026-11-29T07:29:40Z",
+    "read_at": "2026-11-29T18:29:00Z",
     "mentions_place": false,
     "date": null
    }

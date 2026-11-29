@@ -508,18 +508,106 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-29T07:37Z",
+  "read_at": "2026-11-29T18:38Z",
   "by": "place.aveiro@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "A Ria de Aveiro começa na serra",
-   "url": "https://www.noticiasdeaveiro.pt/a-ria-de-aveiro-comeca-na-serra/",
-   "source": "Notícias de Aveiro",
+   "title": "Comboio histórico do Vouga regressa com oito viagens de Natal entre Aveiro e Águeda",
+   "url": "https://www.diarioaveiro.pt/2026/11/29/comboio-historico-do-vouga-regressa-com-oito-viagens-de-natal-entre-aveiro-e-agueda/?utm_source=rss&utm_medium=rss&utm_campaign=comboio-historico-do-vouga-regressa-com-oito-viagens-de-natal-entre-aveiro-e-agueda",
+   "source": "Diário de Aveiro",
    "date": "2026-11-29",
-   "read_at": "2026-11-29T07:26:21Z",
+   "read_at": "2026-11-29T18:25:35Z",
    "names_place": true
   },
   "items": [
+   {
+    "title": "Campeonato Sabseg: Líder Argoncilhe empata com o Espinho 1-1",
+    "url": "https://www.noticiasdeaveiro.pt/campeonato-sabseg-lider-argoncilhe-empata-com-o-espinho-1-1/",
+    "published": "2026-11-29T18:22Z",
+    "source": "Notícias de Aveiro",
+    "source_site": "https://www.noticiasdeaveiro.pt",
+    "feed": "https://www.noticiasdeaveiro.pt/feed/",
+    "read_at": "2026-11-29T18:25:37Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Grupo de Cantares Santa Eulália  leva convívio à população sénior",
+    "url": "https://www.diarioaveiro.pt/2026/11/29/grupo-de-cantares-santa-eulalia-leva-convivio-a-populacao-senior/?utm_source=rss&utm_medium=rss&utm_campaign=grupo-de-cantares-santa-eulalia-leva-convivio-a-populacao-senior",
+    "published": "2026-11-29T18:20Z",
+    "source": "Diário de Aveiro",
+    "source_site": "https://www.diarioaveiro.pt/",
+    "feed": "https://www.diarioaveiro.pt/feed/",
+    "read_at": "2026-11-29T18:25:35Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Espanha/Eleições: Participação recorde de 68,02% de eleitores até às 18 horas",
+    "url": "https://www.diarioaveiro.pt/2026/11/29/espanha-eleicoes-participacao-recorde-de-6802-de-eleitores-ate-as-18-horas/?utm_source=rss&utm_medium=rss&utm_campaign=espanha-eleicoes-participacao-recorde-de-6802-de-eleitores-ate-as-18-horas",
+    "published": "2026-11-29T17:40Z",
+    "source": "Diário de Aveiro",
+    "source_site": "https://www.diarioaveiro.pt/",
+    "feed": "https://www.diarioaveiro.pt/feed/",
+    "read_at": "2026-11-29T18:25:35Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Iniciativa Liberal quer novas regras na designação de administradores no SNS",
+    "url": "https://www.diarioaveiro.pt/2026/11/29/iniciativa-liberal-quer-novas-regras-na-designacao-de-administradores-no-sns/?utm_source=rss&utm_medium=rss&utm_campaign=iniciativa-liberal-quer-novas-regras-na-designacao-de-administradores-no-sns",
+    "published": "2026-11-29T17:30Z",
+    "source": "Diário de Aveiro",
+    "source_site": "https://www.diarioaveiro.pt/",
+    "feed": "https://www.diarioaveiro.pt/feed/",
+    "read_at": "2026-11-29T18:25:35Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Comboio histórico do Vouga regressa com oito viagens de Natal entre Aveiro e Águeda",
+    "url": "https://www.diarioaveiro.pt/2026/11/29/comboio-historico-do-vouga-regressa-com-oito-viagens-de-natal-entre-aveiro-e-agueda/?utm_source=rss&utm_medium=rss&utm_campaign=comboio-historico-do-vouga-regressa-com-oito-viagens-de-natal-entre-aveiro-e-agueda",
+    "published": "2026-11-29T17:00Z",
+    "source": "Diário de Aveiro",
+    "source_site": "https://www.diarioaveiro.pt/",
+    "feed": "https://www.diarioaveiro.pt/feed/",
+    "read_at": "2026-11-29T18:25:35Z",
+    "mentions_place": true,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Revista “Terras de Antuã” celebra 20 anos",
+    "url": "https://www.diarioaveiro.pt/2026/11/29/revista-terras-de-antua-celebra-20-anos/?utm_source=rss&utm_medium=rss&utm_campaign=revista-terras-de-antua-celebra-20-anos",
+    "published": "2026-11-29T16:42Z",
+    "source": "Diário de Aveiro",
+    "source_site": "https://www.diarioaveiro.pt/",
+    "feed": "https://www.diarioaveiro.pt/feed/",
+    "read_at": "2026-11-29T18:25:35Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Filme \"Aqui\", de Tiago Guedes, chega às salas portuguesas de cinema a 7 de janeiro",
+    "url": "https://www.diarioaveiro.pt/2026/11/29/filme-aqui-de-tiago-guedes-chega-as-salas-portuguesas-de-cinema-a-7-de-janeiro/?utm_source=rss&utm_medium=rss&utm_campaign=filme-aqui-de-tiago-guedes-chega-as-salas-portuguesas-de-cinema-a-7-de-janeiro",
+    "published": "2026-11-29T15:00Z",
+    "source": "Diário de Aveiro",
+    "source_site": "https://www.diarioaveiro.pt/",
+    "feed": "https://www.diarioaveiro.pt/feed/",
+    "read_at": "2026-11-29T18:25:35Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Jorge Gouveia Monteiro: “É estúpido deixar  na gaveta um bom projecto para o Ingote”",
+    "url": "https://www.campeaoprovincias.pt/2026/11/29/jorge-gouveia-monteiro-e-estupido-deixar-na-gaveta-um-bom-projecto-para-o-ingote-2/",
+    "published": "2026-11-29T11:21Z",
+    "source": "Campeão das Províncias",
+    "source_site": "https://www.campeaoprovincias.pt",
+    "feed": "https://www.campeaoprovincias.pt/rss",
+    "read_at": "2026-11-29T18:25:34Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
    {
     "title": "Cineteatro António Lamoso: ‘Cultura Presente’ dinamiza programação",
     "url": "https://www.noticiasdeaveiro.pt/cineteatro-antonio-lamoso-cultura-presente-dinamiza-programacao/",
@@ -527,7 +615,7 @@
     "source": "Notícias de Aveiro",
     "source_site": "https://www.noticiasdeaveiro.pt",
     "feed": "https://www.noticiasdeaveiro.pt/feed/",
-    "read_at": "2026-11-29T07:26:21Z",
+    "read_at": "2026-11-29T18:25:37Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -538,7 +626,7 @@
     "source": "Notícias de Aveiro",
     "source_site": "https://www.noticiasdeaveiro.pt",
     "feed": "https://www.noticiasdeaveiro.pt/feed/",
-    "read_at": "2026-11-29T07:26:21Z",
+    "read_at": "2026-11-29T18:25:37Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -549,7 +637,7 @@
     "source": "Notícias de Aveiro",
     "source_site": "https://www.noticiasdeaveiro.pt",
     "feed": "https://www.noticiasdeaveiro.pt/feed/",
-    "read_at": "2026-11-29T07:26:21Z",
+    "read_at": "2026-11-29T18:25:37Z",
     "mentions_place": true,
     "date": "2026-11-29"
    },
@@ -560,7 +648,7 @@
     "source": "Notícias de Aveiro",
     "source_site": "https://www.noticiasdeaveiro.pt",
     "feed": "https://www.noticiasdeaveiro.pt/feed/",
-    "read_at": "2026-11-29T07:26:21Z",
+    "read_at": "2026-11-29T18:25:37Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -571,86 +659,9 @@
     "source": "Notícias de Aveiro",
     "source_site": "https://www.noticiasdeaveiro.pt",
     "feed": "https://www.noticiasdeaveiro.pt/feed/",
-    "read_at": "2026-11-29T07:26:21Z",
+    "read_at": "2026-11-29T18:25:37Z",
     "mentions_place": false,
     "date": "2026-11-29"
-   },
-   {
-    "title": "Heliotextil leva inovação térmica ao equipamento do Arouca",
-    "url": "https://www.noticiasdeaveiro.pt/heliotextil-leva-inovacao-termica-ao-equipamento-do-arouca/",
-    "published": "2026-11-29T00:03Z",
-    "source": "Notícias de Aveiro",
-    "source_site": "https://www.noticiasdeaveiro.pt",
-    "feed": "https://www.noticiasdeaveiro.pt/feed/",
-    "read_at": "2026-11-29T07:26:21Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "João Mouro e Beatriz Alves vencem a Civilria RunClub São Silvestre de Aveiro",
-    "url": "https://www.diarioaveiro.pt/2026/11/28/joao-mouro-e-beatriz-alves-vencem-a-civilria-runclub-sao-silvestre-de-aveiro/?utm_source=rss&utm_medium=rss&utm_campaign=joao-mouro-e-beatriz-alves-vencem-a-civilria-runclub-sao-silvestre-de-aveiro",
-    "published": "2026-11-28T22:52Z",
-    "source": "Diário de Aveiro",
-    "source_site": "https://www.diarioaveiro.pt/",
-    "feed": "https://www.diarioaveiro.pt/feed/",
-    "read_at": "2026-11-29T07:26:19Z",
-    "mentions_place": true,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Bolseiros de investigação avançam com manifestação nacional contra precariedade em janeiro",
-    "url": "https://www.diarioaveiro.pt/2026/11/28/bolseiros-de-investigacao-avancam-com-manifestacao-nacional-contra-precariedade-em-janeiro/?utm_source=rss&utm_medium=rss&utm_campaign=bolseiros-de-investigacao-avancam-com-manifestacao-nacional-contra-precariedade-em-janeiro",
-    "published": "2026-11-28T20:01Z",
-    "source": "Diário de Aveiro",
-    "source_site": "https://www.diarioaveiro.pt/",
-    "feed": "https://www.diarioaveiro.pt/feed/",
-    "read_at": "2026-11-29T07:26:19Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Arouca empata com o Rio Ave",
-    "url": "https://www.diarioaveiro.pt/2026/11/28/arouca-empata-com-o-rio-ave/?utm_source=rss&utm_medium=rss&utm_campaign=arouca-empata-com-o-rio-ave",
-    "published": "2026-11-28T17:33Z",
-    "source": "Diário de Aveiro",
-    "source_site": "https://www.diarioaveiro.pt/",
-    "feed": "https://www.diarioaveiro.pt/feed/",
-    "read_at": "2026-11-29T07:26:19Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Homem de 32 anos detido pela PJ em Braga por suspeita de pornografia de menores",
-    "url": "https://www.diarioaveiro.pt/2026/11/28/homem-de-32-anos-detido-pela-pj-em-braga-por-suspeita-de-pornografia-de-menores/?utm_source=rss&utm_medium=rss&utm_campaign=homem-de-32-anos-detido-pela-pj-em-braga-por-suspeita-de-pornografia-de-menores",
-    "published": "2026-11-28T17:20Z",
-    "source": "Diário de Aveiro",
-    "source_site": "https://www.diarioaveiro.pt/",
-    "feed": "https://www.diarioaveiro.pt/feed/",
-    "read_at": "2026-11-29T07:26:19Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Beira-Mar perde com o Salgueiros e Ovarense reforça liderança",
-    "url": "https://www.diarioaveiro.pt/2026/11/28/beira-mar-perde-com-o-salgueiros-e-ovarense-reforca-lideranca/?utm_source=rss&utm_medium=rss&utm_campaign=beira-mar-perde-com-o-salgueiros-e-ovarense-reforca-lideranca",
-    "published": "2026-11-28T17:14Z",
-    "source": "Diário de Aveiro",
-    "source_site": "https://www.diarioaveiro.pt/",
-    "feed": "https://www.diarioaveiro.pt/feed/",
-    "read_at": "2026-11-29T07:26:19Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "«Este é o caminho», diz PSD distrital sobre investimento da Lego em Estarreja",
-    "url": "https://www.diarioaveiro.pt/2026/11/28/este-e-o-caminho-diz-psd-distrital-sobre-investimento-da-lego-em-estarreja/?utm_source=rss&utm_medium=rss&utm_campaign=este-e-o-caminho-diz-psd-distrital-sobre-investimento-da-lego-em-estarreja",
-    "published": "2026-11-28T17:00Z",
-    "source": "Diário de Aveiro",
-    "source_site": "https://www.diarioaveiro.pt/",
-    "feed": "https://www.diarioaveiro.pt/feed/",
-    "read_at": "2026-11-29T07:26:19Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
    },
    {
     "title": "Ministra promete contrapartidas na região abrangida pela barragem de Girabolhos",
@@ -659,7 +670,7 @@
     "source": "Campeão das Províncias",
     "source_site": "https://www.campeaoprovincias.pt",
     "feed": "https://www.campeaoprovincias.pt/rss",
-    "read_at": "2026-11-29T07:26:18Z",
+    "read_at": "2026-11-29T18:25:34Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -670,7 +681,7 @@
     "source": "Campeão das Províncias",
     "source_site": "https://www.campeaoprovincias.pt",
     "feed": "https://www.campeaoprovincias.pt/rss",
-    "read_at": "2026-11-29T07:26:18Z",
+    "read_at": "2026-11-29T18:25:34Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -681,7 +692,7 @@
     "source": "Campeão das Províncias",
     "source_site": "https://www.campeaoprovincias.pt",
     "feed": "https://www.campeaoprovincias.pt/rss",
-    "read_at": "2026-11-29T07:26:18Z",
+    "read_at": "2026-11-29T18:25:34Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -692,7 +703,7 @@
     "source": "Campeão das Províncias",
     "source_site": "https://www.campeaoprovincias.pt",
     "feed": "https://www.campeaoprovincias.pt/rss",
-    "read_at": "2026-11-29T07:26:18Z",
+    "read_at": "2026-11-29T18:25:34Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -703,18 +714,7 @@
     "source": "Campeão das Províncias",
     "source_site": "https://www.campeaoprovincias.pt",
     "feed": "https://www.campeaoprovincias.pt/rss",
-    "read_at": "2026-11-29T07:26:18Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Mozart dá uma «entrevista» no Café Santa Cruz",
-    "url": "https://www.campeaoprovincias.pt/2026/11/27/mozart-da-uma-entrevista-no-cafe-santa-cruz/",
-    "published": "2026-11-27T16:37Z",
-    "source": "Campeão das Províncias",
-    "source_site": "https://www.campeaoprovincias.pt",
-    "feed": "https://www.campeaoprovincias.pt/rss",
-    "read_at": "2026-11-29T07:26:18Z",
+    "read_at": "2026-11-29T18:25:34Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -725,7 +725,7 @@
     "source": "Mega Hits Aveiro",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-11-29T07:26:23Z",
+    "read_at": "2026-11-29T18:25:40Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -736,7 +736,7 @@
     "source": "Mega Hits Aveiro",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-11-29T07:26:23Z",
+    "read_at": "2026-11-29T18:25:40Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -747,7 +747,7 @@
     "source": "Mega Hits Aveiro",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-11-29T07:26:23Z",
+    "read_at": "2026-11-29T18:25:40Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -758,7 +758,7 @@
     "source": "Mega Hits Aveiro",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-11-29T07:26:23Z",
+    "read_at": "2026-11-29T18:25:40Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -769,7 +769,7 @@
     "source": "Mega Hits Aveiro",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-11-29T07:26:23Z",
+    "read_at": "2026-11-29T18:25:40Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -780,7 +780,7 @@
     "source": "Mega Hits Aveiro",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-11-29T07:26:23Z",
+    "read_at": "2026-11-29T18:25:40Z",
     "mentions_place": false,
     "date": "2026-11-27"
    }

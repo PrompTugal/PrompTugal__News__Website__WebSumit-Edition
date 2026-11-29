@@ -642,18 +642,161 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-29T07:38Z",
+  "read_at": "2026-11-29T18:38Z",
   "by": "place.viseu@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "Futebol Feminino: Académico de Viseu e Sampedrense conhecem calendário da Taça Nacional Sub-19",
-   "url": "https://estacaodiariajornal.sapo.pt/futebol-feminino-academico-de-viseu-e-sampedrense-conhecem-calendario-da-taca-nacional-sub-19/",
+   "title": "Viseu: AF Viseu cria fundo de apoio aos clubes para promover o Fair Play",
+   "url": "https://estacaodiariajornal.sapo.pt/viseu-af-viseu-cria-fundo-de-apoio-aos-clubes-para-promover-o-fair-play/",
    "source": "Estação Diária Edição Jornal",
    "date": "2026-11-29",
-   "read_at": "2026-11-29T07:28:20Z",
+   "read_at": "2026-11-29T18:27:42Z",
    "names_place": true
   },
   "items": [
+   {
+    "title": "Kimi Antonelli vence GP do Qatar e soma 10.º triunfo da temporada na Fórmula 1",
+    "url": "https://www.diarioviseu.pt/2026/11/29/kimi-antonelli-vence-gp-do-qatar-e-soma-10-o-triunfo-da-temporada-na-formula-1/?utm_source=rss&utm_medium=rss&utm_campaign=kimi-antonelli-vence-gp-do-qatar-e-soma-10-o-triunfo-da-temporada-na-formula-1",
+    "published": "2026-11-29T18:15Z",
+    "source": "Diário de Viseu",
+    "source_site": "https://www.diarioviseu.pt",
+    "feed": "https://www.diarioviseu.pt/feed/",
+    "read_at": "2026-11-29T18:27:40Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Resende debateu as diferentes formas de violência doméstica",
+    "url": "https://www.diarioviseu.pt/2026/11/29/resende-debateu-as-diferentes-formas-de-violencia-domestica/?utm_source=rss&utm_medium=rss&utm_campaign=resende-debateu-as-diferentes-formas-de-violencia-domestica",
+    "published": "2026-11-29T18:00Z",
+    "source": "Diário de Viseu",
+    "source_site": "https://www.diarioviseu.pt",
+    "feed": "https://www.diarioviseu.pt/feed/",
+    "read_at": "2026-11-29T18:27:40Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Bombeiros combatem fogo em fábrica de pellets em Mortágua",
+    "url": "https://www.diarioviseu.pt/2026/11/29/bombeiros-combatem-fogo-em-fabrica-de-pellets-em-mortagua/?utm_source=rss&utm_medium=rss&utm_campaign=bombeiros-combatem-fogo-em-fabrica-de-pellets-em-mortagua",
+    "published": "2026-11-29T17:49Z",
+    "source": "Diário de Viseu",
+    "source_site": "https://www.diarioviseu.pt",
+    "feed": "https://www.diarioviseu.pt/feed/",
+    "read_at": "2026-11-29T18:27:40Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Nove municípios agravaram o IMI sobre 0,7% dos prédios urbanos em 2025",
+    "url": "https://www.diarioviseu.pt/2026/11/29/nove-municipios-agravaram-o-imi-sobre-07-dos-predios-urbanos-em-2025/?utm_source=rss&utm_medium=rss&utm_campaign=nove-municipios-agravaram-o-imi-sobre-07-dos-predios-urbanos-em-2025",
+    "published": "2026-11-29T17:30Z",
+    "source": "Diário de Viseu",
+    "source_site": "https://www.diarioviseu.pt",
+    "feed": "https://www.diarioviseu.pt/feed/",
+    "read_at": "2026-11-29T18:27:40Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Iniciativa Liberal quer novas regras na designação de administradores no SNS",
+    "url": "https://www.diarioviseu.pt/2026/11/29/iniciativa-liberal-quer-novas-regras-na-designacao-de-administradores-no-sns/?utm_source=rss&utm_medium=rss&utm_campaign=iniciativa-liberal-quer-novas-regras-na-designacao-de-administradores-no-sns",
+    "published": "2026-11-29T17:00Z",
+    "source": "Diário de Viseu",
+    "source_site": "https://www.diarioviseu.pt",
+    "feed": "https://www.diarioviseu.pt/feed/",
+    "read_at": "2026-11-29T18:27:40Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Comboio histórico do Vouga regressa com oito viagens de Natal entre Aveiro e Águeda",
+    "url": "https://www.diarioviseu.pt/2026/11/29/comboio-historico-do-vouga-regressa-com-oito-viagens-de-natal-entre-aveiro-e-agueda/?utm_source=rss&utm_medium=rss&utm_campaign=comboio-historico-do-vouga-regressa-com-oito-viagens-de-natal-entre-aveiro-e-agueda",
+    "published": "2026-11-29T16:30Z",
+    "source": "Diário de Viseu",
+    "source_site": "https://www.diarioviseu.pt",
+    "feed": "https://www.diarioviseu.pt/feed/",
+    "read_at": "2026-11-29T18:27:40Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Taça de Portugal: Tondela já tem data para o jogo na Luz com o Benfica",
+    "url": "https://estacaodiariajornal.sapo.pt/taca-de-portugal-tondela-ja-tem-data-para-o-jogo-na-luz-com-o-benfica/",
+    "published": "2026-11-29T16:14Z",
+    "source": "Estação Diária Edição Jornal",
+    "source_site": "https://estacaodiariajornal.sapo.pt",
+    "feed": "https://estacaodiariajornal.sapo.pt/feed/",
+    "read_at": "2026-11-29T18:27:42Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Mosteiro do Santo Sepulcro recebeu 120 membros da Ordem de Jerusalém após cinco séculos",
+    "url": "https://viseunow.pt/mosteiro-do-santo-sepulcro-recebeu-120-membros-da-ordem-de-jerusalem-apos-cinco-seculos/",
+    "published": "2026-11-29T13:45Z",
+    "source": "Viseu Now",
+    "source_site": "https://viseunow.pt/",
+    "feed": "https://viseunow.pt/feed/",
+    "read_at": "2026-11-29T18:28:02Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Viseu: AF Viseu cria fundo de apoio aos clubes para promover o Fair Play",
+    "url": "https://estacaodiariajornal.sapo.pt/viseu-af-viseu-cria-fundo-de-apoio-aos-clubes-para-promover-o-fair-play/",
+    "published": "2026-11-29T12:07Z",
+    "source": "Estação Diária Edição Jornal",
+    "source_site": "https://estacaodiariajornal.sapo.pt",
+    "feed": "https://estacaodiariajornal.sapo.pt/feed/",
+    "read_at": "2026-11-29T18:27:42Z",
+    "mentions_place": true,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Andebol: Academia de São Pedro do Sul recebe Madeira SAD na 12.ª jornada",
+    "url": "https://estacaodiariajornal.sapo.pt/andebol-academia-de-sao-pedro-do-sul-recebe-madeira-sad-na-12-a-jornada/",
+    "published": "2026-11-29T11:25Z",
+    "source": "Estação Diária Edição Jornal",
+    "source_site": "https://estacaodiariajornal.sapo.pt",
+    "feed": "https://estacaodiariajornal.sapo.pt/feed/",
+    "read_at": "2026-11-29T18:27:42Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Andebol Feminino: Lusitano de Vildemoinhos já tem adversário para os ’16 avos’ da Taça de Portugal",
+    "url": "https://estacaodiariajornal.sapo.pt/andebol-feminino-lusitano-de-vildemoinhos-ja-tem-adversario-para-os-16-avos-da-taca-de-portugal/",
+    "published": "2026-11-29T10:18Z",
+    "source": "Estação Diária Edição Jornal",
+    "source_site": "https://estacaodiariajornal.sapo.pt",
+    "feed": "https://estacaodiariajornal.sapo.pt/feed/",
+    "read_at": "2026-11-29T18:27:42Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Município de Carregal do Sal define novas regras para os provadores das refeições escolares",
+    "url": "https://viseunow.pt/municipio-de-carregal-do-sal-define-novas-regras-para-os-provadores-das-refeicoes-escolares/",
+    "published": "2026-11-29T10:10Z",
+    "source": "Viseu Now",
+    "source_site": "https://viseunow.pt/",
+    "feed": "https://viseunow.pt/feed/",
+    "read_at": "2026-11-29T18:28:02Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Câmara Municipal de Tondela investe mais de 50 mil euros em terapias para alunos do concelho",
+    "url": "https://viseunow.pt/camara-municipal-de-tondela-investe-mais-de-50-mil-euros-em-terapias-para-alunos-do-concelho/",
+    "published": "2026-11-29T09:03Z",
+    "source": "Viseu Now",
+    "source_site": "https://viseunow.pt/",
+    "feed": "https://viseunow.pt/feed/",
+    "read_at": "2026-11-29T18:28:02Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
    {
     "title": "Futebol Feminino: Académico de Viseu e Sampedrense conhecem calendário da Taça Nacional Sub-19",
     "url": "https://estacaodiariajornal.sapo.pt/futebol-feminino-academico-de-viseu-e-sampedrense-conhecem-calendario-da-taca-nacional-sub-19/",
@@ -661,20 +804,9 @@
     "source": "Estação Diária Edição Jornal",
     "source_site": "https://estacaodiariajornal.sapo.pt",
     "feed": "https://estacaodiariajornal.sapo.pt/feed/",
-    "read_at": "2026-11-29T07:28:20Z",
+    "read_at": "2026-11-29T18:27:42Z",
     "mentions_place": true,
     "date": "2026-11-29"
-   },
-   {
-    "title": "Académico de Viseu perde com o Alverca",
-    "url": "https://www.diarioviseu.pt/2026/11/28/academico-de-viseu-perde-com-o-alverca/?utm_source=rss&utm_medium=rss&utm_campaign=academico-de-viseu-perde-com-o-alverca",
-    "published": "2026-11-28T21:07Z",
-    "source": "Diário de Viseu",
-    "source_site": "https://www.diarioviseu.pt",
-    "feed": "https://www.diarioviseu.pt/feed/",
-    "read_at": "2026-11-29T07:28:18Z",
-    "mentions_place": true,
-    "date": "2026-11-28"
    },
    {
     "title": "I Liga: Académico sofre segunda derrota consecutiva",
@@ -683,7 +815,7 @@
     "source": "Estação Diária Edição Jornal",
     "source_site": "https://estacaodiariajornal.sapo.pt",
     "feed": "https://estacaodiariajornal.sapo.pt/feed/",
-    "read_at": "2026-11-29T07:28:20Z",
+    "read_at": "2026-11-29T18:27:42Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -694,7 +826,7 @@
     "source": "Viseu Now",
     "source_site": "https://viseunow.pt/",
     "feed": "https://viseunow.pt/feed/",
-    "read_at": "2026-11-29T07:28:39Z",
+    "read_at": "2026-11-29T18:28:02Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -705,41 +837,8 @@
     "source": "Viseu Now",
     "source_site": "https://viseunow.pt/",
     "feed": "https://viseunow.pt/feed/",
-    "read_at": "2026-11-29T07:28:39Z",
+    "read_at": "2026-11-29T18:28:02Z",
     "mentions_place": true,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "CD Tondela termina com 10 jogadores",
-    "url": "https://www.diarioviseu.pt/2026/11/28/cd-tondela-termina-com-10-jogadores/?utm_source=rss&utm_medium=rss&utm_campaign=cd-tondela-termina-com-10-jogadores",
-    "published": "2026-11-28T16:37Z",
-    "source": "Diário de Viseu",
-    "source_site": "https://www.diarioviseu.pt",
-    "feed": "https://www.diarioviseu.pt/feed/",
-    "read_at": "2026-11-29T07:28:18Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Tondela: Município estabelece parceria com a Universidade Politécnica de Viseu",
-    "url": "https://estacaodiariajornal.sapo.pt/tondela-municipio-estabelece-parceria-com-a-universidade-politecnica-de-viseu/",
-    "published": "2026-11-28T16:28Z",
-    "source": "Estação Diária Edição Jornal",
-    "source_site": "https://estacaodiariajornal.sapo.pt",
-    "feed": "https://estacaodiariajornal.sapo.pt/feed/",
-    "read_at": "2026-11-29T07:28:20Z",
-    "mentions_place": true,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Futebol Feminino: Sub-19 do Tondela já têm adversárias para a 2.ª Fase",
-    "url": "https://estacaodiariajornal.sapo.pt/futebol-feminino-sub-19-do-tondela-ja-tem-adversarias-para-a-2-a-fase/",
-    "published": "2026-11-28T16:21Z",
-    "source": "Estação Diária Edição Jornal",
-    "source_site": "https://estacaodiariajornal.sapo.pt",
-    "feed": "https://estacaodiariajornal.sapo.pt/feed/",
-    "read_at": "2026-11-29T07:28:20Z",
-    "mentions_place": false,
     "date": "2026-11-28"
    },
    {
@@ -749,62 +848,7 @@
     "source": "Viseu Now",
     "source_site": "https://viseunow.pt/",
     "feed": "https://viseunow.pt/feed/",
-    "read_at": "2026-11-29T07:28:39Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Município de Carregal do Sal é \"amigo do desporto\"",
-    "url": "https://www.diarioviseu.pt/2026/11/28/municipio-de-carregal-do-sal-e-amigo-do-desporto/?utm_source=rss&utm_medium=rss&utm_campaign=municipio-de-carregal-do-sal-e-amigo-do-desporto",
-    "published": "2026-11-28T15:30Z",
-    "source": "Diário de Viseu",
-    "source_site": "https://www.diarioviseu.pt",
-    "feed": "https://www.diarioviseu.pt/feed/",
-    "read_at": "2026-11-29T07:28:18Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Plutonio com novo concerto em Alvalade",
-    "url": "https://www.diarioviseu.pt/2026/11/28/plutonio-com-novo-concerto-em-alvalade/?utm_source=rss&utm_medium=rss&utm_campaign=plutonio-com-novo-concerto-em-alvalade",
-    "published": "2026-11-28T15:15Z",
-    "source": "Diário de Viseu",
-    "source_site": "https://www.diarioviseu.pt",
-    "feed": "https://www.diarioviseu.pt/feed/",
-    "read_at": "2026-11-29T07:28:18Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Tondela e Chaves empatados ao intervalo",
-    "url": "https://www.diarioviseu.pt/2026/11/28/tondela-e-chaves-empatados-ao-intervalo/?utm_source=rss&utm_medium=rss&utm_campaign=tondela-e-chaves-empatados-ao-intervalo",
-    "published": "2026-11-28T14:59Z",
-    "source": "Diário de Viseu",
-    "source_site": "https://www.diarioviseu.pt",
-    "feed": "https://www.diarioviseu.pt/feed/",
-    "read_at": "2026-11-29T07:28:18Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Homem de 32 anos detido por suspeita de pornografia de menores",
-    "url": "https://www.diarioviseu.pt/2026/11/28/homem-de-32-anos-detido-por-suspeita-de-pornografia-de-menores/?utm_source=rss&utm_medium=rss&utm_campaign=homem-de-32-anos-detido-por-suspeita-de-pornografia-de-menores",
-    "published": "2026-11-28T14:30Z",
-    "source": "Diário de Viseu",
-    "source_site": "https://www.diarioviseu.pt",
-    "feed": "https://www.diarioviseu.pt/feed/",
-    "read_at": "2026-11-29T07:28:18Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "«Há Luz no Arbutus» leva quatro concertos de Natal a Vila Nova de Paiva este domingo",
-    "url": "https://viseunow.pt/ha-luz-no-arbutus-leva-quatro-concertos-de-natal-a-vila-nova-de-paiva-este-domingo/",
-    "published": "2026-11-28T13:55Z",
-    "source": "Viseu Now",
-    "source_site": "https://viseunow.pt/",
-    "feed": "https://viseunow.pt/feed/",
-    "read_at": "2026-11-29T07:28:39Z",
+    "read_at": "2026-11-29T18:28:02Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -815,51 +859,7 @@
     "source": "Jornal do Centro",
     "source_site": "https://www.jornaldocentro.pt",
     "feed": "https://www.jornaldocentro.pt/feed/",
-    "read_at": "2026-11-29T07:24:32Z",
-    "mentions_place": true,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Iluminação e abertura do Viseu Natal 2026",
-    "url": "https://viseunow.pt/iluminacao-e-abertura-do-viseu-natal-2026/",
-    "published": "2026-11-28T11:03Z",
-    "source": "Viseu Now",
-    "source_site": "https://viseunow.pt/",
-    "feed": "https://viseunow.pt/feed/",
-    "read_at": "2026-11-29T07:28:39Z",
-    "mentions_place": true,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Futebol: Carvalhais recebe o Resende na jornada de domingo da Divisão de Honra",
-    "url": "https://estacaodiariajornal.sapo.pt/futebol-carvalhais-recebe-o-resende-na-jornada-de-domingo-da-divisao-de-honra/",
-    "published": "2026-11-28T10:49Z",
-    "source": "Estação Diária Edição Jornal",
-    "source_site": "https://estacaodiariajornal.sapo.pt",
-    "feed": "https://estacaodiariajornal.sapo.pt/feed/",
-    "read_at": "2026-11-29T07:28:20Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Tondela: Exposição “A Magia do Natal” reúne trabalhos da comunidade na Biblioteca Municipal",
-    "url": "https://viseunow.pt/tondela-exposicao-a-magia-do-natal-reune-trabalhos-da-comunidade-na-biblioteca-municipal/",
-    "published": "2026-11-28T10:27Z",
-    "source": "Viseu Now",
-    "source_site": "https://viseunow.pt/",
-    "feed": "https://viseunow.pt/feed/",
-    "read_at": "2026-11-29T07:28:39Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Viseu: ULS reforça importância de contactar a Equipa de Saúde Familiar em caso de doença",
-    "url": "https://estacaodiariajornal.sapo.pt/viseu-uls-reforca-importancia-de-contactar-a-equipa-de-saude-familiar-em-caso-de-doenca/",
-    "published": "2026-11-28T07:31Z",
-    "source": "Estação Diária Edição Jornal",
-    "source_site": "https://estacaodiariajornal.sapo.pt",
-    "feed": "https://estacaodiariajornal.sapo.pt/feed/",
-    "read_at": "2026-11-29T07:28:20Z",
+    "read_at": "2026-11-29T18:24:11Z",
     "mentions_place": true,
     "date": "2026-11-28"
    },
@@ -870,7 +870,7 @@
     "source": "Jornal do Centro",
     "source_site": "https://www.jornaldocentro.pt",
     "feed": "https://www.jornaldocentro.pt/feed/",
-    "read_at": "2026-11-29T07:24:32Z",
+    "read_at": "2026-11-29T18:24:11Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -881,7 +881,7 @@
     "source": "Mega Hits Viseu",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-11-29T07:28:22Z",
+    "read_at": "2026-11-29T18:27:45Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -892,7 +892,7 @@
     "source": "Mega Hits Viseu",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-11-29T07:28:22Z",
+    "read_at": "2026-11-29T18:27:45Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -903,7 +903,7 @@
     "source": "Mega Hits Viseu",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-11-29T07:28:22Z",
+    "read_at": "2026-11-29T18:27:45Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -914,7 +914,7 @@
     "source": "Mega Hits Viseu",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-11-29T07:28:22Z",
+    "read_at": "2026-11-29T18:27:45Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -925,7 +925,7 @@
     "source": "Mega Hits Viseu",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-11-29T07:28:22Z",
+    "read_at": "2026-11-29T18:27:45Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -936,7 +936,7 @@
     "source": "Mega Hits Viseu",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-11-29T07:28:22Z",
+    "read_at": "2026-11-29T18:27:45Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -947,7 +947,7 @@
     "source": "Jornal do Centro",
     "source_site": "https://www.jornaldocentro.pt",
     "feed": "https://www.jornaldocentro.pt/feed/",
-    "read_at": "2026-11-29T07:24:32Z",
+    "read_at": "2026-11-29T18:24:11Z",
     "mentions_place": true,
     "date": "2026-11-27"
    },
@@ -958,7 +958,7 @@
     "source": "Jornal do Centro",
     "source_site": "https://www.jornaldocentro.pt",
     "feed": "https://www.jornaldocentro.pt/feed/",
-    "read_at": "2026-11-29T07:24:32Z",
+    "read_at": "2026-11-29T18:24:11Z",
     "mentions_place": true,
     "date": "2026-11-27"
    },
@@ -969,7 +969,7 @@
     "source": "Jornal do Centro",
     "source_site": "https://www.jornaldocentro.pt",
     "feed": "https://www.jornaldocentro.pt/feed/",
-    "read_at": "2026-11-29T07:24:32Z",
+    "read_at": "2026-11-29T18:24:11Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -980,7 +980,7 @@
     "source": "Jornal do Centro",
     "source_site": "https://www.jornaldocentro.pt",
     "feed": "https://www.jornaldocentro.pt/feed/",
-    "read_at": "2026-11-29T07:24:32Z",
+    "read_at": "2026-11-29T18:24:11Z",
     "mentions_place": false,
     "date": "2026-11-27"
    }
