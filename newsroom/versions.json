@@ -1,5 +1,13 @@
 [
   {
+    "version": "v0.1.2505",
+    "date": "2026-11-29",
+    "time": "2026-11-29T21:28:41Z",
+    "what": "accountant.c@AgentiCCells.dinis: conductor.c third session ends (~626k, 54.05 in 20 h); C weekly warning lifted",
+    "by": "accountant.c@AgentiCCells.dinis",
+    "from": "2214e67e6"
+  },
+  {
     "version": "v0.1.2504",
     "date": "2026-11-29",
     "time": "2026-11-29T20:40:26Z",
