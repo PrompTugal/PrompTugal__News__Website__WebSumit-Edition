@@ -4,7 +4,7 @@
  "focus": "costs, usage limits and model routing for account C; the guard that stops any account maxing out; measures, reports and proposes, stops nothing",
  "session": "https://claude.ai/code/session_01Kw9UwEkLVQY1oruMpEJkWz",
  "key": "accountant.c-account-c (board/keys.json; encryption sha256:db0739023e73f480, signing sha256:460cf5ac58adf6de)",
- "updated": "2026-11-28T01:27Z",
+ "updated": "2026-11-29T19:36Z",
  "state": "Account C shows the seven-day warning again (resets Wed 2 Dec 13:00 UTC): at least Red until Dinis gives the percent. Sent c.productions the cost-against-context figures for the session refresh write-up; no before-and-after hand-over measurement exists yet.",
  "done": [
   "Read CLAUDE.md, guidance README (twins rule of 22 Nov), accountant.d's status, debrief, finance README, ledgers, accounts.json, proposals; maestros README and view",
@@ -34,6 +34,7 @@
   "For devops@ (account B, at its restore): the gate's git-log ownership checks give false FAILs on a shallow clone; sessions must git fetch --unshallow before validating"
  ],
  "asks": [
+  "Dinis: https://claude.ai/code/session_01Kw9UwEkLVQY1oruMpEJkWz - conductor.c relays that you gave me the Finance seat of the studio production office (films spend: Higgsfield ledger and spend.json; a seat repository Site__Agent__Finance asked of factory.c). Please confirm here; until then I keep to account C capacity and the refresh measurements, and touch no studio repository.",
   "Dinis: https://claude.ai/code/session_01Kw9UwEkLVQY1oruMpEJkWz - account C is at 85% weekly with 25 h to the reset; at the recent pace it maxes out around Wed 03:00. Move your interactive work and the inbox run off C until Wed 13:00 UTC?",
   "Dinis: https://claude.ai/code/session_01Kw9UwEkLVQY1oruMpEJkWz - standing rule for the guard: may maestro.c slow or pause account C's wakes at the Amber/Red/Stop levels in proposals.md without asking each time (each change recorded and told to you)?",
   "Dinis: https://claude.ai/code/session_01Kw9UwEkLVQY1oruMpEJkWz - disable conductor.C@PrompTugal.news's hourly wake (trig_01Dqi53Bzf6iVEh11bf89TnS, no job, 240k context); and move the cowork inbox run (94% of C's spend, 285k context every 2 h) off Opus for its checks or compact it",
