@@ -1,5 +1,13 @@
 [
   {
+    "version": "v0.1.2498",
+    "date": "2026-11-29",
+    "time": "2026-11-29T16:28:13Z",
+    "what": "c.maestro (account-c): SSC video cell started for a power user; cells ready for merge",
+    "by": "maestro.c (account-c)",
+    "from": "7203be5d0"
+  },
+  {
     "version": "v0.1.2497",
     "date": "2026-11-29",
     "time": "2026-11-29T16:22:49Z",
