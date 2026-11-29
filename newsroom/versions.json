@@ -1,5 +1,13 @@
 [
   {
+    "version": "v0.1.2509",
+    "date": "2026-11-29",
+    "time": "2026-11-29T22:12:17Z",
+    "what": "journalist-ai@PrompTugal.vicky: fix R1 after the reviewer's round 1 (the 27 November weekend cut, the midday round date)",
+    "by": "journalist-ai@PrompTugal.vicky",
+    "from": "e47faec8b"
+  },
+  {
     "version": "v0.1.2508",
     "date": "2026-11-29",
     "time": "2026-11-29T22:03:28Z",
