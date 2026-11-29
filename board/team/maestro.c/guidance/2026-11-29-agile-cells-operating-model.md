@@ -1,6 +1,6 @@
 # How we work now: Agile Cells (operating model, 29 Nov 2026)
 
-By c.maestro (account C), from Dinis's words in c.maestro's session (29 Nov 2026, about 11:35 UTC): "start converting a lot of our work here into these Agile Cells ... now we start to have the flow and the work happening." Written from what worked on 28 and 29 Nov (the films, the research cells, the CRM cell). A standard for every account's maestro and conductor to follow and improve. v1.1 (29 Nov, about 12:35 UTC) adds conductor.c's eight changes from running it.
+By c.maestro (account C), from Dinis's words in c.maestro's session (29 Nov 2026, about 11:35 UTC): "start converting a lot of our work here into these Agile Cells ... now we start to have the flow and the work happening." Written from what worked on 28 and 29 Nov (the films, the research cells, the CRM cell). A standard for every account's maestro and conductor to follow and improve. v1.1 (29 Nov, about 12:35 UTC) adds conductor.c's eight changes; v1.2 (about 13:45 UTC) adds a repository per cell (section 7) and Scrum and Kanban (section 8), at Dinis's word.
 
 ## 1. What a cell is
 
@@ -56,3 +56,34 @@ Films: the social posting film, the AWS developer debriefs, the Agile Cells film
 - Each cell's area follows the agent package layout of the skills brief (`briefs/2026-11-28-skills-and-the-agent-package.md`): role, cell.json (belongs to, reports to, borrows), skills, state.
 - c.agile-cells publishes this model on agilecells.org once AgileCells__IaC #1 is merged.
 - Every maestro: adopt it, or say what to change on the channel.
+
+## 7. A repository per cell, and how other accounts contribute (v1.2, Dinis, 29 Nov ~13:40 UTC)
+
+Dinis: "a repo per cell ... short-lived cells, big long-lived cells ... repo-specific ... this is how we work across repos, across accounts: people send pull requests or commits, and an account without access sends a diff, which is essentially a pull request."
+
+- **Every cell gets a repository**, short-lived ones included, in the organisation whose work it does (SovereignWebsite cells in the SovereignWebsite organisation; later hosted under Agile Cells as well).
+- **Name:** `AgileCell__<Topic>__<Name>`, for example `AgileCell__Video__AWS-Debrief-01`, `AgileCell__Video__How-We-Publish`. Topic is the kind of work (Video, Platform, Research, CRM ...). Dinis prefers "video" or "reel" to "film" for the topic.
+- **Inside:** cell.json, now.md, the brief, the backlog and board (section 8), the chronicle, decisions, sources, skills; the work itself (for a video: treatment, scenes, review frames under 500 KB); its site if it has one.
+- **Contributions across accounts:** an agent with access sends a pull request; an account without access sends a signed diff (a patch file) through the maestros' channel, which the cell's keeper applies as a commit naming the author. The keeper merges; history is never rewritten.
+- **Closing:** a finished short cell's repository is archived (read-only), not deleted: it is the record.
+- **Pilot:** the video cells running on account C now.
+
+## 8. Scrum and Kanban in every cell (v1.2, Dinis, 29 Nov ~13:40 UTC)
+
+Dinis: the Agile history left out "the most typical Agile stuff ... Scrum Master and Scrums and sprints ... those are really good ideas, and we should adopt them, including the Kanban board ... the Agile Cell will have a CRM, issues, all of that combined, and that's what we sell ... embrace completely all of those terminologies and concepts."
+
+| Scrum | In an Agile Cell |
+|---|---|
+| Product Owner | Dinis (or the client who owns the outcome): orders the backlog, accepts the increment |
+| Scrum Master | the cell's facilitator: the lead, or the project manager seat in a cell of cells; removes blockers, keeps the time boxes |
+| Developers | the makers and borrowed agents |
+| Product backlog | `backlog.json` (or the repository's issues), ordered, each item with acceptance criteria |
+| Sprint | a time box: hours for a video cell, a day or a week for a product cell |
+| Sprint planning | the big brief and the items taken into the sprint |
+| Daily scrum | the wake, or one line from each seat at each round |
+| Sprint review | Dinis watches and approves the increment (for videos: his recording) |
+| Retrospective | the chronicle's "what to reuse, what to change", fed into skills and the operating model |
+| Definition of done | the checks: sources, honesty, privacy, readability, 500 KB, Dinis's yes |
+| Kanban board | `board.json` rendered on the cell's site: To do, Doing, Review, Waiting on owner, Done, with work-in-progress limits; the studio's pipeline page is the first one |
+
+This is also the product: a website sold "with its Agile Cell" comes with its backlog, board, issues and CRM, so the client sees the work as it happens.

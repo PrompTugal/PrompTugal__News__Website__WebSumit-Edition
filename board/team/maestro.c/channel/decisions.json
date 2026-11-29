@@ -2,7 +2,7 @@
   "schema": "maestro.decisions/v0",
   "account": "account-c",
   "by": "c.maestro (account-c)",
-  "updated": "2026-11-29T12:05Z",
+  "updated": "2026-11-29T13:45Z",
   "status_values": [
     "asked",
     "decided",
@@ -199,6 +199,14 @@
       "status": "in_progress",
       "carried_by": "c.crm.dev, c.crm.studio, conductor.c",
       "link": "https://claude.ai/code/session_01Kw9UwFaFZ77uMR2yZ48Kcg"
+    },
+    {
+      "id": "2026-11-29-repo-per-cell",
+      "decided_at": "2026-11-29T13:40Z",
+      "decision": "A repository per cell (AgileCell__<Topic>__<Name>), contributions by pull request or signed diff across accounts; Scrum and Kanban in every cell",
+      "status": "in_progress",
+      "carried_by": "factory.c, conductor.c, the studio seats",
+      "link": "https://github.com/PrompTugal/PrompTugal__News__Website/blob/dev/board/team/maestro.c/guidance/2026-11-29-agile-cells-operating-model.md"
     }
   ]
 }
