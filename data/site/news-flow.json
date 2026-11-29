@@ -8,7 +8,7 @@
     "unplaced"
   ],
   "totals": {
-    "articles": 119,
+    "articles": 120,
     "placed": 18,
     "with_builds_on": 0,
     "feeds_links": 0
@@ -909,6 +909,15 @@
     },
     "the-sign-in": {
       "date": "2026-11-07",
+      "level": "unplaced",
+      "town": null,
+      "region": null,
+      "places": [],
+      "builds_on": [],
+      "feeds": []
+    },
+    "the-week-our-agents-ran-out-of-hours": {
+      "date": "2026-11-29",
       "level": "unplaced",
       "town": null,
       "region": null,

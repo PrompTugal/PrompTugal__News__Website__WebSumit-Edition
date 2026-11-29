@@ -9,7 +9,7 @@
   ],
   "totals": {
     "stories_distinct": 299,
-    "articles_total": 119,
+    "articles_total": 120,
     "articles_placed": 18,
     "spanning_stories": 11,
     "undated": {
@@ -42,7 +42,7 @@
       },
       "unplaced": {
         "stories": 0,
-        "articles": 101
+        "articles": 102
       }
     }
   },
@@ -7599,11 +7599,12 @@
       },
       "unplaced": {
         "stories": 0,
-        "articles": 2,
+        "articles": 3,
         "story_ids": [],
         "article_ids": [
           "how-an-ai-agent-changes-jobs",
-          "portugal-ai-gigafactory-plan-eu-call"
+          "portugal-ai-gigafactory-plan-eu-call",
+          "the-week-our-agents-ran-out-of-hours"
         ]
       }
     }

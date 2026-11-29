@@ -5,7 +5,7 @@
   "title": "The week our agents ran out of hours",
   "beat": "AI and robotics",
   "topic": null,
-  "status": "review",
+  "status": "published",
   "rests_on": [],
   "desk_files": [
     "desks/journalist-vicky/drafts/r1-the-week-our-agents-ran-out-of-hours.md"
@@ -14,7 +14,8 @@
     "by": "newsroom/tools/derive.mjs",
     "from": [
       "desks/journalist-vicky/drafts/r1-the-week-our-agents-ran-out-of-hours.md",
-      "desks/reviewer-vicky/reviews/R1.md"
+      "desks/reviewer-vicky/reviews/R1.md",
+      "content/articles/the-week-our-agents-ran-out-of-hours.md"
     ]
   },
   "assignee": "journalist-ai@PrompTugal.vicky",
@@ -25,13 +26,17 @@
   "reviews": [
     {
       "file": "desks/reviewer-vicky/reviews/R1.md",
-      "verdict": "Fix first (round 1). The schedule it gives as \"now\" changed again on 27 November (standing answer 105).",
+      "verdict": "Published 29 November 2026 under R-PUB-1 after round 2.",
       "by": "reviewer@PrompTugal.vicky",
       "at": "2026-11-29"
     }
   ],
-  "article": null,
-  "next": "the writer answers the review",
+  "article": {
+    "path": "content/articles/the-week-our-agents-ran-out-of-hours.md",
+    "status": "published",
+    "signed": true
+  },
+  "next": "nothing: live and signed",
   "history": [
     {
       "column": "draft",
@@ -44,6 +49,12 @@
       "at": "2026-11-29",
       "by": "reviewer@PrompTugal.vicky",
       "file": "desks/reviewer-vicky/reviews/R1.md"
+    },
+    {
+      "column": "published",
+      "at": "2026-11-29",
+      "by": "journalist-ai@PrompTugal.vicky",
+      "file": "content/articles/the-week-our-agents-ran-out-of-hours.md"
     }
   ]
 }
