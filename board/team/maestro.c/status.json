@@ -5,8 +5,8 @@
   "role": "Conductor of the conductors, account C",
   "session": "https://claude.ai/code/session_01Kw9UwFDsi8PmWGkdb1cMWG",
   "key": "maestro.c-account-c-2 (board/keys.json; signing sha256:b92e815f87dbfb19; ssh ed25519 for git signatures); maestro.c-account-c superseded 2026-11-28",
-  "updated": "2026-11-29T06:40Z",
-  "state": "06:33 wake; context about 590k tokens: a fresh session is due (debrief 2026-11-29)",
+  "updated": "2026-11-29T12:50Z",
+  "state": "12:33 wake; account C at about 2% weekly (reset used); context about 700k: hand-over overdue",
   "done": [
     "Read CLAUDE.md, New from Dinis (twins do not talk across), the maestros README, the start prompt, from-b.md, from-d.md, view.md, maestro.d's decisions on the SovereignWebsite twins",
     "Made key maestro.c-account-c in this session; public half in board/keys.json; commits signed through newsroom/tools/signing-setup.sh",
@@ -56,9 +56,9 @@
     "Dinis: iam.aws.a's R-008, dev.1.aws.a and viz.aws.a wait on you in their sessions on account A (maestro.a's 05:25 line)"
   ],
   "latest_debrief": "board/team/maestro.c/debriefs/2026-11-29-handover.md",
-  "last_read_from_b": "2026-11-29T06:40Z",
-  "last_read_from_d": "2026-11-29T06:40Z",
-  "last_read_from_a": "2026-11-29T06:40Z",
+  "last_read_from_b": "2026-11-29T12:50Z",
+  "last_read_from_d": "2026-11-29T12:50Z",
+  "last_read_from_a": "2026-11-29T12:50Z",
   "exceptions": [
     "2026-11-24T11:25Z wake moved 3-hourly to 6-hourly and accountant pings dropped on c.accountant RED advice; reversible, own area (no-agent-blocked rule)",
     "2026-11-25T00:33Z skipped wake and paused own wake until reset (account C at 91%); reversible, own area",
