@@ -5,7 +5,7 @@
   "title": "Update to S64: the government's own wording on Amalia's new phase",
   "beat": "Portugal",
   "topic": null,
-  "status": "draft",
+  "status": "review",
   "rests_on": [
     "evidence:v-govpt-council-ministers-4-sep-amalia"
   ],
@@ -16,7 +16,8 @@
     "by": "newsroom/tools/derive.mjs",
     "from": [
       "desks/curator/2026-11-29-0750.json",
-      "desks/journalist-vicky/drafts/S89-amalia-government-wording-update.md"
+      "desks/journalist-vicky/drafts/S89-amalia-government-wording-update.md",
+      "desks/reviewer-vicky/reviews/S89.md"
     ]
   },
   "assignee": "journalist-portugal@PrompTugal.vicky",
@@ -24,10 +25,23 @@
   "held": null,
   "draft": "desks/journalist-vicky/drafts/S89-amalia-government-wording-update.md",
   "check": null,
-  "reviews": [],
+  "reviews": [
+    {
+      "file": "desks/reviewer-vicky/reviews/S89.md",
+      "verdict": null,
+      "by": null,
+      "at": null
+    }
+  ],
   "article": null,
-  "next": "the fact-check: every fact re-opened at its source",
+  "next": "the writer answers the review",
   "history": [
+    {
+      "column": "review",
+      "at": null,
+      "by": null,
+      "file": "desks/reviewer-vicky/reviews/S89.md"
+    },
     {
       "column": "idea",
       "at": "2026-11-29T07:50Z",
