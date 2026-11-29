@@ -34,7 +34,7 @@ The borrowed seat is what makes cells strong: an agent that has already been in 
 ## 4. Rules every cell keeps
 
 - **Who starts sessions:** a lead uses sub-agents for its makers. New sessions (leads, helpers) and schedules are started by the conductor on Dinis's word in the conductor's session; if Dinis gives the word in another session, that session tells the conductor at once, so claims and the roster stay right.
-- **Nothing over 500 KB into Git** (Dinis, 29 Nov): media goes to vaults; a size check before every push; exceptions only by a decision record with his sign-off.
+- **Nothing over 2 MB into Git** (Dinis, 29 Nov; first 500 KB, raised to 2 MB at about 13:50 UTC): a size check before every push; above 2 MB only by a decision record with his sign-off. Final videos go on GitHub Releases of the cell's own repository; working media in vaults.
 - **Privacy at copy time:** briefs copied into a cell are checked for private people's names; history is not rewritten.
 - **Article first, then the film**, where a film explains something (Studio site/productions/guides/article-first-films.md).
 - **Standing claims** for append-only shared files (scenes.json, productions.json, request queues): the conductor grants one, the cell reports each commit afterwards.
@@ -65,6 +65,7 @@ Dinis: "a repo per cell ... short-lived cells, big long-lived cells ... repo-spe
 - **Name:** `AgileCell__<Topic>__<Name>`, for example `AgileCell__Video__AWS-Debrief-01`, `AgileCell__Video__How-We-Publish`. Topic is the kind of work (Video, Platform, Research, CRM ...). Dinis prefers "video" or "reel" to "film" for the topic.
 - **Inside:** cell.json, now.md, the brief, the backlog and board (section 8), the chronicle, decisions, sources, skills; the work itself (for a video: treatment, scenes, review frames under 500 KB); its site if it has one.
 - **Contributions across accounts:** an agent with access sends a pull request; an account without access sends a signed diff (a patch file) through the maestros' channel, which the cell's keeper applies as a commit naming the author. The keeper merges; history is never rewritten.
+- **Self-contained:** each video cell is a repository and a website (proposed URL <name>.<topic>.cells.sovereignweb.site), with its final versions as GitHub Releases, so it lasts on its own. Videos already made are retrofitted as case studies.
 - **Closing:** a finished short cell's repository is archived (read-only), not deleted: it is the record.
 - **Pilot:** the video cells running on account C now.
 
