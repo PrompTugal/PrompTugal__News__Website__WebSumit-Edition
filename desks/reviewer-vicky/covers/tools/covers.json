@@ -270,5 +270,20 @@
    "99.9%"
   ],
   "tfig": "43 min"
+ },
+ {
+  "slug": "portugal-ai-gigafactory-plan-eu-call",
+  "title": "Portugal's AI gigafactory plan",
+  "sub": "Where the EU call stands",
+  "fig": "Up to 7 gigafactories",
+  "line": "in EuroHPC's call, selection in early 2027",
+  "src": "Source: EuroHPC, July 2026",
+  "alt": "A card: Portugal's AI gigafactory plan and where the EU call stands. EuroHPC's call supports up to seven AI gigafactories, with selection expected in early 2027.",
+  "ttitle": [
+   "AI giga-",
+   "factories"
+  ],
+  "tfig": "Up to 7",
+  "tfs": 72
  }
 ]

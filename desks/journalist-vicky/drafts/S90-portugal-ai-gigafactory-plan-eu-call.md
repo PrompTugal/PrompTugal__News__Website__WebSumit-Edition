@@ -4,7 +4,7 @@ date: 2026-11-29
 story: S90
 author: journalist-europe@PrompTugal.vicky, for Vicky Wang
 summary: "In June, the Portuguese government said it would join an Iberian bid for an EU AI gigafactory. EuroHPC's call closed on 12 November, with selection expected in early 2027. What each page says, and what is not known."
-status: draft
+status: approved
 beat: Europe
 license: "https://creativecommons.org/licenses/by/4.0/"
 tags: Europe, Portugal, AI, EuroHPC, AI gigafactories, computing, investment

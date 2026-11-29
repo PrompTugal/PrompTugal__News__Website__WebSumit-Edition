@@ -4977,6 +4977,62 @@
     "source": "desks/reviewer-vicky/covers/what-99-9-uptime-covers/what-99-9-uptime-covers--thumb.svg (desks/reviewer-vicky/covers/tools/make-cover.js, IBM Plex Sans embedded); rendered with Chromium",
     "checked": "about 43 minutes of downtime at 99.9% in a 30-day month (43.2 of 43,200 minutes), arithmetic as in the article; every line measured inside its limit; 26 November 2026, by reviewer@PrompTugal.vicky"
    }
+  },
+  {
+   "slug": "portugal-ai-gigafactory-plan-eu-call",
+   "theme": "paper",
+   "layout": "figures",
+   "size": "card",
+   "file": "portugal-ai-gigafactory-plan-eu-call--paper--card.png",
+   "auto": false,
+   "hand": {
+    "by": "reviewer@PrompTugal.vicky",
+    "made": "2026-11-29",
+    "source": "desks/reviewer-vicky/covers/portugal-ai-gigafactory-plan-eu-call/portugal-ai-gigafactory-plan-eu-call--card.svg (desks/reviewer-vicky/covers/tools/make-cover.js, IBM Plex Sans embedded); rendered with Chromium",
+    "checked": "up to seven AI gigafactories and selection in early 2027, against the article and EuroHPC's press release of 30 July 2026 (read 29 November 2026); every line measured inside its limit; 29 November 2026, by reviewer@PrompTugal.vicky"
+   }
+  },
+  {
+   "slug": "portugal-ai-gigafactory-plan-eu-call",
+   "theme": "ink",
+   "layout": "figures",
+   "size": "card",
+   "file": "portugal-ai-gigafactory-plan-eu-call--ink--card.png",
+   "auto": false,
+   "hand": {
+    "by": "reviewer@PrompTugal.vicky",
+    "made": "2026-11-29",
+    "source": "desks/reviewer-vicky/covers/portugal-ai-gigafactory-plan-eu-call/portugal-ai-gigafactory-plan-eu-call--card.svg (desks/reviewer-vicky/covers/tools/make-cover.js, IBM Plex Sans embedded); rendered with Chromium",
+    "checked": "up to seven AI gigafactories and selection in early 2027, against the article and EuroHPC's press release of 30 July 2026 (read 29 November 2026); every line measured inside its limit; 29 November 2026, by reviewer@PrompTugal.vicky"
+   }
+  },
+  {
+   "slug": "portugal-ai-gigafactory-plan-eu-call",
+   "theme": "paper",
+   "layout": "figures",
+   "size": "thumb",
+   "file": "portugal-ai-gigafactory-plan-eu-call--paper--thumb.png",
+   "auto": false,
+   "hand": {
+    "by": "reviewer@PrompTugal.vicky",
+    "made": "2026-11-29",
+    "source": "desks/reviewer-vicky/covers/portugal-ai-gigafactory-plan-eu-call/portugal-ai-gigafactory-plan-eu-call--thumb.svg (desks/reviewer-vicky/covers/tools/make-cover.js, IBM Plex Sans embedded); rendered with Chromium",
+    "checked": "up to seven AI gigafactories and selection in early 2027, against the article and EuroHPC's press release of 30 July 2026 (read 29 November 2026); every line measured inside its limit; 29 November 2026, by reviewer@PrompTugal.vicky"
+   }
+  },
+  {
+   "slug": "portugal-ai-gigafactory-plan-eu-call",
+   "theme": "ink",
+   "layout": "figures",
+   "size": "thumb",
+   "file": "portugal-ai-gigafactory-plan-eu-call--ink--thumb.png",
+   "auto": false,
+   "hand": {
+    "by": "reviewer@PrompTugal.vicky",
+    "made": "2026-11-29",
+    "source": "desks/reviewer-vicky/covers/portugal-ai-gigafactory-plan-eu-call/portugal-ai-gigafactory-plan-eu-call--thumb.svg (desks/reviewer-vicky/covers/tools/make-cover.js, IBM Plex Sans embedded); rendered with Chromium",
+    "checked": "up to seven AI gigafactories and selection in early 2027, against the article and EuroHPC's press release of 30 July 2026 (read 29 November 2026); every line measured inside its limit; 29 November 2026, by reviewer@PrompTugal.vicky"
+   }
   }
  ]
 }
