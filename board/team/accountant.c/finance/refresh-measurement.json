@@ -170,8 +170,30 @@
     "phase": "after +0 (started 01:24Z under the standing refresh rule)",
     "context_tokens": 0,
     "api_equiv_usd_lifetime": 0
+   },
+   {
+    "at": "2026-11-29T21:24Z",
+    "phase": "end of the third session (+20 h), being refreshed",
+    "model": "claude-opus-5-5 throughout",
+    "context_tokens": 625865,
+    "cache_read_tokens": 127874175,
+    "cache_write_tokens": 3106301,
+    "output_tokens": 176711,
+    "api_equiv_usd_lifetime": 54.05,
+    "note": "~2.7 an hour over 20 h on one model; context 0 to ~626k in 20 h"
    }
   ],
   "plan": "+1 h, +6 h, +24 h on its pings"
+ },
+ "fifth": {
+  "agent": "conductor.c, third refresh (fourth session)",
+  "readings": [
+   {
+    "at": "2026-11-29T21:23Z",
+    "phase": "after +0",
+    "context_tokens": 0,
+    "api_equiv_usd_lifetime": 0
+   }
+  ]
  }
 }

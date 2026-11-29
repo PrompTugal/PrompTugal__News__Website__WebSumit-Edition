@@ -158,6 +158,15 @@
    "sessions_blocked": null,
    "api_equiv_usd_lifetime_read": null,
    "notes": "Weekly limit near again (warning signal, percent not exposed). maestro.c lifetime 246.02 at 845k context (after an automatic compaction), no hand-over yet. Treat C as at least Red until Dinis gives the percent."
+  },
+  {
+   "at": "2026-11-29T21:24Z",
+   "account": "C",
+   "source": "read",
+   "five_hour_status": "allowed",
+   "five_hour_resets_utc": "2026-11-29T22:10Z",
+   "weekly_percent": null,
+   "notes": "rate_limit_info shows five_hour allowed again, no seven_day warning (it showed allowed_warning from 24 Nov to at least 29 Nov 02:25). The weekly reset is still Wed 2 Dec 13:00Z; the warning lifting suggests usage fell back below its threshold, not a reset. A percent from Dinis would confirm."
   }
  ]
 }
