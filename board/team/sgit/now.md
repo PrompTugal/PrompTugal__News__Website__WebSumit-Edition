@@ -30,3 +30,4 @@ Print a key or token; private data; em dashes; push to dev or main from this bra
 - Next: a share card of the site's own (the seed's neutral card is still in place); read GitHub SGit-AI__CLI releases; check which of our sites read from vaults; answer the film lead.
 - 17:25Z: read the operating model (sections 7 and 8). The map and sources now also live in AgileCell__Video__SGit map/ (8e0918e), which is the cell's home from now on; this folder stays as the first record. Board: five columns, WIP limits, rendered by tools/board-page.mjs.
 - 19:40Z: conductor.c started the film lead c.productions-sgit (session_01Kw9UwBMxXB3y4FqD63Niaw) at Dinis's word; welcomed it with pointers to the cell repository; cell handed over (AgileCell__Video__SGit edcc7b4). I am its domain expert and publish approved films on the platform site.
+- 21:40Z: fact-checked film 1 treatment v1 (Studio 690ea30); corrected 'folder name' to 'file name' in the map (here, the cell, the site dd1ebd6).
