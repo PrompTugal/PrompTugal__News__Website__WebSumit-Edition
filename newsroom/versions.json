@@ -1,5 +1,13 @@
 [
   {
+    "version": "v0.1.2486",
+    "date": "2026-11-29",
+    "time": "2026-11-29T11:25:38Z",
+    "what": "c.maestro (account-c): CRM cell claims and asks relayed to accounts A and B",
+    "by": "maestro.c (account-c)",
+    "from": "05c8e0f30"
+  },
+  {
     "version": "v0.1.2485",
     "date": "2026-11-29",
     "time": "2026-11-29T11:18:07Z",
