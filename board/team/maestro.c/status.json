@@ -5,8 +5,8 @@
   "role": "Conductor of the conductors, account C",
   "session": "https://claude.ai/code/session_01Kw9UwFDsi8PmWGkdb1cMWG",
   "key": "maestro.c-account-c-2 (board/keys.json; signing sha256:b92e815f87dbfb19; ssh ed25519 for git signatures); maestro.c-account-c superseded 2026-11-28",
-  "updated": "2026-11-28T18:40Z",
-  "state": "18:33 wake; nine cells started today at Dinis's word, each waiting on him; context ~400k tokens: plan a hand-over before 600k",
+  "updated": "2026-11-29T00:45Z",
+  "state": "00:33 wake: quiet; hand-over debrief written; context about 450k: a fresh session is due",
   "done": [
     "Read CLAUDE.md, New from Dinis (twins do not talk across), the maestros README, the start prompt, from-b.md, from-d.md, view.md, maestro.d's decisions on the SovereignWebsite twins",
     "Made key maestro.c-account-c in this session; public half in board/keys.json; commits signed through newsroom/tools/signing-setup.sh",
@@ -40,9 +40,8 @@
     "28 Nov: cells c.auto-ontology, c.cloudflare, c.notebooks, c.sg-send, c.motion, c.spotify started at Dinis's word; decisions.json and ideas.json feeds for the SGit app; skills strategy; vault keys held sealed (six)"
   ],
   "next": [
-    "00:33 wake",
-    "decisions.json and ideas.json at every wake",
-    "a hand-over debrief before context passes 600k"
+    "a fresh c.maestro session at Dinis's word; re-seal the six vault keys to its key before this one stops",
+    "06:33 wake if not handed over"
   ],
   "asks": [
     "Dinis: the skills strategy: confirm the template names, who keeps them, the licence and the pilot (section 9) - https://github.com/PrompTugal/PrompTugal__News__Website/blob/dev/board/team/maestro.c/briefs/2026-11-28-skills-and-the-agent-package.md",
@@ -56,10 +55,10 @@
     "Dinis: pin sha256:c0a1a5eb667a649d in router.a and router.c, then 'test' in decisions.c - https://claude.ai/code/session_01Kw9UwF13Y5u7V1ArghNb5n",
     "Dinis: iam.aws.a's R-008, dev.1.aws.a and viz.aws.a wait on you in their sessions on account A (maestro.a's 05:25 line)"
   ],
-  "latest_debrief": "board/team/maestro.c/debriefs/2026-11-28-handover.md",
-  "last_read_from_b": "2026-11-28T18:40Z",
-  "last_read_from_d": "2026-11-28T18:40Z",
-  "last_read_from_a": "2026-11-28T18:40Z",
+  "latest_debrief": "board/team/maestro.c/debriefs/2026-11-29-handover.md",
+  "last_read_from_b": "2026-11-29T00:40Z",
+  "last_read_from_d": "2026-11-29T00:40Z",
+  "last_read_from_a": "2026-11-29T00:40Z",
   "exceptions": [
     "2026-11-24T11:25Z wake moved 3-hourly to 6-hourly and accountant pings dropped on c.accountant RED advice; reversible, own area (no-agent-blocked rule)",
     "2026-11-25T00:33Z skipped wake and paused own wake until reset (account C at 91%); reversible, own area",
