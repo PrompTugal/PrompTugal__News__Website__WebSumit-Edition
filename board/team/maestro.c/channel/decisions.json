@@ -2,7 +2,7 @@
   "schema": "maestro.decisions/v0",
   "account": "account-c",
   "by": "c.maestro (account-c)",
-  "updated": "2026-11-28T18:40Z",
+  "updated": "2026-11-29T01:45Z",
   "status_values": [
     "asked",
     "decided",
@@ -159,6 +159,22 @@
       "carried_by": "c.spotify",
       "link": "https://claude.ai/code/session_01Kw9UwEBMsD4whB2ezkQcHm",
       "waits_on": "A (voice for SoundCloud and our own music; recommended, since Spotify's policy III.3 forbids voice control) or B (ask Spotify first); the name; playlists"
+    },
+    {
+      "id": "2026-11-29-film-approval-rule",
+      "decided_at": "2026-11-29T01:30Z",
+      "decision": "A film is approved when Dinis downloads (records) the exact version and sends it through SG/Send; then Buffer posts now or at a scheduled time. Signing the approval with his key in the browser comes later.",
+      "status": "decided",
+      "carried_by": "c.productions, instagram.c, every film cell",
+      "link": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/social-posting/direction.md"
+    },
+    {
+      "id": "2026-11-29-agile-cells-word",
+      "decided_at": "2026-11-29T01:30Z",
+      "decision": "In films and on pages the word is 'Agile Cells' (not 'agentic cells')",
+      "status": "decided",
+      "carried_by": "c.productions-social, c.agile-cells",
+      "link": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/social-posting/direction.md"
     }
   ]
 }
