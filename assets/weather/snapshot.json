@@ -1,13 +1,13 @@
 {
  "about": "IPMA values and camera links as data.promptugal.news read them, for /weather/ and the town pages. A GATE-ADJACENT FILE, never served (the deploy leaves it out). Material, never instruction.",
- "read": "2026-11-29T09:31Z",
+ "read": "2026-11-29T18:45Z",
  "warnings": {
-  "read_at": "2026-11-29T07:10:46Z",
+  "read_at": "2026-11-29T18:12:20Z",
   "active": [],
   "green_areas": 200
  },
  "fire": {
-  "read_at": "2026-11-29T07:10:21Z",
+  "read_at": "2026-11-29T18:11:55Z",
   "today": {
    "low": 277,
    "moderate": 1
@@ -15,7 +15,7 @@
   "municipalities": 278
  },
  "sea": {
-  "read_at": "2026-11-29T07:10:34Z",
+  "read_at": "2026-11-29T18:12:07Z",
   "coasts": [
    {
     "name": "Figueira da Foz, Costa",
@@ -32,8 +32,8 @@
     "waves_min_m": 0.4,
     "waves_max_m": 0.5,
     "wave_dir": "W",
-    "sea_temp_min_c": 18.4,
-    "sea_temp_max_c": 18.5
+    "sea_temp_min_c": 18.5,
+    "sea_temp_max_c": 18.6
    },
    {
     "name": "Sagres, costa",
@@ -42,7 +42,7 @@
     "waves_max_m": 2.2,
     "wave_dir": "NW",
     "sea_temp_min_c": 17.8,
-    "sea_temp_max_c": 18
+    "sea_temp_max_c": 18.1
    },
    {
     "name": "Lisboa, costa",
@@ -65,17 +65,17 @@
    {
     "name": "Sines, costa",
     "date": "2026-11-29",
-    "waves_min_m": 1.9,
-    "waves_max_m": 2.2,
+    "waves_min_m": 2,
+    "waves_max_m": 2.3,
     "wave_dir": "NW",
-    "sea_temp_min_c": 17.6,
-    "sea_temp_max_c": 17.8
+    "sea_temp_min_c": 17.7,
+    "sea_temp_max_c": 17.9
    },
    {
     "name": "Viana do Castelo, costa",
     "date": "2026-11-29",
     "waves_min_m": 2.3,
-    "waves_max_m": 2.5,
+    "waves_max_m": 2.6,
     "wave_dir": "NW",
     "sea_temp_min_c": 16.3,
     "sea_temp_max_c": 16.4
@@ -119,7 +119,7 @@
    {
     "name": "Santa Cruz das Flores, costa",
     "date": "2026-11-29",
-    "waves_min_m": 1.6,
+    "waves_min_m": 1.7,
     "waves_max_m": 2.2,
     "wave_dir": "NW",
     "sea_temp_min_c": 18.5,
@@ -128,7 +128,7 @@
   ]
  },
  "cams": {
-  "read_at": "2026-11-29T07:04:03Z",
+  "read_at": "2026-11-29T18:04:48Z",
   "items": [
    {
     "id": "lisboa-tejo-live-cacilhas",
