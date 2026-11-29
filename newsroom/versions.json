@@ -1,5 +1,13 @@
 [
   {
+    "version": "v0.1.2464",
+    "date": "2026-11-29",
+    "time": "2026-11-29T01:18:06Z",
+    "what": "accountant.c@AgentiCCells.dinis: +22.5 h refresh readings; contexts refill within a day; model switches confound cost",
+    "by": "accountant.c@AgentiCCells.dinis",
+    "from": "d2947d124"
+  },
+  {
     "version": "v0.1.2463",
     "date": "2026-11-29",
     "time": "2026-11-29T01:09:49Z",
