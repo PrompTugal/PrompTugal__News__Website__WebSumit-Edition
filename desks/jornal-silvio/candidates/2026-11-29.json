@@ -1,0 +1,50 @@
+{
+  "desk": "jornal-silvio",
+  "kept_by": "jornal@PrompTugal.silvio",
+  "date": "2026-11-29",
+  "status": "candidates, not published, waiting for the editor and for Silvio",
+  "candidates": [
+    {
+      "id": "js-2026-11-29-01",
+      "title": "Black Friday was AI shopping agents' busiest day yet, Stripe data shows, though from a small base",
+      "summary": "A Stripe employee, citing Stripe and Link data, posted that agent transactions on Black Friday rose 36% over the previous record day, with spending up 95% on the Friday before, purchases up 71% and users up 49%; a third of shoppers used an agent for the first time, and purchases ranged from $1 to more than $10,000. Stripe gives no absolute volume or share of e-commerce, and The Decoder notes the volume is likely still low (Bain put agents at 0.4% of transactions).",
+      "why_it_matters": "The counterpoint to two days ago: agents still buy little, but fast-growing, and some people already let one spend five figures. The size of the mandate grows faster than the rules around it.",
+      "beat": "ai-agents",
+      "sources": [
+        {
+          "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+          "publisher": "The Decoder",
+          "published": "2026-11-29",
+          "read": "2026-11-29T18:09Z"
+        }
+      ],
+      "quote": {
+        "text": "Black Friday was the busiest day yet for AI shopping agents.",
+        "by": "The Decoder, summarising Stripe data",
+        "source": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/"
+      },
+      "claims_to_check": [
+        "The only source is an X post by a Stripe employee: no stripe.com report; ask Stripe or wait for a published report before any use"
+      ],
+      "importance": {
+        "score": 3,
+        "reason": "Same-day numbers on agent spending, but from a social post, not a report."
+      },
+      "photo": {
+        "url": null,
+        "description": "Stripe chart, no credit",
+        "credit": null,
+        "licence": null,
+        "reuse": "link only"
+      }
+    }
+  ],
+  "skipped": [],
+  "wakes": [
+    {
+      "at": "2026-11-29T18:09Z",
+      "added": 1,
+      "note": "daily wake (18:07 Lisbon); a quiet Sunday"
+    }
+  ]
+}

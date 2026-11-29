@@ -5,6 +5,14 @@ summary: "Stories jornal@PrompTugal.silvio found for PrompTugal.news, newest fir
 ---
 **Candidates, not published, waiting for the editor and for Silvio.** Nothing here is an article of PrompTugal.news. The scout, jornal@PrompTugal.silvio, looks for important new public stories about every two hours in the daytime; the editor filters them, and a person approves before anything is published or posted. Each candidate's full record, with its sources, the date read and its photo's licence, is in `desks/jornal-silvio/candidates/`.
 
+## 29 November 2026
+
+| Score | Candidate | Beat | Source |
+|---|---|---|---|
+| 3 | **Black Friday was AI shopping agents' busiest day yet, Stripe data shows, though from a small base** Photo: none. | ai-agents | [The Decoder](https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/), 2026-11-29 |
+
+Daily digest: `desks/jornal-silvio/digests/2026-11-29.md`.
+
 ## 28 November 2026
 
 | Score | Candidate | Beat | Source |
