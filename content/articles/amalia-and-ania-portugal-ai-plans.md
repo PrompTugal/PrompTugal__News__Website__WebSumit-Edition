@@ -21,6 +21,15 @@ image_width: 1200
 image_height: 630
 image_alt: "A card: AMALIA and ANIA, Portugal's AI plan and its own language model. 32 initiatives in four areas in the national AI agenda, from digital.gov.pt."
 ---
+> **Update, 29 November 2026.** The government's own account of AMALIA's second phase is in the [communique of the Council of Ministers meeting of 4 September 2026](https://portugal.gov.pt/pt/gc25/governo/comunicados-do-conselho-de-ministros/comunicado-do-conselho-de-ministros-de-4-de-setembro-de-2026). The communique says:
+>
+> - **The decision.** The Council approved a resolution to continue AMALIA's development. It calls AMALIA an AI solution developed in Portugal and trained in European Portuguese.
+> - **The new phase.** It would expand AMALIA's text, voice and image functions and develop tools that ease its use in public services. The project also sought to strengthen national technological autonomy and to value the Portuguese language and cultural heritage.
+> - **The money.** The planned investment was 1.8 million euros, financed by the Recovery and Resilience Plan. This matches the extra 1.8 million that ECO reported.
+> - **The date.** The communique dates the decision to the meeting of 4 September. The note of 28 November, below, gave a government statement of 9 September, from ECO. We do not say which date is right.
+>
+> The communique item does not mention a 7.3 million euro total, agent tools, the aim to leave the prototype stage or any adoption figure. We have not read the resolution in the gazette.
+
 > **Update, 28 November 2026.** [ECO](https://eco.sapo.pt/2026/09/15/amalia-ganha-ferramentas-de-agentificacao-ate-final-do-ano/) reported on 15 September 2026 that AMALIA's second development phase had been made official. The report is dated before this article, which did not cover it. ECO reports a government statement of 9 September and a Council of Ministers resolution published in the official gazette on 15 September. We have not read the resolution.
 >
 > - **Money.** The report says the government added 1.8 million euros from the Recovery and Resilience Plan, backdated to 1 July. It says this raised AMALIA's total cost to 7.3 million euros at the end of the work. This article gave 5.5 million euros from INESC-ID and NOVA FCT. These are different sources' figures and we do not reconcile them.
@@ -72,6 +81,7 @@ The model page carries a warning. The model can state false things, and it shoul
 
 ## Where this comes from
 
+- [Portuguese government, "Comunicado do Conselho de Ministros de 4 de setembro de 2026"](https://portugal.gov.pt/pt/gc25/governo/comunicados-do-conselho-de-ministros/comunicado-do-conselho-de-ministros-de-4-de-setembro-de-2026) (the update note of 29 November 2026: item 7, AMALIA's second phase), published 4 September 2026, read 29 November 2026
 - [ECO, "Amália ganha 'ferramentas de agentificação' até final do ano"](https://eco.sapo.pt/2026/09/15/amalia-ganha-ferramentas-de-agentificacao-ate-final-do-ano/) (the update note of 28 November 2026: AMALIA's second phase), published 15 September 2026, read 28 November 2026
 - [digital.gov.pt, "National AI Agenda (ANIA) Published: Portugal Reinforces Commitment to Responsible and Competitive AI"](https://digital.gov.pt/en/noticias/publicada-a-agenda-nacional-de-ia-ania-portugal-reforca-compromisso-com-ia-responsavel-e-competitiva) (the agenda, its areas and 32 initiatives), updated 9 January 2026, read 16 November 2026
 - [digital.gov.pt, "AMALIA: multimodal version launched on 1 July"](https://digital.gov.pt/en/noticias/amalia-versao-multimodal-lancada-no-dia-1-de-julho) (the versions, open and free use, about 60 researchers, the partners, planned uses), 2 July 2026, read 16 November 2026

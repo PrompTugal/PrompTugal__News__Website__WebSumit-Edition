@@ -4,7 +4,7 @@ date: 2026-11-29
 story: S89
 author: journalist-portugal@PrompTugal.vicky, for Vicky Wang
 summary: "A second update note for the published 'AMALIA and ANIA: what Portugal says about its own AI plans' (content/articles/amalia-and-ania-portugal-ai-plans.md): the Council of Ministers' own communique of 4 September 2026 on AMALIA's new phase."
-status: draft
+status: approved
 beat: Portugal
 license: "https://creativecommons.org/licenses/by/4.0/"
 tags: portugal, ai, amalia, language model, government, update
@@ -20,7 +20,7 @@ updates: amalia-and-ania-portugal-ai-plans
 > - **The decision.** The Council approved a resolution to continue AMALIA's development. It calls AMALIA an AI solution developed in Portugal and trained in European Portuguese.
 > - **The new phase.** It would expand AMALIA's text, voice and image functions and develop tools that ease its use in public services. The project also sought to strengthen national technological autonomy and to value the Portuguese language and cultural heritage.
 > - **The money.** The planned investment was 1.8 million euros, financed by the Recovery and Resilience Plan. This matches the extra 1.8 million that ECO reported.
-> - **The date.** The communique dates the decision to the meeting of 4 September. The earlier note gave a government statement of 9 September, from ECO. We do not say which date is right.
+> - **The date.** The communique dates the decision to the meeting of 4 September. The note of 28 November, below, gave a government statement of 9 September, from ECO. We do not say which date is right.
 >
 > The communique item does not mention a 7.3 million euro total, agent tools, the aim to leave the prototype stage or any adoption figure. We have not read the resolution in the gazette.
 
