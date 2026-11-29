@@ -1,0 +1,38 @@
+{
+  "$schema": "../../schemas/story.schema.json",
+  "id": "S90",
+  "type": "story",
+  "title": "Portugal's AI gigafactory plan and where the EU call stands",
+  "beat": "Europe",
+  "topic": null,
+  "status": "idea",
+  "rests_on": [
+    "evidence:v-govpt-ai-gigafactories",
+    "evidence:v-eurohpc-ai-gigafactories-call"
+  ],
+  "desk_files": [
+    "desks/curator/2026-11-29-0750.json"
+  ],
+  "derived": {
+    "by": "newsroom/tools/derive.mjs",
+    "from": [
+      "desks/curator/2026-11-29-0750.json"
+    ]
+  },
+  "assignee": null,
+  "needs": null,
+  "held": null,
+  "draft": null,
+  "check": null,
+  "reviews": [],
+  "article": null,
+  "next": "someone takes it (assignee)",
+  "history": [
+    {
+      "column": "idea",
+      "at": "2026-11-29T07:50Z",
+      "by": "curator@PrompTugal.vicky",
+      "file": "desks/curator/2026-11-29-0750.json"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/evidence.schema.json",
+  "id": "v-eurohpc-ai-gigafactories-call",
+  "type": "evidence",
+  "source_url": "https://www.eurohpc-ju.europa.eu/eurohpc-joint-undertaking-launches-ai-gigafactories-call-2026-07-30_en",
+  "beat": "Europe and Portugal",
+  "group": "Europe",
+  "names": [
+    {
+      "as_listed": "EuroHPC",
+      "ref": "organisation:eurohpc"
+    }
+  ],
+  "desk_file": "desks/curator/2026-11-29-0750.json",
+  "run": "2026-11-29T07:50Z",
+  "by": "curator@PrompTugal.vicky",
+  "derived": {
+    "by": "newsroom/tools/derive.mjs",
+    "from": [
+      "desks/curator/2026-11-29-0750.json"
+    ]
+  }
+}

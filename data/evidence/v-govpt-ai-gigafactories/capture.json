@@ -4,7 +4,7 @@
   "type": "evidence",
   "source_url": "https://portugal.gov.pt/en/gc25/communication/news/ai-gigafactories-boost-technological-sovereignty-with-a-200-million-investment",
   "beat": "Portugal and Europe",
-  "group": "Held",
+  "group": "Europe",
   "names": [
     {
       "as_listed": "Portuguese government",
@@ -15,13 +15,13 @@
       "ref": "organisation:eurohpc"
     }
   ],
-  "desk_file": "desks/curator/2026-11-28-0750.json",
-  "run": "2026-11-28T07:50Z",
+  "desk_file": "desks/curator/2026-11-29-0750.json",
+  "run": "2026-11-29T07:50Z",
   "by": "curator@PrompTugal.vicky",
   "derived": {
     "by": "newsroom/tools/derive.mjs",
     "from": [
-      "desks/curator/2026-11-28-0750.json"
+      "desks/curator/2026-11-29-0750.json"
     ]
   }
 }

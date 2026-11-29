@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/evidence.schema.json",
+  "id": "v-govpt-council-ministers-4-sep-amalia",
+  "type": "evidence",
+  "source_url": "https://portugal.gov.pt/pt/gc25/governo/comunicados-do-conselho-de-ministros/comunicado-do-conselho-de-ministros-de-4-de-setembro-de-2026",
+  "beat": "Portugal",
+  "group": "Portugal",
+  "names": [
+    {
+      "as_listed": "Portuguese government",
+      "ref": "organisation:portuguese-government"
+    },
+    {
+      "as_listed": "Amalia",
+      "ref": "organisation:amalia"
+    }
+  ],
+  "desk_file": "desks/curator/2026-11-29-0750.json",
+  "run": "2026-11-29T07:50Z",
+  "by": "curator@PrompTugal.vicky",
+  "derived": {
+    "by": "newsroom/tools/derive.mjs",
+    "from": [
+      "desks/curator/2026-11-29-0750.json"
+    ]
+  }
+}

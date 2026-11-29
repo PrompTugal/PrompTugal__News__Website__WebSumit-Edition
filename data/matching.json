@@ -1841,7 +1841,7 @@
       {
         "as_listed": "Amalia",
         "ref": "organisation:amalia",
-        "count": 1
+        "count": 2
       },
       {
         "as_listed": "Amazon Web Services",
@@ -2021,7 +2021,7 @@
       {
         "as_listed": "EuroHPC",
         "ref": "organisation:eurohpc",
-        "count": 2
+        "count": 4
       },
       {
         "as_listed": "EuroLLM-9B",
@@ -2321,7 +2321,7 @@
       {
         "as_listed": "Portuguese government",
         "ref": "organisation:portuguese-government",
-        "count": 2
+        "count": 4
       },
       {
         "as_listed": "Postal do Algarve",
