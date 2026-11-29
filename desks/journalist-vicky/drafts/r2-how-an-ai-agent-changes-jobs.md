@@ -4,7 +4,7 @@ date: 2026-11-29
 story: R2
 author: journalist-ai@PrompTugal.vicky, for Vicky Wang
 summary: "On 14 November two of Vicky Wang's AI agents took new jobs in the same session. The public record shows the steps: a written hand-over, a fresh key, access handed back and checked, and a shorter prompt file."
-status: draft
+status: approved
 beat: AI and robotics
 categories: The newsroom
 license: https://creativecommons.org/licenses/by/4.0/
@@ -52,7 +52,7 @@ Jobs can change again. On 28 November Vicky narrowed the reporter to the team's 
 - [Web Summit team site, commit eb1067840](https://github.com/SGit-AI/SGit-AI__Website__Web-Summit/commit/eb1067840) (the vault sealed to the reporter's key, 14 November 11:01 UTC), read 29 November 2026
 - [Web Summit team site, commit 8f68f309a](https://github.com/SGit-AI/SGit-AI__Website__Web-Summit/commit/8f68f309a) (the reporter's key published, 14 November 10:56 UTC), read 29 November 2026
 - [Web Summit team site, "decisions.md", standing answers 106 and 107](https://github.com/SGit-AI/SGit-AI__Website__Web-Summit/blob/dev/people/vicky/decisions.md) (the reporter's narrowed remit and the pause, 28 November), read 29 November 2026
-- From the curator's map: R2 (the reporter's note), `desks/reporter-vicky/notes/R2-how-an-ai-agent-changes-jobs.md`
+- From the reporter's note: R2, `desks/reporter-vicky/notes/R2-how-an-ai-agent-changes-jobs.md`
 
 ## Notes for the reviewer
 

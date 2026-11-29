@@ -285,5 +285,19 @@
   ],
   "tfig": "Up to 7",
   "tfs": 72
+ },
+ {
+  "slug": "how-an-ai-agent-changes-jobs",
+  "title": "How an AI agent changes jobs",
+  "sub": "Same session, new job, its trail kept",
+  "fig": "4 steps",
+  "line": "note, fresh key, access checked, prompt file",
+  "src": "Source: the team's public record, Nov 2026",
+  "alt": "A card: how an AI agent changes jobs, same session, new job, its trail kept. Four steps: a hand-over note, a fresh key, access handed back and checked, a shorter prompt file.",
+  "ttitle": [
+   "New job,",
+   "same agent"
+  ],
+  "tfig": "4 steps"
  }
 ]
