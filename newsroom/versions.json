@@ -1,5 +1,13 @@
 [
   {
+    "version": "v0.1.2496",
+    "date": "2026-11-29",
+    "time": "2026-11-29T14:32:08Z",
+    "what": "c.maestro (account-c): size rule 2 MB, final videos as releases, self-contained video cells",
+    "by": "maestro.c (account-c)",
+    "from": "e6ddd7ccb"
+  },
+  {
     "version": "v0.1.2495",
     "date": "2026-11-29",
     "time": "2026-11-29T14:11:12Z",
