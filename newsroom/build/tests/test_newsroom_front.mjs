@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* test_newsroom_front.mjs: the changes card shows only the site's own team's releases and never what the page says it never shows.   node newsroom/build/tests/test_newsroom_front.mjs */
-import { publicChanges } from '../lib/newsroom-front.mjs'
+import { publicChanges, updateNote } from '../lib/newsroom-front.mjs'
 let bad = 0
 const t = (what, got, want) => { if (JSON.stringify(got) !== JSON.stringify(want)) { bad++; console.error(`FAIL ${what}: ${JSON.stringify(got)}, want ${JSON.stringify(want)}`) } }
 const OWN = 'cl-6.dev@PrompTugal.dinis', v = (what, by = OWN, n = 1) => ({ version: `v0.1.${n}`, date: '2026-11-28', by, what: `${by}: ${what}` })
@@ -14,5 +14,13 @@ const lines = [keep,
 t('only the clean line of the site\'s own team survives', publicChanges(lines).map(x => x.version), ['v0.1.1'])
 t('a merge, another team, a maestro line and each never-word are each dropped', lines.length - 1 - publicChanges(lines).length >= 14, true)
 t('not an array: nothing', publicChanges(null), [])
+// the update notes (cl-6.synthetic N11)
+const art = n => `---\ntitle: "x"\n---\n${n}\nBody.`
+t('an update note: its date and first sentence', updateNote(art('> **Update, 27 November 2026.** The article read the [paper](https://x.org/a) from its abstract. More text follows.')), { kind: 'update', date: '2026-11-27', text: 'The article read the paper from its abstract.' })
+t('a correction note', updateNote(art('> **Correction, 3 December 2026.** A figure was wrong.')).kind, 'correction')
+t('no note: none', updateNote(art('A plain first paragraph.')), null)
+t('a note that is not first is not read', updateNote(art('Intro.\n\n> **Update, 1 January 2026.** Late.')), null)
+t('an unknown month: none', updateNote(art('> **Update, 3 Smarch 2026.** x')), null)
+t('a long first sentence is cut', updateNote(art('> **Update, 1 March 2026.** ' + 'word '.repeat(60) + '.')).text.length <= 160, true)
 if (bad) { console.error(`${bad} failed`); process.exit(1) }
 console.log('test_newsroom_front: OK')

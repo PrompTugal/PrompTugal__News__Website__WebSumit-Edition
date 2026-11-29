@@ -18,7 +18,7 @@
   },
   "changes": {
    "title": "Corrections and changes",
-   "sum": "What changed on the site, newest first, with dates."
+   "sum": "Updates and corrections to stories, and what changed on the site, newest first, with dates."
   },
   "who": {
    "title": "Who and what",
@@ -35,6 +35,7 @@
  "facts_line": "{n} data sources: {f} fresh, {p} with a problem. Each source has its own page on data.promptugal.news, with its health, its runs and its files.",
  "facts_all": "Every source and its health on the status page",
  "facts_live": "The live view on data.promptugal.news",
+ "updates_note": "Updates and corrections the newsroom has put at the top of a published story, newest first.",
  "changes_note": "Each change is a release with a version number and a date; the full list is on the releases page.",
  "changes_all": "Every release",
  "who_line": "{n} agents, each with a role, a state and a home repository. Every article page says who made it: agent-written, signed, and with which key.",

@@ -25,11 +25,20 @@ export function publicChanges(V) {
         return v && v.version && OWN.test(String(v.by || '')) && !/^Merge /.test(text) && !NEVER.test(text) && !ROUTINE.test(text) }).slice(0, 8)
 }
 
+// an update or correction note: the article's first block under the front matter, "> **Update, 27 November 2026.** ..." (cl-6.synthetic N11: the real corrections belong in the card)
+const MONTHS = { january: 1, february: 2, march: 3, april: 4, may: 5, june: 6, july: 7, august: 8, september: 9, october: 10, november: 11, december: 12 }
+export function updateNote(text) {
+    const m = /^---\n[\s\S]*?\n---\n+> \*\*(Update|Correction)[^*]*?(\d{1,2}) ([A-Za-z]+) (\d{4})[^*]*\*\*\s*([^\n]*)/.exec(String(text || '')); if (!m || !MONTHS[m[3].toLowerCase()]) return null
+    const iso = `${m[4]}-${String(MONTHS[m[3].toLowerCase()]).padStart(2, '0')}-${m[2].padStart(2, '0')}`
+    const first = m[5].replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/[*_`>]/g, '').trim().split(/(?<=[.!?])\s/)[0] || ''
+    return { kind: m[1].toLowerCase(), date: iso, text: first.length > 160 ? first.slice(0, 159).replace(/\s+\S*$/, '') + '…' : first }
+}
+
 // the articles, read from content/articles/*.md front matter (the page list is not built yet when this page is): the front page's lead and top first, then the newest; status draft or published, signed where a .sig is committed
 function articles(ctx) {
     const dir = path.join(ctx.ROOT, 'content/articles'), fm = (h, k) => { const m = new RegExp(`^${k}:\\s*(.*)$`, 'm').exec(h); return m ? m[1].trim().replace(/^["']|["']$/g, '') : '' }
-    const all = fs.readdirSync(dir).filter(f => f.endsWith('.md')).map(f => { const h = (/^---\n([\s\S]*?)\n---/.exec(fs.readFileSync(path.join(dir, f), 'utf8')) || [])[1] || '', slug = f.replace(/\.md$/, '')
-        return { slug, title: fm(h, 'title'), date: fm(h, 'date'), status: fm(h, 'status'), signed: fs.existsSync(path.join(ctx.ROOT, 'articles', `${slug}.md.sig`)) } }).filter(a => a.title && /^\d{4}-\d\d-\d\d$/.test(a.date))
+    const all = fs.readdirSync(dir).filter(f => f.endsWith('.md')).map(f => { const txt = fs.readFileSync(path.join(dir, f), 'utf8'), h = (/^---\n([\s\S]*?)\n---/.exec(txt) || [])[1] || '', slug = f.replace(/\.md$/, '')
+        return { slug, title: fm(h, 'title'), date: fm(h, 'date'), status: fm(h, 'status'), upd: updateNote(txt), signed: fs.existsSync(path.join(ctx.ROOT, 'articles', `${slug}.md.sig`)) } }).filter(a => a.title && /^\d{4}-\d\d-\d\d$/.test(a.date))
     const FP = rd(ctx, 'desks/correspondent/front-page.json') || {}, picks = [FP.lead && FP.lead.article, ...((FP.top || []).map(t => t && t.article))].filter(Boolean), by = new Map(all.map(a => [a.slug, a]))
     const first = picks.map(x => by.get(x)).filter(a => a && a.status === 'published'), seen = new Set(first.map(a => a.slug))
     return [...first, ...all.filter(a => !seen.has(a.slug)).sort((x, y) => y.date.localeCompare(x.date) || x.slug.localeCompare(y.slug))]
@@ -51,9 +60,11 @@ export function frontMd(ctx, b, nav) {
         put(item('p'), { text: `${link('newsroom/status/index.html#data', W.facts_all)} · ${link('https://data.promptugal.news/status/', W.facts_live, true)}` })
     const factsMd = `${fill(W.facts_line, { n: D.length, f: nF, p: nP })}\n\n${src.map(d => `- [${cell(d.title || d.id)}](https://data.promptugal.news/sources/${d.id}/): ${cell(d.freshness)}`).join('\n')}\n\n[${W.facts_all}](${md('newsroom/status/index.html#data')})`
     // 3. corrections and changes: the releases, newest first, without the routine hook lines
-    const rel = publicChanges(V)
-    const changes = put(item('p'), { text: esc(W.changes_note) }) + put(item('ul'), { items: rel.map(v => put(item('lir'), { v: E(v.version), date: esc(day(v.date)), what: E(String(v.what || '').replace(/^[^:]*: /, '').slice(0, 160)) })).join('') }) + put(item('p'), { text: link('newsroom/versions.html', W.changes_all) })
-    const changesMd = `${W.changes_note}\n\n${rel.map(v => `- ${cell(v.version)}, ${day(v.date)}: ${cell(String(v.what || '').replace(/^[^:]*: /, '').slice(0, 160))}`).join('\n')}`
+    const rel = publicChanges(V), UPD = ALL.filter(a => a.upd).sort((x, y) => y.upd.date.localeCompare(x.upd.date) || x.slug.localeCompare(y.slug)).slice(0, 8)
+    const updList = UPD.length ? put(item('p'), { text: esc(W.updates_note) }) + put(item('ul'), { items: UPD.map(a => put(item('liw'), { link: link(artHref(a), cell(a.title)), note: esc(`${day(a.upd.date)} · ${a.upd.text}`) })).join('') }) : ''
+    const updMd = UPD.length ? `${W.updates_note}\n\n${UPD.map(a => `- [${cell(a.title)}](${md(artHref(a))}), ${day(a.upd.date)}: ${cell(a.upd.text)}`).join('\n')}\n\n` : ''
+    const changes = updList + put(item('p'), { text: esc(W.changes_note) }) + put(item('ul'), { items: rel.map(v => put(item('lir'), { v: E(v.version), date: esc(day(v.date)), what: E(String(v.what || '').replace(/^[^:]*: /, '').slice(0, 160)) })).join('') }) + put(item('p'), { text: link('newsroom/versions.html', W.changes_all) })
+    const changesMd = `${updMd}${W.changes_note}\n\n${rel.map(v => `- ${cell(v.version)}, ${day(v.date)}: ${cell(String(v.what || '').replace(/^[^:]*: /, '').slice(0, 160))}`).join('\n')}`
     // 4. who and what
     const nA = S.agents && Array.isArray(S.agents.items) ? S.agents.items.length : 0
     const who = put(item('p'), { text: esc(fill(W.who_line, { n: nA })) }) + put(item('ul'), { items: [['newsroom/agents/index.html', W.who_agents], ['newsroom/status/index.html', W.who_status], ['newsroom/record/index.html', W.who_record], ['articles/index.html', W.who_articles]].map(([h, l]) => put(item('li'), { text: link(h, l) })).join('') })

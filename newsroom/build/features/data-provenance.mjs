@@ -90,6 +90,13 @@ function badges(html, ctx, rel, p) {
     return html
 }
 
+const OWN_HOST = /(^|\.)promptugal\.news$/i
+export function isSource(u, license) {
+    let x; try { x = new URL(u) } catch { return false }
+    const same = String(license || '').replace(/\/$/, '') === u.replace(/\/$/, '')
+    return !(OWN_HOST.test(x.hostname) || same || /(^|\.)creativecommons\.org$/i.test(x.hostname) || (/^(www\.)?github\.com$/i.test(x.hostname) && /^\/PrompTugal(\/|$)/i.test(x.pathname)))
+}
+
 // ---- the article's box
 function articleBox(ctx, page) {
     const { W, byUrl } = state(ctx), slug = page.rel.replace(/^articles\/|\.html$/g, ''), src = `content/articles/${slug}.md`
@@ -97,7 +104,8 @@ function articleBox(ctx, page) {
     let sig = W.pv_art_unsigned
     try { const fp = ctx.readJSON(`articles/${slug}.md.sig`).fingerprint, k = keysOf(ctx).find(x => x.bundle && x.bundle.signing_fingerprint === fp)
         sig = fillT(W.pv_art_signed, { key: k ? k.id : fp, who: k ? k.agent || '' : '' }) } catch {}
-    const links = [...new Set([...String(page.md || '').matchAll(/\]\((https?:\/\/[^)\s]+)\)/g)].map(x => x[1]))]
+    // a source is an outside page the story read: not the site's own pages, not the licence, not the site's repository (cl-6.synthetic N12: 4 links, 2 sources)
+    const links = [...new Set([...String(page.md || '').matchAll(/\]\((https?:\/\/[^)\s]+)\)/g)].map(x => x[1]))].filter(u => isSource(u, m.license))
     const caps = links.map(u => byUrl.get(u)).filter(c => c && c.ok)
     const lines = [
         `**${W.pv_made}** ${m.author || ''}, ${m.date ? dmy(String(m.date)) : ''}${h ? `; ${h.first ? fillT(W.pv_art_git, { first: h.first.at, who: h.first.who || '', n: h.count, last: h.last.at }) : fillT(W.pv_last, { last: h.last.at, who: h.last.who || '' })}` : ''}`,
