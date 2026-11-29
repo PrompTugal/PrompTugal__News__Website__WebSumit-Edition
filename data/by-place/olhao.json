@@ -5,7 +5,7 @@
  "kind": "municipality",
  "parent": "algarve",
  "status": "live",
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "by": "place.olhao@PrompTugal.dinis",
  "mandate": "PrompTugal.news Olhão: AI and technology in Olhão, a fishing port and Ria Formosa town where the sea, aquaculture and biotech lead, and what reaches Olhão from the Algarve, Portugal and the world. Independent; every fact sourced.",
  "gravity": {
@@ -572,7 +572,7 @@
  },
  "contacts": [],
  "latest_news": {
-  "read_at": "2026-11-28T18:39:32Z",
+  "read_at": "2026-11-29T07:38:25Z",
   "by": "place.olhao@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
@@ -580,7 +580,7 @@
    "url": "https://postal.pt/cultura/ensino/tres-professores-de-olhao-em-formacao-erasmus-na-ilha-da-reuniao/",
    "source": "Postal do Algarve",
    "date": "2026-11-28",
-   "read_at": "2026-11-28T18:24:48Z",
+   "read_at": "2026-11-29T07:25:35Z",
    "names_place": true
   },
   "items": [
@@ -591,7 +591,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/feed/",
-    "read_at": "2026-11-28T18:24:48Z",
+    "read_at": "2026-11-29T07:25:35Z",
     "mentions_place": true,
     "date": "2026-11-28"
    },
@@ -603,19 +603,19 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Olhão&feed=rss2",
-    "read_at": "2026-11-28T18:32:51Z",
+    "read_at": "2026-11-29T07:33:18Z",
     "mentions_place": true
    },
    {
     "title": "Olhão apresenta primeira estratégia para a cultura e a criatividade",
     "url": "https://www.barlavento.pt/estrategia-cultura-criatividade-olhao/",
     "published": "2026-11-26T17:08Z",
+    "date": "2026-11-26",
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
-    "feed": "https://www.barlavento.pt/feed/",
-    "read_at": "2026-11-28T18:24:46Z",
-    "mentions_place": true,
-    "date": "2026-11-26"
+    "feed": "https://www.barlavento.pt/?s=Olhão&feed=rss2",
+    "read_at": "2026-11-29T07:33:12Z",
+    "mentions_place": true
    },
    {
     "title": "República 14 abre candidaturas para exposição coletiva de artes plásticas em Olhão",
@@ -625,7 +625,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Olhão&feed=rss2",
-    "read_at": "2026-11-28T18:32:45Z",
+    "read_at": "2026-11-29T07:33:12Z",
     "mentions_place": true
    },
    {
@@ -636,7 +636,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Olhão&feed=rss2",
-    "read_at": "2026-11-28T18:32:51Z",
+    "read_at": "2026-11-29T07:33:18Z",
     "mentions_place": true
    },
    {
@@ -647,7 +647,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Olhão&feed=rss2",
-    "read_at": "2026-11-28T18:32:51Z",
+    "read_at": "2026-11-29T07:33:18Z",
     "mentions_place": true
    },
    {
@@ -658,7 +658,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Olhão&feed=rss2",
-    "read_at": "2026-11-28T18:32:51Z",
+    "read_at": "2026-11-29T07:33:18Z",
     "mentions_place": true
    },
    {
@@ -669,7 +669,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Olhão&feed=rss2",
-    "read_at": "2026-11-28T18:32:51Z",
+    "read_at": "2026-11-29T07:33:18Z",
     "mentions_place": true
    },
    {
@@ -680,7 +680,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Olhão&feed=rss2",
-    "read_at": "2026-11-28T18:32:45Z",
+    "read_at": "2026-11-29T07:33:12Z",
     "mentions_place": true
    },
    {
@@ -691,7 +691,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Olhão&feed=rss2",
-    "read_at": "2026-11-28T18:32:51Z",
+    "read_at": "2026-11-29T07:33:18Z",
     "mentions_place": true
    }
   ]

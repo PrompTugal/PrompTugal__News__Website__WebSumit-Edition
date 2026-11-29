@@ -5,7 +5,7 @@
  "kind": "city",
  "parent": "portugal",
  "status": "live",
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "by": "place.viana-do-castelo@PrompTugal.dinis",
  "mandate": "PrompTugal.news Viana do Castelo: AI and technology in Viana do Castelo, a port city whose centre of gravity is its polytechnic, a data-innovation laboratory and a new factory for data-centre equipment, and what reaches Viana do Castelo from the Alto Minho, Portugal and the world. Independent; every fact sourced.",
  "gravity": {
@@ -482,18 +482,84 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-28T18:39Z",
+  "read_at": "2026-11-29T07:38Z",
   "by": "place.viana-do-castelo@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "Vianense x Fafe joga-se este domingo",
-   "url": "https://vianaaominuto.pt/vianense-x-fafe-joga-se-este-domingo/",
-   "source": "Viana ao Minuto",
-   "date": "2026-11-28",
-   "read_at": "2026-11-28T18:26:30Z",
+   "title": "Santa Luzia FC empata em Torres Vedras para a Liga de Futsal Feminino",
+   "url": "https://radiogeice.com/2026/11/santa-luzia-fc-empata-em-torres-vedras-para-a-liga-de-futsal-feminino/",
+   "source": "Rádio Geice",
+   "date": "2026-11-29",
+   "read_at": "2026-11-29T07:26:47Z",
    "names_place": false
   },
   "items": [
+   {
+    "title": "Santa Luzia FC empata em Torres Vedras para a Liga de Futsal Feminino",
+    "url": "https://radiogeice.com/2026/11/santa-luzia-fc-empata-em-torres-vedras-para-a-liga-de-futsal-feminino/",
+    "published": "2026-11-29T00:07Z",
+    "source": "Rádio Geice",
+    "source_site": "https://radiogeice.com/",
+    "feed": "https://radiogeice.com/feed/",
+    "read_at": "2026-11-29T07:26:47Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Santa Luzia soma um ponto na deslocação ao pavilhão do Torreense",
+    "url": "https://radioaltominho.pt/noticias/santa-luzia-soma-um-ponto-na-deslocacao-ao-pavilhao-do-torreense/",
+    "published": "2026-11-29T00:04Z",
+    "source": "Rádio Alto Minho",
+    "source_site": "https://radioaltominho.pt/",
+    "feed": "https://radioaltominho.pt/feed/?post_type=noticias",
+    "read_at": "2026-11-29T07:26:44Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Juventude de Viana sofre terceira derrota no campeonato na visita ao Candelária",
+    "url": "https://radiogeice.com/2026/11/juventude-de-viana-sofre-terceira-derrota-no-campeonato-na-visita-ao-candelaria/",
+    "published": "2026-11-28T23:53Z",
+    "source": "Rádio Geice",
+    "source_site": "https://radiogeice.com/",
+    "feed": "https://radiogeice.com/feed/",
+    "read_at": "2026-11-29T07:26:47Z",
+    "mentions_place": false,
+    "date": "2026-11-28"
+   },
+   {
+    "title": "Juventude de Viana perde na deslocação a casa do Candelária",
+    "url": "https://radioaltominho.pt/noticias/juventude-de-viana-perde-na-deslocacao-a-casa-do-candelaria/",
+    "published": "2026-11-28T23:50Z",
+    "source": "Rádio Alto Minho",
+    "source_site": "https://radioaltominho.pt/",
+    "feed": "https://radioaltominho.pt/feed/?post_type=noticias",
+    "read_at": "2026-11-29T07:26:44Z",
+    "mentions_place": false,
+    "date": "2026-11-28"
+   },
+   {
+    "title": "Santa Luzia empata em casa do Torreense",
+    "url": "https://vianaaominuto.pt/santa-luzia-empata-em-casa-do-torreense/",
+    "published": "2026-11-28T21:43Z",
+    "source": "Viana ao Minuto",
+    "source_site": "https://vianaaominuto.pt",
+    "feed": "https://vianaaominuto.pt/feed/",
+    "read_at": "2026-11-29T07:26:59Z",
+    "mentions_place": false,
+    "date": "2026-11-28"
+   },
+   {
+    "title": "Voleibol Clube de Viana vence sem “espinhas” em casa de um dos primeiros",
+    "url": "https://vianaaominuto.pt/voleibol-clube-de-viana-vence-sem-espinhas-em-casa-de-um-dos-primeiros/",
+    "published": "2026-11-28T21:38Z",
+    "source": "Viana ao Minuto",
+    "source_site": "https://vianaaominuto.pt",
+    "feed": "https://vianaaominuto.pt/feed/",
+    "read_at": "2026-11-29T07:26:59Z",
+    "mentions_place": false,
+    "date": "2026-11-28"
+   },
    {
     "title": "Vianense x Fafe joga-se este domingo",
     "url": "https://vianaaominuto.pt/vianense-x-fafe-joga-se-este-domingo/",
@@ -501,7 +567,7 @@
     "source": "Viana ao Minuto",
     "source_site": "https://vianaaominuto.pt",
     "feed": "https://vianaaominuto.pt/feed/",
-    "read_at": "2026-11-28T18:26:30Z",
+    "read_at": "2026-11-29T07:26:59Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -512,7 +578,7 @@
     "source": "Viana ao Minuto",
     "source_site": "https://vianaaominuto.pt",
     "feed": "https://vianaaominuto.pt/feed/",
-    "read_at": "2026-11-28T18:26:30Z",
+    "read_at": "2026-11-29T07:26:59Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -523,7 +589,7 @@
     "source": "Rádio Geice",
     "source_site": "https://radiogeice.com/",
     "feed": "https://radiogeice.com/feed/",
-    "read_at": "2026-11-28T18:26:16Z",
+    "read_at": "2026-11-29T07:26:47Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -534,7 +600,7 @@
     "source": "Rádio Alto Minho",
     "source_site": "https://radioaltominho.pt/",
     "feed": "https://radioaltominho.pt/feed/?post_type=noticias",
-    "read_at": "2026-11-28T18:26:13Z",
+    "read_at": "2026-11-29T07:26:44Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -545,7 +611,7 @@
     "source": "Rádio Alto Minho",
     "source_site": "https://radioaltominho.pt/",
     "feed": "https://radioaltominho.pt/feed/?post_type=noticias",
-    "read_at": "2026-11-28T18:26:13Z",
+    "read_at": "2026-11-29T07:26:44Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -556,7 +622,7 @@
     "source": "Rádio Afifense",
     "source_site": "https://radioafifense.pt/",
     "feed": "https://radioafifense.pt/feed/",
-    "read_at": "2026-11-28T18:26:11Z",
+    "read_at": "2026-11-29T07:26:41Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -567,7 +633,7 @@
     "source": "Rádio Afifense",
     "source_site": "https://radioafifense.pt/",
     "feed": "https://radioafifense.pt/feed/",
-    "read_at": "2026-11-28T18:26:11Z",
+    "read_at": "2026-11-29T07:26:41Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -578,7 +644,7 @@
     "source": "Rádio Afifense",
     "source_site": "https://radioafifense.pt/",
     "feed": "https://radioafifense.pt/feed/",
-    "read_at": "2026-11-28T18:26:11Z",
+    "read_at": "2026-11-29T07:26:41Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -589,7 +655,7 @@
     "source": "Rádio Afifense",
     "source_site": "https://radioafifense.pt/",
     "feed": "https://radioafifense.pt/feed/",
-    "read_at": "2026-11-28T18:26:11Z",
+    "read_at": "2026-11-29T07:26:41Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -600,7 +666,7 @@
     "source": "Rádio Alto Minho",
     "source_site": "https://radioaltominho.pt/",
     "feed": "https://radioaltominho.pt/feed/?post_type=noticias",
-    "read_at": "2026-11-28T18:26:13Z",
+    "read_at": "2026-11-29T07:26:44Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -611,7 +677,7 @@
     "source": "Viana ao Minuto",
     "source_site": "https://vianaaominuto.pt",
     "feed": "https://vianaaominuto.pt/feed/",
-    "read_at": "2026-11-28T18:26:30Z",
+    "read_at": "2026-11-29T07:26:59Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -622,29 +688,7 @@
     "source": "Viana ao Minuto",
     "source_site": "https://vianaaominuto.pt",
     "feed": "https://vianaaominuto.pt/feed/",
-    "read_at": "2026-11-28T18:26:30Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "OPINIÃO: André Caetano",
-    "url": "https://vianaaominuto.pt/opiniao-andre-caetano/",
-    "published": "2026-11-27T21:00Z",
-    "source": "Viana ao Minuto",
-    "source_site": "https://vianaaominuto.pt",
-    "feed": "https://vianaaominuto.pt/feed/",
-    "read_at": "2026-11-28T18:26:30Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Modalidades: VC Viana, Santa Luzia e Juventude jogam fora este fim-de-semana",
-    "url": "https://vianaaominuto.pt/modalidades-vc-viana-santa-luzia-e-juventude-jogam-fora-este-fim-de-semana/",
-    "published": "2026-11-27T20:32Z",
-    "source": "Viana ao Minuto",
-    "source_site": "https://vianaaominuto.pt",
-    "feed": "https://vianaaominuto.pt/feed/",
-    "read_at": "2026-11-28T18:26:30Z",
+    "read_at": "2026-11-29T07:26:59Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -655,7 +699,7 @@
     "source": "Rádio Afifense",
     "source_site": "https://radioafifense.pt/",
     "feed": "https://radioafifense.pt/feed/",
-    "read_at": "2026-11-28T18:26:11Z",
+    "read_at": "2026-11-29T07:26:41Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -666,7 +710,7 @@
     "source": "Rádio Afifense",
     "source_site": "https://radioafifense.pt/",
     "feed": "https://radioafifense.pt/feed/",
-    "read_at": "2026-11-28T18:26:11Z",
+    "read_at": "2026-11-29T07:26:41Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -677,7 +721,7 @@
     "source": "Rádio Alto Minho",
     "source_site": "https://radioaltominho.pt/",
     "feed": "https://radioaltominho.pt/feed/?post_type=noticias",
-    "read_at": "2026-11-28T18:26:13Z",
+    "read_at": "2026-11-29T07:26:44Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -688,18 +732,7 @@
     "source": "Rádio Geice",
     "source_site": "https://radiogeice.com/",
     "feed": "https://radiogeice.com/feed/",
-    "read_at": "2026-11-28T18:26:16Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Luís Nobre convida Ministra da Cultura para assistir ao filme “Viana A Lenda dos Corações de Ouro”",
-    "url": "https://radioaltominho.pt/noticias/luis-nobre-convida-ministra-da-cultura-para-assistir-ao-filme-viana-a-lenda-dos-coracoes-de-ouro/",
-    "published": "2026-11-27T16:04Z",
-    "source": "Rádio Alto Minho",
-    "source_site": "https://radioaltominho.pt/",
-    "feed": "https://radioaltominho.pt/feed/?post_type=noticias",
-    "read_at": "2026-11-28T18:26:13Z",
+    "read_at": "2026-11-29T07:26:47Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -710,18 +743,7 @@
     "source": "Notícias de Viana",
     "source_site": "https://noticiasdeviana.pt/",
     "feed": "https://noticiasdeviana.pt/feed/",
-    "read_at": "2026-11-28T18:26:07Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Coreógrafa vianense vence prémio da Sociedade Portuguesa de Autores",
-    "url": "https://radioaltominho.pt/noticias/coreografa-vianense-vence-premio-da-sociedade-portuguesa-de-autores/",
-    "published": "2026-11-27T14:59Z",
-    "source": "Rádio Alto Minho",
-    "source_site": "https://radioaltominho.pt/",
-    "feed": "https://radioaltominho.pt/feed/?post_type=noticias",
-    "read_at": "2026-11-28T18:26:13Z",
+    "read_at": "2026-11-29T07:26:38Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -732,7 +754,7 @@
     "source": "Rádio Geice",
     "source_site": "https://radiogeice.com/",
     "feed": "https://radiogeice.com/feed/",
-    "read_at": "2026-11-28T18:26:16Z",
+    "read_at": "2026-11-29T07:26:47Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -743,7 +765,7 @@
     "source": "Notícias de Viana",
     "source_site": "https://noticiasdeviana.pt/",
     "feed": "https://noticiasdeviana.pt/feed/",
-    "read_at": "2026-11-28T18:26:07Z",
+    "read_at": "2026-11-29T07:26:38Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -754,7 +776,7 @@
     "source": "Rádio Geice",
     "source_site": "https://radiogeice.com/",
     "feed": "https://radiogeice.com/feed/",
-    "read_at": "2026-11-28T18:26:16Z",
+    "read_at": "2026-11-29T07:26:47Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -765,18 +787,7 @@
     "source": "Notícias de Viana",
     "source_site": "https://noticiasdeviana.pt/",
     "feed": "https://noticiasdeviana.pt/feed/",
-    "read_at": "2026-11-28T18:26:07Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Caminhada dá a conhecer o legado artístico do Mestre Tomé Alves em Freixieiro de Soutelo",
-    "url": "https://radiogeice.com/2026/11/caminhada-da-a-conhecer-o-legado-artistico-do-mestre-tome-alves-em-freixieiro-de-soutelo/",
-    "published": "2026-11-27T12:20Z",
-    "source": "Rádio Geice",
-    "source_site": "https://radiogeice.com/",
-    "feed": "https://radiogeice.com/feed/",
-    "read_at": "2026-11-28T18:26:16Z",
+    "read_at": "2026-11-29T07:26:38Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -787,18 +798,7 @@
     "source": "Notícias de Viana",
     "source_site": "https://noticiasdeviana.pt/",
     "feed": "https://noticiasdeviana.pt/feed/",
-    "read_at": "2026-11-28T18:26:07Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Investigadora de Chafé distinguida com Prémio Pina Manique 2026",
-    "url": "https://radiogeice.com/2026/11/investigadora-de-chafe-distinguida-com-premio-pina-manique-2026/",
-    "published": "2026-11-27T10:26Z",
-    "source": "Rádio Geice",
-    "source_site": "https://radiogeice.com/",
-    "feed": "https://radiogeice.com/feed/",
-    "read_at": "2026-11-28T18:26:16Z",
+    "read_at": "2026-11-29T07:26:38Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -809,7 +809,7 @@
     "source": "Notícias de Viana",
     "source_site": "https://noticiasdeviana.pt/",
     "feed": "https://noticiasdeviana.pt/feed/",
-    "read_at": "2026-11-28T18:26:07Z",
+    "read_at": "2026-11-29T07:26:38Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -820,7 +820,7 @@
     "source": "A Aurora do Lima",
     "source_site": "https://auroradolima.com/",
     "feed": "https://auroradolima.com/feed/",
-    "read_at": "2026-11-28T18:26:06Z",
+    "read_at": "2026-11-29T07:26:36Z",
     "mentions_place": false,
     "date": "2026-11-27"
    }

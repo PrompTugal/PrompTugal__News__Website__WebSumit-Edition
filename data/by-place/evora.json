@@ -5,7 +5,7 @@
  "kind": "city",
  "parent": "portugal",
  "status": "live",
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "by": "place.evora@PrompTugal.dinis",
  "mandate": "PrompTugal.news Évora: AI and technology in Évora, a university city in the Alentejo whose centre of gravity is the Universidade de Évora, the PACT science park and the public hospital, and what reaches Évora from the Alentejo, Portugal and the world. Independent. Every fact sourced.",
  "gravity": {
@@ -471,18 +471,106 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-28T18:39Z",
+  "read_at": "2026-11-29T07:38Z",
   "by": "place.evora@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "PS exige respostas sobre suspensão da radioterapia em Évora",
-   "url": "https://www.tribunaalentejo.pt/artigos/ps-exige-respostas-sobre-suspensao-da-radioterapia-em-evora",
-   "source": "Tribuna Alentejo",
-   "date": "2026-11-28",
-   "read_at": "2026-11-28T18:29:43Z",
+   "title": "Projeto da Universidade de Évora que valoriza resíduos da produção de azeite distinguido com prémio de inovação",
+   "url": "https://odigital.sapo.pt/universidade-evora-premio-inovacao-agricultura-setor-oleicola/",
+   "source": "ODigital",
+   "date": "2026-11-29",
+   "read_at": "2026-11-29T07:29:56Z",
    "names_place": true
   },
   "items": [
+   {
+    "title": "Redondo: Câmara investiu 150 mil euros na modernização do Centro Cultural",
+    "url": "https://odigital.sapo.pt/redondo-investimento-modernizacao-centro-cultural/",
+    "published": "2026-11-29T07:00Z",
+    "source": "ODigital",
+    "source_site": "https://odigital.sapo.pt/",
+    "feed": "https://odigital.sapo.pt/feed/",
+    "read_at": "2026-11-29T07:29:56Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Projeto da Universidade de Évora que valoriza resíduos da produção de azeite distinguido com prémio de inovação",
+    "url": "https://odigital.sapo.pt/universidade-evora-premio-inovacao-agricultura-setor-oleicola/",
+    "published": "2026-11-29T00:00Z",
+    "source": "ODigital",
+    "source_site": "https://odigital.sapo.pt/",
+    "feed": "https://odigital.sapo.pt/feed/",
+    "read_at": "2026-11-29T07:29:56Z",
+    "mentions_place": true,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "CNA rejeita alterações à Lei dos Baldios aprovadas no âmbito do Orçamento do Estado para 2027",
+    "url": "https://odigital.sapo.pt/cna-rejeita-alteracoes-lei-baldios-oe2027/",
+    "published": "2026-11-28T23:00Z",
+    "source": "ODigital",
+    "source_site": "https://odigital.sapo.pt/",
+    "feed": "https://odigital.sapo.pt/feed/",
+    "read_at": "2026-11-29T07:29:56Z",
+    "mentions_place": false,
+    "date": "2026-11-28"
+   },
+   {
+    "title": "Vidigueira: Município aprova adesão ao Conservatório Regional do Baixo Alentejo",
+    "url": "https://odigital.sapo.pt/vidigueira-regresso-conservatorio-regional-baixo-alentejo/",
+    "published": "2026-11-28T22:00Z",
+    "source": "ODigital",
+    "source_site": "https://odigital.sapo.pt/",
+    "feed": "https://odigital.sapo.pt/feed/",
+    "read_at": "2026-11-29T07:29:56Z",
+    "mentions_place": false,
+    "date": "2026-11-28"
+   },
+   {
+    "title": "Évora: Câmara recupera estrada entre Torre de Coelheiros e São Manços após danos provocados pelo mau tempo",
+    "url": "https://odigital.sapo.pt/evora-recuperacao-estrada-torre-coelheiros-sao-mancos/",
+    "published": "2026-11-28T21:00Z",
+    "source": "ODigital",
+    "source_site": "https://odigital.sapo.pt/",
+    "feed": "https://odigital.sapo.pt/feed/",
+    "read_at": "2026-11-29T07:29:56Z",
+    "mentions_place": true,
+    "date": "2026-11-28"
+   },
+   {
+    "title": "Segurança Social: Pensionistas já podem alterar a retenção de IRS pela Internet",
+    "url": "https://odigital.sapo.pt/seguranca-social-pensionistas-alterar-retencao-irs/",
+    "published": "2026-11-28T20:00Z",
+    "source": "ODigital",
+    "source_site": "https://odigital.sapo.pt/",
+    "feed": "https://odigital.sapo.pt/feed/",
+    "read_at": "2026-11-29T07:29:56Z",
+    "mentions_place": false,
+    "date": "2026-11-28"
+   },
+   {
+    "title": "Radioterapia do Hospital de Évora recebeu 4 milhões de euros e fechou. Doentes desesperam.",
+    "url": "https://televisaodosul.pt/radioterapia-do-hospital-de-evora-recebeu-4-milhoes-de-euros-e-fechou-doentes-fazem-centenas-de-quilometros/?utm_source=rss&utm_medium=rss&utm_campaign=radioterapia-do-hospital-de-evora-recebeu-4-milhoes-de-euros-e-fechou-doentes-fazem-centenas-de-quilometros",
+    "published": "2026-11-28T19:31Z",
+    "source": "TDS (Televisão do Sul)",
+    "source_site": "https://televisaodosul.pt/",
+    "feed": "https://televisaodosul.pt/feed/",
+    "read_at": "2026-11-29T07:30:00Z",
+    "mentions_place": true,
+    "date": "2026-11-28"
+   },
+   {
+    "title": "Vai viajar? Já conhece a plataforma que o pode ajudar?",
+    "url": "https://televisaodosul.pt/vai-viajar-ja-conhece-a-plataforma-que-o-pode-ajudar/?utm_source=rss&utm_medium=rss&utm_campaign=vai-viajar-ja-conhece-a-plataforma-que-o-pode-ajudar",
+    "published": "2026-11-28T18:50Z",
+    "source": "TDS (Televisão do Sul)",
+    "source_site": "https://televisaodosul.pt/",
+    "feed": "https://televisaodosul.pt/feed/",
+    "read_at": "2026-11-29T07:30:00Z",
+    "mentions_place": false,
+    "date": "2026-11-28"
+   },
    {
     "title": "Estratégias para a sustentabilidade dos pequenos frutos",
     "url": "https://televisaodosul.pt/produtores-e-investigadores-discutem-estrategias-para-a-sustentabilidade-dos-pequenos-frutos/?utm_source=rss&utm_medium=rss&utm_campaign=produtores-e-investigadores-discutem-estrategias-para-a-sustentabilidade-dos-pequenos-frutos",
@@ -490,7 +578,7 @@
     "source": "TDS (Televisão do Sul)",
     "source_site": "https://televisaodosul.pt/",
     "feed": "https://televisaodosul.pt/feed/",
-    "read_at": "2026-11-28T18:29:38Z",
+    "read_at": "2026-11-29T07:30:00Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -501,18 +589,7 @@
     "source": "TDS (Televisão do Sul)",
     "source_site": "https://televisaodosul.pt/",
     "feed": "https://televisaodosul.pt/feed/",
-    "read_at": "2026-11-28T18:29:38Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Empreendedores conhecem projetos empresariais ligados às tradições e aos recursos de Reguengos de Monsaraz",
-    "url": "https://odigital.sapo.pt/empreendedores-empresas-reguengos-de-monsaraz/",
-    "published": "2026-11-28T18:00Z",
-    "source": "ODigital",
-    "source_site": "https://odigital.sapo.pt/",
-    "feed": "https://odigital.sapo.pt/feed/",
-    "read_at": "2026-11-28T18:29:35Z",
+    "read_at": "2026-11-29T07:30:00Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -523,7 +600,7 @@
     "source": "TDS (Televisão do Sul)",
     "source_site": "https://televisaodosul.pt/",
     "feed": "https://televisaodosul.pt/feed/",
-    "read_at": "2026-11-28T18:29:38Z",
+    "read_at": "2026-11-29T07:30:00Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -534,40 +611,7 @@
     "source": "TDS (Televisão do Sul)",
     "source_site": "https://televisaodosul.pt/",
     "feed": "https://televisaodosul.pt/feed/",
-    "read_at": "2026-11-28T18:29:38Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Porto de Sines acolhe exercício nacional de resposta a ameaças biológicas, químicas e radiológicas",
-    "url": "https://televisaodosul.pt/porto-de-sines-acolhe-exercicio-nacional-de-resposta-a-ameacas-biologicas-quimicas-e-radiologicas/?utm_source=rss&utm_medium=rss&utm_campaign=porto-de-sines-acolhe-exercicio-nacional-de-resposta-a-ameacas-biologicas-quimicas-e-radiologicas",
-    "published": "2026-11-28T17:26Z",
-    "source": "TDS (Televisão do Sul)",
-    "source_site": "https://televisaodosul.pt/",
-    "feed": "https://televisaodosul.pt/feed/",
-    "read_at": "2026-11-28T18:29:38Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Juiz de atletismo de Portalegre distinguido pelo governo com Prémio de Mérito Desportivo.",
-    "url": "https://televisaodosul.pt/juiz-de-atletismo-de-portalegre-distinguido-pelo-governo-com-premio-de-merito-desportivo/?utm_source=rss&utm_medium=rss&utm_campaign=juiz-de-atletismo-de-portalegre-distinguido-pelo-governo-com-premio-de-merito-desportivo",
-    "published": "2026-11-28T17:18Z",
-    "source": "TDS (Televisão do Sul)",
-    "source_site": "https://televisaodosul.pt/",
-    "feed": "https://televisaodosul.pt/feed/",
-    "read_at": "2026-11-28T18:29:38Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Mourão poderá receber investimento de 16 milhões de euros para empreendimento de turismo de saúde",
-    "url": "https://odigital.sapo.pt/mourao-investimento-16-milhoes-turismo-saude/",
-    "published": "2026-11-28T17:00Z",
-    "source": "ODigital",
-    "source_site": "https://odigital.sapo.pt/",
-    "feed": "https://odigital.sapo.pt/feed/",
-    "read_at": "2026-11-28T18:29:35Z",
+    "read_at": "2026-11-29T07:30:00Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -578,51 +622,40 @@
     "source": "Tribuna Alentejo",
     "source_site": "https://www.tribunaalentejo.pt/",
     "feed": "https://www.tribunaalentejo.pt/feed/",
-    "read_at": "2026-11-28T18:29:43Z",
+    "read_at": "2026-11-29T07:30:10Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
    {
-    "title": "Sociedade Musical Euterpe celebra 166 anos com mais de 50 músicos em palco em Portalegre",
-    "url": "https://odigital.sapo.pt/portalegre-banda-euterpe-166-anos-concerto/",
-    "published": "2026-11-28T16:00Z",
-    "source": "ODigital",
-    "source_site": "https://odigital.sapo.pt/",
-    "feed": "https://odigital.sapo.pt/feed/",
-    "read_at": "2026-11-28T18:29:35Z",
+    "title": "Elvas Cidade Natal com música, exposições, histórias e animação durante o fim de semana",
+    "url": "https://www.perspetiva.com/regional/elvas-cidade-natal-com-musica-exposicoes-historias-e-animacao-durante-o-fim-de-semana",
+    "published": "2026-11-28T13:39Z",
+    "source": "Perspetiva",
+    "source_site": "https://www.perspetiva.com/",
+    "feed": "https://www.perspetiva.com/feed/",
+    "read_at": "2026-11-29T07:29:59Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
    {
-    "title": "Elvas recebe encontro de coros portugueses e espanhóis na antiga Sé",
-    "url": "https://odigital.sapo.pt/elvas-encontro-coral-natal-antiga-se/",
-    "published": "2026-11-28T15:00Z",
-    "source": "ODigital",
-    "source_site": "https://odigital.sapo.pt/",
-    "feed": "https://odigital.sapo.pt/feed/",
-    "read_at": "2026-11-28T18:29:35Z",
+    "title": "Cozinha dos Ganhões prossegue hoje com animação e música em Estremoz",
+    "url": "https://www.perspetiva.com/regional/cozinha-dos-ganhoes-prossegue-hoje-com-animacao-e-musica-em-estremoz",
+    "published": "2026-11-28T13:09Z",
+    "source": "Perspetiva",
+    "source_site": "https://www.perspetiva.com/",
+    "feed": "https://www.perspetiva.com/feed/",
+    "read_at": "2026-11-29T07:29:59Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
    {
-    "title": "Autarca de Reguengos de Monsaraz quer combater a solidão dos seniores com o Espaço +Vida",
-    "url": "https://odigital.sapo.pt/marta-prates-espaco-mais-vida-reguengos-monsaraz/",
-    "published": "2026-11-28T13:26Z",
-    "source": "ODigital",
-    "source_site": "https://odigital.sapo.pt/",
-    "feed": "https://odigital.sapo.pt/feed/",
-    "read_at": "2026-11-28T18:29:35Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Câmara de Nisa aprova orçamento para 2027 acima de 43,4M€ após gestão por duodécimos",
-    "url": "https://odigital.sapo.pt/nisa-orcamento-municipal-2027/",
-    "published": "2026-11-28T12:07Z",
-    "source": "ODigital",
-    "source_site": "https://odigital.sapo.pt/",
-    "feed": "https://odigital.sapo.pt/feed/",
-    "read_at": "2026-11-28T18:29:35Z",
+    "title": "Figuras vandalizadas na rotunda junto ao CNT em Elvas",
+    "url": "https://www.perspetiva.com/regional/figuras-vandalizadas-na-rotunda-junto-ao-cnt-em-elvas",
+    "published": "2026-11-28T12:41Z",
+    "source": "Perspetiva",
+    "source_site": "https://www.perspetiva.com/",
+    "feed": "https://www.perspetiva.com/feed/",
+    "read_at": "2026-11-29T07:29:59Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -633,7 +666,7 @@
     "source": "Tribuna Alentejo",
     "source_site": "https://www.tribunaalentejo.pt/",
     "feed": "https://www.tribunaalentejo.pt/feed/",
-    "read_at": "2026-11-28T18:29:43Z",
+    "read_at": "2026-11-29T07:30:10Z",
     "mentions_place": true,
     "date": "2026-11-28"
    },
@@ -644,7 +677,7 @@
     "source": "Tribuna Alentejo",
     "source_site": "https://www.tribunaalentejo.pt/",
     "feed": "https://www.tribunaalentejo.pt/feed/",
-    "read_at": "2026-11-28T18:29:43Z",
+    "read_at": "2026-11-29T07:30:10Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -655,7 +688,7 @@
     "source": "Tribuna Alentejo",
     "source_site": "https://www.tribunaalentejo.pt/",
     "feed": "https://www.tribunaalentejo.pt/feed/",
-    "read_at": "2026-11-28T18:29:43Z",
+    "read_at": "2026-11-29T07:30:10Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -666,7 +699,7 @@
     "source": "Tribuna Alentejo",
     "source_site": "https://www.tribunaalentejo.pt/",
     "feed": "https://www.tribunaalentejo.pt/feed/",
-    "read_at": "2026-11-28T18:29:43Z",
+    "read_at": "2026-11-29T07:30:10Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -677,7 +710,7 @@
     "source": "Tribuna Alentejo",
     "source_site": "https://www.tribunaalentejo.pt/",
     "feed": "https://www.tribunaalentejo.pt/feed/",
-    "read_at": "2026-11-28T18:29:43Z",
+    "read_at": "2026-11-29T07:30:10Z",
     "mentions_place": true,
     "date": "2026-11-28"
    },
@@ -688,7 +721,7 @@
     "source": "Correio Alentejo",
     "source_site": "https://correioalentejo.com/",
     "feed": "https://correioalentejo.com/feed/",
-    "read_at": "2026-11-28T18:29:30Z",
+    "read_at": "2026-11-29T07:29:52Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -699,7 +732,7 @@
     "source": "Correio Alentejo",
     "source_site": "https://correioalentejo.com/",
     "feed": "https://correioalentejo.com/feed/",
-    "read_at": "2026-11-28T18:29:30Z",
+    "read_at": "2026-11-29T07:29:52Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -710,9 +743,20 @@
     "source": "Correio Alentejo",
     "source_site": "https://correioalentejo.com/",
     "feed": "https://correioalentejo.com/feed/",
-    "read_at": "2026-11-28T18:29:30Z",
+    "read_at": "2026-11-29T07:29:52Z",
     "mentions_place": false,
     "date": "2026-11-28"
+   },
+   {
+    "title": "Roncas de Elvas deram o mote para a abertura de mais uma edição do Elvas Cidade Natal",
+    "url": "https://www.perspetiva.com/regional/roncas-de-elvas-deram-o-mote-para-a-abertura-de-mais-uma-edicao-do-elvas-cidade-natal",
+    "published": "2026-11-27T21:05Z",
+    "source": "Perspetiva",
+    "source_site": "https://www.perspetiva.com/",
+    "feed": "https://www.perspetiva.com/feed/",
+    "read_at": "2026-11-29T07:29:59Z",
+    "mentions_place": false,
+    "date": "2026-11-27"
    },
    {
     "title": "Alentejo entre os fundadores da Aliança Internacional de Olivoturismo",
@@ -721,7 +765,7 @@
     "source": "Correio Alentejo",
     "source_site": "https://correioalentejo.com/",
     "feed": "https://correioalentejo.com/feed/",
-    "read_at": "2026-11-28T18:29:30Z",
+    "read_at": "2026-11-29T07:29:52Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -732,7 +776,7 @@
     "source": "Correio Alentejo",
     "source_site": "https://correioalentejo.com/",
     "feed": "https://correioalentejo.com/feed/",
-    "read_at": "2026-11-28T18:29:30Z",
+    "read_at": "2026-11-29T07:29:52Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -743,8 +787,19 @@
     "source": "Diário do Sul",
     "source_site": "https://diariodosul.pt/",
     "feed": "https://diariodosul.pt/feed/",
-    "read_at": "2026-11-28T18:29:33Z",
+    "read_at": "2026-11-29T07:29:54Z",
     "mentions_place": true,
+    "date": "2026-11-27"
+   },
+   {
+    "title": "Arronches destaca-se pela solidez financeira e ocupa o terceiro lugar no Alto Alentejo",
+    "url": "https://www.perspetiva.com/regional/arronches-destaca-se-pela-solidez-financeira-e-ocupa-o-terceiro-lugar-no-alto-alentejo",
+    "published": "2026-11-27T11:22Z",
+    "source": "Perspetiva",
+    "source_site": "https://www.perspetiva.com/",
+    "feed": "https://www.perspetiva.com/feed/",
+    "read_at": "2026-11-29T07:29:59Z",
+    "mentions_place": false,
     "date": "2026-11-27"
    },
    {
@@ -754,62 +809,7 @@
     "source": "Diário do Sul",
     "source_site": "https://diariodosul.pt/",
     "feed": "https://diariodosul.pt/feed/",
-    "read_at": "2026-11-28T18:29:33Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Portel: ACOS promove debate conjunto sobre resiliência do montado",
-    "url": "https://diariodosul.pt/2026/11/27/portel-acos-promove-debate-conjunto-sobre-resiliencia-do-montado/",
-    "published": "2026-11-27T10:50Z",
-    "source": "Diário do Sul",
-    "source_site": "https://diariodosul.pt/",
-    "feed": "https://diariodosul.pt/feed/",
-    "read_at": "2026-11-28T18:29:33Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "startUP Montemor-o-Novo promove Bootcamp para capacitar empresas na utilização da Inteligência Artificial",
-    "url": "https://diariodosul.pt/2026/11/27/startup-montemor-o-novo-promove-bootcamp-para-capacitar-empresas-na-utilizacao-da-inteligencia-artificial/",
-    "published": "2026-11-27T10:37Z",
-    "source": "Diário do Sul",
-    "source_site": "https://diariodosul.pt/",
-    "feed": "https://diariodosul.pt/feed/",
-    "read_at": "2026-11-28T18:29:33Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Projeto +Vida vai promover a autonomia e a qualidade de vida dos seniores de Reguengos de Monsaraz",
-    "url": "https://diariodosul.pt/2026/11/27/projeto-vida-vai-promover-a-autonomia-e-a-qualidade-de-vida-dos-seniores-de-reguengos-de-monsaraz/",
-    "published": "2026-11-27T10:29Z",
-    "source": "Diário do Sul",
-    "source_site": "https://diariodosul.pt/",
-    "feed": "https://diariodosul.pt/feed/",
-    "read_at": "2026-11-28T18:29:33Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Diário do SUL promove o Alentejo",
-    "url": "https://diariodosul.pt/2026/11/27/diario-do-sul-promove-o-alentejo-12/",
-    "published": "2026-11-27T08:56Z",
-    "source": "Diário do Sul",
-    "source_site": "https://diariodosul.pt/",
-    "feed": "https://diariodosul.pt/feed/",
-    "read_at": "2026-11-28T18:29:33Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Novo relvado do campo de futebol da Sete inaugurado no sábado",
-    "url": "https://correioalentejo.com/novo-relvado-do-campo-de-futebol-da-sete-inaugurado-no-sabado/",
-    "published": "2026-11-27T00:15Z",
-    "source": "Correio Alentejo",
-    "source_site": "https://correioalentejo.com/",
-    "feed": "https://correioalentejo.com/feed/",
-    "read_at": "2026-11-28T18:29:30Z",
+    "read_at": "2026-11-29T07:29:54Z",
     "mentions_place": false,
     "date": "2026-11-27"
    }

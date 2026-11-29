@@ -5,7 +5,7 @@
  "kind": "city",
  "parent": "portugal",
  "status": "live",
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "by": "place.vila-real@PrompTugal.dinis",
  "mandate": "PrompTugal.news Vila Real: AI and technology in Vila Real, a university and science-park city whose centre of gravity is the UTAD campus and the Regia Douro Park, and what reaches Vila Real from Trás-os-Montes, Portugal and the world. Independent; every fact sourced.",
  "gravity": {
@@ -593,18 +593,62 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-28T18:39Z",
+  "read_at": "2026-11-29T07:37Z",
   "by": "place.vila-real@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "Morreu José Pinto Nóbrega, antigo dirigente associativo e desportivo de Vila Real",
-   "url": "https://noticiasdevilareal.sapo.pt/morreu-jose-pinto-nobrega-antigo-dirigente-associativo-e-desportivo-de-vila-real/",
-   "source": "Notícias de Vila Real",
-   "date": "2026-11-27",
-   "read_at": "2026-11-28T18:25:43Z",
+   "title": "Vila Real celebra 10 anos da Louça de Bisalhães como património UNESCO",
+   "url": "https://www.diariodetrasosmontes.com/noticia/vila-real-assinala-10-anos-de-reconhecimento-da-unesco-a-louca-preta-de-bisalhaes",
+   "source": "Diário de Trás-os-Montes",
+   "date": "2026-11-28",
+   "read_at": "2026-11-29T07:26:07Z",
    "names_place": true
   },
   "items": [
+   {
+    "title": "Chaves celebra o Natal com mercado, pista de gelo, concertos e animação até ao final do ano",
+    "url": "https://noticiasdevilareal.sapo.pt/chaves-celebra-o-natal-com-mercado-pista-de-gelo-concertos-e-animacao-ate-ao-final-do-ano/",
+    "published": "2026-11-28T23:19Z",
+    "source": "Notícias de Vila Real",
+    "source_site": "https://noticiasdevilareal.sapo.pt/",
+    "feed": "https://noticiasdevilareal.sapo.pt/feed/",
+    "read_at": "2026-11-29T07:26:15Z",
+    "mentions_place": false,
+    "date": "2026-11-28"
+   },
+   {
+    "title": "Desportivo de Chaves e Tondela reduzido a 10 empatam em Trás-os-Montes",
+    "url": "https://www.diariodetrasosmontes.com/noticia/ii-liga-desportivo-de-chaves-e-tondela-reduzido-a-10-empatam-em-tras-os-montes",
+    "published": "2026-11-28T20:58Z",
+    "source": "Diário de Trás-os-Montes",
+    "source_site": "https://www.diariodetrasosmontes.com/",
+    "feed": "https://www.diariodetrasosmontes.com/feed/rss.xml",
+    "read_at": "2026-11-29T07:26:07Z",
+    "mentions_place": false,
+    "date": "2026-11-28"
+   },
+   {
+    "title": "Vila Real celebra 10 anos da Louça de Bisalhães como património UNESCO",
+    "url": "https://www.diariodetrasosmontes.com/noticia/vila-real-assinala-10-anos-de-reconhecimento-da-unesco-a-louca-preta-de-bisalhaes",
+    "published": "2026-11-28T19:50Z",
+    "source": "Diário de Trás-os-Montes",
+    "source_site": "https://www.diariodetrasosmontes.com/",
+    "feed": "https://www.diariodetrasosmontes.com/feed/rss.xml",
+    "read_at": "2026-11-29T07:26:07Z",
+    "mentions_place": true,
+    "date": "2026-11-28"
+   },
+   {
+    "title": "Detido em Bragança por roubos a estabelecimentos fica em prisão preventiva",
+    "url": "https://www.diariodetrasosmontes.com/noticia/detido-em-braganca-por-roubos-a-estabelecimentos-fica-em-prisao-preventiva",
+    "published": "2026-11-28T19:47Z",
+    "source": "Diário de Trás-os-Montes",
+    "source_site": "https://www.diariodetrasosmontes.com/",
+    "feed": "https://www.diariodetrasosmontes.com/feed/rss.xml",
+    "read_at": "2026-11-29T07:26:07Z",
+    "mentions_place": false,
+    "date": "2026-11-28"
+   },
    {
     "title": "Mesão Frio celebra Dia do Município a 30 de novembro com sessão solene, exposição e iluminação de Natal",
     "url": "https://noticiasdevilareal.sapo.pt/mesao-frio-celebra-dia-do-municipio-a-30-de-novembro-com-sessao-solene-exposicao-e-iluminacao-de-natal/",
@@ -612,7 +656,7 @@
     "source": "Notícias de Vila Real",
     "source_site": "https://noticiasdevilareal.sapo.pt/",
     "feed": "https://noticiasdevilareal.sapo.pt/feed/",
-    "read_at": "2026-11-28T18:25:43Z",
+    "read_at": "2026-11-29T07:26:15Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -623,7 +667,7 @@
     "source": "Diário de Trás-os-Montes",
     "source_site": "https://www.diariodetrasosmontes.com/",
     "feed": "https://www.diariodetrasosmontes.com/feed/rss.xml",
-    "read_at": "2026-11-28T18:25:33Z",
+    "read_at": "2026-11-29T07:26:07Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -634,7 +678,7 @@
     "source": "Diário de Trás-os-Montes",
     "source_site": "https://www.diariodetrasosmontes.com/",
     "feed": "https://www.diariodetrasosmontes.com/feed/rss.xml",
-    "read_at": "2026-11-28T18:25:33Z",
+    "read_at": "2026-11-29T07:26:07Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -645,40 +689,7 @@
     "source": "Diário de Trás-os-Montes",
     "source_site": "https://www.diariodetrasosmontes.com/",
     "feed": "https://www.diariodetrasosmontes.com/feed/rss.xml",
-    "read_at": "2026-11-28T18:25:33Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Perfumes na Black Friday: o que ter em conta antes de comprar",
-    "url": "https://www.diariodetrasosmontes.com/noticia/perfumes-na-black-friday-o-que-ter-em-conta-antes-de-comprar",
-    "published": "2026-11-27T17:55Z",
-    "source": "Diário de Trás-os-Montes",
-    "source_site": "https://www.diariodetrasosmontes.com/",
-    "feed": "https://www.diariodetrasosmontes.com/feed/rss.xml",
-    "read_at": "2026-11-28T18:25:33Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Polícia fora de serviço ameaçado e agredido por grupo de pessoas em Mirandela",
-    "url": "https://www.diariodetrasosmontes.com/noticia/policia-fora-de-servico-ameacado-e-agredido-por-grupo-de-pessoas-em-mirandela",
-    "published": "2026-11-27T15:47Z",
-    "source": "Diário de Trás-os-Montes",
-    "source_site": "https://www.diariodetrasosmontes.com/",
-    "feed": "https://www.diariodetrasosmontes.com/feed/rss.xml",
-    "read_at": "2026-11-28T18:25:33Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Festival Aves do Tua leva observação de aves aos cinco concelhos do Vale do Tua",
-    "url": "https://www.diariodetrasosmontes.com/noticia/festival-aves-do-tua-leva-observacao-de-aves-aos-cinco-concelhos-do-vale-do-tua",
-    "published": "2026-11-27T14:30Z",
-    "source": "Diário de Trás-os-Montes",
-    "source_site": "https://www.diariodetrasosmontes.com/",
-    "feed": "https://www.diariodetrasosmontes.com/feed/rss.xml",
-    "read_at": "2026-11-28T18:25:33Z",
+    "read_at": "2026-11-29T07:26:07Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -689,7 +700,7 @@
     "source": "Notícias de Vila Real",
     "source_site": "https://noticiasdevilareal.sapo.pt/",
     "feed": "https://noticiasdevilareal.sapo.pt/feed/",
-    "read_at": "2026-11-28T18:25:43Z",
+    "read_at": "2026-11-29T07:26:15Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -700,7 +711,7 @@
     "source": "Notícias de Vila Real",
     "source_site": "https://noticiasdevilareal.sapo.pt/",
     "feed": "https://noticiasdevilareal.sapo.pt/feed/",
-    "read_at": "2026-11-28T18:25:43Z",
+    "read_at": "2026-11-29T07:26:15Z",
     "mentions_place": true,
     "date": "2026-11-27"
    },
@@ -711,7 +722,7 @@
     "source": "Notícias de Vila Real",
     "source_site": "https://noticiasdevilareal.sapo.pt/",
     "feed": "https://noticiasdevilareal.sapo.pt/feed/",
-    "read_at": "2026-11-28T18:25:43Z",
+    "read_at": "2026-11-29T07:26:15Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -722,18 +733,7 @@
     "source": "Notícias de Vila Real",
     "source_site": "https://noticiasdevilareal.sapo.pt/",
     "feed": "https://noticiasdevilareal.sapo.pt/feed/",
-    "read_at": "2026-11-28T18:25:43Z",
-    "mentions_place": false,
-    "date": "2026-11-26"
-   },
-   {
-    "title": "Associação de Covas do Barroso aponta falhas na avaliação do ruído da mina de lítio",
-    "url": "https://noticiasdevilareal.sapo.pt/associacao-de-covas-do-barroso-aponta-falhas-na-avaliacao-do-ruido-da-mina-de-litio/",
-    "published": "2026-11-26T15:07Z",
-    "source": "Notícias de Vila Real",
-    "source_site": "https://noticiasdevilareal.sapo.pt/",
-    "feed": "https://noticiasdevilareal.sapo.pt/feed/",
-    "read_at": "2026-11-28T18:25:43Z",
+    "read_at": "2026-11-29T07:26:15Z",
     "mentions_place": false,
     "date": "2026-11-26"
    },
@@ -744,7 +744,7 @@
     "source": "Douro Interior Jornal",
     "source_site": "https://www.dourointeriorjornal.pt",
     "feed": "https://www.dourointeriorjornal.pt/feed/",
-    "read_at": "2026-11-28T18:25:41Z",
+    "read_at": "2026-11-29T07:26:13Z",
     "mentions_place": false,
     "date": null
    },
@@ -755,7 +755,7 @@
     "source": "Douro Interior Jornal",
     "source_site": "https://www.dourointeriorjornal.pt",
     "feed": "https://www.dourointeriorjornal.pt/feed/",
-    "read_at": "2026-11-28T18:25:41Z",
+    "read_at": "2026-11-29T07:26:13Z",
     "mentions_place": true,
     "date": null
    },
@@ -766,7 +766,7 @@
     "source": "Douro Interior Jornal",
     "source_site": "https://www.dourointeriorjornal.pt",
     "feed": "https://www.dourointeriorjornal.pt/feed/",
-    "read_at": "2026-11-28T18:25:41Z",
+    "read_at": "2026-11-29T07:26:13Z",
     "mentions_place": true,
     "date": null
    },
@@ -777,7 +777,7 @@
     "source": "Douro Interior Jornal",
     "source_site": "https://www.dourointeriorjornal.pt",
     "feed": "https://www.dourointeriorjornal.pt/feed/",
-    "read_at": "2026-11-28T18:25:41Z",
+    "read_at": "2026-11-29T07:26:13Z",
     "mentions_place": false,
     "date": null
    },
@@ -788,7 +788,7 @@
     "source": "Douro Interior Jornal",
     "source_site": "https://www.dourointeriorjornal.pt",
     "feed": "https://www.dourointeriorjornal.pt/feed/",
-    "read_at": "2026-11-28T18:25:41Z",
+    "read_at": "2026-11-29T07:26:13Z",
     "mentions_place": false,
     "date": null
    },
@@ -799,7 +799,7 @@
     "source": "Douro Interior Jornal",
     "source_site": "https://www.dourointeriorjornal.pt",
     "feed": "https://www.dourointeriorjornal.pt/feed/",
-    "read_at": "2026-11-28T18:25:41Z",
+    "read_at": "2026-11-29T07:26:13Z",
     "mentions_place": false,
     "date": null
    }

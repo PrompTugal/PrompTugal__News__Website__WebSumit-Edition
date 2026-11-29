@@ -5,7 +5,7 @@
  "kind": "city",
  "parent": "portugal",
  "status": "live",
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "by": "place.leiria@PrompTugal.dinis",
  "mandate": "PrompTugal.news Leiria: AI and technology in Leiria, the district capital of Portugal's Centro region, whose centre of gravity is the Startup Leiria incubator, the polytechnic that is becoming the Universidade de Leiria e Oeste, and an industrial economy now adding AI, and what reaches Leiria from Portugal, Europe and the world. Independent; every fact sourced.",
  "gravity": {
@@ -657,37 +657,81 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-28T18:39Z",
+  "read_at": "2026-11-29T07:38Z",
   "by": "place.leiria@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "União de Leiria perde com o Farense pela margem mínima",
-   "url": "https://www.jornaldeleiria.pt/noticia/uniao-de-leiria-perde-com-o-farense-pela-margem-minima",
-   "source": "Jornal de Leiria",
+   "title": "Grande penalidade assina derrota da União de Leiria frente ao Farense",
+   "url": "https://www.regiaodeleiria.pt/2026/11/grande-penalidade-assina-derrota-da-uniao-de-leiria-frente-ao-farense/",
+   "source": "Região de Leiria",
    "date": "2026-11-28",
-   "read_at": "2026-11-28T18:28:22Z",
+   "read_at": "2026-11-29T07:28:58Z",
    "names_place": true
   },
   "items": [
    {
+    "title": "Bordallo Pinheiro recria o Jarro (Rã) em homenagem de Júlio Pomar",
+    "url": "https://jornaldascaldas.pt/2026/11/28/bordallo-pinheiro-recria-o-jarro-ra-em-homenagem-de-julio-pomar/",
+    "published": "2026-11-28T22:00Z",
+    "source": "Jornal das Caldas",
+    "source_site": "https://jornaldascaldas.pt",
+    "feed": "https://jornaldascaldas.pt/feed/",
+    "read_at": "2026-11-29T07:28:45Z",
+    "mentions_place": false,
+    "date": "2026-11-28"
+   },
+   {
+    "title": "Caldense com nome em parada no Campo Militar de Santa Margarida",
+    "url": "https://jornaldascaldas.pt/2026/11/28/caldense-com-nome-em-parada-no-campo-militar-de-santa-margarida/",
+    "published": "2026-11-28T21:43Z",
+    "source": "Jornal das Caldas",
+    "source_site": "https://jornaldascaldas.pt",
+    "feed": "https://jornaldascaldas.pt/feed/",
+    "read_at": "2026-11-29T07:28:45Z",
+    "mentions_place": false,
+    "date": "2026-11-28"
+   },
+   {
+    "title": "Mais de 200 alunos ajudaram a plantar 530 árvores autóctones em Ansião",
+    "url": "https://www.regiaodeleiria.pt/2026/11/mais-de-200-alunos-ajudaram-a-plantar-530-arvores-autoctones-em-ansiao/",
+    "published": "2026-11-28T20:48Z",
+    "source": "Região de Leiria",
+    "source_site": "https://www.regiaodeleiria.pt",
+    "feed": "https://www.regiaodeleiria.pt/feed/",
+    "read_at": "2026-11-29T07:28:58Z",
+    "mentions_place": false,
+    "date": "2026-11-28"
+   },
+   {
+    "title": "Grande penalidade assina derrota da União de Leiria frente ao Farense",
+    "url": "https://www.regiaodeleiria.pt/2026/11/grande-penalidade-assina-derrota-da-uniao-de-leiria-frente-ao-farense/",
+    "published": "2026-11-28T19:00Z",
+    "source": "Região de Leiria",
+    "source_site": "https://www.regiaodeleiria.pt",
+    "feed": "https://www.regiaodeleiria.pt/feed/",
+    "read_at": "2026-11-29T07:28:58Z",
+    "mentions_place": true,
+    "date": "2026-11-28"
+   },
+   {
     "title": "União de Leiria perde com o Farense pela margem mínima",
-    "url": "https://www.jornaldeleiria.pt/noticia/uniao-de-leiria-perde-com-o-farense-pela-margem-minima",
+    "url": "https://www.jornaldeleiria.pt/index.php/noticia/uniao-de-leiria-perde-com-o-farense-pela-margem-minima",
     "published": "2026-11-28T18:21Z",
     "source": "Jornal de Leiria",
     "source_site": "https://jornaldeleiria.pt",
     "feed": "https://jornaldeleiria.pt/rss-feed",
-    "read_at": "2026-11-28T18:28:22Z",
+    "read_at": "2026-11-29T07:28:47Z",
     "mentions_place": true,
     "date": "2026-11-28"
    },
    {
     "title": "Governo avança com classificação do litoral de Salir e Serra do Bouro como monumento natural",
-    "url": "https://www.jornaldeleiria.pt/noticia/governo-avanca-com-classificacao-do-litoral-de-salir-e-serra-do-bouro-como-monumento-natural",
+    "url": "https://www.jornaldeleiria.pt/index.php/noticia/governo-avanca-com-classificacao-do-litoral-de-salir-e-serra-do-bouro-como-monumento-natural",
     "published": "2026-11-28T17:58Z",
     "source": "Jornal de Leiria",
     "source_site": "https://jornaldeleiria.pt",
     "feed": "https://jornaldeleiria.pt/rss-feed",
-    "read_at": "2026-11-28T18:28:22Z",
+    "read_at": "2026-11-29T07:28:47Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -698,7 +742,7 @@
     "source": "Diário de Leiria",
     "source_site": "https://www.diarioleiria.pt",
     "feed": "https://www.diarioleiria.pt/feed/",
-    "read_at": "2026-11-28T18:28:16Z",
+    "read_at": "2026-11-29T07:28:41Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -709,7 +753,7 @@
     "source": "Jornal das Caldas",
     "source_site": "https://jornaldascaldas.pt",
     "feed": "https://jornaldascaldas.pt/feed/",
-    "read_at": "2026-11-28T18:28:20Z",
+    "read_at": "2026-11-29T07:28:45Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -720,18 +764,18 @@
     "source": "Gazeta das Caldas",
     "source_site": "https://gazetadascaldas.pt",
     "feed": "https://gazetadascaldas.pt/feed/",
-    "read_at": "2026-11-28T18:28:18Z",
+    "read_at": "2026-11-29T07:28:43Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
    {
     "title": "Ansião e Figueiró dos Vinhos contra prospecção mineira que inclui procura de ouro",
-    "url": "https://www.jornaldeleiria.pt/noticia/ansiao-e-figueiro-dos-vinhos-contra-prospeccao-mineira-que-inclui-procura-de-ouro",
+    "url": "https://www.jornaldeleiria.pt/index.php/noticia/ansiao-e-figueiro-dos-vinhos-contra-prospeccao-mineira-que-inclui-procura-de-ouro",
     "published": "2026-11-28T16:01Z",
     "source": "Jornal de Leiria",
     "source_site": "https://jornaldeleiria.pt",
     "feed": "https://jornaldeleiria.pt/rss-feed",
-    "read_at": "2026-11-28T18:28:22Z",
+    "read_at": "2026-11-29T07:28:47Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -742,7 +786,7 @@
     "source": "Diário de Leiria",
     "source_site": "https://www.diarioleiria.pt",
     "feed": "https://www.diarioleiria.pt/feed/",
-    "read_at": "2026-11-28T18:28:16Z",
+    "read_at": "2026-11-29T07:28:41Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -753,7 +797,7 @@
     "source": "Região de Leiria",
     "source_site": "https://www.regiaodeleiria.pt",
     "feed": "https://www.regiaodeleiria.pt/feed/",
-    "read_at": "2026-11-28T18:28:37Z",
+    "read_at": "2026-11-29T07:28:58Z",
     "mentions_place": true,
     "date": "2026-11-28"
    },
@@ -764,7 +808,7 @@
     "source": "Diário de Leiria",
     "source_site": "https://www.diarioleiria.pt",
     "feed": "https://www.diarioleiria.pt/feed/",
-    "read_at": "2026-11-28T18:28:16Z",
+    "read_at": "2026-11-29T07:28:41Z",
     "mentions_place": true,
     "date": "2026-11-28"
    },
@@ -775,7 +819,7 @@
     "source": "Jornal das Caldas",
     "source_site": "https://jornaldascaldas.pt",
     "feed": "https://jornaldascaldas.pt/feed/",
-    "read_at": "2026-11-28T18:28:20Z",
+    "read_at": "2026-11-29T07:28:45Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -786,7 +830,7 @@
     "source": "Região de Leiria",
     "source_site": "https://www.regiaodeleiria.pt",
     "feed": "https://www.regiaodeleiria.pt/feed/",
-    "read_at": "2026-11-28T18:28:37Z",
+    "read_at": "2026-11-29T07:28:58Z",
     "mentions_place": true,
     "date": "2026-11-28"
    },
@@ -797,7 +841,7 @@
     "source": "Diário de Leiria",
     "source_site": "https://www.diarioleiria.pt",
     "feed": "https://www.diarioleiria.pt/feed/",
-    "read_at": "2026-11-28T18:28:16Z",
+    "read_at": "2026-11-29T07:28:41Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -808,7 +852,7 @@
     "source": "Jornal das Caldas",
     "source_site": "https://jornaldascaldas.pt",
     "feed": "https://jornaldascaldas.pt/feed/",
-    "read_at": "2026-11-28T18:28:20Z",
+    "read_at": "2026-11-29T07:28:45Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -819,7 +863,7 @@
     "source": "Diário de Leiria",
     "source_site": "https://www.diarioleiria.pt",
     "feed": "https://www.diarioleiria.pt/feed/",
-    "read_at": "2026-11-28T18:28:16Z",
+    "read_at": "2026-11-29T07:28:41Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -830,7 +874,7 @@
     "source": "Diário de Leiria",
     "source_site": "https://www.diarioleiria.pt",
     "feed": "https://www.diarioleiria.pt/feed/",
-    "read_at": "2026-11-28T18:28:16Z",
+    "read_at": "2026-11-29T07:28:41Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -841,7 +885,7 @@
     "source": "Região de Leiria",
     "source_site": "https://www.regiaodeleiria.pt",
     "feed": "https://www.regiaodeleiria.pt/feed/",
-    "read_at": "2026-11-28T18:28:37Z",
+    "read_at": "2026-11-29T07:28:58Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -852,40 +896,18 @@
     "source": "Região de Leiria",
     "source_site": "https://www.regiaodeleiria.pt",
     "feed": "https://www.regiaodeleiria.pt/feed/",
-    "read_at": "2026-11-28T18:28:37Z",
+    "read_at": "2026-11-29T07:28:58Z",
     "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "“Uma Região que Faz” distingue quatro empresas e homenageia Manuel Novo",
-    "url": "https://www.regiaodeleiria.pt/2026/11/uma-regiao-que-faz-distingue-quatro-empresas-e-homenageia-manuel-novo/",
-    "published": "2026-11-28T10:30Z",
-    "source": "Região de Leiria",
-    "source_site": "https://www.regiaodeleiria.pt",
-    "feed": "https://www.regiaodeleiria.pt/feed/",
-    "read_at": "2026-11-28T18:28:37Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Região de Leiria critica exclusão no acesso a fundos para mobilidade elétrica",
-    "url": "https://www.regiaodeleiria.pt/2026/11/regiao-de-leiria-critica-exclusao-no-acesso-a-fundos-para-mobilidade-eletrica/",
-    "published": "2026-11-28T09:30Z",
-    "source": "Região de Leiria",
-    "source_site": "https://www.regiaodeleiria.pt",
-    "feed": "https://www.regiaodeleiria.pt/feed/",
-    "read_at": "2026-11-28T18:28:37Z",
-    "mentions_place": true,
     "date": "2026-11-28"
    },
    {
     "title": "Homem com antecedentes criminais apanhado por furto de tabaco na Marinha Grande",
-    "url": "https://www.jornaldeleiria.pt/noticia/homem-com-antecedentes-criminais-apanhado-por-furto-de-tabaco-na-marinha-grande",
+    "url": "https://www.jornaldeleiria.pt/index.php/noticia/homem-com-antecedentes-criminais-apanhado-por-furto-de-tabaco-na-marinha-grande",
     "published": "2026-11-28T09:03Z",
     "source": "Jornal de Leiria",
     "source_site": "https://jornaldeleiria.pt",
     "feed": "https://jornaldeleiria.pt/rss-feed",
-    "read_at": "2026-11-28T18:28:22Z",
+    "read_at": "2026-11-29T07:28:47Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -896,7 +918,7 @@
     "source": "Gazeta das Caldas",
     "source_site": "https://gazetadascaldas.pt",
     "feed": "https://gazetadascaldas.pt/feed/",
-    "read_at": "2026-11-28T18:28:18Z",
+    "read_at": "2026-11-29T07:28:43Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -907,51 +929,29 @@
     "source": "Jornal das Caldas",
     "source_site": "https://jornaldascaldas.pt",
     "feed": "https://jornaldascaldas.pt/feed/",
-    "read_at": "2026-11-28T18:28:20Z",
+    "read_at": "2026-11-29T07:28:45Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
    {
     "title": "Professor condenado por abuso sexual está a cumprir sanção disciplinar - Ministério da Educação",
-    "url": "https://www.jornaldeleiria.pt/noticia/professor-condenado-por-abuso-sexual-esta-a-cumprir-sancao-disciplinar-ministerio-da-educacao1",
+    "url": "https://www.jornaldeleiria.pt/index.php/noticia/professor-condenado-por-abuso-sexual-esta-a-cumprir-sancao-disciplinar-ministerio-da-educacao1",
     "published": "2026-11-27T20:13Z",
     "source": "Jornal de Leiria",
     "source_site": "https://jornaldeleiria.pt",
     "feed": "https://jornaldeleiria.pt/rss-feed",
-    "read_at": "2026-11-28T18:28:22Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Teatro da Rainha divulga atividades em dezembro",
-    "url": "https://jornaldascaldas.pt/2026/11/27/teatro-da-rainha-divulga-atividades-em-dezembro/",
-    "published": "2026-11-27T20:00Z",
-    "source": "Jornal das Caldas",
-    "source_site": "https://jornaldascaldas.pt",
-    "feed": "https://jornaldascaldas.pt/feed/",
-    "read_at": "2026-11-28T18:28:20Z",
+    "read_at": "2026-11-29T07:28:47Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
    {
     "title": "Ourém recusa emitir parecer sobre criação do concelho de Fátima",
-    "url": "https://www.jornaldeleiria.pt/noticia/ourem-recusa-emitir-parecer-sobre-criacao-do-concelho-de-fatima",
+    "url": "https://www.jornaldeleiria.pt/index.php/noticia/ourem-recusa-emitir-parecer-sobre-criacao-do-concelho-de-fatima",
     "published": "2026-11-27T18:41Z",
     "source": "Jornal de Leiria",
     "source_site": "https://jornaldeleiria.pt",
     "feed": "https://jornaldeleiria.pt/rss-feed",
-    "read_at": "2026-11-28T18:28:22Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Cadaval vai acolher Centro Nacional de Mediação e Arbitragem Fundiária",
-    "url": "https://jornaldascaldas.pt/2026/11/27/cadaval-vai-acolher-centro-nacional-de-mediacao-e-arbitragem-fundiaria/",
-    "published": "2026-11-27T18:20Z",
-    "source": "Jornal das Caldas",
-    "source_site": "https://jornaldascaldas.pt",
-    "feed": "https://jornaldascaldas.pt/feed/",
-    "read_at": "2026-11-28T18:28:20Z",
+    "read_at": "2026-11-29T07:28:47Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -962,7 +962,7 @@
     "source": "Gazeta das Caldas",
     "source_site": "https://gazetadascaldas.pt",
     "feed": "https://gazetadascaldas.pt/feed/",
-    "read_at": "2026-11-28T18:28:18Z",
+    "read_at": "2026-11-29T07:28:43Z",
     "mentions_place": false,
     "date": "2026-11-26"
    },
@@ -973,7 +973,7 @@
     "source": "Gazeta das Caldas",
     "source_site": "https://gazetadascaldas.pt",
     "feed": "https://gazetadascaldas.pt/feed/",
-    "read_at": "2026-11-28T18:28:18Z",
+    "read_at": "2026-11-29T07:28:43Z",
     "mentions_place": false,
     "date": "2026-11-26"
    },
@@ -984,7 +984,7 @@
     "source": "Gazeta das Caldas",
     "source_site": "https://gazetadascaldas.pt",
     "feed": "https://gazetadascaldas.pt/feed/",
-    "read_at": "2026-11-28T18:28:18Z",
+    "read_at": "2026-11-29T07:28:43Z",
     "mentions_place": false,
     "date": "2026-11-26"
    },
@@ -995,7 +995,7 @@
     "source": "Gazeta das Caldas",
     "source_site": "https://gazetadascaldas.pt",
     "feed": "https://gazetadascaldas.pt/feed/",
-    "read_at": "2026-11-28T18:28:18Z",
+    "read_at": "2026-11-29T07:28:43Z",
     "mentions_place": false,
     "date": "2026-11-26"
    }

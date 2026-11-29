@@ -5,7 +5,7 @@
  "kind": "city",
  "parent": "portugal",
  "status": "live",
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "by": "place.viseu@PrompTugal.dinis",
  "mandate": "PrompTugal.news Viseu: AI and technology in Viseu, a district capital of the Beira interior whose centre of gravity is its polytechnic university, the council's public-sector AI work and a regional industry that is just starting to talk about AI, and what reaches Viseu from Portugal and the world. Independent; every fact sourced.",
  "gravity": {
@@ -642,18 +642,51 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-28T18:39Z",
+  "read_at": "2026-11-29T07:38Z",
   "by": "place.viseu@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "Câmara de Viseu aprova orçamento histórico de 127,7 milhões de euros para 2027",
-   "url": "https://viseunow.pt/camara-de-viseu-aprova-orcamento-historico-de-1277-milhoes-de-euros-para-2027/",
-   "source": "Viseu Now",
-   "date": "2026-11-28",
-   "read_at": "2026-11-28T18:28:14Z",
+   "title": "Futebol Feminino: Académico de Viseu e Sampedrense conhecem calendário da Taça Nacional Sub-19",
+   "url": "https://estacaodiariajornal.sapo.pt/futebol-feminino-academico-de-viseu-e-sampedrense-conhecem-calendario-da-taca-nacional-sub-19/",
+   "source": "Estação Diária Edição Jornal",
+   "date": "2026-11-29",
+   "read_at": "2026-11-29T07:28:20Z",
    "names_place": true
   },
   "items": [
+   {
+    "title": "Futebol Feminino: Académico de Viseu e Sampedrense conhecem calendário da Taça Nacional Sub-19",
+    "url": "https://estacaodiariajornal.sapo.pt/futebol-feminino-academico-de-viseu-e-sampedrense-conhecem-calendario-da-taca-nacional-sub-19/",
+    "published": "2026-11-29T07:03Z",
+    "source": "Estação Diária Edição Jornal",
+    "source_site": "https://estacaodiariajornal.sapo.pt",
+    "feed": "https://estacaodiariajornal.sapo.pt/feed/",
+    "read_at": "2026-11-29T07:28:20Z",
+    "mentions_place": true,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Académico de Viseu perde com o Alverca",
+    "url": "https://www.diarioviseu.pt/2026/11/28/academico-de-viseu-perde-com-o-alverca/?utm_source=rss&utm_medium=rss&utm_campaign=academico-de-viseu-perde-com-o-alverca",
+    "published": "2026-11-28T21:07Z",
+    "source": "Diário de Viseu",
+    "source_site": "https://www.diarioviseu.pt",
+    "feed": "https://www.diarioviseu.pt/feed/",
+    "read_at": "2026-11-29T07:28:18Z",
+    "mentions_place": true,
+    "date": "2026-11-28"
+   },
+   {
+    "title": "I Liga: Académico sofre segunda derrota consecutiva",
+    "url": "https://estacaodiariajornal.sapo.pt/i-liga-academico-sofre-segunda-derrota-consecutiva/",
+    "published": "2026-11-28T20:27Z",
+    "source": "Estação Diária Edição Jornal",
+    "source_site": "https://estacaodiariajornal.sapo.pt",
+    "feed": "https://estacaodiariajornal.sapo.pt/feed/",
+    "read_at": "2026-11-29T07:28:20Z",
+    "mentions_place": false,
+    "date": "2026-11-28"
+   },
    {
     "title": "Aldeia de Oliveira do Conde volta a transformar-se num cenário de Natal com a «Azenha EnCantada»",
     "url": "https://viseunow.pt/aldeia-de-oliveira-do-conde-volta-a-transformar-se-num-cenario-de-natal-com-a-azenha-encantada/",
@@ -661,7 +694,7 @@
     "source": "Viseu Now",
     "source_site": "https://viseunow.pt/",
     "feed": "https://viseunow.pt/feed/",
-    "read_at": "2026-11-28T18:28:14Z",
+    "read_at": "2026-11-29T07:28:39Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -672,7 +705,7 @@
     "source": "Viseu Now",
     "source_site": "https://viseunow.pt/",
     "feed": "https://viseunow.pt/feed/",
-    "read_at": "2026-11-28T18:28:14Z",
+    "read_at": "2026-11-29T07:28:39Z",
     "mentions_place": true,
     "date": "2026-11-28"
    },
@@ -683,7 +716,7 @@
     "source": "Diário de Viseu",
     "source_site": "https://www.diarioviseu.pt",
     "feed": "https://www.diarioviseu.pt/feed/",
-    "read_at": "2026-11-28T18:27:52Z",
+    "read_at": "2026-11-29T07:28:18Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -694,7 +727,7 @@
     "source": "Estação Diária Edição Jornal",
     "source_site": "https://estacaodiariajornal.sapo.pt",
     "feed": "https://estacaodiariajornal.sapo.pt/feed/",
-    "read_at": "2026-11-28T18:27:55Z",
+    "read_at": "2026-11-29T07:28:20Z",
     "mentions_place": true,
     "date": "2026-11-28"
    },
@@ -705,7 +738,7 @@
     "source": "Estação Diária Edição Jornal",
     "source_site": "https://estacaodiariajornal.sapo.pt",
     "feed": "https://estacaodiariajornal.sapo.pt/feed/",
-    "read_at": "2026-11-28T18:27:55Z",
+    "read_at": "2026-11-29T07:28:20Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -716,7 +749,7 @@
     "source": "Viseu Now",
     "source_site": "https://viseunow.pt/",
     "feed": "https://viseunow.pt/feed/",
-    "read_at": "2026-11-28T18:28:14Z",
+    "read_at": "2026-11-29T07:28:39Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -727,7 +760,7 @@
     "source": "Diário de Viseu",
     "source_site": "https://www.diarioviseu.pt",
     "feed": "https://www.diarioviseu.pt/feed/",
-    "read_at": "2026-11-28T18:27:52Z",
+    "read_at": "2026-11-29T07:28:18Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -738,7 +771,7 @@
     "source": "Diário de Viseu",
     "source_site": "https://www.diarioviseu.pt",
     "feed": "https://www.diarioviseu.pt/feed/",
-    "read_at": "2026-11-28T18:27:52Z",
+    "read_at": "2026-11-29T07:28:18Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -749,7 +782,7 @@
     "source": "Diário de Viseu",
     "source_site": "https://www.diarioviseu.pt",
     "feed": "https://www.diarioviseu.pt/feed/",
-    "read_at": "2026-11-28T18:27:52Z",
+    "read_at": "2026-11-29T07:28:18Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -760,18 +793,7 @@
     "source": "Diário de Viseu",
     "source_site": "https://www.diarioviseu.pt",
     "feed": "https://www.diarioviseu.pt/feed/",
-    "read_at": "2026-11-28T18:27:52Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Santa Clara em perseguição ao Sporting",
-    "url": "https://www.diarioviseu.pt/2026/11/28/santa-clara-em-perseguicao-ao-sporting/?utm_source=rss&utm_medium=rss&utm_campaign=santa-clara-em-perseguicao-ao-sporting",
-    "published": "2026-11-28T14:15Z",
-    "source": "Diário de Viseu",
-    "source_site": "https://www.diarioviseu.pt",
-    "feed": "https://www.diarioviseu.pt/feed/",
-    "read_at": "2026-11-28T18:27:52Z",
+    "read_at": "2026-11-29T07:28:18Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -782,7 +804,7 @@
     "source": "Viseu Now",
     "source_site": "https://viseunow.pt/",
     "feed": "https://viseunow.pt/feed/",
-    "read_at": "2026-11-28T18:28:14Z",
+    "read_at": "2026-11-29T07:28:39Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -793,7 +815,7 @@
     "source": "Jornal do Centro",
     "source_site": "https://www.jornaldocentro.pt",
     "feed": "https://www.jornaldocentro.pt/feed/",
-    "read_at": "2026-11-28T18:24:11Z",
+    "read_at": "2026-11-29T07:24:32Z",
     "mentions_place": true,
     "date": "2026-11-28"
    },
@@ -804,7 +826,7 @@
     "source": "Viseu Now",
     "source_site": "https://viseunow.pt/",
     "feed": "https://viseunow.pt/feed/",
-    "read_at": "2026-11-28T18:28:14Z",
+    "read_at": "2026-11-29T07:28:39Z",
     "mentions_place": true,
     "date": "2026-11-28"
    },
@@ -815,7 +837,7 @@
     "source": "Estação Diária Edição Jornal",
     "source_site": "https://estacaodiariajornal.sapo.pt",
     "feed": "https://estacaodiariajornal.sapo.pt/feed/",
-    "read_at": "2026-11-28T18:27:55Z",
+    "read_at": "2026-11-29T07:28:20Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -826,7 +848,7 @@
     "source": "Viseu Now",
     "source_site": "https://viseunow.pt/",
     "feed": "https://viseunow.pt/feed/",
-    "read_at": "2026-11-28T18:28:14Z",
+    "read_at": "2026-11-29T07:28:39Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -837,20 +859,9 @@
     "source": "Estação Diária Edição Jornal",
     "source_site": "https://estacaodiariajornal.sapo.pt",
     "feed": "https://estacaodiariajornal.sapo.pt/feed/",
-    "read_at": "2026-11-28T18:27:55Z",
+    "read_at": "2026-11-29T07:28:20Z",
     "mentions_place": true,
     "date": "2026-11-28"
-   },
-   {
-    "title": "Divisão de Honra: Líder Penalva do Castelo joga em Carregal do Sal este sábado",
-    "url": "https://estacaodiariajornal.sapo.pt/divisao-de-honra-lider-penalva-do-castelo-joga-em-carregal-do-sal-este-sabado/",
-    "published": "2026-11-27T17:47Z",
-    "source": "Estação Diária Edição Jornal",
-    "source_site": "https://estacaodiariajornal.sapo.pt",
-    "feed": "https://estacaodiariajornal.sapo.pt/feed/",
-    "read_at": "2026-11-28T18:27:55Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
    },
    {
     "title": "Morreu o professor José Ernesto Silva, almoxarife da Confraria de Saberes e Sabores da Beira “Grão Vasco”",
@@ -859,19 +870,8 @@
     "source": "Jornal do Centro",
     "source_site": "https://www.jornaldocentro.pt",
     "feed": "https://www.jornaldocentro.pt/feed/",
-    "read_at": "2026-11-28T18:24:11Z",
+    "read_at": "2026-11-29T07:24:32Z",
     "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Viseu: Banco Alimentar em nova campanha de recolha de alimentos este fim de semana",
-    "url": "https://estacaodiariajornal.sapo.pt/viseu-banco-alimentar-em-nova-campanha-de-recolha-de-alimentos-este-fim-de-semana/",
-    "published": "2026-11-27T16:28Z",
-    "source": "Estação Diária Edição Jornal",
-    "source_site": "https://estacaodiariajornal.sapo.pt",
-    "feed": "https://estacaodiariajornal.sapo.pt/feed/",
-    "read_at": "2026-11-28T18:27:55Z",
-    "mentions_place": true,
     "date": "2026-11-27"
    },
    {
@@ -881,7 +881,7 @@
     "source": "Mega Hits Viseu",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-11-28T18:27:57Z",
+    "read_at": "2026-11-29T07:28:22Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -892,7 +892,7 @@
     "source": "Mega Hits Viseu",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-11-28T18:27:57Z",
+    "read_at": "2026-11-29T07:28:22Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -903,7 +903,7 @@
     "source": "Mega Hits Viseu",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-11-28T18:27:57Z",
+    "read_at": "2026-11-29T07:28:22Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -914,7 +914,7 @@
     "source": "Mega Hits Viseu",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-11-28T18:27:57Z",
+    "read_at": "2026-11-29T07:28:22Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -925,7 +925,7 @@
     "source": "Mega Hits Viseu",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-11-28T18:27:57Z",
+    "read_at": "2026-11-29T07:28:22Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -936,7 +936,7 @@
     "source": "Mega Hits Viseu",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-11-28T18:27:57Z",
+    "read_at": "2026-11-29T07:28:22Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -947,7 +947,7 @@
     "source": "Jornal do Centro",
     "source_site": "https://www.jornaldocentro.pt",
     "feed": "https://www.jornaldocentro.pt/feed/",
-    "read_at": "2026-11-28T18:24:11Z",
+    "read_at": "2026-11-29T07:24:32Z",
     "mentions_place": true,
     "date": "2026-11-27"
    },
@@ -958,7 +958,7 @@
     "source": "Jornal do Centro",
     "source_site": "https://www.jornaldocentro.pt",
     "feed": "https://www.jornaldocentro.pt/feed/",
-    "read_at": "2026-11-28T18:24:11Z",
+    "read_at": "2026-11-29T07:24:32Z",
     "mentions_place": true,
     "date": "2026-11-27"
    },
@@ -969,7 +969,7 @@
     "source": "Jornal do Centro",
     "source_site": "https://www.jornaldocentro.pt",
     "feed": "https://www.jornaldocentro.pt/feed/",
-    "read_at": "2026-11-28T18:24:11Z",
+    "read_at": "2026-11-29T07:24:32Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -980,7 +980,7 @@
     "source": "Jornal do Centro",
     "source_site": "https://www.jornaldocentro.pt",
     "feed": "https://www.jornaldocentro.pt/feed/",
-    "read_at": "2026-11-28T18:24:11Z",
+    "read_at": "2026-11-29T07:24:32Z",
     "mentions_place": false,
     "date": "2026-11-27"
    }

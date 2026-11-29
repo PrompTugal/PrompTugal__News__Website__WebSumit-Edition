@@ -5,7 +5,7 @@
  "kind": "municipality",
  "parent": "algarve",
  "status": "live",
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "by": "place.faro@PrompTugal.dinis",
  "mandate": "PrompTugal.news Faro: AI and technology in Faro, a university city whose centre of gravity is the Universidade do Algarve, its research and its startup campus, and what reaches Faro from the Algarve, Portugal and the world. Independent; every fact sourced.",
  "gravity": {
@@ -1239,84 +1239,10 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-28T18:38Z",
+  "read_at": "2026-11-29T07:37Z",
   "by": "place.faro@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
-  "main_headline": {
-   "title": "Algarve é a terceira região da UE onde a fruta mais pesa no valor da produção agrícola",
-   "url": "https://www.barlavento.pt/fruta-producao-agricola-algarve-europa/",
-   "source": "Barlavento",
-   "date": "2026-11-27",
-   "read_at": "2026-11-28T18:24:46Z",
-   "names_place": false
-  },
-  "items": [
-   {
-    "title": "Algarve é a terceira região da UE onde a fruta mais pesa no valor da produção agrícola",
-    "url": "https://www.barlavento.pt/fruta-producao-agricola-algarve-europa/",
-    "published": "2026-11-27T11:57Z",
-    "source": "Barlavento",
-    "source_site": "https://www.barlavento.pt/",
-    "feed": "https://www.barlavento.pt/feed/",
-    "read_at": "2026-11-28T18:24:46Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Algarve tem a maior prevalência de doença pulmonar obstrutiva crónica entre cinco regiões estudadas",
-    "url": "https://www.barlavento.pt/doenca-pulmonar-obstrutiva-cronica-algarve/",
-    "published": "2026-11-27T11:24Z",
-    "source": "Barlavento",
-    "source_site": "https://www.barlavento.pt/",
-    "feed": "https://www.barlavento.pt/feed/",
-    "read_at": "2026-11-28T18:24:46Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Vértebra de dinossauro descoberta em Salir terá cerca de 227 milhões de anos",
-    "url": "https://www.barlavento.pt/vertebra-de-dinossauro-descoberta-em-salir-tera-cerca-de-227-milhoes-de-anos/",
-    "published": "2026-11-27T09:53Z",
-    "source": "Barlavento",
-    "source_site": "https://www.barlavento.pt/",
-    "feed": "https://www.barlavento.pt/feed/",
-    "read_at": "2026-11-28T18:24:46Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Relatório europeu aponta riscos para jovens LGBTIQ+ nas escolas portuguesas",
-    "url": "https://www.barlavento.pt/jovens-lgbtiq-escolas-portugal/",
-    "published": "2026-11-26T17:49Z",
-    "source": "Barlavento",
-    "source_site": "https://www.barlavento.pt/",
-    "feed": "https://www.barlavento.pt/feed/",
-    "read_at": "2026-11-28T18:24:46Z",
-    "mentions_place": false,
-    "date": "2026-11-26"
-   },
-   {
-    "title": "Lusomorango quer certificar as pegadas hídrica, de carbono e ecológica",
-    "url": "https://www.barlavento.pt/lusomorango-quer-certificar-as-pegadas-hidrica-de-carbono-e-ecologica/",
-    "published": "2026-11-26T17:29Z",
-    "source": "Barlavento",
-    "source_site": "https://www.barlavento.pt/",
-    "feed": "https://www.barlavento.pt/feed/",
-    "read_at": "2026-11-28T18:24:46Z",
-    "mentions_place": false,
-    "date": "2026-11-26"
-   },
-   {
-    "title": "Olhão apresenta primeira estratégia para a cultura e a criatividade",
-    "url": "https://www.barlavento.pt/estrategia-cultura-criatividade-olhao/",
-    "published": "2026-11-26T17:08Z",
-    "source": "Barlavento",
-    "source_site": "https://www.barlavento.pt/",
-    "feed": "https://www.barlavento.pt/feed/",
-    "read_at": "2026-11-28T18:24:46Z",
-    "mentions_place": false,
-    "date": "2026-11-26"
-   }
-  ]
+  "main_headline": null,
+  "items": []
  }
 }

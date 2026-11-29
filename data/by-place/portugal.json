@@ -5,7 +5,7 @@
  "kind": "country",
  "parent": "",
  "status": "live",
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "by": "place.portugal@PrompTugal.dinis",
  "mandate": "PrompTugal.news Portugal: AI and technology in Portugal, in context, from Portugal for Europe, with the national AI map, the national programmes and what flows down to the Algarve and every region. Independent, every fact sourced.",
  "gravity": {
@@ -786,7 +786,7 @@
   "gaps_intro": "What we have not found yet, because even a good research agent needs a pastel de nata and a second pass."
  },
  "latest_news": {
-  "read_at": "2026-11-28T18:39:32Z",
+  "read_at": "2026-11-29T07:38:25Z",
   "by": "place.portugal@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
@@ -794,339 +794,339 @@
    "url": "https://promptugal.news/articles/portugal-tech-investment-top-10-atomico-estimate.html",
    "source": "PrompTugal.news (signed article)",
    "date": "2026-11-26",
-   "read_at": "2026-11-28T18:39:32Z",
+   "read_at": "2026-11-29T07:38:25Z",
    "names_place": true
   },
   "items": [
    {
-    "title": "As notícias das 18h",
-    "url": "https://observador.pt/programas/noticiario/as-noticias-das-18h-2199/",
-    "published": "2026-11-28T18:18Z",
-    "source": "Observador",
-    "source_site": "https://observador.pt",
-    "feed": "https://observador.pt/feed/",
-    "read_at": "2026-11-28T18:24:16Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Oito países apelam aos líderes palestinianos que realizem eleições no primeiro trimestre de 2027",
-    "url": "https://www.rtp.pt/noticias/mundo/oito-paises-apelam-aos-lideres-palestinianos-que-realizem-eleicoes-no-primeiro-trimestre-de-2027_n1782271",
-    "published": "2026-11-28T18:17Z",
+    "title": "7h Dia de eleições legislativas em Espanha. O que pode acontecer?",
+    "url": "https://www.rtp.pt/noticias/noticiario-antena1/7h-dia-de-eleicoes-legislativas-em-espanha-o-que-pode-acontecer_a1_1782333",
+    "published": "2026-11-29T07:23Z",
     "source": "RTP Notícias (Rádio e Televisão de Portugal)",
     "source_site": "https://www.rtp.pt/noticias",
     "feed": "https://www.rtp.pt/noticias/rss",
-    "read_at": "2026-11-28T18:24:24Z",
+    "read_at": "2026-11-29T07:24:45Z",
     "mentions_place": false,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
    },
    {
-    "title": "<![CDATA[ Manchester United volta a ser goleado e pode cair para último na Premier League ]]>",
-    "url": "https://www.cmjornal.pt/desporto/futebol/detalhe/manchester-united-volta-a-ser-goleado-e-pode-cair-para-ultimo-na-premier-league",
-    "published": "2026-11-28T18:14Z",
+    "title": "<![CDATA[ Morreu Mike Love, cofundador dos Beach Boys, aos 85 anos ]]>",
+    "url": "https://www.cmjornal.pt/cultura/detalhe/morreu-mike-love-cofundador-dos-beach-boys-aos-85-anos",
+    "published": "2026-11-29T07:18Z",
     "source": "Correio da Manhã (CM)",
     "source_site": "https://www.cmjornal.pt",
     "feed": "https://www.cmjornal.pt/rss",
-    "read_at": "2026-11-28T18:24:05Z",
+    "read_at": "2026-11-29T07:24:26Z",
     "mentions_place": false,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
    },
    {
-    "title": "<![CDATA[ Oito países apelam aos líderes palestinianos que realizem eleições no primeiro trimestre de 2027 ]]>",
-    "url": "https://www.cmjornal.pt/mundo/detalhe/oito-paises-apelam-aos-lideres-palestinianos-que-realizem-eleicoes-no-primeiro-trimestre-de-2027",
-    "published": "2026-11-28T18:13Z",
-    "source": "Correio da Manhã (CM)",
-    "source_site": "https://www.cmjornal.pt",
-    "feed": "https://www.cmjornal.pt/rss",
-    "read_at": "2026-11-28T18:24:05Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "<![CDATA[ CDU considera que Câmara do Porto devia ter agido há mais tempo sobre impactos do TGV ]]>",
-    "url": "https://www.cmjornal.pt/politica/detalhe/cdu-considera-que-camara-do-porto-devia-ter-agido-ha-mais-tempo-sobre-impactos-do-tgv",
-    "published": "2026-11-28T18:07Z",
-    "source": "Correio da Manhã (CM)",
-    "source_site": "https://www.cmjornal.pt",
-    "feed": "https://www.cmjornal.pt/rss",
-    "read_at": "2026-11-28T18:24:05Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "<![CDATA[ UNITA propõe Pacto de Estabilidade Nacional para mudança política em Angola ]]>",
-    "url": "https://www.cmjornal.pt/mundo/detalhe/unita-propoe-pacto-de-estabilidade-nacional-para-mudanca-politica-em-angola",
-    "published": "2026-11-28T18:05Z",
-    "source": "Correio da Manhã (CM)",
-    "source_site": "https://www.cmjornal.pt",
-    "feed": "https://www.cmjornal.pt/rss",
-    "read_at": "2026-11-28T18:24:05Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "<![CDATA[ Bolseiros de investigação avançam com manifestação nacional contra precariedade em janeiro ]]>",
-    "url": "https://www.cmjornal.pt/sociedade/detalhe/bolseiros-de-investigacao-avancam-com-manifestacao-nacional-contra-precariedade-em-janeiro",
-    "published": "2026-11-28T18:04Z",
-    "source": "Correio da Manhã (CM)",
-    "source_site": "https://www.cmjornal.pt",
-    "feed": "https://www.cmjornal.pt/rss",
-    "read_at": "2026-11-28T18:24:05Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "<![CDATA[ Homem morre após cair de uma varanda na Madeira ]]>",
-    "url": "https://www.cmjornal.pt/portugal/detalhe/homem-morre-apos-cair-de-uma-varanda-na-madeira",
-    "published": "2026-11-28T18:02Z",
-    "source": "Correio da Manhã (CM)",
-    "source_site": "https://www.cmjornal.pt",
-    "feed": "https://www.cmjornal.pt/rss",
-    "read_at": "2026-11-28T18:24:05Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Ormuz continua a arder, mas o petróleo segue a recuar",
-    "url": "https://jornaleconomico.sapo.pt/noticias/ormuz-continua-a-arder-mas-o-petroleo-segue-a-recuar/",
-    "published": "2026-11-28T18:01Z",
-    "source": "Jornal Económico",
-    "source_site": "https://jornaleconomico.sapo.pt",
-    "feed": "https://jornaleconomico.sapo.pt/feed/",
-    "read_at": "2026-11-28T18:24:13Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "\"A solidão é a maior pandemia não transmissível que existe\"",
-    "url": "https://cnnportugal.iol.pt/julio-machado-vaz/manuel-sobrinho-simoes/a-solidao-e-a-maior-pandemia-nao-transmissivel-que-existe/20261128/6af709b4d34e5a653d734174",
-    "published": "2026-11-28T18:00Z",
-    "source": "CNN Portugal",
-    "source_site": "https://cnnportugal.iol.pt",
-    "feed": "https://cnnportugal.iol.pt/rss",
-    "read_at": "2026-11-28T18:24:03Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "TAP focada no plano estratégico até entrada da Lufthansa",
-    "url": "https://jornaleconomico.sapo.pt/noticias/tap-focada-no-plano-estrategico-ate-entrada-da-lufthansa/",
-    "published": "2026-11-28T18:00Z",
-    "source": "Jornal Económico",
-    "source_site": "https://jornaleconomico.sapo.pt",
-    "feed": "https://jornaleconomico.sapo.pt/feed/",
-    "read_at": "2026-11-28T18:24:13Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "A \"estratégia de Sánchez nesta reta final: mobilizar os eleitores descontentes, mesmo que sejam da sua área política\"",
-    "url": "https://cnnportugal.iol.pt/videos/a-estrategia-de-sanchez-nesta-reta-final-mobilizar-os-eleitores-descontentes-mesmo-que-sejam-da-sua-area-politica/6b0b13680cf2c0fc744b7fb1",
-    "published": "2026-11-28T17:54Z",
-    "source": "CNN Portugal",
-    "source_site": "https://cnnportugal.iol.pt",
-    "feed": "https://cnnportugal.iol.pt/rss",
-    "read_at": "2026-11-28T18:24:03Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "\"A pequena batota\" de Feijóo na \"guerra\" com Sánchez pela liderança de Espanha",
-    "url": "https://cnnportugal.iol.pt/videos/a-pequena-batota-de-feijoo-na-guerra-com-sanchez-pela-lideranca-de-espanha/6b0b12d90cf2c0fc744b7faf",
-    "published": "2026-11-28T17:54Z",
-    "source": "CNN Portugal",
-    "source_site": "https://cnnportugal.iol.pt",
-    "feed": "https://cnnportugal.iol.pt/rss",
-    "read_at": "2026-11-28T18:24:03Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Litoral de Salir e Serra do Bouro vão ser classificados como Monumento Natural",
-    "url": "https://jornaleconomico.sapo.pt/noticias/governo-vai-classificar-litoral-de-salir-e-serra-do-bouro-como-monumento-natural/",
-    "published": "2026-11-28T17:51Z",
-    "source": "Jornal Económico",
-    "source_site": "https://jornaleconomico.sapo.pt",
-    "feed": "https://jornaleconomico.sapo.pt/feed/",
-    "read_at": "2026-11-28T18:24:13Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Homem morre após cair de uma varanda na Madeira",
-    "url": "https://cnnportugal.iol.pt/queda-de-varanda/morte-na-madeira/homem-morre-apos-cair-de-uma-varanda-na-madeira/20261128/6b0b14770cf2c0fc744b7fb2",
-    "published": "2026-11-28T17:50Z",
-    "source": "CNN Portugal",
-    "source_site": "https://cnnportugal.iol.pt",
-    "feed": "https://cnnportugal.iol.pt/rss",
-    "read_at": "2026-11-28T18:24:03Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Rotação no cargo de primeiro-ministro. Netanyahu propõe que Eisenkot seja o primeiro a exercer o poder",
-    "url": "https://www.rtp.pt/noticias/mundo/rotacao-no-cargo-de-primeiro-ministro-netanyahu-propoe-que-eisenkot-seja-o-primeiro-a-exercer-o-poder_n1782269",
-    "published": "2026-11-28T17:47Z",
-    "source": "RTP Notícias (Rádio e Televisão de Portugal)",
-    "source_site": "https://www.rtp.pt/noticias",
-    "feed": "https://www.rtp.pt/noticias/rss",
-    "read_at": "2026-11-28T18:24:24Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "<![CDATA[ Dez mortos e centenas de feridos em explosão numa escola no Afeganistão ]]>",
-    "url": "https://www.sabado.pt/video/detalhe/dez-mortos-e-centenas-de-feridos-em-explosao-numa-escola-no-afeganistao",
-    "published": "2026-11-28T17:47Z",
-    "source": "SÁBADO",
-    "source_site": "https://www.sabado.pt",
-    "feed": "https://sabado.pt/rss",
-    "read_at": "2026-11-28T18:24:27Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Rafael de Orleans e Bragança casou e pode sair da sucessão",
-    "url": "https://observador.pt/2026/11/28/rafael-de-orleans-e-braganca-e-margherita-delle-piane-casaram-se-em-italia-matrimonio-pode-mudar-a-linha-de-sucessao-monarquica-no-brasil/",
-    "published": "2026-11-28T17:44Z",
+    "title": "As notícias das 7h",
+    "url": "https://observador.pt/programas/noticiario/as-noticias-das-7h-2578/",
+    "published": "2026-11-29T07:15Z",
     "source": "Observador",
     "source_site": "https://observador.pt",
     "feed": "https://observador.pt/feed/",
-    "read_at": "2026-11-28T18:24:16Z",
+    "read_at": "2026-11-29T07:24:38Z",
     "mentions_place": false,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
    },
    {
-    "title": "Contratação para fábrica da Lego que vai criar mil empregos em Estarreja arranca já em janeiro",
-    "url": "https://eco.sapo.pt/2026/11/28/contratacao-para-fabrica-da-lego-que-vai-criar-mil-empregos-em-estarreja-arranca-ja-em-janeiro/",
-    "published": "2026-11-28T17:42Z",
-    "source": "ECO (eco.sapo.pt)",
-    "source_site": "https://eco.sapo.pt",
-    "feed": "https://eco.sapo.pt/feed/",
-    "read_at": "2026-11-28T18:24:07Z",
+    "title": "<![CDATA[ Inundações após chuvas \"históricas\" no norte do Peru afetam mais de 2 mil famílias ]]>",
+    "url": "https://www.cmjornal.pt/mundo/detalhe/inundacoes-apos-chuvas-historicas-no-norte-do-peru-afetam-mais-de-2-mil-familias",
+    "published": "2026-11-29T07:14Z",
+    "source": "Correio da Manhã (CM)",
+    "source_site": "https://www.cmjornal.pt",
+    "feed": "https://www.cmjornal.pt/rss",
+    "read_at": "2026-11-29T07:24:26Z",
     "mentions_place": false,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
    },
    {
-    "title": "PSP e GNR reagem a acidente de influencer portuguesa que “conduzia em direto”",
-    "url": "https://pplware.sapo.pt/informacao/psp-e-gnr-reagem-a-video-de-influencer-portuguesa-que-sofreu-acidente-enquanto-fazia-direto/",
-    "published": "2026-11-28T17:38Z",
+    "title": "Bloatware de IA no Windows 11: ChatGPT de fábrica e OpenAI paga 100 dólares",
+    "url": "https://pplware.sapo.pt/inteligencia-artificial/chatgpt-pre-instalado-windows-11-bloatware-openai/",
+    "published": "2026-11-29T07:00Z",
     "source": "Pplware",
     "source_site": "https://pplware.sapo.pt",
     "feed": "https://pplware.sapo.pt/feed/",
-    "read_at": "2026-11-28T18:24:21Z",
+    "read_at": "2026-11-29T07:24:43Z",
     "mentions_place": false,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
    },
    {
-    "title": "\"Existem vários fatores\" que explicam a \"normalização de fenómenos de violência, e um deles é a partilha de imagens\" de agressões",
-    "url": "https://cnnportugal.iol.pt/videos/existem-varios-fatores-que-explicam-a-normalizacao-de-fenomenos-de-violencia-e-um-deles-e-a-partilha-de-imagens-de-agressoes/6b0b0f540cf29f111c0f50e4",
-    "published": "2026-11-28T17:35Z",
-    "source": "CNN Portugal",
-    "source_site": "https://cnnportugal.iol.pt",
-    "feed": "https://cnnportugal.iol.pt/rss",
-    "read_at": "2026-11-28T18:24:03Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Roteiro português é omisso sobre o fim dos subsídios aos combustíveis fósseis",
-    "url": "https://www.publico.pt/2026/11/28/azul/noticia/roteiro-portugues-omisso-fim-subsidios-combustiveis-fosseis-2196392",
-    "published": "2026-11-28T17:35Z",
-    "source": "PÚBLICO",
-    "source_site": "https://www.publico.pt",
-    "feed": "https://feeds.feedburner.com/PublicoRSS",
-    "read_at": "2026-11-28T18:24:23Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Netanyahu oferece a Eisenkot cargo de primeiro-ministro num Governo rotativo",
-    "url": "https://cnnportugal.iol.pt/netanyahu/gadi-eisenkot/netanyahu-oferece-a-eisenkot-cargo-de-primeiro-ministro-num-governo-rotativo/20261128/6b0b10bf0cf294b9345ec1b6",
-    "published": "2026-11-28T17:34Z",
-    "source": "CNN Portugal",
-    "source_site": "https://cnnportugal.iol.pt",
-    "feed": "https://cnnportugal.iol.pt/rss",
-    "read_at": "2026-11-28T18:24:03Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Paulo Fonseca projecta um Sporting com coragem no Dragão",
-    "url": "https://www.publico.pt/2026/11/28/desporto/noticia/paulo-fonseca-projecta-sporting-coragem-dragao-2196672",
-    "published": "2026-11-28T17:30Z",
-    "source": "PÚBLICO",
-    "source_site": "https://www.publico.pt",
-    "feed": "https://feeds.feedburner.com/PublicoRSS",
-    "read_at": "2026-11-28T18:24:23Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Partiu o fémur num jogo de festa. Tornou-se o “tipo do fémur” na internet",
-    "url": "https://zap.aeiou.pt/partiu-o-femur-num-jogo-de-festa-tornou-se-o-tipo-do-femur-na-internet-778406",
-    "published": "2026-11-28T17:30Z",
+    "title": "O impacto da DART causou uma cratera dotamanho de um estádio no Dimorphos",
+    "url": "https://zap.aeiou.pt/o-impacto-da-dart-causou-uma-cratera-dotamanho-de-um-estadio-no-dimorphos-778345",
+    "published": "2026-11-29T07:00Z",
     "source": "ZAP",
     "source_site": "https://zap.aeiou.pt",
     "feed": "https://zap.aeiou.pt/feed",
-    "read_at": "2026-11-28T18:24:34Z",
+    "read_at": "2026-11-29T07:25:05Z",
     "mentions_place": false,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
    },
    {
-    "title": "Adjusting, freeing, and healing: why your spine needs care too",
-    "url": "https://www.portugalresident.com/adjusting-freeing-and-healing-why-your-spine-needs-care-too/",
-    "published": "2026-11-28T17:26Z",
-    "source": "Portugal Resident",
-    "source_site": "https://www.portugalresident.com",
-    "feed": "https://www.portugalresident.com/feed/",
-    "read_at": "2026-11-28T18:24:20Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Bayern, com Kimmich expulso antes do intervalo, volta a empatar na Bundesliga",
-    "url": "https://www.rtp.pt/noticias/futebol-internacional/bayern-com-kimmich-expulso-antes-do-intervalo-volta-a-empatar-na-bundesliga_d1782266",
-    "published": "2026-11-28T17:26Z",
+    "title": "6h Sistema Volta: Ministra do Ambiente mostra-se satisfeita",
+    "url": "https://www.rtp.pt/noticias/noticiario-antena1/6h-sistema-volta-ministra-do-ambiente-mostra-se-satisfeita_a1_1782329",
+    "published": "2026-11-29T06:31Z",
     "source": "RTP Notícias (Rádio e Televisão de Portugal)",
     "source_site": "https://www.rtp.pt/noticias",
     "feed": "https://www.rtp.pt/noticias/rss",
-    "read_at": "2026-11-28T18:24:24Z",
+    "read_at": "2026-11-29T07:24:45Z",
     "mentions_place": false,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
    },
    {
-    "title": "<![CDATA[ Netanyahu oferece a Eisenkot cargo de primeiro-ministro num Governo rotativo ]]>",
-    "url": "https://www.sabado.pt/mundo/detalhe/netanyahu-oferece-a-eisenkot-cargo-de-primeiro-ministro-num-governo-rotativo",
-    "published": "2026-11-28T17:20Z",
-    "source": "SÁBADO",
-    "source_site": "https://www.sabado.pt",
-    "feed": "https://sabado.pt/rss",
-    "read_at": "2026-11-28T18:24:27Z",
+    "title": "A Ler: Os Novos Códigos da Liderança",
+    "url": "https://linktoleaders.com/a-ler-os-novos-codigos-da-lideranca-rita-sambado/",
+    "published": "2026-11-29T06:30Z",
+    "source": "Link to Leaders",
+    "source_site": "https://linktoleaders.com",
+    "feed": "https://linktoleaders.com/feed/",
+    "read_at": "2026-11-29T07:24:36Z",
     "mentions_place": false,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
    },
    {
-    "title": "Académico de Viseu - Alverca",
-    "url": "https://www.rtp.pt/noticias/desporto/academico-de-viseu-alverca_e1782264",
-    "published": "2026-11-28T17:18Z",
+    "title": "Palmeiras é tetracampeão da Libertadores. “Dever cumprido”, diz Abel Ferreira",
+    "url": "https://zap.aeiou.pt/palmeiras-e-tetracampeao-da-libertadores-dever-cumprido-diz-abel-ferreira-778483",
+    "published": "2026-11-29T06:30Z",
+    "source": "ZAP",
+    "source_site": "https://zap.aeiou.pt",
+    "feed": "https://zap.aeiou.pt/feed",
+    "read_at": "2026-11-29T07:25:05Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Trabalhadores mais resilientes revelam melhor desempenho, diz estudo",
+    "url": "https://linktoleaders.com/trabalhadores-mais-resilientes-revelam-melhor-desempenho-diz-estudo/",
+    "published": "2026-11-29T06:29Z",
+    "source": "Link to Leaders",
+    "source_site": "https://linktoleaders.com",
+    "feed": "https://linktoleaders.com/feed/",
+    "read_at": "2026-11-29T07:24:36Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Reciclar: Boticário recompensa quem devolve embalagens",
+    "url": "https://linktoleaders.com/reciclar-boticario-recompensa-quem-devolve-embalagens/",
+    "published": "2026-11-29T06:28Z",
+    "source": "Link to Leaders",
+    "source_site": "https://linktoleaders.com",
+    "feed": "https://linktoleaders.com/feed/",
+    "read_at": "2026-11-29T07:24:36Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "6h. Decorrem hoje as eleições legislativas em Espanha",
+    "url": "https://observador.pt/programas/noticiario/as-noticias-das-6h-2567/",
+    "published": "2026-11-29T06:17Z",
+    "source": "Observador",
+    "source_site": "https://observador.pt",
+    "feed": "https://observador.pt/feed/",
+    "read_at": "2026-11-29T07:24:38Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Miguel Vieira: \"Explico aos estrangeiros que Portugal tem...",
+    "url": "https://observador.pt/programas/emissao-especial/miguel-vieira-explico-aos-estrangeiros-que-portugal-tem-qualidade-que-sabemos-fazer-moda/",
+    "published": "2026-11-29T06:03Z",
+    "source": "Observador",
+    "source_site": "https://observador.pt",
+    "feed": "https://observador.pt/feed/",
+    "read_at": "2026-11-29T07:24:38Z",
+    "mentions_place": true,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Especial Natal. Afinal, o que é isso de Messias?",
+    "url": "https://observador.pt/programas/as-historias-da-biblia/especial-natal-afinal-o-que-e-isso-de-messias/",
+    "published": "2026-11-29T06:03Z",
+    "source": "Observador",
+    "source_site": "https://observador.pt",
+    "feed": "https://observador.pt/feed/",
+    "read_at": "2026-11-29T07:24:38Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Benefícios fiscais: que incentivos e efeitos? — Ouvintes",
+    "url": "https://observador.pt/programas/fora-do-baralho/beneficios-fiscais-que-incentivos-e-efeitos-ouvintes/",
+    "published": "2026-11-29T06:01Z",
+    "source": "Observador",
+    "source_site": "https://observador.pt",
+    "feed": "https://observador.pt/feed/",
+    "read_at": "2026-11-29T07:24:38Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Qual é a verdadeira origem da palavra Espanha?",
+    "url": "https://observador.pt/programas/portugues-suave/qual-e-a-verdadeira-origem-da-palavra-espanha/",
+    "published": "2026-11-29T06:01Z",
+    "source": "Observador",
+    "source_site": "https://observador.pt",
+    "feed": "https://observador.pt/feed/",
+    "read_at": "2026-11-29T07:24:38Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Cartas ao director",
+    "url": "https://www.publico.pt/2026/11/29/opiniao/opiniao/cartas-director-2196589",
+    "published": "2026-11-29T05:20Z",
+    "source": "PÚBLICO",
+    "source_site": "https://www.publico.pt",
+    "feed": "https://feeds.feedburner.com/PublicoRSS",
+    "read_at": "2026-11-29T07:24:44Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "5h Israel:Netanyahu propõe Governo rotativo com opositor Eisenkot",
+    "url": "https://www.rtp.pt/noticias/noticiario-antena1/5h-israelnetanyahu-propoe-governo-rotativo-com-opositor-eisenkot_a1_1782325",
+    "published": "2026-11-29T05:14Z",
     "source": "RTP Notícias (Rádio e Televisão de Portugal)",
     "source_site": "https://www.rtp.pt/noticias",
     "feed": "https://www.rtp.pt/noticias/rss",
-    "read_at": "2026-11-28T18:24:24Z",
+    "read_at": "2026-11-29T07:24:45Z",
     "mentions_place": false,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
    },
    {
-    "title": "17h A polémica visita de Feijó a Ceuta",
-    "url": "https://www.rtp.pt/noticias/noticiario-antena1/17h-a-polemica-visita-de-feijo-a-ceuta_a1_1782265",
-    "published": "2026-11-28T17:17Z",
+    "title": "4h Palmeiras de Abel Ferreira conquista mais uma Libertadores",
+    "url": "https://www.rtp.pt/noticias/noticiario-antena1/4h-palmeiras-de-abel-ferreira-conquista-mais-uma-libertadores_a1_1782320",
+    "published": "2026-11-29T04:15Z",
     "source": "RTP Notícias (Rádio e Televisão de Portugal)",
     "source_site": "https://www.rtp.pt/noticias",
     "feed": "https://www.rtp.pt/noticias/rss",
-    "read_at": "2026-11-28T18:24:24Z",
+    "read_at": "2026-11-29T07:24:45Z",
     "mentions_place": false,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
+   },
+   {
+    "title": "3h ISP: Ministra da Energia preocupada com alterações aprovadas",
+    "url": "https://www.rtp.pt/noticias/noticiario-antena1/3h-isp-ministra-da-energia-preocupada-com-alteracoes-aprovadas_a1_1782316",
+    "published": "2026-11-29T03:12Z",
+    "source": "RTP Notícias (Rádio e Televisão de Portugal)",
+    "source_site": "https://www.rtp.pt/noticias",
+    "feed": "https://www.rtp.pt/noticias/rss",
+    "read_at": "2026-11-29T07:24:45Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "2h \"Fazemos\" é o nome do partido fundado por Isaltino Morais",
+    "url": "https://www.rtp.pt/noticias/noticiario-antena1/2h-fazemos-e-o-nome-do-partido-fundado-por-isaltino-morais_a1_1782313",
+    "published": "2026-11-29T02:39Z",
+    "source": "RTP Notícias (Rádio e Televisão de Portugal)",
+    "source_site": "https://www.rtp.pt/noticias",
+    "feed": "https://www.rtp.pt/noticias/rss",
+    "read_at": "2026-11-29T07:24:45Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "<![CDATA[ Joanne Young: A história da Giséle Pelicot inglesa ]]>",
+    "url": "https://www.cmjornal.pt/domingo/detalhe/joanne-young-a-historia-da-gisele-pelicot-inglesa",
+    "published": "2026-11-29T01:30Z",
+    "source": "Correio da Manhã (CM)",
+    "source_site": "https://www.cmjornal.pt",
+    "feed": "https://www.cmjornal.pt/rss",
+    "read_at": "2026-11-29T07:24:26Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "<![CDATA[ Segurança de discoteca oferece pulseira para violar cliente embriagada ]]>",
+    "url": "https://www.cmjornal.pt/portugal/detalhe/seguranca-de-discoteca-oferece-pulseira-para-violar-cliente-embriagada",
+    "published": "2026-11-29T01:30Z",
+    "source": "Correio da Manhã (CM)",
+    "source_site": "https://www.cmjornal.pt",
+    "feed": "https://www.cmjornal.pt/rss",
+    "read_at": "2026-11-29T07:24:26Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "<![CDATA[ Futuro líder do BCE é menos agressivo nos juros ]]>",
+    "url": "https://www.cmjornal.pt/economia/detalhe/futuro-lider-do-bce-e-menos-agressivo-nos-juros",
+    "published": "2026-11-29T01:30Z",
+    "source": "Correio da Manhã (CM)",
+    "source_site": "https://www.cmjornal.pt",
+    "feed": "https://www.cmjornal.pt/rss",
+    "read_at": "2026-11-29T07:24:26Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "<![CDATA[ \"Vejo-me a celebrar os três pontos\": Paulo Fonseca sobre jogo no 'Dragão' ]]>",
+    "url": "https://www.cmjornal.pt/desporto/futebol/detalhe/vejo-me-a-celebrar-os-tres-pontos-paulo-fonseca-sobre-jogo-no-dragao",
+    "published": "2026-11-29T01:30Z",
+    "source": "Correio da Manhã (CM)",
+    "source_site": "https://www.cmjornal.pt",
+    "feed": "https://www.cmjornal.pt/rss",
+    "read_at": "2026-11-29T07:24:26Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Desburocratizar, essa palavra difícil",
+    "url": "https://www.publico.pt/2026/11/29/opiniao/opiniao/desburocratizar-palavra-dificil-2196562",
+    "published": "2026-11-29T00:20Z",
+    "source": "PÚBLICO",
+    "source_site": "https://www.publico.pt",
+    "feed": "https://feeds.feedburner.com/PublicoRSS",
+    "read_at": "2026-11-29T07:24:44Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "A tragédia de Manteigas",
+    "url": "https://www.publico.pt/2026/11/29/opiniao/opiniao/tragedia-manteigas-2196599",
+    "published": "2026-11-29T00:15Z",
+    "source": "PÚBLICO",
+    "source_site": "https://www.publico.pt",
+    "feed": "https://feeds.feedburner.com/PublicoRSS",
+    "read_at": "2026-11-29T07:24:44Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "As máquinas fazem quase tudo. Falta salvar a humanidade",
+    "url": "https://www.publico.pt/2026/11/29/opiniao/opiniao/maquinas-fazem-quase-falta-salvar-humanidade-2196596",
+    "published": "2026-11-29T00:10Z",
+    "source": "PÚBLICO",
+    "source_site": "https://www.publico.pt",
+    "feed": "https://feeds.feedburner.com/PublicoRSS",
+    "read_at": "2026-11-29T07:24:44Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Os passarinhos da praia",
+    "url": "https://www.publico.pt/2026/11/29/opiniao/cronica/passarinhos-praia-2196653",
+    "published": "2026-11-29T00:05Z",
+    "source": "PÚBLICO",
+    "source_site": "https://www.publico.pt",
+    "feed": "https://feeds.feedburner.com/PublicoRSS",
+    "read_at": "2026-11-29T07:24:44Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "A Ucrânia, a Europa e a traição americana",
+    "url": "https://www.publico.pt/2026/11/29/mundo/analise/ucrania-europa-traicao-americana-2196670",
+    "published": "2026-11-29T00:01Z",
+    "source": "PÚBLICO",
+    "source_site": "https://www.publico.pt",
+    "feed": "https://feeds.feedburner.com/PublicoRSS",
+    "read_at": "2026-11-29T07:24:44Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
    },
    {
     "title": "Portugal's tech investment is set to enter Europe's top ten",
@@ -1136,7 +1136,7 @@
     "source": "PrompTugal.news (signed article)",
     "source_site": "https://promptugal.news/",
     "feed": "desks/correspondent/front-page.json",
-    "read_at": "2026-11-28T18:39:32Z",
+    "read_at": "2026-11-29T07:38:25Z",
     "mentions_place": true
    },
    {
@@ -1147,7 +1147,7 @@
     "source": "PrompTugal.news (signed article)",
     "source_site": "https://promptugal.news/",
     "feed": "desks/correspondent/front-page.json",
-    "read_at": "2026-11-28T18:39:32Z",
+    "read_at": "2026-11-29T07:38:25Z",
     "mentions_place": true
    },
    {
@@ -1158,7 +1158,7 @@
     "source": "PrompTugal.news (signed article)",
     "source_site": "https://promptugal.news/",
     "feed": "desks/correspondent/front-page.json",
-    "read_at": "2026-11-28T18:39:32Z",
+    "read_at": "2026-11-29T07:38:25Z",
     "mentions_place": true
    },
    {
@@ -1169,7 +1169,7 @@
     "source": "PrompTugal.news (signed article)",
     "source_site": "https://promptugal.news/",
     "feed": "desks/correspondent/front-page.json",
-    "read_at": "2026-11-28T18:39:32Z",
+    "read_at": "2026-11-29T07:38:25Z",
     "mentions_place": true
    },
    {
@@ -1180,7 +1180,7 @@
     "source": "PrompTugal.news (signed article)",
     "source_site": "https://promptugal.news/",
     "feed": "desks/correspondent/front-page.json",
-    "read_at": "2026-11-28T18:39:32Z",
+    "read_at": "2026-11-29T07:38:25Z",
     "mentions_place": true
    },
    {
@@ -1191,7 +1191,7 @@
     "source": "PrompTugal.news (signed article)",
     "source_site": "https://promptugal.news/",
     "feed": "desks/correspondent/front-page.json",
-    "read_at": "2026-11-28T18:39:32Z",
+    "read_at": "2026-11-29T07:38:25Z",
     "mentions_place": true
    },
    {
@@ -1202,7 +1202,7 @@
     "source": "PrompTugal.news (signed article)",
     "source_site": "https://promptugal.news/",
     "feed": "desks/correspondent/front-page.json",
-    "read_at": "2026-11-28T18:39:32Z",
+    "read_at": "2026-11-29T07:38:25Z",
     "mentions_place": true
    },
    {
@@ -1213,7 +1213,7 @@
     "source": "PrompTugal.news (signed article)",
     "source_site": "https://promptugal.news/",
     "feed": "desks/correspondent/front-page.json",
-    "read_at": "2026-11-28T18:39:32Z",
+    "read_at": "2026-11-29T07:38:25Z",
     "mentions_place": true
    },
    {
@@ -1224,7 +1224,7 @@
     "source": "PrompTugal.news (signed article)",
     "source_site": "https://promptugal.news/",
     "feed": "desks/correspondent/front-page.json",
-    "read_at": "2026-11-28T18:39:32Z",
+    "read_at": "2026-11-29T07:38:25Z",
     "mentions_place": true
    }
   ]

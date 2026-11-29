@@ -5,7 +5,7 @@
  "kind": "region",
  "parent": "portugal",
  "status": "live",
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "by": "place.algarve@PrompTugal.dinis",
  "mandate": "PrompTugal.news The Algarve: AI and technology across the Algarve and its 17 towns, centred on Faro's university and innovation community and on tourism and health, and what reaches the region from Portugal and the world. Independent; every fact sourced.",
  "gravity": {
@@ -1333,18 +1333,73 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-28T18:38Z",
+  "read_at": "2026-11-29T07:37Z",
   "by": "place.algarve@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "E-REDES vai cortar a eletricidade em 16 concelhos este domingo e segunda-feira: Algarve está na lista",
-   "url": "https://postal.pt/nacional/e-redes-vai-cortar-a-eletricidade-em-16-concelhos-este-domingo-e-segunda-feira-algarve-esta-na-lista/",
+   "title": "Reforma aos 67 anos em 2028? Nova proposta quer garantir pensão sem cortes após 40 anos de descontos",
+   "url": "https://postal.pt/economia/reforma-aos-67-anos-em-2028-nova-proposta-quer-garantir-pensao-sem-cortes-apos-40-anos-de-descontos/",
    "source": "Postal do Algarve",
    "date": "2026-11-28",
-   "read_at": "2026-11-28T18:24:48Z",
-   "names_place": true
+   "read_at": "2026-11-29T07:25:35Z",
+   "names_place": false
   },
   "items": [
+   {
+    "title": "Reforma aos 67 anos em 2028? Nova proposta quer garantir pensão sem cortes após 40 anos de descontos",
+    "url": "https://postal.pt/economia/reforma-aos-67-anos-em-2028-nova-proposta-quer-garantir-pensao-sem-cortes-apos-40-anos-de-descontos/",
+    "published": "2026-11-28T20:30Z",
+    "source": "Postal do Algarve",
+    "source_site": "https://postal.pt/",
+    "feed": "https://postal.pt/feed/",
+    "read_at": "2026-11-29T07:25:35Z",
+    "mentions_place": false,
+    "date": "2026-11-28"
+   },
+   {
+    "title": "Isaltino Morais lança novo partido para desbloquear Portugal",
+    "url": "https://postal.pt/nacional/isaltino-morais-lanca-novo-partido-para-desbloquear-portugal/",
+    "published": "2026-11-28T20:04Z",
+    "source": "Postal do Algarve",
+    "source_site": "https://postal.pt/",
+    "feed": "https://postal.pt/feed/",
+    "read_at": "2026-11-29T07:25:35Z",
+    "mentions_place": false,
+    "date": "2026-11-28"
+   },
+   {
+    "title": "Farense vence União de Leiria e sobe ao sexto lugar da II Liga",
+    "url": "https://postal.pt/desporto/farense-vence-uniao-de-leiria-e-sobe-ao-sexto-lugar-da-ii-liga/",
+    "published": "2026-11-28T19:50Z",
+    "source": "Postal do Algarve",
+    "source_site": "https://postal.pt/",
+    "feed": "https://postal.pt/feed/",
+    "read_at": "2026-11-29T07:25:35Z",
+    "mentions_place": false,
+    "date": "2026-11-28"
+   },
+   {
+    "title": "Europa pode enfrentar ataque com elevado número de vítimas: relatório alerta para ameaça crescente da Rússia",
+    "url": "https://postal.pt/europa/europa-pode-enfrentar-ataque-com-elevado-numero-de-vitimas-relatorio-alerta-para-ameaca-crescente-da-russia/",
+    "published": "2026-11-28T19:40Z",
+    "source": "Postal do Algarve",
+    "source_site": "https://postal.pt/",
+    "feed": "https://postal.pt/feed/",
+    "read_at": "2026-11-29T07:25:35Z",
+    "mentions_place": false,
+    "date": "2026-11-28"
+   },
+   {
+    "title": "É já amanhã: novas regras da União Europeia chegam aos carros e nem os elétricos se ‘safam’",
+    "url": "https://postal.pt/auto/e-ja-amanha-novas-regras-da-uniao-europeia-chegam-aos-carros-e-nem-os-eletricos-escapam/",
+    "published": "2026-11-28T18:30Z",
+    "source": "Postal do Algarve",
+    "source_site": "https://postal.pt/",
+    "feed": "https://postal.pt/feed/",
+    "read_at": "2026-11-29T07:25:35Z",
+    "mentions_place": false,
+    "date": "2026-11-28"
+   },
    {
     "title": "Ainda não acabou e novembro já é um dos mais chuvosos do século: IPMA revela as regiões mais castigadas",
     "url": "https://postal.pt/nacional/tempo/ainda-nao-acabou-e-novembro-ja-e-um-dos-mais-chuvosos-do-seculo-ipma-revela-as-regioes-mais-castigadas/",
@@ -1352,130 +1407,9 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/feed/",
-    "read_at": "2026-11-28T18:24:48Z",
+    "read_at": "2026-11-29T07:25:35Z",
     "mentions_place": false,
     "date": "2026-11-28"
-   },
-   {
-    "title": "Os salários mais baixos foram os que mais subiram em dez anos, mas houve um grupo de profissões que perdeu poder de compra",
-    "url": "https://postal.pt/nacional/os-salarios-mais-baixos-foram-os-que-mais-subiram-em-dez-anos-mas-houve-um-grupo-de-profissoes-que-perdeu-poder-de-compra/",
-    "published": "2026-11-28T16:30Z",
-    "source": "Postal do Algarve",
-    "source_site": "https://postal.pt/",
-    "feed": "https://postal.pt/feed/",
-    "read_at": "2026-11-28T18:24:48Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "E-REDES vai cortar a eletricidade em 16 concelhos este domingo e segunda-feira: Algarve está na lista",
-    "url": "https://postal.pt/nacional/e-redes-vai-cortar-a-eletricidade-em-16-concelhos-este-domingo-e-segunda-feira-algarve-esta-na-lista/",
-    "published": "2026-11-28T15:50Z",
-    "source": "Postal do Algarve",
-    "source_site": "https://postal.pt/",
-    "feed": "https://postal.pt/feed/",
-    "read_at": "2026-11-28T18:24:48Z",
-    "mentions_place": true,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Vai receber o subsídio de Natal em dezembro? Pode descontar mais IRS do que quem recebeu em novembro",
-    "url": "https://postal.pt/economia/vai-receber-o-subsidio-de-natal-em-dezembro-pode-descontar-mais-irs-do-que-quem-recebeu-em-novembro/",
-    "published": "2026-11-28T15:30Z",
-    "source": "Postal do Algarve",
-    "source_site": "https://postal.pt/",
-    "feed": "https://postal.pt/feed/",
-    "read_at": "2026-11-28T18:24:48Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Já lá entrou? No Algarve há uma igreja do século XVIII cujo interior está quase inteiramente coberto de azulejos",
-    "url": "https://postal.pt/algarve/ja-la-entrou-no-algarve-ha-uma-igreja-do-seculo-xviii-cujo-interior-esta-quase-inteiramente-coberto-de-azulejos/",
-    "published": "2026-11-28T15:10Z",
-    "source": "Postal do Algarve",
-    "source_site": "https://postal.pt/",
-    "feed": "https://postal.pt/feed/",
-    "read_at": "2026-11-28T18:24:48Z",
-    "mentions_place": true,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Três professores de Olhão em formação Erasmus+ na Ilha da Reunião",
-    "url": "https://postal.pt/cultura/ensino/tres-professores-de-olhao-em-formacao-erasmus-na-ilha-da-reuniao/",
-    "published": "2026-11-28T15:00Z",
-    "source": "Postal do Algarve",
-    "source_site": "https://postal.pt/",
-    "feed": "https://postal.pt/feed/",
-    "read_at": "2026-11-28T18:24:48Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Algarve é a terceira região da UE onde a fruta mais pesa no valor da produção agrícola",
-    "url": "https://www.barlavento.pt/fruta-producao-agricola-algarve-europa/",
-    "published": "2026-11-27T11:57Z",
-    "source": "Barlavento",
-    "source_site": "https://www.barlavento.pt/",
-    "feed": "https://www.barlavento.pt/feed/",
-    "read_at": "2026-11-28T18:24:46Z",
-    "mentions_place": true,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Algarve tem a maior prevalência de doença pulmonar obstrutiva crónica entre cinco regiões estudadas",
-    "url": "https://www.barlavento.pt/doenca-pulmonar-obstrutiva-cronica-algarve/",
-    "published": "2026-11-27T11:24Z",
-    "source": "Barlavento",
-    "source_site": "https://www.barlavento.pt/",
-    "feed": "https://www.barlavento.pt/feed/",
-    "read_at": "2026-11-28T18:24:46Z",
-    "mentions_place": true,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Vértebra de dinossauro descoberta em Salir terá cerca de 227 milhões de anos",
-    "url": "https://www.barlavento.pt/vertebra-de-dinossauro-descoberta-em-salir-tera-cerca-de-227-milhoes-de-anos/",
-    "published": "2026-11-27T09:53Z",
-    "source": "Barlavento",
-    "source_site": "https://www.barlavento.pt/",
-    "feed": "https://www.barlavento.pt/feed/",
-    "read_at": "2026-11-28T18:24:46Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Relatório europeu aponta riscos para jovens LGBTIQ+ nas escolas portuguesas",
-    "url": "https://www.barlavento.pt/jovens-lgbtiq-escolas-portugal/",
-    "published": "2026-11-26T17:49Z",
-    "source": "Barlavento",
-    "source_site": "https://www.barlavento.pt/",
-    "feed": "https://www.barlavento.pt/feed/",
-    "read_at": "2026-11-28T18:24:46Z",
-    "mentions_place": false,
-    "date": "2026-11-26"
-   },
-   {
-    "title": "Lusomorango quer certificar as pegadas hídrica, de carbono e ecológica",
-    "url": "https://www.barlavento.pt/lusomorango-quer-certificar-as-pegadas-hidrica-de-carbono-e-ecologica/",
-    "published": "2026-11-26T17:29Z",
-    "source": "Barlavento",
-    "source_site": "https://www.barlavento.pt/",
-    "feed": "https://www.barlavento.pt/feed/",
-    "read_at": "2026-11-28T18:24:46Z",
-    "mentions_place": false,
-    "date": "2026-11-26"
-   },
-   {
-    "title": "Olhão apresenta primeira estratégia para a cultura e a criatividade",
-    "url": "https://www.barlavento.pt/estrategia-cultura-criatividade-olhao/",
-    "published": "2026-11-26T17:08Z",
-    "source": "Barlavento",
-    "source_site": "https://www.barlavento.pt/",
-    "feed": "https://www.barlavento.pt/feed/",
-    "read_at": "2026-11-28T18:24:46Z",
-    "mentions_place": false,
-    "date": "2026-11-26"
    }
   ]
  }

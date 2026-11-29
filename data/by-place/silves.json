@@ -5,7 +5,7 @@
  "kind": "municipality",
  "parent": "algarve",
  "status": "live",
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "by": "place.silves@PrompTugal.dinis",
  "mandate": "PrompTugal.news Silves: AI and technology in Silves, the Algarve's orange capital and old regional capital, and what reaches Silves from the Algarve, Portugal and the world. Independent; every fact sourced.",
  "gravity": {
@@ -226,7 +226,7 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-28T18:39:32Z",
+  "read_at": "2026-11-29T07:38:25Z",
   "by": "place.silves@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
@@ -234,7 +234,7 @@
    "url": "https://postal.pt/algarve/casal-trocou-os-paises-baixos-por-silves-com-os-tres-filhos-e-deram-se-dois-anos-para-decidir-ao-fim-de-seis-meses-queriam-ficar/",
    "source": "Postal do Algarve",
    "date": "2026-11-28",
-   "read_at": "2026-11-28T18:24:48Z",
+   "read_at": "2026-11-29T07:25:35Z",
    "names_place": true
   },
   "items": [
@@ -245,7 +245,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/feed/",
-    "read_at": "2026-11-28T18:24:48Z",
+    "read_at": "2026-11-29T07:25:35Z",
     "mentions_place": true,
     "date": "2026-11-28"
    },
@@ -257,7 +257,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Silves&feed=rss2",
-    "read_at": "2026-11-28T18:35:32Z",
+    "read_at": "2026-11-29T07:35:49Z",
     "mentions_place": true
    },
    {
@@ -268,7 +268,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Silves&feed=rss2",
-    "read_at": "2026-11-28T18:35:32Z",
+    "read_at": "2026-11-29T07:35:49Z",
     "mentions_place": true
    },
    {
@@ -279,19 +279,19 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Silves&feed=rss2",
-    "read_at": "2026-11-28T18:35:32Z",
+    "read_at": "2026-11-29T07:35:49Z",
     "mentions_place": true
    },
    {
     "title": "Silves recebe ROUXINOL, um baile mandado para adiar o fim",
     "url": "https://www.barlavento.pt/rouxinol-baile-mandado-silves/",
     "published": "2026-11-26T15:09Z",
+    "date": "2026-11-26",
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
-    "feed": "https://www.barlavento.pt/feed/",
-    "read_at": "2026-11-28T18:24:46Z",
-    "mentions_place": true,
-    "date": "2026-11-26"
+    "feed": "https://www.barlavento.pt/?s=Silves&feed=rss2",
+    "read_at": "2026-11-29T07:35:43Z",
+    "mentions_place": true
    },
    {
     "title": "Serviços municipais de Silves encerram ao público na próxima segunda-feira",
@@ -301,7 +301,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Silves&feed=rss2",
-    "read_at": "2026-11-28T18:35:32Z",
+    "read_at": "2026-11-29T07:35:49Z",
     "mentions_place": true
    },
    {
@@ -312,7 +312,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Silves&feed=rss2",
-    "read_at": "2026-11-28T18:35:32Z",
+    "read_at": "2026-11-29T07:35:49Z",
     "mentions_place": true
    },
    {
@@ -323,7 +323,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Silves&feed=rss2",
-    "read_at": "2026-11-28T18:35:26Z",
+    "read_at": "2026-11-29T07:35:43Z",
     "mentions_place": true
    },
    {
@@ -334,7 +334,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Silves&feed=rss2",
-    "read_at": "2026-11-28T18:35:26Z",
+    "read_at": "2026-11-29T07:35:43Z",
     "mentions_place": true
    },
    {
@@ -345,7 +345,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Silves&feed=rss2",
-    "read_at": "2026-11-28T18:35:32Z",
+    "read_at": "2026-11-29T07:35:49Z",
     "mentions_place": true
    }
   ]

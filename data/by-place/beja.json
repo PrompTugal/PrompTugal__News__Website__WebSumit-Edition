@@ -5,7 +5,7 @@
  "kind": "city",
  "parent": "portugal",
  "status": "live",
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "by": "place.beja@PrompTugal.dinis",
  "mandate": "PrompTugal.news Beja: AI and technology in Beja, the Baixo Alentejo's district capital, whose centre of gravity is its polytechnic university and the farming and health AI work around it, and what reaches Beja from the Alentejo, Portugal and the world. Independent; every fact sourced.",
  "gravity": {
@@ -424,18 +424,172 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-28T18:39Z",
+  "read_at": "2026-11-29T07:38Z",
   "by": "place.beja@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "Beja: D.A.M.A. na Passagem de Ano no Parque de Feiras.",
-   "url": "https://lidadornoticias.pt/beja-d-a-m-a-na-passagem-de-ano-no-parque-de-feiras/",
-   "source": "Lidador Notícias",
-   "date": "2026-11-28",
-   "read_at": "2026-11-28T18:29:55Z",
+   "title": "PSP de Beja promove formação para detentores de cães potencialmente perigosos",
+   "url": "https://www.radiopax.com/psp-de-beja-promove-formacao-para-detentores-de-caes-potencialmente-perigosos/",
+   "source": "Rádio Pax",
+   "date": "2026-11-29",
+   "read_at": "2026-11-29T07:30:23Z",
    "names_place": true
   },
   "items": [
+   {
+    "title": "Ferrovia: Automotoras Stadler “descarrilam” para o final do próximo ano.",
+    "url": "https://lidadornoticias.pt/ferrovia-automotoras-stadler-descarrilam-para-o-final-do-proximo-ano/",
+    "published": "2026-11-29T01:30Z",
+    "source": "Lidador Notícias",
+    "source_site": "https://lidadornoticias.pt/",
+    "feed": "https://lidadornoticias.pt/feed/",
+    "read_at": "2026-11-29T07:30:21Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "V.N.Milfontes: Novos equipamentos nas áreas da Saúde e Social.",
+    "url": "https://lidadornoticias.pt/v-n-milfontes-novos-equipamentos-nas-areas-da-saude-e-social/",
+    "published": "2026-11-29T01:28Z",
+    "source": "Lidador Notícias",
+    "source_site": "https://lidadornoticias.pt/",
+    "feed": "https://lidadornoticias.pt/feed/",
+    "read_at": "2026-11-29T07:30:21Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Força Aérea: Instituição apoia Federação Portuguesa de Paraquedismo em novo recorde nacional.",
+    "url": "https://lidadornoticias.pt/forca-aerea-instituicao-apoia-federacao-portuguesa-de-paraquedismo-em-novo-recorde-nacional/",
+    "published": "2026-11-29T01:26Z",
+    "source": "Lidador Notícias",
+    "source_site": "https://lidadornoticias.pt/",
+    "feed": "https://lidadornoticias.pt/feed/",
+    "read_at": "2026-11-29T07:30:21Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Taberna “O Barranquenho” (Moura) celebra 12 anos de elevação do cante a Património Imaterial da Humanidade, numa festa que conta com as vozes dos mineiros de Aljustrel",
+    "url": "https://www.radiopax.com/taberna-o-barranquenho-moura-celebra-12-anos-de-elevacao-do-cante-a-patrimonio-imaterial-da-humanidade-numa-festa-que-conta-com-as-vozes-dos-mineiros-de-aljustrel/",
+    "published": "2026-11-29T00:10Z",
+    "source": "Rádio Pax",
+    "source_site": "https://www.radiopax.com/",
+    "feed": "https://www.radiopax.com/feed/",
+    "read_at": "2026-11-29T07:30:23Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "PSP de Beja promove formação para detentores de cães potencialmente perigosos",
+    "url": "https://www.radiopax.com/psp-de-beja-promove-formacao-para-detentores-de-caes-potencialmente-perigosos/",
+    "published": "2026-11-29T00:08Z",
+    "source": "Rádio Pax",
+    "source_site": "https://www.radiopax.com/",
+    "feed": "https://www.radiopax.com/feed/",
+    "read_at": "2026-11-29T07:30:23Z",
+    "mentions_place": true,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "CÁRITAS DE BEJA PROMOVE «MANIFESTAÇÃO PELA PAZ – JUNTA A TUA LUZ»",
+    "url": "https://www.oatual.pt/noticias/caritas-de-beja-promove-manifestacao-pela-paz-junta-a-tua-luz",
+    "published": "2026-11-29T00:07Z",
+    "source": "Alentejo Atual (O Atual)",
+    "source_site": "https://www.oatual.pt/",
+    "feed": "https://www.oatual.pt/feed/",
+    "read_at": "2026-11-29T07:30:12Z",
+    "mentions_place": true,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "MÉRTOLA RECEBE SELO PROGRESSO GLOBAL ODSLOCAL 2026",
+    "url": "https://www.oatual.pt/noticias/mertola-recebe-selo-progresso-global-odslocal-2026",
+    "published": "2026-11-29T00:06Z",
+    "source": "Alentejo Atual (O Atual)",
+    "source_site": "https://www.oatual.pt/",
+    "feed": "https://www.oatual.pt/feed/",
+    "read_at": "2026-11-29T07:30:12Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Banco Alimentar Contra a Fome termina hoje campanha de recolha de géneros alimentares no distrito de Beja",
+    "url": "https://www.radiopax.com/banco-alimentar-contra-a-fome-termina-hoje-campanha-de-recolha-de-generos-alimentares-no-distrito-de-beja/",
+    "published": "2026-11-29T00:06Z",
+    "source": "Rádio Pax",
+    "source_site": "https://www.radiopax.com/",
+    "feed": "https://www.radiopax.com/feed/",
+    "read_at": "2026-11-29T07:30:23Z",
+    "mentions_place": true,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "OURIQUE CELEBRA 20 ANOS DO ENSINO DO CANTE ALENTEJANO NAS ESCOLAS",
+    "url": "https://www.oatual.pt/noticias/ourique-celebra-20-anos-do-ensino-do-cante-alentejano-nas-escolas",
+    "published": "2026-11-29T00:04Z",
+    "source": "Alentejo Atual (O Atual)",
+    "source_site": "https://www.oatual.pt/",
+    "feed": "https://www.oatual.pt/feed/",
+    "read_at": "2026-11-29T07:30:12Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Odemira: Orçamento Participativo de 2026 teve quatro vencedores",
+    "url": "https://www.radiopax.com/odemira-orcamento-participativo-de-2026-teve-quatro-vencedores/",
+    "published": "2026-11-29T00:04Z",
+    "source": "Rádio Pax",
+    "source_site": "https://www.radiopax.com/",
+    "feed": "https://www.radiopax.com/feed/",
+    "read_at": "2026-11-29T07:30:23Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "ESCOLA DE MÚSICA DA SOCIEDADE FILARMÓNICA CAPRICHO BEJENSE TEM INSCRIÇÕES ABERTAS",
+    "url": "https://www.oatual.pt/noticias/escola-de-musica-da-sociedade-filarmonica-capricho-bejense-tem-inscricoes-abertas",
+    "published": "2026-11-29T00:03Z",
+    "source": "Alentejo Atual (O Atual)",
+    "source_site": "https://www.oatual.pt/",
+    "feed": "https://www.oatual.pt/feed/",
+    "read_at": "2026-11-29T07:30:12Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "QUASE METADE DOS PORTUGUESES DISPOSTA A FAZER COMPRAS SE PUDER PAGAR DEPOIS – ESTUDO",
+    "url": "https://www.oatual.pt/noticias/quase-metade-dos-portugueses-disposta-a-fazer-compras-se-puder-pagar-depois-estudo",
+    "published": "2026-11-29T00:02Z",
+    "source": "Alentejo Atual (O Atual)",
+    "source_site": "https://www.oatual.pt/",
+    "feed": "https://www.oatual.pt/feed/",
+    "read_at": "2026-11-29T07:30:12Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Pedro Mestre apresenta espetáculo em Ourique comemorativo dos 20 anos de cante nas escolas",
+    "url": "https://www.radiopax.com/pedro-mestre-apresenta-espetaculo-em-ourique-comemorativo-dos-20-anos-de-cante-nas-escolas/",
+    "published": "2026-11-29T00:02Z",
+    "source": "Rádio Pax",
+    "source_site": "https://www.radiopax.com/",
+    "feed": "https://www.radiopax.com/feed/",
+    "read_at": "2026-11-29T07:30:23Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "PORTO DE SINES QUER DUPLICAR QUOTA DE MERCADO NA PENÍNSULA IBÉRICA ATÉ 2030",
+    "url": "https://www.oatual.pt/noticias/porto-de-sines-quer-duplicar-quota-de-mercado-na-peninsula-iberica-ate-2030",
+    "published": "2026-11-29T00:01Z",
+    "source": "Alentejo Atual (O Atual)",
+    "source_site": "https://www.oatual.pt/",
+    "feed": "https://www.oatual.pt/feed/",
+    "read_at": "2026-11-29T07:30:12Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
    {
     "title": "NOTICIÁRIO 28-11-2026",
     "url": "https://www.radiopax.com/noticiario-28-11-2026/",
@@ -443,7 +597,7 @@
     "source": "Rádio Pax",
     "source_site": "https://www.radiopax.com/",
     "feed": "https://www.radiopax.com/feed/",
-    "read_at": "2026-11-28T18:29:57Z",
+    "read_at": "2026-11-29T07:30:23Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -454,7 +608,7 @@
     "source": "Lidador Notícias",
     "source_site": "https://lidadornoticias.pt/",
     "feed": "https://lidadornoticias.pt/feed/",
-    "read_at": "2026-11-28T18:29:55Z",
+    "read_at": "2026-11-29T07:30:21Z",
     "mentions_place": true,
     "date": "2026-11-28"
    },
@@ -465,7 +619,7 @@
     "source": "Lidador Notícias",
     "source_site": "https://lidadornoticias.pt/",
     "feed": "https://lidadornoticias.pt/feed/",
-    "read_at": "2026-11-28T18:29:55Z",
+    "read_at": "2026-11-29T07:30:21Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -476,163 +630,9 @@
     "source": "Lidador Notícias",
     "source_site": "https://lidadornoticias.pt/",
     "feed": "https://lidadornoticias.pt/feed/",
-    "read_at": "2026-11-28T18:29:55Z",
+    "read_at": "2026-11-29T07:30:21Z",
     "mentions_place": false,
     "date": "2026-11-28"
-   },
-   {
-    "title": "Ourique: Comemoração dos “20 anos de cante nas escolas”-Uma iniciativa de Pedro Mestre 2006-2026.",
-    "url": "https://lidadornoticias.pt/ourique-comemoracao-dos-20-anos-de-cante-nas-escolas-uma-iniciativa-de-pedro-mestre-2006-2026/",
-    "published": "2026-11-28T01:26Z",
-    "source": "Lidador Notícias",
-    "source_site": "https://lidadornoticias.pt/",
-    "feed": "https://lidadornoticias.pt/feed/",
-    "read_at": "2026-11-28T18:29:55Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Serpa: Maria Lúcia Amaral, antiga ministra da Administração Interna, encerra ciclo de conversas sobre a Constituição da República Portuguesa",
-    "url": "https://www.radiopax.com/serpa-maria-lucia-amaral-antiga-ministra-da-administracao-interna-encerra-ciclo-de-conversas-sobre-a-constituicao-da-republica-portuguesa/",
-    "published": "2026-11-28T00:12Z",
-    "source": "Rádio Pax",
-    "source_site": "https://www.radiopax.com/",
-    "feed": "https://www.radiopax.com/feed/",
-    "read_at": "2026-11-28T18:29:57Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Campanha de Valorização dos Vinhos de Talha arranca este sábado com périplo a 13 adegas",
-    "url": "https://www.radiopax.com/campanha-de-valorizacao-dos-vinhos-de-talha-arranca-este-sabado-com-periplo-a-13-adegas/",
-    "published": "2026-11-28T00:10Z",
-    "source": "Rádio Pax",
-    "source_site": "https://www.radiopax.com/",
-    "feed": "https://www.radiopax.com/feed/",
-    "read_at": "2026-11-28T18:29:57Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Mercados de Natal em São Matias e na Herdade do Rocim com animação e muitos produtos locais",
-    "url": "https://www.radiopax.com/mercados-de-natal-em-sao-matias-e-na-herdade-do-rocim-com-animacao-e-muitos-produtos-locais/",
-    "published": "2026-11-28T00:08Z",
-    "source": "Rádio Pax",
-    "source_site": "https://www.radiopax.com/",
-    "feed": "https://www.radiopax.com/feed/",
-    "read_at": "2026-11-28T18:29:57Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "CASTRO VERDE: INAUGURAÇÃO DO NOVO RELVADO SINTÉTICO NA ALDEIA DA SETE",
-    "url": "https://www.oatual.pt/noticias/castro-verde-inauguracao-do-novo-relvado-sintetico-na-aldeia-da-sete",
-    "published": "2026-11-28T00:06Z",
-    "source": "Alentejo Atual (O Atual)",
-    "source_site": "https://www.oatual.pt/",
-    "feed": "https://www.oatual.pt/feed/",
-    "read_at": "2026-11-28T18:29:45Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "“Memórias Esculpidas em Pedra”: uma retrospetiva da obra escultórica de Leandro Sidoncha inaugura em Serpa",
-    "url": "https://www.radiopax.com/memorias-esculpidas-em-pedra-uma-retrospetiva-da-obra-escultorica-de-leandro-sidoncha-inaugura-em-serpa/",
-    "published": "2026-11-28T00:06Z",
-    "source": "Rádio Pax",
-    "source_site": "https://www.radiopax.com/",
-    "feed": "https://www.radiopax.com/feed/",
-    "read_at": "2026-11-28T18:29:57Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "SERPA: MARIA LÚCIA AMARAL É A CONVIDADA DA CONVERSA SOBRE A CONSTITUIÇÃO DA REPÚBLICA PORTUGUESA",
-    "url": "https://www.oatual.pt/noticias/serpa-maria-lucia-amaral-e-a-convidada-da-conversa-sobre-a-constituicao-da-republica-portuguesa",
-    "published": "2026-11-28T00:05Z",
-    "source": "Alentejo Atual (O Atual)",
-    "source_site": "https://www.oatual.pt/",
-    "feed": "https://www.oatual.pt/feed/",
-    "read_at": "2026-11-28T18:29:45Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "ODEMIRA: ENCONTRO ANUAL DEBATE FUTURO DO TERRITÓRIO",
-    "url": "https://www.oatual.pt/noticias/odemira-encontro-anual-debate-futuro-do-territorio",
-    "published": "2026-11-28T00:04Z",
-    "source": "Alentejo Atual (O Atual)",
-    "source_site": "https://www.oatual.pt/",
-    "feed": "https://www.oatual.pt/feed/",
-    "read_at": "2026-11-28T18:29:45Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Novo campo sintético é inaugurado em Castro Verde (Sete)",
-    "url": "https://www.radiopax.com/novo-campo-sintetico-e-inaugurado-em-castro-verde-sete/",
-    "published": "2026-11-28T00:04Z",
-    "source": "Rádio Pax",
-    "source_site": "https://www.radiopax.com/",
-    "feed": "https://www.radiopax.com/feed/",
-    "read_at": "2026-11-28T18:29:57Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "BANCO ALIMENTAR PROMOVE CAMPANHA DE RECOLHA DE ALIMENTOS",
-    "url": "https://www.oatual.pt/noticias/banco-alimentar-promove-campanha-de-recolha-de-alimentos",
-    "published": "2026-11-28T00:03Z",
-    "source": "Alentejo Atual (O Atual)",
-    "source_site": "https://www.oatual.pt/",
-    "feed": "https://www.oatual.pt/feed/",
-    "read_at": "2026-11-28T18:29:45Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "MERCADO DE NATAL ANIMA SÃO MATIAS",
-    "url": "https://www.oatual.pt/noticias/mercado-de-natal-anima-sao-matias",
-    "published": "2026-11-28T00:02Z",
-    "source": "Alentejo Atual (O Atual)",
-    "source_site": "https://www.oatual.pt/",
-    "feed": "https://www.oatual.pt/feed/",
-    "read_at": "2026-11-28T18:29:45Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "BEJA: MARIA BÁRBARA LOUÇÃO RECEBE PRÉMIO LITERÁRIO JOAQUIM MESTRE",
-    "url": "https://www.oatual.pt/noticias/beja-maria-barbara-loucao-recebe-premio-literario-joaquim-mestre",
-    "published": "2026-11-28T00:01Z",
-    "source": "Alentejo Atual (O Atual)",
-    "source_site": "https://www.oatual.pt/",
-    "feed": "https://www.oatual.pt/feed/",
-    "read_at": "2026-11-28T18:29:45Z",
-    "mentions_place": true,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "(Última hora) Aljustrel: Casal condenado a 22 anos de prisão por atirar octogenário vivo para dentro de poço.",
-    "url": "https://lidadornoticias.pt/ultima-hora-aljustrel-casal-condenado-a-22-anos-de-prisao-por-atirar-octogenario-vivo-para-dentro-de-poco/",
-    "published": "2026-11-27T17:41Z",
-    "source": "Lidador Notícias",
-    "source_site": "https://lidadornoticias.pt/",
-    "feed": "https://lidadornoticias.pt/feed/",
-    "read_at": "2026-11-28T18:29:55Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Coesão Social: Presidente da República estará em Beja a 4 de dezembro no âmbito segunda Presidência Aberta.",
-    "url": "https://lidadornoticias.pt/coesao-social-presidente-da-republica-estara-em-beja-a-4-de-dezembro-no-ambito-segunda-presidencia-aberta/",
-    "published": "2026-11-27T01:30Z",
-    "source": "Lidador Notícias",
-    "source_site": "https://lidadornoticias.pt/",
-    "feed": "https://lidadornoticias.pt/feed/",
-    "read_at": "2026-11-28T18:29:55Z",
-    "mentions_place": true,
-    "date": "2026-11-27"
    },
    {
     "title": "Indivíduo de 42 anos em prisão preventiva por crimes de furto qualificado",
@@ -641,7 +641,7 @@
     "source": "Jornal de Beja",
     "source_site": "https://jornaldebeja.sapo.pt/",
     "feed": "https://jornaldebeja.sapo.pt/feed/",
-    "read_at": "2026-11-28T18:29:52Z",
+    "read_at": "2026-11-29T07:30:18Z",
     "mentions_place": false,
     "date": null
    },
@@ -652,7 +652,7 @@
     "source": "Jornal de Beja",
     "source_site": "https://jornaldebeja.sapo.pt/",
     "feed": "https://jornaldebeja.sapo.pt/feed/",
-    "read_at": "2026-11-28T18:29:52Z",
+    "read_at": "2026-11-29T07:30:18Z",
     "mentions_place": false,
     "date": null
    },
@@ -663,7 +663,7 @@
     "source": "Jornal de Beja",
     "source_site": "https://jornaldebeja.sapo.pt/",
     "feed": "https://jornaldebeja.sapo.pt/feed/",
-    "read_at": "2026-11-28T18:29:52Z",
+    "read_at": "2026-11-29T07:30:18Z",
     "mentions_place": true,
     "date": null
    },
@@ -674,7 +674,7 @@
     "source": "Jornal de Beja",
     "source_site": "https://jornaldebeja.sapo.pt/",
     "feed": "https://jornaldebeja.sapo.pt/feed/",
-    "read_at": "2026-11-28T18:29:52Z",
+    "read_at": "2026-11-29T07:30:18Z",
     "mentions_place": true,
     "date": null
    },
@@ -685,7 +685,7 @@
     "source": "Jornal de Beja",
     "source_site": "https://jornaldebeja.sapo.pt/",
     "feed": "https://jornaldebeja.sapo.pt/feed/",
-    "read_at": "2026-11-28T18:29:52Z",
+    "read_at": "2026-11-29T07:30:18Z",
     "mentions_place": true,
     "date": null
    },
@@ -696,7 +696,7 @@
     "source": "Jornal de Beja",
     "source_site": "https://jornaldebeja.sapo.pt/",
     "feed": "https://jornaldebeja.sapo.pt/feed/",
-    "read_at": "2026-11-28T18:29:52Z",
+    "read_at": "2026-11-29T07:30:18Z",
     "mentions_place": true,
     "date": null
    }

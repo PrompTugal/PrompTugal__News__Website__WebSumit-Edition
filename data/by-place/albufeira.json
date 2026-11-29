@@ -5,7 +5,7 @@
  "kind": "municipality",
  "parent": "algarve",
  "status": "live",
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "by": "place.albufeira@PrompTugal.dinis",
  "mandate": "PrompTugal.news Albufeira: AI and technology in Albufeira, a tourism and hospitality town, and what reaches Albufeira from the Algarve, Portugal and the world. Independent; every fact sourced.",
  "gravity": {
@@ -354,7 +354,7 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-28T18:39:32Z",
+  "read_at": "2026-11-29T07:38:25Z",
   "by": "place.albufeira@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
@@ -362,7 +362,7 @@
    "url": "https://postal.pt/algarve/marina-de-albufeira-vai-receber-novo-empreendimento-residencial-com-24-moradias/",
    "source": "Postal do Algarve",
    "date": "2026-11-27",
-   "read_at": "2026-11-28T18:30:23Z",
+   "read_at": "2026-11-29T07:30:46Z",
    "names_place": true
   },
   "items": [
@@ -374,7 +374,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Albufeira&feed=rss2",
-    "read_at": "2026-11-28T18:30:23Z",
+    "read_at": "2026-11-29T07:30:46Z",
     "mentions_place": true
    },
    {
@@ -385,7 +385,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Albufeira&feed=rss2",
-    "read_at": "2026-11-28T18:30:23Z",
+    "read_at": "2026-11-29T07:30:46Z",
     "mentions_place": true
    },
    {
@@ -396,7 +396,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Albufeira&feed=rss2",
-    "read_at": "2026-11-28T18:30:23Z",
+    "read_at": "2026-11-29T07:30:46Z",
     "mentions_place": true
    },
    {
@@ -407,7 +407,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Albufeira&feed=rss2",
-    "read_at": "2026-11-28T18:30:23Z",
+    "read_at": "2026-11-29T07:30:46Z",
     "mentions_place": true
    },
    {
@@ -418,7 +418,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Albufeira&feed=rss2",
-    "read_at": "2026-11-28T18:30:23Z",
+    "read_at": "2026-11-29T07:30:46Z",
     "mentions_place": true
    },
    {
@@ -429,7 +429,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Albufeira&feed=rss2",
-    "read_at": "2026-11-28T18:30:17Z",
+    "read_at": "2026-11-29T07:30:40Z",
     "mentions_place": true
    },
    {
@@ -440,7 +440,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Albufeira&feed=rss2",
-    "read_at": "2026-11-28T18:30:23Z",
+    "read_at": "2026-11-29T07:30:46Z",
     "mentions_place": true
    },
    {
@@ -451,7 +451,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Albufeira&feed=rss2",
-    "read_at": "2026-11-28T18:30:23Z",
+    "read_at": "2026-11-29T07:30:46Z",
     "mentions_place": true
    },
    {
@@ -462,7 +462,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Albufeira&feed=rss2",
-    "read_at": "2026-11-28T18:30:23Z",
+    "read_at": "2026-11-29T07:30:46Z",
     "mentions_place": true
    },
    {
@@ -473,7 +473,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Albufeira&feed=rss2",
-    "read_at": "2026-11-28T18:30:23Z",
+    "read_at": "2026-11-29T07:30:46Z",
     "mentions_place": true
    }
   ]
