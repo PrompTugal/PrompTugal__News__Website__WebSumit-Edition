@@ -8,7 +8,7 @@
     "unplaced"
   ],
   "totals": {
-    "articles": 118,
+    "articles": 119,
     "placed": 18,
     "with_builds_on": 0,
     "feeds_links": 0
@@ -445,6 +445,15 @@
     },
     "how-agents-avoid-collisions": {
       "date": "2026-11-06",
+      "level": "unplaced",
+      "town": null,
+      "region": null,
+      "places": [],
+      "builds_on": [],
+      "feeds": []
+    },
+    "how-an-ai-agent-changes-jobs": {
+      "date": "2026-11-29",
       "level": "unplaced",
       "town": null,
       "region": null,

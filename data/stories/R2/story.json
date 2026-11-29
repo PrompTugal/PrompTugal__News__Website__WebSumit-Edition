@@ -5,7 +5,7 @@
   "title": "How an AI agent changes jobs without losing its trail",
   "beat": "AI and robotics",
   "topic": null,
-  "status": "draft",
+  "status": "published",
   "rests_on": [],
   "desk_files": [
     "desks/journalist-vicky/drafts/r2-how-an-ai-agent-changes-jobs.md"
@@ -13,7 +13,9 @@
   "derived": {
     "by": "newsroom/tools/derive.mjs",
     "from": [
-      "desks/journalist-vicky/drafts/r2-how-an-ai-agent-changes-jobs.md"
+      "desks/journalist-vicky/drafts/r2-how-an-ai-agent-changes-jobs.md",
+      "desks/reviewer-vicky/reviews/R2.md",
+      "content/articles/how-an-ai-agent-changes-jobs.md"
     ]
   },
   "assignee": "journalist-ai@PrompTugal.vicky",
@@ -21,15 +23,38 @@
   "held": null,
   "draft": "desks/journalist-vicky/drafts/r2-how-an-ai-agent-changes-jobs.md",
   "check": null,
-  "reviews": [],
-  "article": null,
-  "next": "the fact-check: every fact re-opened at its source",
+  "reviews": [
+    {
+      "file": "desks/reviewer-vicky/reviews/R2.md",
+      "verdict": null,
+      "by": null,
+      "at": null
+    }
+  ],
+  "article": {
+    "path": "content/articles/how-an-ai-agent-changes-jobs.md",
+    "status": "published",
+    "signed": true
+  },
+  "next": "nothing: live and signed",
   "history": [
+    {
+      "column": "review",
+      "at": null,
+      "by": null,
+      "file": "desks/reviewer-vicky/reviews/R2.md"
+    },
     {
       "column": "draft",
       "at": "2026-11-29",
       "by": "journalist-ai@PrompTugal.vicky",
       "file": "desks/journalist-vicky/drafts/r2-how-an-ai-agent-changes-jobs.md"
+    },
+    {
+      "column": "published",
+      "at": "2026-11-29",
+      "by": "journalist-ai@PrompTugal.vicky",
+      "file": "content/articles/how-an-ai-agent-changes-jobs.md"
     }
   ]
 }
