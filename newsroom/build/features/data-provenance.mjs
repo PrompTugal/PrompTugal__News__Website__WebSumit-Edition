@@ -106,11 +106,12 @@ function articleBox(ctx, page) {
         sig = fillT(W.pv_art_signed, { key: k ? k.id : fp, who: k ? k.agent || '' : '' }) } catch {}
     // a source is an outside page the story read: not the site's own pages, not the licence, not the site's repository (cl-6.synthetic N12: 4 links, 2 sources)
     const links = [...new Set([...String(page.md || '').matchAll(/\]\((https?:\/\/[^)\s]+)\)/g)].map(x => x[1]))].filter(u => isSource(u, m.license))
+    const nHosts = new Set(links.map(hostOf)).size
     const caps = links.map(u => byUrl.get(u)).filter(c => c && c.ok)
     const lines = [
         `**${W.pv_made}** ${m.author || ''}, ${m.date ? dmy(String(m.date)) : ''}${h ? `; ${h.first ? fillT(W.pv_art_git, { first: h.first.at, who: h.first.who || '', n: h.count, last: h.last.at }) : fillT(W.pv_last, { last: h.last.at, who: h.last.who || '' })}` : ''}`,
         `**${W.pv_signed}** ${sig}`,
-        `**${W.pv_collected}** ${fillT(W.pv_art_sources, { n: links.length, hosts: new Set(links.map(hostOf)).size })}`,
+        `**${W.pv_collected}** ${fillT(W.pv_art_sources, { n: links.length, hosts: nHosts, sources: links.length === 1 ? W.pv_source_one : W.pv_source_many, sites: nHosts === 1 ? W.pv_site_one : W.pv_site_many })}`,
         `**${W.pv_captured}** ${!links.length ? W.pv_none : caps.length ? fillT(W.pv_captured_text, { n: caps.length, of: links.length, at: dmy(caps.map(c => c.captured_at).sort().pop()) || '' }) : fillT(W.pv_captured_zero, { of: links.length })}`,
         `**${W.pv_built}** ${String(ctx.VERSION).replace(/^v?/, 'v')}, ${dmy(ctx.TODAY)}`,
     ]

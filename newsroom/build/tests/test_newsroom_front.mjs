@@ -21,6 +21,7 @@ t('a correction note', updateNote(art('> **Correction, 3 December 2026.** A figu
 t('no note: none', updateNote(art('A plain first paragraph.')), null)
 t('a note that is not first is not read', updateNote(art('Intro.\n\n> **Update, 1 January 2026.** Late.')), null)
 t('an unknown month: none', updateNote(art('> **Update, 3 Smarch 2026.** x')), null)
-t('a long first sentence is cut', updateNote(art('> **Update, 1 March 2026.** ' + 'word '.repeat(60) + '.')).text.length <= 160, true)
+t('a long first sentence is cut at a word, under 240 characters', updateNote(art('> **Update, 1 March 2026.** ' + 'word '.repeat(80) + '.')).text.length <= 240, true)
+t('a first sentence of 200 characters is kept whole', updateNote(art('> **Update, 1 March 2026.** ' + 'word '.repeat(39) + 'end.')).text.endsWith('end.'), true)
 if (bad) { console.error(`${bad} failed`); process.exit(1) }
 console.log('test_newsroom_front: OK')

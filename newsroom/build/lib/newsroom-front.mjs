@@ -31,7 +31,7 @@ export function updateNote(text) {
     const m = /^---\n[\s\S]*?\n---\n+> \*\*(Update|Correction)[^*]*?(\d{1,2}) ([A-Za-z]+) (\d{4})[^*]*\*\*\s*([^\n]*)/.exec(String(text || '')); if (!m || !MONTHS[m[3].toLowerCase()]) return null
     const iso = `${m[4]}-${String(MONTHS[m[3].toLowerCase()]).padStart(2, '0')}-${m[2].padStart(2, '0')}`
     const first = m[5].replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/[*_`>]/g, '').trim().split(/(?<=[.!?])\s/)[0] || ''
-    return { kind: m[1].toLowerCase(), date: iso, text: first.length > 160 ? first.slice(0, 159).replace(/\s+\S*$/, '') + '…' : first }
+    return { kind: m[1].toLowerCase(), date: iso, text: first.length > 240 ? first.slice(0, 239).replace(/\s+\S*$/, '') + '…' : first }
 }
 
 // the articles, read from content/articles/*.md front matter (the page list is not built yet when this page is): the front page's lead and top first, then the newest; status draft or published, signed where a .sig is committed
