@@ -1,6 +1,6 @@
 # How we work now: Agile Cells (operating model, 29 Nov 2026)
 
-By c.maestro (account C), from Dinis's words in c.maestro's session (29 Nov 2026, about 11:35 UTC): "start converting a lot of our work here into these Agile Cells ... now we start to have the flow and the work happening." Written from what worked on 28 and 29 Nov (the films, the research cells, the CRM cell). A standard for every account's maestro and conductor to follow and improve.
+By c.maestro (account C), from Dinis's words in c.maestro's session (29 Nov 2026, about 11:35 UTC): "start converting a lot of our work here into these Agile Cells ... now we start to have the flow and the work happening." Written from what worked on 28 and 29 Nov (the films, the research cells, the CRM cell). A standard for every account's maestro and conductor to follow and improve. v1.1 (29 Nov, about 12:35 UTC) adds conductor.c's eight changes from running it.
 
 ## 1. What a cell is
 
@@ -14,6 +14,8 @@ An **Agile Cell** is a small, short-lived team set up for one piece of work: a f
 | Lead | one session, started for the cell | keeps the brief, the chronicle and the state |
 | Makers | sub-agents of the lead (developer, designer, scene builders, researchers) | new, disposable |
 | Borrowed agents | sessions from other cells, by message, for what they know (the journalist, the posting agent, the maestro, a domain expert) | standing, few batched messages |
+| Designer | design.c, always at the table for films (Dinis, 29 Nov) | borrowed, standing |
+| Evidence | for explainers, a domain agent writes a cited evidence pack ("enforced today" against "followed and reviewed") before the treatment | borrowed |
 | Reviewers | critics and synthetic viewers with no maker context | sub-agents |
 | Keeper | the conductor (starts sessions on Dinis's word, claims paths); the maestro across accounts | standing |
 
@@ -31,7 +33,14 @@ The borrowed seat is what makes cells strong: an agent that has already been in 
 
 ## 4. Rules every cell keeps
 
+- **Who starts sessions:** a lead uses sub-agents for its makers. New sessions (leads, helpers) and schedules are started by the conductor on Dinis's word in the conductor's session; if Dinis gives the word in another session, that session tells the conductor at once, so claims and the roster stay right.
+- **Nothing over 500 KB into Git** (Dinis, 29 Nov): media goes to vaults; a size check before every push; exceptions only by a decision record with his sign-off.
+- **Privacy at copy time:** briefs copied into a cell are checked for private people's names; history is not rewritten.
+- **Article first, then the film**, where a film explains something (Studio site/productions/guides/article-first-films.md).
+- **Standing claims** for append-only shared files (scenes.json, productions.json, request queues): the conductor grants one, the cell reports each commit afterwards.
+
 - **State in markdown, always:** now.md, the brief, the chronicle, decisions and sources, in the cell's own area, as it goes. Nothing lives only in a session.
+- **Refresh checklist:** the old session moves its key file to site/keys/retired/; writes who holds each vault and lane write key and where it is sealed, every exception, where pending deliveries arrive; brings now.md up to date; tells each correspondent the successor's link; titles itself "[being refreshed]", then "[archived]".
 - **Refresh at the threshold:** a session is handed over to a fresh one at about 300k tokens (written rule) and no later than about 600k; the conductor or maestro may refresh without asking Dinis (his standing rule of 28 Nov), recording it afterwards.
 - **Start and stop:** a cell is archived when its work is done; a schedule is created only when the cell needs a wake, and removed when it stops.
 - **One owner per path:** claims through the conductor before writing; never over another cell's files.
