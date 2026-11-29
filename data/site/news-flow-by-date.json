@@ -9,7 +9,7 @@
   ],
   "totals": {
     "stories_distinct": 299,
-    "articles_total": 117,
+    "articles_total": 118,
     "articles_placed": 18,
     "spanning_stories": 11,
     "undated": {
@@ -42,7 +42,7 @@
       },
       "unplaced": {
         "stories": 0,
-        "articles": 99
+        "articles": 100
       }
     }
   },
@@ -7569,6 +7569,40 @@
           "smartex-porto-ai-fabric-checks-fadell-chair",
           "two-studies-agent-code-size-and-review",
           "what-99-9-uptime-covers"
+        ]
+      }
+    },
+    "2026-11-29": {
+      "local": {
+        "stories": 0,
+        "articles": 0,
+        "story_ids": [],
+        "article_ids": []
+      },
+      "regional": {
+        "stories": 0,
+        "articles": 0,
+        "story_ids": [],
+        "article_ids": []
+      },
+      "national": {
+        "stories": 0,
+        "articles": 0,
+        "story_ids": [],
+        "article_ids": []
+      },
+      "europe": {
+        "stories": 0,
+        "articles": 0,
+        "story_ids": [],
+        "article_ids": []
+      },
+      "unplaced": {
+        "stories": 0,
+        "articles": 1,
+        "story_ids": [],
+        "article_ids": [
+          "portugal-ai-gigafactory-plan-eu-call"
         ]
       }
     }

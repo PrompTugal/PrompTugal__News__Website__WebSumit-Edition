@@ -5,7 +5,7 @@
   "title": "Portugal's AI gigafactory plan and where the EU call stands",
   "beat": "Europe",
   "topic": null,
-  "status": "draft",
+  "status": "published",
   "rests_on": [
     "evidence:v-govpt-ai-gigafactories",
     "evidence:v-eurohpc-ai-gigafactories-call"
@@ -17,7 +17,9 @@
     "by": "newsroom/tools/derive.mjs",
     "from": [
       "desks/curator/2026-11-29-0750.json",
-      "desks/journalist-vicky/drafts/S90-portugal-ai-gigafactory-plan-eu-call.md"
+      "desks/journalist-vicky/drafts/S90-portugal-ai-gigafactory-plan-eu-call.md",
+      "desks/reviewer-vicky/reviews/S90.md",
+      "content/articles/portugal-ai-gigafactory-plan-eu-call.md"
     ]
   },
   "assignee": "journalist-europe@PrompTugal.vicky",
@@ -25,10 +27,27 @@
   "held": null,
   "draft": "desks/journalist-vicky/drafts/S90-portugal-ai-gigafactory-plan-eu-call.md",
   "check": null,
-  "reviews": [],
-  "article": null,
-  "next": "the fact-check: every fact re-opened at its source",
+  "reviews": [
+    {
+      "file": "desks/reviewer-vicky/reviews/S90.md",
+      "verdict": null,
+      "by": null,
+      "at": null
+    }
+  ],
+  "article": {
+    "path": "content/articles/portugal-ai-gigafactory-plan-eu-call.md",
+    "status": "published",
+    "signed": true
+  },
+  "next": "nothing: live and signed",
   "history": [
+    {
+      "column": "review",
+      "at": null,
+      "by": null,
+      "file": "desks/reviewer-vicky/reviews/S90.md"
+    },
     {
       "column": "idea",
       "at": "2026-11-29T07:50Z",
@@ -40,6 +59,12 @@
       "at": "2026-11-29",
       "by": "journalist-europe@PrompTugal.vicky",
       "file": "desks/journalist-vicky/drafts/S90-portugal-ai-gigafactory-plan-eu-call.md"
+    },
+    {
+      "column": "published",
+      "at": "2026-11-29",
+      "by": "journalist-europe@PrompTugal.vicky",
+      "file": "content/articles/portugal-ai-gigafactory-plan-eu-call.md"
     }
   ]
 }

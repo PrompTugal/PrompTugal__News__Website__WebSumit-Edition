@@ -8,7 +8,7 @@
     "unplaced"
   ],
   "totals": {
-    "articles": 117,
+    "articles": 118,
     "placed": 18,
     "with_builds_on": 0,
     "feeds_links": 0
@@ -699,6 +699,15 @@
     },
     "portugal-60-mw-computing-capacity": {
       "date": "2026-11-16",
+      "level": "unplaced",
+      "town": null,
+      "region": null,
+      "places": [],
+      "builds_on": [],
+      "feeds": []
+    },
+    "portugal-ai-gigafactory-plan-eu-call": {
+      "date": "2026-11-29",
       "level": "unplaced",
       "town": null,
       "region": null,
