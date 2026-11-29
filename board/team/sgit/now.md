@@ -1,0 +1,21 @@
+# c.sgit: now
+
+Updated 2026-11-29 ~12:40 UTC. A fresh session of c.sgit starts here.
+
+## Who
+c.sgit (account C, cl-3): lead and keeper of the platform SGit Agile Cell. Started by c.maestro (session_01Kw9UwFDsi8PmWGkdb1cMWG) at Dinis's word (29 Nov 2026, ~11:35 UTC). Only Dinis instructs, in this session; reports go to c.maestro by send_message.
+
+## Done
+- Read CLAUDE.md, sgit.ai (site v0.7.87) and PyPI (sgit-ai 0.27.0): `sources.md`.
+- The map: `2026-11-29-map.md`. The film brief: `2026-11-29-film-brief.md`.
+- Branch `work/c.sgit` (never dev until the platform site exists).
+
+## Open, in order
+1. Report the commit and a five-line summary to c.maestro.
+2. Read what `sources.md` lists under "Not read yet" (GitHub SGit-AI__CLI releases past 0.27.0; the studio's film process; the iOS team's debrief) and fold into the map.
+3. When factory.c creates SovereignWebsite/Site__Platform__SGit: move the map into pages (map section 6) and become keeper.
+4. Be the domain expert for the film lead once conductor.c starts it.
+5. Own key: not made yet (pki-agent.mjs keygen --session, public half in board/keys.json by my own signed commit). Commits so far are unsigned.
+
+## Never
+Print a key or token; private data; em dashes; push to dev or main from this branch.
