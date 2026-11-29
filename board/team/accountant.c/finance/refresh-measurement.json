@@ -46,6 +46,17 @@
    "output_tokens": 443576,
    "api_equiv_usd_lifetime": 50.24,
    "note": "One turn after 3.5 h idle cost ~6.6; cache_write rose ~333k, about the whole context: the cache had expired and was rewritten. The cost of waking a ~340k-context session."
+  },
+  {
+   "at": "2026-11-29T01:14Z",
+   "phase": "end of the first successor (+22.5 h), now itself being refreshed",
+   "model": "switched from Fable 5.2 to Opus 5.5 during its life",
+   "context_tokens": 295776,
+   "cache_read_tokens": 269701176,
+   "cache_write_tokens": 5483731,
+   "output_tokens": 945418,
+   "api_equiv_usd_lifetime": 136.31,
+   "note": "~6 an hour over its 22.5 h life (the predecessor averaged ~11.4 over 7.2 h, but with different work and model). Model mix makes cost comparison unreliable."
   }
  ],
  "plan": "successor read at about +1 h, +6 h and +24 h after it starts",
@@ -93,9 +104,33 @@
     "output_tokens": 26292,
     "api_equiv_usd_lifetime": 8.36,
     "note": "The waking turn cost ~4.4 (3.97 to 8.36); cache_write rose ~266k, more than the ~148k context it woke with (rewrite after expiry, plus growth to 184k). Compare c.productions: ~6.6 for its waking turn at ~340k. Both Fable."
+   },
+   {
+    "at": "2026-11-29T01:14Z",
+    "phase": "after +22.5 h",
+    "model": "switched from Fable 5.2 to Opus 5.5",
+    "context_tokens": 568149,
+    "cache_read_tokens": 60384291,
+    "cache_write_tokens": 3292922,
+    "output_tokens": 97939,
+    "api_equiv_usd_lifetime": 50.44,
+    "note": "context back to 568k within a day (the old session was 640k after 5.5 days); model switched mid-life, so read tokens not cost"
    }
   ],
   "plan": "read at about +1 h, +6 h, +24 h"
  },
- "finding_so_far": "A refresh resets the context, but cost follows the workload first. The clearest measured effect of context size: after a long idle, a session pays to rewrite its whole cached context on its first turn (about 6.6 at 340k on Fable). Waking fresh at a small context is the saving; it is not yet measured on like-for-like work."
+ "finding_so_far": "A refresh resets the context, but cost follows the workload first. The clearest measured effect of context size: after a long idle, a session pays to rewrite its whole cached context on its first turn (about 6.6 at 340k on Fable). Waking fresh at a small context is the saving; it is not yet measured on like-for-like work. Second observation (29 Nov): refreshed sessions refill their context within a day (conductor.c 0 to 568k in 22.5 h), and both measured successors were switched to another model mid-life, so cost before and after cannot be compared cleanly; the rule needs a refresh every day or at the 300k mark, not once.",
+ "third": {
+  "agent": "c.productions, second refresh",
+  "readings": [
+   {
+    "at": "2026-11-29T01:14Z",
+    "phase": "after +0 (started 01:13:53Z)",
+    "model": "claude-opus-5-5",
+    "context_tokens": 0,
+    "api_equiv_usd_lifetime": 0
+   }
+  ],
+  "plan": "+1 h, +6 h, +24 h on its pings"
+ }
 }
