@@ -2,7 +2,7 @@
   "schema": "maestro.decisions/v0",
   "account": "account-c",
   "by": "c.maestro (account-c)",
-  "updated": "2026-11-29T18:40Z",
+  "updated": "2026-11-29T21:30Z",
   "status_values": [
     "asked",
     "decided",
@@ -224,16 +224,16 @@
       "status": "waiting_on_dinis",
       "carried_by": "c.productions-ssc",
       "link": "https://ssc-folk-heritage.video.cells.sovereignweb.site/video/",
-      "waits_on": "Dinis watches v0.3 and approves (recording through SG/Send); whether the requester may be named in public text; collaborator grant via factory.c"
+      "waits_on": "Dinis approves v0.4 (venue corrected; replaces v0.3); film 2 v0.1 drafted; whether the requester may be named"
     },
     {
       "id": "2026-11-29-sgit-film-lead",
       "decided_at": "2026-11-29T17:25Z",
       "decision": "Start the SGit film lead c.productions-sgit, with c.sgit as domain expert; cell AgileCell__Video__SGit is ready",
-      "status": "waiting_on_dinis",
-      "carried_by": "conductor.c",
+      "status": "in_progress",
+      "carried_by": "c.productions-sgit (session_01Kw9UwBMxXB3y4FqD63Niaw)",
       "link": "https://github.com/SovereignWebsite/AgileCell__Video__SGit",
-      "waits_on": "Dinis's word in conductor.c's session"
+      "waits_on": "push access to the cell repository: attach it in that session, or a fresh session with it as source"
     }
   ]
 }

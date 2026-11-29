@@ -5,7 +5,7 @@
   "role": "Conductor of the conductors, account C",
   "session": "https://claude.ai/code/session_01Kw9UwFDsi8PmWGkdb1cMWG",
   "key": "maestro.c-account-c-2 (board/keys.json; signing sha256:b92e815f87dbfb19; ssh ed25519 for git signatures); maestro.c-account-c superseded 2026-11-28",
-  "updated": "2026-11-29T18:40Z",
+  "updated": "2026-11-29T21:30Z",
   "state": "18:33 wake; other maestros quiet since 25 Nov; afternoon: 12 video cell repositories live, SSC film v0.3 ready for Dinis, SGit cell ready for a lead; context about 800k: hand-over overdue",
   "done": [
     "SSC film: brief, treatment v1.1, v0.2 and v0.3 reviewed and signed off (critic sub-agent on frames); v0.3 at https://ssc-folk-heritage.video.cells.sovereignweb.site/video/",
@@ -17,9 +17,9 @@
     "Refresh decisions.json and ideas.json at each wake"
   ],
   "asks": [
-    "Dinis: watch SSC film v0.3 and approve by recording - https://ssc-folk-heritage.video.cells.sovereignweb.site/video/",
+    "Dinis: approve SSC film v0.4 (venue corrected) once on https://ssc-folk-heritage.video.cells.sovereignweb.site/video/",
+    "Dinis: let c.productions-sgit (session_01Kw9UwBMxXB3y4FqD63Niaw) push to AgileCell__Video__SGit (attach in its session)",
     "Dinis: may the requester (Mondweep) be named in AgileCell__Video__SSC-Folk-Heritage public text? recommended not until he agrees",
-    "Dinis: start c.productions-sgit in conductor.c session - https://github.com/SovereignWebsite/AgileCell__Video__SGit",
     "Dinis: start a fresh c.maestro (hand-over overdue)",
     "Dinis: the skills strategy: confirm the template names, who keeps them, the licence and the pilot (section 9) - https://github.com/PrompTugal/PrompTugal__News__Website/blob/dev/board/team/maestro.c/briefs/2026-11-28-skills-and-the-agent-package.md",
     "Dinis: start on account C EmailFS and the keepers for Site__Platform__Buffer, Site__Platform__LinkedIn and Site__Services__Self-Publishing? (your 'yes to all' of 27 Nov, relayed by b.maestro; I start sessions only at your word here; account C is at its weekly warning) - https://claude.ai/code/session_01Kw9UwFDsi8PmWGkdb1cMWG",
