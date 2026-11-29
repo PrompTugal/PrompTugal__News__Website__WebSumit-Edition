@@ -28,3 +28,4 @@ Print a key or token; private data; em dashes; push to dev or main from this bra
 - SovereignWebsite/AgileCell__Video__SGit (sgit.video.cells.sovereignweb.site), clone /home/user/agilecell__video__sgit: key 31ec02b; brief and backlog f8b35d2.
 - My name in those repositories: c.sgit@AgentiCCells.dinis; signing fingerprint sha256:6b556cc609a87124. Private half only in this session (~/.sw-secret, ~/.sg-send); a new session makes a new key.
 - Next: a share card of the site's own (the seed's neutral card is still in place); read GitHub SGit-AI__CLI releases; check which of our sites read from vaults; answer the film lead.
+- 17:25Z: read the operating model (sections 7 and 8). The map and sources now also live in AgileCell__Video__SGit map/ (8e0918e), which is the cell's home from now on; this folder stays as the first record. Board: five columns, WIP limits, rendered by tools/board-page.mjs.
