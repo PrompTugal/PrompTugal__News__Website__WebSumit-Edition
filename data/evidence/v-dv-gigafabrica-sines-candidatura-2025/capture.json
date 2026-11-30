@@ -9,23 +9,15 @@
     {
       "as_listed": "Dinheiro Vivo",
       "ref": "organisation:dinheiro-vivo"
-    },
-    {
-      "as_listed": "Portuguese Development Bank",
-      "ref": "organisation:portuguese-development-bank"
-    },
-    {
-      "as_listed": "EuroHPC",
-      "ref": "organisation:eurohpc"
     }
   ],
-  "desk_file": "desks/curator/2026-11-30-0750.json",
-  "run": "2026-11-30T07:50Z",
+  "desk_file": "desks/curator/2026-11-30-1550.json",
+  "run": "2026-11-30T15:50Z",
   "by": "curator@PrompTugal.vicky",
   "derived": {
     "by": "newsroom/tools/derive.mjs",
     "from": [
-      "desks/curator/2026-11-30-0750.json"
+      "desks/curator/2026-11-30-1550.json"
     ]
   }
 }

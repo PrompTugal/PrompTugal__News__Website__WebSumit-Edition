@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/evidence.schema.json",
+  "id": "v-lamoncloa-iberian-gigafactory-candidacy",
+  "type": "evidence",
+  "source_url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transformacion-digital-y-funcion-publica/paginas/2026/060326-oscar-lopez-cumbre-hispano-portuguesa.aspx",
+  "beat": "Europe and Portugal",
+  "group": "Europe",
+  "names": [
+    {
+      "as_listed": "Spanish government",
+      "ref": "organisation:spanish-government"
+    },
+    {
+      "as_listed": "Portuguese government",
+      "ref": "organisation:portuguese-government"
+    }
+  ],
+  "desk_file": "desks/curator/2026-11-30-1550.json",
+  "run": "2026-11-30T15:50Z",
+  "by": "curator@PrompTugal.vicky",
+  "derived": {
+    "by": "newsroom/tools/derive.mjs",
+    "from": [
+      "desks/curator/2026-11-30-1550.json"
+    ]
+  }
+}

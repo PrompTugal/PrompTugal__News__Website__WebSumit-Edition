@@ -1719,7 +1719,7 @@
       {
         "as_listed": "European Commission",
         "ref": "company:european-commission",
-        "count": 8
+        "count": 9
       },
       {
         "as_listed": "European Commission (DG CONNECT, DG GROW)",
@@ -1976,7 +1976,7 @@
       {
         "as_listed": "Dinheiro Vivo",
         "ref": "organisation:dinheiro-vivo",
-        "count": 1
+        "count": 2
       },
       {
         "as_listed": "Discord",
@@ -2331,7 +2331,7 @@
       {
         "as_listed": "Portuguese government",
         "ref": "organisation:portuguese-government",
-        "count": 4
+        "count": 5
       },
       {
         "as_listed": "Postal do Algarve",
@@ -2401,6 +2401,11 @@
       {
         "as_listed": "Sifted",
         "ref": "organisation:sifted",
+        "count": 1
+      },
+      {
+        "as_listed": "Spanish government",
+        "ref": "organisation:spanish-government",
         "count": 1
       },
       {

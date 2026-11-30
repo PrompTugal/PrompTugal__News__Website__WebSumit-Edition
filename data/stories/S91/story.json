@@ -1,0 +1,38 @@
+{
+  "$schema": "../../schemas/story.schema.json",
+  "id": "S91",
+  "type": "story",
+  "title": "Update to S90: where the Iberian gigafactory idea came from",
+  "beat": "Europe",
+  "topic": null,
+  "status": "idea",
+  "rests_on": [
+    "evidence:v-lamoncloa-iberian-gigafactory-candidacy",
+    "evidence:v-ec-ai-gigafactories-expressions-of-interest"
+  ],
+  "desk_files": [
+    "desks/curator/2026-11-30-1550.json"
+  ],
+  "derived": {
+    "by": "newsroom/tools/derive.mjs",
+    "from": [
+      "desks/curator/2026-11-30-1550.json"
+    ]
+  },
+  "assignee": null,
+  "needs": null,
+  "held": null,
+  "draft": null,
+  "check": null,
+  "reviews": [],
+  "article": null,
+  "next": "someone takes it (assignee)",
+  "history": [
+    {
+      "column": "idea",
+      "at": "2026-11-30T15:50Z",
+      "by": "curator@PrompTugal.vicky",
+      "file": "desks/curator/2026-11-30-1550.json"
+    }
+  ]
+}
