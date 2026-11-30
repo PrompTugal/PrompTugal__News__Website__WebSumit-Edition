@@ -1,0 +1,107 @@
+{
+ "desk": "curator",
+ "agent": "curator@PrompTugal.vicky",
+ "run": "2026-11-30T07:50Z",
+ "for": "the researcher for the gaps; no assignment this run",
+ "covers": {
+  "vault": "41j3e9s9, pulled 30 Nov 2026 at 07:38 UTC: the researcher's 07:17 capture of a Dinheiro Vivo article of 29 June 2025 on the Portuguese Development Bank's candidature for an AI gigafactory in Sines.",
+  "inputs": "Five themes; PrompTugal test; standing answers 29, 95, 100, 101, 104 and 105. No hold on either site. decisions.md has nothing for the curator.",
+  "overlap_checked": "30 Nov 07:50: S90 (portugal-ai-gigafactory-plan-eu-call) is published and covers the 2026 call; S64 has used both note slots; no article covers the 2025 Sines candidature."
+ },
+ "rules": "RULES-11NOV applies. The curator added no fact.",
+ "captures": [
+  {
+   "id": "v-dv-gigafabrica-sines-candidatura-2025",
+   "file": "vault 41j3e9s9, captures/2026-11-30-dv-gigafabrica-sines-candidatura-2025.md",
+   "source_url": "https://dinheirovivo.dn.pt/economia/candidatura-a-gigaf%C3%A1brica-nacional-prev%C3%AA-16-mil-milh%C3%B5es-em-receitas",
+   "beat": "Portugal",
+   "names": [
+    "Dinheiro Vivo",
+    "Portuguese Development Bank",
+    "EuroHPC"
+   ],
+   "what_is_new": "A June 2025 press report on the 2025 candidature for a gigafactory in Sines (90MW, activity in 2027, forecast revenues in 2030). An earlier process; its outcome and whether it relates to the 2026 call are not stated; the headline and body disagree on one figure.",
+   "is_story": false,
+   "group": "Held"
+  }
+ ],
+ "groups": {
+  "Held": [
+   "v-dv-gigafabrica-sines-candidatura-2025"
+  ]
+ },
+ "duplicates_and_noise": [
+  {
+   "item": "The 2025 Sines candidature",
+   "verdict": "held",
+   "why": "A year-old press report of a candidature whose outcome and link to the 2026 call are unknown, with a figure the headline and body give differently; S90 already covers the plan and the call. It would become useful with its outcome or a 2026 bid, as a note on S90."
+  }
+ ],
+ "published_check": {
+  "S89": "published (second update note of S64)",
+  "S90": "published (portugal-ai-gigafactory-plan-eu-call)",
+  "S64": "both note slots used"
+ },
+ "desk_review": {
+  "summit": {
+   "no_assignment": true,
+   "reason": "Nothing new for this desk."
+  },
+  "europe": {
+   "no_assignment": true,
+   "reason": "Nothing new for this desk."
+  },
+  "portugal": {
+   "no_assignment": true,
+   "reason": "The one new item is a year-old candidature with an unknown outcome; held."
+  },
+  "ai": {
+   "no_assignment": true,
+   "reason": "Nothing new for this desk."
+  },
+  "connections": {
+   "no_assignment": true,
+   "reason": "Nothing new for this desk."
+  }
+ },
+ "story_candidates": [],
+ "connections_priority": [],
+ "for_the_fact_checker": [],
+ "revisions": [
+  {
+   "candidate": "S89",
+   "change": "Published; off the drafted list."
+  },
+  {
+   "candidate": "S90",
+   "change": "Published; off the drafted list."
+  }
+ ],
+ "gaps_for_the_researcher": [
+  {
+   "desk": "portugal",
+   "priority": 1,
+   "gap": "The outcome of the 2025 Sines candidature, and whether an Iberian or Portuguese bid went to the 2026 EuroHPC call by 12 November; the Amalia resolution's (number 178/2026) official text; any adoption figure for Amalia.",
+   "reader_angle": "What happened next to Portugal's AI plans.",
+   "sources_wanted": "EuroHPC; the Portuguese government; the gazette.",
+   "why_not_a_duplicate": "Only plans, a call and a 2025 press report exist."
+  },
+  {
+   "desk": "portugal",
+   "priority": 2,
+   "gap": "Telerehabilitation numbers; a dated report of the Rows closing; other providers in the convention; UST's Lisbon activity; Cova da Beira's own account.",
+   "reader_angle": "What happened after earlier stories.",
+   "sources_wanted": "Press; the health service.",
+   "why_not_a_duplicate": "Only company estimates and prescribing rules exist."
+  },
+  {
+   "desk": "ai",
+   "priority": 3,
+   "gap": "Real incident data for AI-written changes, if any exists.",
+   "reader_angle": "Whether findings show up as real incidents.",
+   "sources_wanted": "Post-mortems; press.",
+   "why_not_a_duplicate": "Only surveys and code-analysis studies exist."
+  }
+ ],
+ "urgent": "None"
+}

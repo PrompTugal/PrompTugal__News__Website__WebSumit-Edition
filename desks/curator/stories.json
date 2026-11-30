@@ -1259,6 +1259,14 @@
   "S88": [
    "https://promptugal.news/articles/amalia-and-ania-portugal-ai-plans.html",
    "28 Nov (as the update note of S64)"
+  ],
+  "S89": [
+   "https://promptugal.news/articles/amalia-and-ania-portugal-ai-plans.html",
+   "29 Nov (as the second update note of S64)"
+  ],
+  "S90": [
+   "https://promptugal.news/articles/portugal-ai-gigafactory-plan-eu-call.html",
+   "29 Nov"
   ]
  },
  "WITHDRAWN": [
@@ -1276,10 +1284,7 @@
   "S49",
   "S54"
  ],
- "READY": [
-  "S89",
-  "S90"
- ],
+ "READY": [],
  "DRAFTED": {
   "S44": "drafted, awaiting review",
   "S47": "published as an update",
@@ -1467,18 +1472,7 @@
    "2026-11-07 11:55"
   ]
  },
- "ASSIGN": [
-  [
-   "S89",
-   "journalist-portugal",
-   "the second and last update note on S64, from the government's own communique; follow the note in the story's section"
-  ],
-  [
-   "S90",
-   "journalist-europe",
-   "two official pages, the figures and plans the institutions' own; whether the bid was submitted is not known; follow the note in the story's section"
-  ]
- ],
+ "ASSIGN": [],
  "LINK_OVERRIDES": {
   "https://transparencia.gov.pt/en/fundos-europeus/prr/beneficiarios-projetos/projeto/02/C05-i01.01/2022.PC645008882-00000055/": "https://transparencia.gov.pt/en/fundos-europeus/prr/beneficiarios-projetos/projeto/02/C05-i01.01/2022.PC6450%308882-00000055/"
  }
