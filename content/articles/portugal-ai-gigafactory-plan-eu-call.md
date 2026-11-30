@@ -17,6 +17,15 @@ image_width: 1200
 image_height: 630
 image_alt: "A card: Portugal's AI gigafactory plan and where the EU call stands. EuroHPC's call supports up to seven AI gigafactories, with selection expected in early 2027."
 ---
+> **Update, 30 November 2026.** This article said neither page told us whether an Iberian bid was submitted. Two other official pages give the background of the idea. The first is a [note from the Spanish government](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transformacion-digital-y-funcion-publica/paginas/2026/060326-oscar-lopez-cumbre-hispano-portuguesa.aspx) of 6 March 2026, in Spanish. The second is a [European Commission note](https://digital-strategy.ec.europa.eu/en/news/overwhelming-response-76-respondents-express-interest-european-ai-gigafactories-initiative) of 30 June 2025. They say:
+>
+> - **Spain and Portugal, 6 March 2026.** The Spanish government says the two governments agreed to explore an Iberian candidacy to host one of the first European AI gigafactories. It says this was agreed at the 36th Spain-Portugal summit, in La Rábida, in Huelva. A minister from each government signed a memorandum of understanding, a statement of intent. In it, both parties commit to exploring a joint candidacy, the note says.
+> - **Spain's own sites.** The Spanish note says Spain was already working on a candidacy with two sites, Mora la Nova, in Tarragona, and San Fernando de Henares, in Madrid. It says that if a collaboration with Portugal materialises, the two countries would coordinate their projects. It names no Portuguese site.
+> - **The Commission's earlier round, 2025.** A call for expressions of interest, which closed on 20 June 2025, drew 76 responses proposing gigafactories in 16 Member States across 60 sites, the Commission says. It says these were not formal applications. It planned an official call for the end of 2025, through EuroHPC.
+> - **Who responded.** The Commission says it would not disclose the respondents' identities, though they may disclose their own. Its note does not say which were Portuguese.
+>
+> These are the institutions' own statements, unchecked. The Spanish note speaks of exploring a joint bid, not of one that exists. We still do not know whether a joint or Portuguese bid was submitted by the 12 November deadline. EuroHPC says selection is expected in early 2027.
+
 ## In short
 
 - On 25 June, the Portuguese government said Portugal will be part of an Iberian bid for an EU AI gigafactory.
@@ -58,6 +67,8 @@ EuroHPC says public funding from the EU and Member States will act as an anchor 
 
 ## Where this comes from
 
+- [Spanish Government (La Moncloa), "España y Portugal estudian una candidatura conjunta para albergar una de las gigafactorías de IA de la Unión Europea"](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transformacion-digital-y-funcion-publica/paginas/2026/060326-oscar-lopez-cumbre-hispano-portuguesa.aspx) (the update note of 30 November 2026: the memorandum and Spain's sites), in Spanish, published 6 March 2026, read 30 November 2026
+- [European Commission, "Overwhelming response as 76 respondents express interest in the European AI Gigafactories initiative"](https://digital-strategy.ec.europa.eu/en/news/overwhelming-response-76-respondents-express-interest-european-ai-gigafactories-initiative) (the update note of 30 November 2026: the 2025 round), published 30 June 2025, read 30 November 2026
 - [Portuguese Government, "AI Gigafactories boost technological sovereignty with a 200-million investment"](https://portugal.gov.pt/en/gc25/communication/news/ai-gigafactories-boost-technological-sovereignty-with-a-200-million-investment) (the Iberian bid, the 200 million euro cap, the 4 billion euro estimate, who can use the capacity), photo caption 25 June 2026, page time 26 June 2026, read 29 November 2026
 - [EuroHPC Joint Undertaking, "The EuroHPC Joint Undertaking launches the AI Gigafactories Call"](https://www.eurohpc-ju.europa.eu/eurohpc-joint-undertaking-launches-ai-gigafactories-call-2026-07-30_en) (the call, the 12 November deadline, up to seven gigafactories, selection in early 2027, the 20 billion euro private investment), published 30 July 2026, read 29 November 2026
 - From the curator's map: S90, `desks/curator/2026-11-29-0750.json`
