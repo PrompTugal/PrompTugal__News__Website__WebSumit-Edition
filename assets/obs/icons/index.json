@@ -1,0 +1,126 @@
+{
+ "v": 1,
+ "about": "One generated icon per PrompTugal site (newsroom/tools/obs/site_icons.mjs). Key: the host without .promptugal.news (promptugal.news for the main site); ios.app and test for the app and any other host.",
+ "icons": {
+  "promptugal.news": {
+   "title": "PrompTugal.news",
+   "accent": "red",
+   "file": "promptugal.news.svg"
+  },
+  "weather": {
+   "title": "Weather",
+   "accent": "red",
+   "file": "weather.svg"
+  },
+  "storm-charles": {
+   "title": "Storm Charles",
+   "accent": "red",
+   "file": "storm-charles.svg"
+  },
+  "civic": {
+   "title": "Civic",
+   "accent": "green",
+   "file": "civic.svg"
+  },
+  "startups": {
+   "title": "Startups",
+   "accent": "red",
+   "file": "startups.svg"
+  },
+  "travel": {
+   "title": "Travel",
+   "accent": "green",
+   "file": "travel.svg"
+  },
+  "data": {
+   "title": "Data",
+   "accent": "green",
+   "file": "data.svg"
+  },
+  "events": {
+   "title": "Events",
+   "accent": "red",
+   "file": "events.svg"
+  },
+  "live": {
+   "title": "Live",
+   "accent": "red",
+   "file": "live.svg"
+  },
+  "signals": {
+   "title": "Signals",
+   "accent": "green",
+   "file": "signals.svg"
+  },
+  "library": {
+   "title": "Library",
+   "accent": "green",
+   "file": "library.svg"
+  },
+  "cyber": {
+   "title": "Cyber",
+   "accent": "red",
+   "file": "cyber.svg"
+  },
+  "videos": {
+   "title": "Videos",
+   "accent": "red",
+   "file": "videos.svg"
+  },
+  "bulletins": {
+   "title": "Bulletins",
+   "accent": "red",
+   "file": "bulletins.svg"
+  },
+  "swarm": {
+   "title": "Swarm",
+   "accent": "green",
+   "file": "swarm.svg"
+  },
+  "app": {
+   "title": "App",
+   "accent": "green",
+   "file": "app.svg"
+  },
+  "agent": {
+   "title": "Agent",
+   "accent": "green",
+   "file": "agent.svg"
+  },
+  "fringe": {
+   "title": "Fringe",
+   "accent": "red",
+   "file": "fringe.svg"
+  },
+  "algarve": {
+   "title": "Algarve",
+   "accent": "green",
+   "file": "algarve.svg"
+  },
+  "vault": {
+   "title": "Vault",
+   "accent": "red",
+   "file": "vault.svg"
+  },
+  "cams": {
+   "title": "Cams",
+   "accent": "red",
+   "file": "cams.svg"
+  },
+  "account": {
+   "title": "Account",
+   "accent": "green",
+   "file": "account.svg"
+  },
+  "ios.app": {
+   "title": "iPhone app",
+   "accent": "green",
+   "file": "ios.app.svg"
+  },
+  "test": {
+   "title": "Test build",
+   "accent": "red",
+   "file": "test.svg"
+  }
+ }
+}

@@ -122,6 +122,8 @@
     const urlLink = u => { const m = u.match(/^https:\/\/promptugal\.news(\/.*)$/); if (m) return pageLink(m[1].replace(/index\.(md|html)$/, '')); return go(u, { view: 'url', url: u }, 'obsv-path') }
 
     // ------------------------------------------------------------------ small parts
+    // a site's generated icon (assets/obs/icons/, made by newsroom/tools/obs/site_icons.mjs): the host without .promptugal.news; ios.app and test for the rest
+    const iconKey = host => { const x = String(host || '').toLowerCase(); return x === 'promptugal.news' ? x : x.startsWith('ios.app.') ? 'ios.app' : x.endsWith('.promptugal.news') ? x.slice(0, -16) : 'test' }
     const table = (head, rows, num = []) => h('div', { class: 'obsv-scroll' }, [h('table', {}, [
         h('thead', {}, [h('tr', {}, head.map((c, i) => h('th', { class: num.includes(i) ? 'n' : '', text: c })))]),
         h('tbody', {}, rows.length ? rows.map(r => h('tr', {}, r.map((c, i) => h('td', { class: num.includes(i) ? 'n' : '' }, [c == null ? '' : c])))) : [h('tr', {}, [h('td', { colspan: head.length, class: 'obsv-m', text: 'Nothing yet.' })])])])])
@@ -259,7 +261,7 @@
     V.sites = async out => {
         const J = await readJson('latest/sites.json'); let D = null; try { D = await readJson('latest/datacentre.json') } catch { }
         out.append(h('p', { class: 'obsv-m', text: J.about }),
-            table(['Site', 'Kind', 'Tabs', 'Readers', 'Team', 'Synthetic', 'Crawlers', 'Reads', 'First', 'Last'], J.sites.map(x => [x.site, x.class, fmt(x.tabs), fmt(x.views.readers), fmt(x.views.team), fmt(x.views.synthetic), fmt(x.views.crawlers), fmt(x.reads),
+            table(['Site', 'Kind', 'Tabs', 'Readers', 'Team', 'Synthetic', 'Crawlers', 'Reads', 'First', 'Last'], J.sites.map(x => [h('span', { class: 'obsv-site' }, [h('img', { src: '/assets/obs/icons/' + iconKey(x.site) + '.svg', width: 22, height: 22, alt: '', style: 'vertical-align:middle;margin-right:6px;border-radius:5px' }), x.site]), x.class, fmt(x.tabs), fmt(x.views.readers), fmt(x.views.team), fmt(x.views.synthetic), fmt(x.views.crawlers), fmt(x.reads),
                 (x.first || '').slice(5).replace('T', ' '), (x.last || '').slice(5).replace('T', ' ')]), [2, 3, 4, 5, 6, 7]))
         if (D) out.append(h('h3', { text: 'Data-centre towns' }), h('p', { class: 'obsv-m', text: D.rule }),
             table(['Town', 'Tabs', 'LA zone', 'en-US', 'Desktop', 'No referrer', 'One page', 'Median s'], D.towns.map(t => [t.town, fmt(t.tabs), fmt(t.same_fingerprint.tz_los_angeles), fmt(t.same_fingerprint.en_us), fmt(t.same_fingerprint.desktop),
