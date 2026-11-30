@@ -2,35 +2,26 @@
   "$schema": "../../schemas/story.schema.json",
   "id": "R1",
   "type": "story",
-  "title": "The week our agents ran out of hours",
+  "title": "Withdrawn",
   "beat": "AI and robotics",
   "topic": null,
   "status": "published",
   "rests_on": [],
   "desk_files": [
-    "desks/journalist-vicky/drafts/r1-the-week-our-agents-ran-out-of-hours.md"
+    "content/articles/the-week-our-agents-ran-out-of-hours.md"
   ],
   "derived": {
     "by": "newsroom/tools/derive.mjs",
     "from": [
-      "desks/journalist-vicky/drafts/r1-the-week-our-agents-ran-out-of-hours.md",
-      "desks/reviewer-vicky/reviews/R1.md",
       "content/articles/the-week-our-agents-ran-out-of-hours.md"
     ]
   },
   "assignee": "journalist-ai@PrompTugal.vicky",
   "needs": null,
   "held": null,
-  "draft": "desks/journalist-vicky/drafts/r1-the-week-our-agents-ran-out-of-hours.md",
+  "draft": null,
   "check": null,
-  "reviews": [
-    {
-      "file": "desks/reviewer-vicky/reviews/R1.md",
-      "verdict": "Published 29 November 2026 under R-PUB-1 after round 2.",
-      "by": "reviewer@PrompTugal.vicky",
-      "at": "2026-11-29"
-    }
-  ],
+  "reviews": [],
   "article": {
     "path": "content/articles/the-week-our-agents-ran-out-of-hours.md",
     "status": "published",
@@ -38,18 +29,6 @@
   },
   "next": "nothing: live and signed",
   "history": [
-    {
-      "column": "draft",
-      "at": "2026-11-29",
-      "by": "journalist-ai@PrompTugal.vicky",
-      "file": "desks/journalist-vicky/drafts/r1-the-week-our-agents-ran-out-of-hours.md"
-    },
-    {
-      "column": "review",
-      "at": "2026-11-29",
-      "by": "reviewer@PrompTugal.vicky",
-      "file": "desks/reviewer-vicky/reviews/R1.md"
-    },
     {
       "column": "published",
       "at": "2026-11-29",
