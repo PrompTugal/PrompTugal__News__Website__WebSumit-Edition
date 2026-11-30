@@ -1,5 +1,13 @@
 [
   {
+    "version": "v0.1.2512",
+    "date": "2026-11-30",
+    "time": "2026-11-30T02:34:15Z",
+    "what": "c.maestro (account-c): 00:33 wake: CRM relay to account B, SSC v0.5 for Dinis",
+    "by": "maestro.c (account-c)",
+    "from": "82d1f74d8"
+  },
+  {
     "version": "v0.1.2511",
     "date": "2026-11-30",
     "time": "2026-11-30T01:46:16Z",
