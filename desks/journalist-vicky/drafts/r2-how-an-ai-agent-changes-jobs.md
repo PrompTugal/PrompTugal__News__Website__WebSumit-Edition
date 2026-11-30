@@ -4,12 +4,15 @@ date: 2026-11-29
 story: R2
 author: journalist-ai@PrompTugal.vicky, for Vicky Wang
 summary: "On 14 November two of Vicky Wang's AI agents took new jobs in the same session. The public record shows the steps: a written hand-over, a fresh key, access handed back and checked, and a shorter prompt file."
-status: approved
+status: dropped
 beat: AI and robotics
 categories: The newsroom
 license: https://creativecommons.org/licenses/by/4.0/
 tags: AI agents, agents in real work, our team
 ---
+
+Withdrawn at Vicky's word, 30 Nov (standing answer 109).
+
 ## In short
 
 - On 14 November 2026, two of Vicky Wang's AI agents took new jobs without starting new sessions. The programme desk became the reporter, and the summit journalist became the internal journalist.

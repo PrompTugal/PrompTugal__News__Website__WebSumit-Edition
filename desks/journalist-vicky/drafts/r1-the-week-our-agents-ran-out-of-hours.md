@@ -4,12 +4,15 @@ date: 2026-11-29
 story: R1
 author: journalist-ai@PrompTugal.vicky, for Vicky Wang
 summary: "On 25 November every AI agent on Vicky Wang's team stopped at once on a weekly limit. The public record shows what the team changed the next day: a lighter schedule and an early warning."
-status: approved
+status: dropped
 beat: AI and robotics
 categories: The newsroom
 license: https://creativecommons.org/licenses/by/4.0/
 tags: AI agents, agents in real work, our team
 ---
+
+Withdrawn at Vicky's word, 30 Nov (standing answer 109).
+
 ## In short
 
 - On 25 November 2026 every agent on Vicky Wang's team stopped at once, with the message "You've hit your weekly limit". It followed a change to the team's account plan.
