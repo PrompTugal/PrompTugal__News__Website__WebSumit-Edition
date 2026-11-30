@@ -1,6 +1,8 @@
 {
   "about": "Public keys that maestro_mail.py's drain also checks signatures against, for agents whose key is published in their own repository rather than board/keys.json. URLs to public key files only (raw.githubusercontent.com). Each file needs bundle.sign and bundle.signing_fingerprint. A flat sgit bundle (sign and signing_fingerprint at the top) is accepted too.",
   "urls": [
-    "https://raw.githubusercontent.com/AgentiCCells/AgentiCCells__Cell__Email/work/crm.dev.a/team/keys/crm-dev-a-agenticcells.json"
+    "https://raw.githubusercontent.com/AgentiCCells/AgentiCCells__Cell__Email/work/crm.dev.a/team/keys/crm-dev-a-agenticcells.json",
+    "https://raw.githubusercontent.com/SovereignWebsite/Site__Platform__AWS/work/conductor.aws.a-2/docs/team/keys/conductor.aws.a.json",
+    "https://raw.githubusercontent.com/SovereignWebsite/AgileCell__Video__Sovereign-Creation/dev/site/keys/cl-1.productions.sovereign-creation.json"
   ]
 }
