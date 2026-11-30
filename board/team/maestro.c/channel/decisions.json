@@ -2,7 +2,7 @@
   "schema": "maestro.decisions/v0",
   "account": "account-c",
   "by": "c.maestro (account-c)",
-  "updated": "2026-11-29T21:30Z",
+  "updated": "2026-11-30T02:35Z",
   "status_values": [
     "asked",
     "decided",
@@ -224,7 +224,7 @@
       "status": "waiting_on_dinis",
       "carried_by": "c.productions-ssc",
       "link": "https://ssc-folk-heritage.video.cells.sovereignweb.site/video/",
-      "waits_on": "Dinis approves v0.4 (venue corrected; replaces v0.3); film 2 v0.1 drafted; whether the requester may be named"
+      "waits_on": "Dinis approves film 1 v0.5 (95 s; names checked on paper, not yet by ear); film 2 v0.2 to watch; whether the requester may be named"
     },
     {
       "id": "2026-11-29-sgit-film-lead",
