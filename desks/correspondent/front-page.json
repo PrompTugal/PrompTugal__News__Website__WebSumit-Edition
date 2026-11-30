@@ -1,7 +1,7 @@
 {
   "about": "The front page as the editor wants it: what leads, what sits under it, what is service, the beats and the order of the bands. Kept by correspondent@PrompTugal.dinis and rewritten at each run, up to the last minute of the summit. Not yet read by the build: until dev@ wires newsroom/build/features/front.mjs to it (the ask in board/team/correspondent/status.json), the lead is simply the newest article, and when several share a date the order is an accident of file names. Articles are named by their slug in content/articles/.",
   "by": "cl-6.correspondent@PrompTugal.dinis",
-  "updated": "2026-11-29T09:15Z",
+  "updated": "2026-11-30T08:58Z",
   "edition": "The after-the-summit edition (Dinis, 26 Nov 2026: make the site look as good and up to date as it can): the summit is over, so the week's Portugal and Europe tech news leads, with the guides to the data and the rules behind it. Set by cl-6.journalist@ for cl-6.conductor@.",
   "lead": {
     "article": "portugal-ai-gigafactory-plan-eu-call",
@@ -123,6 +123,8 @@
     {
       "beat": "AI",
       "articles": [
+        "the-week-our-agents-ran-out-of-hours",
+        "how-an-ai-agent-changes-jobs",
         "what-99-9-uptime-covers",
         "two-studies-agent-code-size-and-review",
         "reach-ai-lisbon-brands-in-ai-answers",
@@ -232,6 +234,8 @@
     {
       "beat": "The newsroom",
       "articles": [
+        "the-week-our-agents-ran-out-of-hours",
+        "how-an-ai-agent-changes-jobs",
         "who-wrote-this-who-checked-it-who-signs-it",
         "six-people-250-agents-promptugal-news",
         "promptugal-news-local-news-town-by-town",
