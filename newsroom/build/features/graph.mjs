@@ -185,7 +185,9 @@ export function decorate(page, ctx) {
     page.postHtml = html => {
         html = prev ? prev(html) : html
         html = html.split(`href="${ctx.BASE}${open.replace('index.html', '')}"`).join(`href="${up}${open}"`)
-        return fig + '\n' + html
+        // the entity's own facts come first, the graph after them: before the first section heading, or at the end (cl-6.synthetic N14: on a phone 'What they do' was 1,000 px down, behind the graph's legend)
+        const at = html.search(/<h2\b/)
+        return at < 0 ? html + '\n' + fig : html.slice(0, at) + fig + '\n' + html.slice(at)
     }
 }
 
