@@ -1974,6 +1974,11 @@
         "count": 2
       },
       {
+        "as_listed": "Dinheiro Vivo",
+        "ref": "organisation:dinheiro-vivo",
+        "count": 1
+      },
+      {
         "as_listed": "Discord",
         "ref": "organisation:discord",
         "count": 2
@@ -2021,7 +2026,7 @@
       {
         "as_listed": "EuroHPC",
         "ref": "organisation:eurohpc",
-        "count": 4
+        "count": 5
       },
       {
         "as_listed": "EuroLLM-9B",
@@ -2311,6 +2316,11 @@
       {
         "as_listed": "Portuguese Catholic University",
         "ref": "organisation:portuguese-catholic-university",
+        "count": 1
+      },
+      {
+        "as_listed": "Portuguese Development Bank",
+        "ref": "organisation:portuguese-development-bank",
         "count": 1
       },
       {
