@@ -5,7 +5,7 @@
  "kind": "country",
  "parent": "",
  "status": "live",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "by": "place.portugal@PrompTugal.dinis",
  "mandate": "PrompTugal.news Portugal: AI and technology in Portugal, in context, from Portugal for Europe, with the national AI map, the national programmes and what flows down to the Algarve and every region. Independent, every fact sourced.",
  "gravity": {
@@ -786,7 +786,7 @@
   "gaps_intro": "What we have not found yet, because even a good research agent needs a pastel de nata and a second pass."
  },
  "latest_news": {
-  "read_at": "2026-11-29T18:39:07Z",
+  "read_at": "2026-11-30T07:38:20Z",
   "by": "place.portugal@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
@@ -794,339 +794,339 @@
    "url": "https://promptugal.news/articles/portugal-ai-gigafactory-plan-eu-call.html",
    "source": "PrompTugal.news (signed article)",
    "date": "2026-11-29",
-   "read_at": "2026-11-29T18:39:07Z",
+   "read_at": "2026-11-30T07:38:20Z",
    "names_place": true
   },
   "items": [
    {
-    "title": "Mulher detida por esfaquear o marido em Almada",
-    "url": "https://cnnportugal.iol.pt/psp/violencia-domestica/mulher-detida-por-esfaquear-o-marido-em-almada/20261129/6b0c6cf00cf2c0fc744b808d",
-    "published": "2026-11-29T18:20Z",
-    "source": "CNN Portugal",
-    "source_site": "https://cnnportugal.iol.pt",
-    "feed": "https://cnnportugal.iol.pt/rss",
-    "read_at": "2026-11-29T18:24:04Z",
+    "title": "Fotogaleria. O Palco Z em 30 imagens",
+    "url": "https://eco.sapo.pt/2026/11/30/fotogaleria-o-palco-z-em-30-imagens/",
+    "published": "2026-11-30T07:20Z",
+    "source": "ECO (eco.sapo.pt)",
+    "source_site": "https://eco.sapo.pt",
+    "feed": "https://eco.sapo.pt/feed/",
+    "read_at": "2026-11-30T07:24:07Z",
     "mentions_place": false,
-    "date": "2026-11-29"
+    "date": "2026-11-30"
    },
    {
-    "title": "FC Porto - Sporting CP",
-    "url": "https://www.rtp.pt/noticias/desporto/fc-porto-sporting-cp_e1782400",
-    "published": "2026-11-29T18:20Z",
-    "source": "RTP Notícias (Rádio e Televisão de Portugal)",
-    "source_site": "https://www.rtp.pt/noticias",
-    "feed": "https://www.rtp.pt/noticias/rss",
-    "read_at": "2026-11-29T18:24:26Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "As notícias das 18h",
-    "url": "https://observador.pt/programas/noticiario/as-noticias-das-18h-2200/",
-    "published": "2026-11-29T18:14Z",
-    "source": "Observador",
-    "source_site": "https://observador.pt",
-    "feed": "https://observador.pt/feed/",
-    "read_at": "2026-11-29T18:24:19Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "18h As eleições mais participadas de sempre em Espanha",
-    "url": "https://www.rtp.pt/noticias/noticiario-antena1/18h-as-eleicoes-mais-participadas-de-sempre-em-espanha_a1_1782403",
-    "published": "2026-11-29T18:13Z",
-    "source": "RTP Notícias (Rádio e Televisão de Portugal)",
-    "source_site": "https://www.rtp.pt/noticias",
-    "feed": "https://www.rtp.pt/noticias/rss",
-    "read_at": "2026-11-29T18:24:26Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "<![CDATA[ Município diz que disponibilizou acolhimento a sem-abrigo sinalizados na Acampada de Lisboa ]]>",
-    "url": "https://www.cmjornal.pt/sociedade/detalhe/municipio-diz-que-disponibilizou-acolhimento-a-sem-abrigo-sinalizados-na-acampada-de-lisboa",
-    "published": "2026-11-29T18:05Z",
+    "title": "<![CDATA[ Aviso de tsunami cancelado após sismo de magnitude 7.4 atingir Aleutas no Alasca ]]>",
+    "url": "https://www.cmjornal.pt/mundo/detalhe/aviso-de-tsunami-cancelado-apos-sismo-de-magnitude-7-4-atingir-aleutas-no-alasca",
+    "published": "2026-11-30T07:18Z",
     "source": "Correio da Manhã (CM)",
     "source_site": "https://www.cmjornal.pt",
     "feed": "https://www.cmjornal.pt/rss",
-    "read_at": "2026-11-29T18:24:05Z",
+    "read_at": "2026-11-30T07:24:05Z",
     "mentions_place": false,
-    "date": "2026-11-29"
+    "date": "2026-11-30"
    },
    {
-    "title": "Provas Moda entre 19 e 28 de Abril e exames do secundário entre 16 e 28 de Junho",
-    "url": "https://www.publico.pt/2026/11/29/sociedade/noticia/provas-moda-19-28-abril-exames-secundario-16-28-junho-2196721",
-    "published": "2026-11-29T18:05Z",
+    "title": "Lucros da banca moçambicana caíram 7,6% até junho para 174,5 ME",
+    "url": "https://www.rtp.pt/noticias/economia/lucros-da-banca-mocambicana-cairam-7-6-ate-junho-para-174-5-me_n1782467",
+    "published": "2026-11-30T07:18Z",
+    "source": "RTP Notícias (Rádio e Televisão de Portugal)",
+    "source_site": "https://www.rtp.pt/noticias",
+    "feed": "https://www.rtp.pt/noticias/rss",
+    "read_at": "2026-11-30T07:24:25Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Cheias e eventos climáticos deste ano custaram 2% do PIB a Moçambique",
+    "url": "https://www.rtp.pt/noticias/economia/cheias-e-eventos-climaticos-deste-ano-custaram-2-do-pib-a-mocambique_n1782466",
+    "published": "2026-11-30T07:17Z",
+    "source": "RTP Notícias (Rádio e Televisão de Portugal)",
+    "source_site": "https://www.rtp.pt/noticias",
+    "feed": "https://www.rtp.pt/noticias/rss",
+    "read_at": "2026-11-30T07:24:25Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Banco de Moçambique mantém risco soberano em nível \"severo\" face a peso da dívida",
+    "url": "https://www.rtp.pt/noticias/economia/banco-de-mocambique-mantem-risco-soberano-em-nivel-severo-face-a-peso-da-divida_n1782462",
+    "published": "2026-11-30T07:16Z",
+    "source": "RTP Notícias (Rádio e Televisão de Portugal)",
+    "source_site": "https://www.rtp.pt/noticias",
+    "feed": "https://www.rtp.pt/noticias/rss",
+    "read_at": "2026-11-30T07:24:25Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "7h Espanha vira à direita: o PP venceu as eleições",
+    "url": "https://www.rtp.pt/noticias/noticiario-antena1/7h-espanha-vira-a-direita-o-pp-venceu-as-eleicoes_a1_1782471",
+    "published": "2026-11-30T07:16Z",
+    "source": "RTP Notícias (Rádio e Televisão de Portugal)",
+    "source_site": "https://www.rtp.pt/noticias",
+    "feed": "https://www.rtp.pt/noticias/rss",
+    "read_at": "2026-11-30T07:24:25Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "As notícias das 7h",
+    "url": "https://observador.pt/programas/noticiario/as-noticias-das-7h-2579/",
+    "published": "2026-11-30T07:15Z",
+    "source": "Observador",
+    "source_site": "https://observador.pt",
+    "feed": "https://observador.pt/feed/",
+    "read_at": "2026-11-30T07:24:18Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "I Liga. Benfica entra em campo obrigado a reagir frente ao Famalicão",
+    "url": "https://www.rtp.pt/noticias/desporto/i-liga-benfica-entra-em-campo-obrigado-a-reagir-frente-ao-famalicao_v1782470",
+    "published": "2026-11-30T07:15Z",
+    "source": "RTP Notícias (Rádio e Televisão de Portugal)",
+    "source_site": "https://www.rtp.pt/noticias",
+    "feed": "https://www.rtp.pt/noticias/rss",
+    "read_at": "2026-11-30T07:24:25Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "<![CDATA[ Timor-Leste quer apoio de Portugal para modernização da Imprensa Nacional e cibersegurança  ]]>",
+    "url": "https://www.cmjornal.pt/mundo/detalhe/timor-leste-quer-apoio-de-portugal-para-modernizacao-da-imprensa-nacional-e-ciberseguranca",
+    "published": "2026-11-30T07:14Z",
+    "source": "Correio da Manhã (CM)",
+    "source_site": "https://www.cmjornal.pt",
+    "feed": "https://www.cmjornal.pt/rss",
+    "read_at": "2026-11-30T07:24:05Z",
+    "mentions_place": true,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Kim Jong-un visita China em plena aproximação bilateral",
+    "url": "https://observador.pt/liveblogs/kim-jong-un-visita-china-em-plena-aproximacao-bilateral/",
+    "published": "2026-11-30T07:14Z",
+    "source": "Observador",
+    "source_site": "https://observador.pt",
+    "feed": "https://observador.pt/feed/",
+    "read_at": "2026-11-30T07:24:18Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "A existência não pede autorização",
+    "url": "https://www.publico.pt/2026/11/30/publico-brasil/opiniao/existencia-nao-pede-autorizacao-2196720",
+    "published": "2026-11-30T07:13Z",
     "source": "PÚBLICO",
     "source_site": "https://www.publico.pt",
     "feed": "https://feeds.feedburner.com/PublicoRSS",
-    "read_at": "2026-11-29T18:24:25Z",
+    "read_at": "2026-11-30T07:24:24Z",
     "mentions_place": false,
-    "date": "2026-11-29"
+    "date": "2026-11-30"
    },
    {
-    "title": "Câmara de Lisboa ofereceu acolhimento aos sem-abrigo da acampada nos Restauradores. Dois recusaram",
-    "url": "https://cnnportugal.iol.pt/camara-de-lisboa/praca-dos-restauradores/camara-de-lisboa-ofereceu-acolhimento-aos-sem-abrigo-da-acampada-nos-restauradores-dois-recusaram/20261129/6b0c68cc0cf294b9345ec28e",
-    "published": "2026-11-29T18:02Z",
+    "title": "I Liga. FC Porto bate Sporting e afasta rival da luta pelo título",
+    "url": "https://www.rtp.pt/noticias/desporto/i-liga-fc-porto-bate-sporting-e-afasta-rival-da-luta-pelo-titulo_v1782469",
+    "published": "2026-11-30T07:13Z",
+    "source": "RTP Notícias (Rádio e Televisão de Portugal)",
+    "source_site": "https://www.rtp.pt/noticias",
+    "feed": "https://www.rtp.pt/noticias/rss",
+    "read_at": "2026-11-30T07:24:25Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "<![CDATA[ INE divulga hoje crescimento da economia no terceiro trimestre ]]>",
+    "url": "https://www.cmjornal.pt/economia/detalhe/20261130-071257-ine-divulga-hoje-crescimento-da-economia-no-terceiro-trimestre",
+    "published": "2026-11-30T07:12Z",
+    "source": "Correio da Manhã (CM)",
+    "source_site": "https://www.cmjornal.pt",
+    "feed": "https://www.cmjornal.pt/rss",
+    "read_at": "2026-11-30T07:24:05Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Dois terços das grandes empresas esperam o “Q Day” nos próximos três anos",
+    "url": "https://tek.sapo.pt/noticias/internet/artigos/dois-tercos-das-grandes-empresas-esperam-o-q-day-nos-proximos-tres-anos/",
+    "published": "2026-11-30T07:11Z",
+    "source": "SAPO TEK",
+    "source_site": "https://tek.sapo.pt",
+    "feed": "https://tek.sapo.pt/rss",
+    "read_at": "2026-11-30T07:24:41Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Portugal aposta na proximidade na gestão dos fundos europeus",
+    "url": "https://eco.sapo.pt/2026/11/30/portugal-aposta-na-proximidade-na-gestao-dos-fundos-europeus/",
+    "published": "2026-11-30T07:02Z",
+    "source": "ECO (eco.sapo.pt)",
+    "source_site": "https://eco.sapo.pt",
+    "feed": "https://eco.sapo.pt/feed/",
+    "read_at": "2026-11-30T07:24:07Z",
+    "mentions_place": true,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Da greve da função pública à descida do preço dos combustíveis: estas são \"as 5 notícias\" que vão marcar o dia",
+    "url": "https://cnnportugal.iol.pt/videos/da-greve-da-funcao-publica-a-descida-do-preco-dos-combustiveis-estas-sao-as-5-noticias-que-vao-marcar-o-dia/6b0d19410cf29f111c0f5296",
+    "published": "2026-11-30T07:00Z",
     "source": "CNN Portugal",
     "source_site": "https://cnnportugal.iol.pt",
     "feed": "https://cnnportugal.iol.pt/rss",
-    "read_at": "2026-11-29T18:24:04Z",
+    "read_at": "2026-11-30T07:24:04Z",
     "mentions_place": false,
-    "date": "2026-11-29"
+    "date": "2026-11-30"
    },
    {
-    "title": "Chega faz aditamento ao seu projeto de revisão constitucional sobre acesso à reforma",
-    "url": "https://jornaleconomico.sapo.pt/noticias/chega-faz-aditamento-ao-seu-projeto-de-revisao-constitucional-sobre-acesso-a-reforma/",
-    "published": "2026-11-29T18:02Z",
+    "title": "Taxas Euribor continuam escalada e levam a novo aumento na prestação da casa em dezembro",
+    "url": "https://cnnportugal.iol.pt/euribor-6-meses/euribor-12-meses/taxas-euribor-continuam-escalada-e-levam-a-novo-aumento-na-prestacao-da-casa-em-dezembro/20261130/6b0976050cf2c0fc744b7d5e",
+    "published": "2026-11-30T07:00Z",
+    "source": "CNN Portugal",
+    "source_site": "https://cnnportugal.iol.pt",
+    "feed": "https://cnnportugal.iol.pt/rss",
+    "read_at": "2026-11-30T07:24:04Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "“É um mini Meo Arena”. Fomos conhecer um dos 402 novos centros tecnológicos das escolas profissionais",
+    "url": "https://eco.sapo.pt/reportagem/e-um-mini-meo-arena-fomos-conhecer-um-dos-402-novos-centros-tecnologicos-das-escolas-profissionais/",
+    "published": "2026-11-30T07:00Z",
+    "source": "ECO (eco.sapo.pt)",
+    "source_site": "https://eco.sapo.pt",
+    "feed": "https://eco.sapo.pt/feed/",
+    "read_at": "2026-11-30T07:24:07Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Conheça os seis nomes que vão conduzir a política monetária europeia",
+    "url": "https://jornaleconomico.sapo.pt/noticias/conheca-os-seis-nomes-que-vao-conduzir-a-politica-monetaria-europeia/",
+    "published": "2026-11-30T07:00Z",
     "source": "Jornal Económico",
     "source_site": "https://jornaleconomico.sapo.pt",
     "feed": "https://jornaleconomico.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:24:16Z",
+    "read_at": "2026-11-30T07:24:14Z",
     "mentions_place": false,
-    "date": "2026-11-29"
+    "date": "2026-11-30"
    },
    {
-    "title": "<![CDATA[ Chega faz aditamento ao seu projeto de revisão constitucional sobre acesso à reforma ]]>",
-    "url": "https://www.sabado.pt/portugal/detalhe/chega-faz-aditamento-ao-seu-projeto-de-revisao-constitucional-sobre-acesso-a-reforma",
-    "published": "2026-11-29T18:02Z",
-    "source": "SÁBADO",
-    "source_site": "https://www.sabado.pt",
-    "feed": "https://sabado.pt/rss",
-    "read_at": "2026-11-29T18:24:29Z",
+    "title": "PP ganha as eleições mas perde deputados e o Vox vai capitalizar essa ‘derrota’",
+    "url": "https://jornaleconomico.sapo.pt/noticias/pp-ganha-as-eleicoes-mas-perde-deputados-e-o-vox-vai-capitalizar-essa-derrota/",
+    "published": "2026-11-30T07:00Z",
+    "source": "Jornal Económico",
+    "source_site": "https://jornaleconomico.sapo.pt",
+    "feed": "https://jornaleconomico.sapo.pt/feed/",
+    "read_at": "2026-11-30T07:24:14Z",
     "mentions_place": false,
-    "date": "2026-11-29"
+    "date": "2026-11-30"
    },
    {
-    "title": "Lula está a ser criticado à esquerda: será uma 'pedra no sapato'? \"Pode gerar um movimento de desgaste, mas não será duradouro\"",
-    "url": "https://cnnportugal.iol.pt/lula-da-silva/eleicao-lula/lula-esta-a-ser-criticado-a-esquerda-sera-uma-pedra-no-sapato-pode-gerar-um-movimento-de-desgaste-mas-nao-sera-duradouro/20261129/6b0012d5d34e08e17ee2c0fa",
-    "published": "2026-11-29T18:00Z",
-    "source": "CNN Portugal",
-    "source_site": "https://cnnportugal.iol.pt",
-    "feed": "https://cnnportugal.iol.pt/rss",
-    "read_at": "2026-11-29T18:24:04Z",
+    "title": "Topo da Agenda: o que não pode perder nos mercados e na economia esta semana",
+    "url": "https://jornaleconomico.sapo.pt/noticias/topo-da-agenda-o-que-nao-pode-perder-nos-mercados-e-na-economia-esta-semana-140/",
+    "published": "2026-11-30T07:00Z",
+    "source": "Jornal Económico",
+    "source_site": "https://jornaleconomico.sapo.pt",
+    "feed": "https://jornaleconomico.sapo.pt/feed/",
+    "read_at": "2026-11-30T07:24:14Z",
     "mentions_place": false,
-    "date": "2026-11-29"
+    "date": "2026-11-30"
    },
    {
-    "title": "Milhares em Lisboa em solidariedade com povo palestiniano",
-    "url": "https://observador.pt/2026/11/29/milhares-marcham-em-lisboa-em-solidariedade-com-povo-palestiniano/",
-    "published": "2026-11-29T18:00Z",
-    "source": "Observador",
-    "source_site": "https://observador.pt",
-    "feed": "https://observador.pt/feed/",
-    "read_at": "2026-11-29T18:24:19Z",
+    "title": "René Peterson: “A menor concentração em tecnológicas não significa que a Europa esteja ausente da IA”",
+    "url": "https://jornaleconomico.sapo.pt/noticias/rene-peterson-a-menor-concentracao-europeia-em-tecnologicas-nao-significa-que-esteja-ausente-da-ia/",
+    "published": "2026-11-30T07:00Z",
+    "source": "Jornal Económico",
+    "source_site": "https://jornaleconomico.sapo.pt",
+    "feed": "https://jornaleconomico.sapo.pt/feed/",
+    "read_at": "2026-11-30T07:24:14Z",
     "mentions_place": false,
-    "date": "2026-11-29"
+    "date": "2026-11-30"
    },
    {
-    "title": "<![CDATA[ Estágio do Sporting voltou a ficar marcado por distúrbios com pirotecnia durante a madrugada ]]>",
-    "url": "https://www.sabado.pt/video/detalhe/estagio-do-sporting-voltou-a-ficar-marcado-por-disturbios-com-pirotecnia-durante-a-madrugada",
-    "published": "2026-11-29T17:56Z",
-    "source": "SÁBADO",
-    "source_site": "https://www.sabado.pt",
-    "feed": "https://sabado.pt/rss",
-    "read_at": "2026-11-29T18:24:29Z",
+    "title": "Subida dos preços das casas face ao rendimento bate recorde. Leia aqui o JE Diário",
+    "url": "https://jornaleconomico.sapo.pt/noticias/subida-dos-precos-das-casas-face-ao-rendimento-bate-recorde-leia-aqui-o-je-diario/",
+    "published": "2026-11-30T07:00Z",
+    "source": "Jornal Económico",
+    "source_site": "https://jornaleconomico.sapo.pt",
+    "feed": "https://jornaleconomico.sapo.pt/feed/",
+    "read_at": "2026-11-30T07:24:14Z",
     "mentions_place": false,
-    "date": "2026-11-29"
+    "date": "2026-11-30"
    },
    {
-    "title": "<![CDATA[ \"Na escola, era estranha e fui posta de lado\": Ana Isabel Lages foi diagnosticada com neurofibromatose ainda em bebé ]]>",
-    "url": "https://www.cmjornal.pt/cmtv/videos/historias-de-superacao/detalhe/na-escola-era-estranha-e-fui-posta-de-lado-ana-isabel-lages-foi-diagnosticada-com-neurofibromatose-ainda-em-bebe",
-    "published": "2026-11-29T17:55Z",
-    "source": "Correio da Manhã (CM)",
-    "source_site": "https://www.cmjornal.pt",
-    "feed": "https://www.cmjornal.pt/rss",
-    "read_at": "2026-11-29T18:24:05Z",
+    "title": "Universidade de Coimbra inaugura residência para estudantes de 2,8 milhões",
+    "url": "https://jornaleconomico.sapo.pt/noticias/universidade-de-coimbra-inaugura-residencia-para-estudantes-de-28-milhoes/",
+    "published": "2026-11-30T07:00Z",
+    "source": "Jornal Económico",
+    "source_site": "https://jornaleconomico.sapo.pt",
+    "feed": "https://jornaleconomico.sapo.pt/feed/",
+    "read_at": "2026-11-30T07:24:14Z",
     "mentions_place": false,
-    "date": "2026-11-29"
+    "date": "2026-11-30"
    },
    {
-    "title": "Fórmula 1: Kimi Antonelli arranca décimo triunfo do ano no GP do Qatar",
-    "url": "https://www.publico.pt/2026/11/29/desporto/noticia/formula-1-kimi-antonelli-arranca-decimo-triunfo-ano-gp-qatar-2196718",
-    "published": "2026-11-29T17:55Z",
-    "source": "PÚBLICO",
-    "source_site": "https://www.publico.pt",
-    "feed": "https://feeds.feedburner.com/PublicoRSS",
-    "read_at": "2026-11-29T18:24:25Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Justiça israelita pede pena de morte para palestiniano que terá matado colono na Cisjordânia",
-    "url": "https://www.rtp.pt/noticias/mundo/justica-israelita-pede-pena-de-morte-para-palestiniano-que-tera-matado-colono-na-cisjordania_n1782385",
-    "published": "2026-11-29T17:55Z",
-    "source": "RTP Notícias (Rádio e Televisão de Portugal)",
-    "source_site": "https://www.rtp.pt/noticias",
-    "feed": "https://www.rtp.pt/noticias/rss",
-    "read_at": "2026-11-29T18:24:26Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Yet another municipality rejects mining in favour of water protection",
-    "url": "https://www.portugalresident.com/yet-another-municipality-rejects-mining-in-favour-of-water-protection/",
-    "published": "2026-11-29T17:54Z",
-    "source": "Portugal Resident",
-    "source_site": "https://www.portugalresident.com",
-    "feed": "https://www.portugalresident.com/feed/",
-    "read_at": "2026-11-29T18:24:22Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Chega faz aditamento a projeto de revisão constitucional",
-    "url": "https://observador.pt/2026/11/29/chega-faz-aditamento-ao-seu-projeto-de-revisao-constitucional-sobre-acesso-a-reforma/",
-    "published": "2026-11-29T17:53Z",
-    "source": "Observador",
-    "source_site": "https://observador.pt",
-    "feed": "https://observador.pt/feed/",
-    "read_at": "2026-11-29T18:24:19Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Kimi Antonelli vence GP do Qatar e soma 10.º triunfo da temporada na Fórmula 1",
-    "url": "https://www.rtp.pt/noticias/motores/kimi-antonelli-vence-gp-do-qatar-e-soma-10o-triunfo-da-temporada-na-formula-1_d1782402",
-    "published": "2026-11-29T17:53Z",
-    "source": "RTP Notícias (Rádio e Televisão de Portugal)",
-    "source_site": "https://www.rtp.pt/noticias",
-    "feed": "https://www.rtp.pt/noticias/rss",
-    "read_at": "2026-11-29T18:24:26Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Da brigada ao afeto, mulheres imigrantes criam mapa de sabores do mundo em Lisboa",
-    "url": "https://www.publico.pt/2026/11/29/publico-brasil/noticia/brigada-afeto-mulheres-imigrantes-criam-mapa-sabores-mundo-lisboa-2196715",
-    "published": "2026-11-29T17:51Z",
-    "source": "PÚBLICO",
-    "source_site": "https://www.publico.pt",
-    "feed": "https://feeds.feedburner.com/PublicoRSS",
-    "read_at": "2026-11-29T18:24:25Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "<![CDATA[ Milhares marcham em Lisboa em solidariedade com o povo palestiniano ]]>",
-    "url": "https://www.cmjornal.pt/sociedade/detalhe/milhares-marcham-em-lisboa-em-solidariedade-com-o-povo-palestiniano",
-    "published": "2026-11-29T17:45Z",
-    "source": "Correio da Manhã (CM)",
-    "source_site": "https://www.cmjornal.pt",
-    "feed": "https://www.cmjornal.pt/rss",
-    "read_at": "2026-11-29T18:24:05Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Carta de condução: há novidades já para 2027",
-    "url": "https://pplware.sapo.pt/informacao/carta-de-conducao-ha-novidades-ja-para-2027/",
-    "published": "2026-11-29T17:45Z",
+    "title": "Euro 7 já está em vigor: o que muda nos carros novos e nem os elétricos escapam",
+    "url": "https://pplware.sapo.pt/motores/norma-euro-7-em-vigor-regras-carros-eletricos-travoes-baterias-pneus/",
+    "published": "2026-11-30T07:00Z",
     "source": "Pplware",
     "source_site": "https://pplware.sapo.pt",
     "feed": "https://pplware.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:24:24Z",
+    "read_at": "2026-11-30T07:24:22Z",
     "mentions_place": false,
-    "date": "2026-11-29"
+    "date": "2026-11-30"
    },
    {
-    "title": "<![CDATA[ Governo vai verificar todas normas orçamentais aprovadas por Chega e PS ]]>",
-    "url": "https://www.cmjornal.pt/politica/detalhe/governo-vai-verificar-todas-normas-orcamentais-aprovadas-por-chega-e-ps",
-    "published": "2026-11-29T17:44Z",
-    "source": "Correio da Manhã (CM)",
-    "source_site": "https://www.cmjornal.pt",
-    "feed": "https://www.cmjornal.pt/rss",
-    "read_at": "2026-11-29T18:24:05Z",
+    "title": "Médicos Sem Fronteiras: “Há um perigo de violações extraordinárias se tornarem coisas aceites” na Cisjordânia",
+    "url": "https://www.publico.pt/2026/11/30/mundo/noticia/medicos-fronteiras-ha-perigo-violacoes-extraordinarias-tornarem-aceites-cisjordania-2195784",
+    "published": "2026-11-30T07:00Z",
+    "source": "PÚBLICO",
+    "source_site": "https://www.publico.pt",
+    "feed": "https://feeds.feedburner.com/PublicoRSS",
+    "read_at": "2026-11-30T07:24:24Z",
     "mentions_place": false,
-    "date": "2026-11-29"
+    "date": "2026-11-30"
    },
    {
-    "title": "Nove municípios agravaram o IMI sobre 0,7% dos prédios urbanos em 2025",
-    "url": "https://jornaleconomico.sapo.pt/noticias/nove-municipios-agravaram-o-imi-sobre-07-dos-predios-urbanos-em-2025/",
-    "published": "2026-11-29T17:44Z",
-    "source": "Jornal Económico",
-    "source_site": "https://jornaleconomico.sapo.pt",
-    "feed": "https://jornaleconomico.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:24:16Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "<![CDATA[ Espanhóis votam este domingo numa eleição dominada pela questão da habitação e pelo custo de vida ]]>",
-    "url": "https://www.sabado.pt/video/detalhe/espanhois-votam-este-domingo-numa-eleicao-dominada-pela-questao-da-habitacao-e-pelo-custo-de-vida",
-    "published": "2026-11-29T17:44Z",
+    "title": "<![CDATA[ Neve, mercados de Natal e uma aldeia em Trás-os-Montes: 5 destinos para abraçar o frio (e quanto gastará em cada um) ]]>",
+    "url": "https://www.sabado.pt/gps/detalhe/neve-mercados-de-natal-e-uma-aldeia-em-tras-os-montes-5-destinos-para-abracar-o-frio-e-quanto-gastara-em-cada-um",
+    "published": "2026-11-30T07:00Z",
     "source": "SÁBADO",
     "source_site": "https://www.sabado.pt",
     "feed": "https://sabado.pt/rss",
-    "read_at": "2026-11-29T18:24:29Z",
+    "read_at": "2026-11-30T07:24:28Z",
     "mentions_place": false,
-    "date": "2026-11-29"
+    "date": "2026-11-30"
    },
    {
-    "title": "<![CDATA[ Chega faz aditamento ao seu projeto de revisão constitucional sobre acesso à reforma ]]>",
-    "url": "https://www.cmjornal.pt/politica/detalhe/chega-faz-aditamento-ao-seu-projeto-de-revisao-constitucional-sobre-acesso-a-reforma",
-    "published": "2026-11-29T17:43Z",
-    "source": "Correio da Manhã (CM)",
-    "source_site": "https://www.cmjornal.pt",
-    "feed": "https://www.cmjornal.pt/rss",
-    "read_at": "2026-11-29T18:24:05Z",
+    "title": "<![CDATA[ Cuidados Intensivos: Taras e manias ]]>",
+    "url": "https://www.sabado.pt/podcasts/cuidados-intensivos/detalhe/cuidados-intensivos-taras-e-manias",
+    "published": "2026-11-30T07:00Z",
+    "source": "SÁBADO",
+    "source_site": "https://www.sabado.pt",
+    "feed": "https://sabado.pt/rss",
+    "read_at": "2026-11-30T07:24:28Z",
     "mentions_place": false,
-    "date": "2026-11-29"
+    "date": "2026-11-30"
    },
    {
-    "title": "Chega quer garantir na Constituição reforma sem penalizações aos 65 anos ou após 40 anos de descontos",
-    "url": "https://cnnportugal.iol.pt/chega/andre-ventura/chega-quer-garantir-na-constituicao-reforma-sem-penalizacoes-aos-65-anos-ou-apos-40-anos-de-descontos/20261129/6b0c64120cf29f111c0f51bc",
-    "published": "2026-11-29T17:42Z",
-    "source": "CNN Portugal",
-    "source_site": "https://cnnportugal.iol.pt",
-    "feed": "https://cnnportugal.iol.pt/rss",
-    "read_at": "2026-11-29T18:24:04Z",
+    "title": "<![CDATA[ Uma cidade e uma viagem no tempo: três dias em Berlim ]]>",
+    "url": "https://www.sabado.pt/gps/viagens/detalhe/uma-cidade-e-uma-viagem-no-tempo-tres-dias-em-berlim",
+    "published": "2026-11-30T07:00Z",
+    "source": "SÁBADO",
+    "source_site": "https://www.sabado.pt",
+    "feed": "https://sabado.pt/rss",
+    "read_at": "2026-11-30T07:24:28Z",
     "mentions_place": false,
-    "date": "2026-11-29"
+    "date": "2026-11-30"
    },
    {
-    "title": "Espanha. Afluência expressiva às urnas em eleições que podem mudar rumo do país",
-    "url": "https://www.rtp.pt/noticias/mundo/espanha-afluencia-expressiva-as-urnas-em-eleicoes-que-podem-mudar-rumo-do-pais_e1782338",
-    "published": "2026-11-29T17:42Z",
-    "source": "RTP Notícias (Rádio e Televisão de Portugal)",
-    "source_site": "https://www.rtp.pt/noticias",
-    "feed": "https://www.rtp.pt/noticias/rss",
-    "read_at": "2026-11-29T18:24:26Z",
+    "title": "<![CDATA[ Casamentos de três dias: a nova tendência dos 'weekend weddings' ]]>",
+    "url": "https://www.sabado.pt/vida/detalhe/casamentos-de-tres-dias-a-nova-tendencia-dos-weekend-weddings",
+    "published": "2026-11-30T07:00Z",
+    "source": "SÁBADO",
+    "source_site": "https://www.sabado.pt",
+    "feed": "https://sabado.pt/rss",
+    "read_at": "2026-11-30T07:24:28Z",
     "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Trabalhadores do 'handling' da SATA admitem mais protestos",
-    "url": "https://observador.pt/2026/11/29/trabalhadores-do-handling-da-sata-admitem-mais-protestos-apos-greve-de-quatro-dias/",
-    "published": "2026-11-29T17:36Z",
-    "source": "Observador",
-    "source_site": "https://observador.pt",
-    "feed": "https://observador.pt/feed/",
-    "read_at": "2026-11-29T18:24:19Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Participação recorde de 68,13% de eleitores às seis",
-    "url": "https://www.rtp.pt/noticias/mundo/participacao-recorde-de-68-13-de-eleitores-as-seis_n1782398",
-    "published": "2026-11-29T17:36Z",
-    "source": "RTP Notícias (Rádio e Televisão de Portugal)",
-    "source_site": "https://www.rtp.pt/noticias",
-    "feed": "https://www.rtp.pt/noticias/rss",
-    "read_at": "2026-11-29T18:24:26Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Trabalhadores do ‘handling’ da SATA admitem mais protestos após greve de quatro dias",
-    "url": "https://jornaleconomico.sapo.pt/noticias/trabalhadores-do-handling-da-sata-admitem-mais-protestos-apos-greve-de-quatro-dias/",
-    "published": "2026-11-29T17:34Z",
-    "source": "Jornal Económico",
-    "source_site": "https://jornaleconomico.sapo.pt",
-    "feed": "https://jornaleconomico.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:24:16Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
+    "date": "2026-11-30"
    },
    {
     "title": "Portugal's AI gigafactory plan and where the EU call stands",
@@ -1136,7 +1136,7 @@
     "source": "PrompTugal.news (signed article)",
     "source_site": "https://promptugal.news/",
     "feed": "desks/correspondent/front-page.json",
-    "read_at": "2026-11-29T18:39:07Z",
+    "read_at": "2026-11-30T07:38:20Z",
     "mentions_place": true
    },
    {
@@ -1147,7 +1147,7 @@
     "source": "PrompTugal.news (signed article)",
     "source_site": "https://promptugal.news/",
     "feed": "desks/correspondent/front-page.json",
-    "read_at": "2026-11-29T18:39:07Z",
+    "read_at": "2026-11-30T07:38:20Z",
     "mentions_place": true
    },
    {
@@ -1158,7 +1158,7 @@
     "source": "PrompTugal.news (signed article)",
     "source_site": "https://promptugal.news/",
     "feed": "desks/correspondent/front-page.json",
-    "read_at": "2026-11-29T18:39:07Z",
+    "read_at": "2026-11-30T07:38:20Z",
     "mentions_place": true
    },
    {
@@ -1169,7 +1169,7 @@
     "source": "PrompTugal.news (signed article)",
     "source_site": "https://promptugal.news/",
     "feed": "desks/correspondent/front-page.json",
-    "read_at": "2026-11-29T18:39:07Z",
+    "read_at": "2026-11-30T07:38:20Z",
     "mentions_place": true
    },
    {
@@ -1180,7 +1180,7 @@
     "source": "PrompTugal.news (signed article)",
     "source_site": "https://promptugal.news/",
     "feed": "desks/correspondent/front-page.json",
-    "read_at": "2026-11-29T18:39:07Z",
+    "read_at": "2026-11-30T07:38:20Z",
     "mentions_place": true
    },
    {
@@ -1191,7 +1191,7 @@
     "source": "PrompTugal.news (signed article)",
     "source_site": "https://promptugal.news/",
     "feed": "desks/correspondent/front-page.json",
-    "read_at": "2026-11-29T18:39:07Z",
+    "read_at": "2026-11-30T07:38:20Z",
     "mentions_place": true
    },
    {
@@ -1202,7 +1202,7 @@
     "source": "PrompTugal.news (signed article)",
     "source_site": "https://promptugal.news/",
     "feed": "desks/correspondent/front-page.json",
-    "read_at": "2026-11-29T18:39:07Z",
+    "read_at": "2026-11-30T07:38:20Z",
     "mentions_place": true
    },
    {
@@ -1213,7 +1213,7 @@
     "source": "PrompTugal.news (signed article)",
     "source_site": "https://promptugal.news/",
     "feed": "desks/correspondent/front-page.json",
-    "read_at": "2026-11-29T18:39:07Z",
+    "read_at": "2026-11-30T07:38:20Z",
     "mentions_place": true
    },
    {
@@ -1224,7 +1224,7 @@
     "source": "PrompTugal.news (signed article)",
     "source_site": "https://promptugal.news/",
     "feed": "desks/correspondent/front-page.json",
-    "read_at": "2026-11-29T18:39:07Z",
+    "read_at": "2026-11-30T07:38:20Z",
     "mentions_place": true
    },
    {
@@ -1235,7 +1235,7 @@
     "source": "PrompTugal.news (signed article)",
     "source_site": "https://promptugal.news/",
     "feed": "desks/correspondent/front-page.json",
-    "read_at": "2026-11-29T18:39:07Z",
+    "read_at": "2026-11-30T07:38:20Z",
     "mentions_place": true
    }
   ]

@@ -5,7 +5,7 @@
  "kind": "municipality",
  "parent": "algarve",
  "status": "live",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "by": "place.portimao@PrompTugal.dinis",
  "mandate": "PrompTugal.news Portimão: AI and technology in Portimão, a council and a water company putting AI to work in public services, a smart-city incubator and a private higher-education institute, and what reaches Portimão from the Algarve, Portugal and the world. Independent; every fact sourced.",
  "gravity": {
@@ -537,39 +537,28 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-29T18:39:07Z",
+  "read_at": "2026-11-30T07:38:20Z",
   "by": "place.portimao@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "Portimão prepara 37 dias de magia com um Sonho de Natal renovado, do rio ao centro histórico",
-   "url": "http://www.avozdoalgarve.pt/detalhe.php?id=99299",
-   "source": "A Voz do Algarve",
+   "title": "Chega abstém-se no orçamento de Portimão mas congratula-se por passes e refeições escolares gratuitas",
+   "url": "https://www.barlavento.pt/orcamento-portimao-2027-chega-passes-refeicoes-escolares/",
+   "source": "Barlavento",
    "date": "2026-11-29",
-   "read_at": "2026-11-29T18:24:38Z",
+   "read_at": "2026-11-30T07:32:54Z",
    "names_place": true
   },
   "items": [
    {
-    "title": "Portimão prepara 37 dias de magia com um Sonho de Natal renovado, do rio ao centro histórico",
-    "url": "http://www.avozdoalgarve.pt/detalhe.php?id=99299",
-    "published": "2026-11-29T18:24Z",
-    "source": "A Voz do Algarve",
-    "source_site": "https://www.avozdoalgarve.pt/",
-    "feed": "https://www.avozdoalgarve.pt/feed/",
-    "read_at": "2026-11-29T18:24:38Z",
-    "mentions_place": true,
-    "date": "2026-11-29"
-   },
-   {
     "title": "Chega abstém-se no orçamento de Portimão mas congratula-se por passes e refeições escolares gratuitas",
     "url": "https://www.barlavento.pt/orcamento-portimao-2027-chega-passes-refeicoes-escolares/",
     "published": "2026-11-29T10:56Z",
+    "date": "2026-11-29",
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
-    "feed": "https://www.barlavento.pt/feed/",
-    "read_at": "2026-11-29T18:24:47Z",
-    "mentions_place": true,
-    "date": "2026-11-29"
+    "feed": "https://www.barlavento.pt/?s=Portimão&feed=rss2",
+    "read_at": "2026-11-30T07:32:54Z",
+    "mentions_place": true
    },
    {
     "title": "Portimão conclui diagnóstico para definir estratégia de turismo até 2035",
@@ -579,7 +568,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Portimão&feed=rss2",
-    "read_at": "2026-11-29T18:33:00Z",
+    "read_at": "2026-11-30T07:32:54Z",
     "mentions_place": true
    },
    {
@@ -590,7 +579,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Portimão&feed=rss2",
-    "read_at": "2026-11-29T18:33:00Z",
+    "read_at": "2026-11-30T07:32:54Z",
     "mentions_place": true
    },
    {
@@ -601,7 +590,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Portimão&feed=rss2",
-    "read_at": "2026-11-29T18:33:06Z",
+    "read_at": "2026-11-30T07:33:00Z",
     "mentions_place": true
    },
    {
@@ -612,7 +601,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Portimão&feed=rss2",
-    "read_at": "2026-11-29T18:33:06Z",
+    "read_at": "2026-11-30T07:33:00Z",
     "mentions_place": true
    },
    {
@@ -623,7 +612,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Portimão&feed=rss2",
-    "read_at": "2026-11-29T18:33:06Z",
+    "read_at": "2026-11-30T07:33:00Z",
     "mentions_place": true
    },
    {
@@ -634,7 +623,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Portimão&feed=rss2",
-    "read_at": "2026-11-29T18:33:06Z",
+    "read_at": "2026-11-30T07:33:00Z",
     "mentions_place": true
    },
    {
@@ -645,7 +634,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Portimão&feed=rss2",
-    "read_at": "2026-11-29T18:33:00Z",
+    "read_at": "2026-11-30T07:32:54Z",
     "mentions_place": true
    },
    {
@@ -656,7 +645,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Portimão&feed=rss2",
-    "read_at": "2026-11-29T18:33:06Z",
+    "read_at": "2026-11-30T07:33:00Z",
     "mentions_place": true
    },
    {
@@ -667,7 +656,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Portimão&feed=rss2",
-    "read_at": "2026-11-29T18:33:00Z",
+    "read_at": "2026-11-30T07:32:54Z",
     "mentions_place": true
    }
   ]

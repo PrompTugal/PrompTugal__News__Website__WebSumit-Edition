@@ -5,7 +5,7 @@
  "kind": "municipality",
  "parent": "algarve",
  "status": "live",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "by": "place.lagoa@PrompTugal.dinis",
  "mandate": "PrompTugal.news Lagoa: AI and technology in Lagoa, a tourism, wine and congress municipality whose AI work comes from its council, its parishes, an IT firm and a school, and what reaches Lagoa from the Algarve, Portugal and the world. Independent; every fact sourced.",
  "gravity": {
@@ -262,7 +262,7 @@
   "gaps_intro": "Here is what we could not find, and yes, we looked behind the fishing boats too."
  },
  "latest_news": {
-  "read_at": "2026-11-29T18:39:07Z",
+  "read_at": "2026-11-30T07:38:20Z",
   "by": "place.lagoa@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
@@ -270,7 +270,7 @@
    "url": "https://www.barlavento.pt/lagoa-salgados-reserva-natural-2027-spea-birdlife/",
    "source": "Barlavento",
    "date": "2026-11-26",
-   "read_at": "2026-11-29T18:31:20Z",
+   "read_at": "2026-11-30T07:31:18Z",
    "names_place": true
   },
   "items": [
@@ -282,7 +282,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Lagoa&feed=rss2",
-    "read_at": "2026-11-29T18:31:20Z",
+    "read_at": "2026-11-30T07:31:18Z",
     "mentions_place": true
    },
    {
@@ -293,7 +293,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Lagoa&feed=rss2",
-    "read_at": "2026-11-29T18:31:25Z",
+    "read_at": "2026-11-30T07:31:23Z",
     "mentions_place": true
    },
    {
@@ -304,7 +304,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Lagoa&feed=rss2",
-    "read_at": "2026-11-29T18:31:20Z",
+    "read_at": "2026-11-30T07:31:18Z",
     "mentions_place": true
    },
    {
@@ -315,7 +315,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Lagoa&feed=rss2",
-    "read_at": "2026-11-29T18:31:20Z",
+    "read_at": "2026-11-30T07:31:18Z",
     "mentions_place": true
    },
    {
@@ -326,7 +326,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Lagoa&feed=rss2",
-    "read_at": "2026-11-29T18:31:25Z",
+    "read_at": "2026-11-30T07:31:23Z",
     "mentions_place": true
    },
    {
@@ -337,7 +337,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Lagoa&feed=rss2",
-    "read_at": "2026-11-29T18:31:20Z",
+    "read_at": "2026-11-30T07:31:18Z",
     "mentions_place": true
    },
    {
@@ -348,7 +348,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Lagoa&feed=rss2",
-    "read_at": "2026-11-29T18:31:25Z",
+    "read_at": "2026-11-30T07:31:23Z",
     "mentions_place": true
    },
    {
@@ -359,7 +359,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Lagoa&feed=rss2",
-    "read_at": "2026-11-29T18:31:25Z",
+    "read_at": "2026-11-30T07:31:23Z",
     "mentions_place": true
    },
    {
@@ -370,7 +370,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Lagoa&feed=rss2",
-    "read_at": "2026-11-29T18:31:25Z",
+    "read_at": "2026-11-30T07:31:23Z",
     "mentions_place": true
    },
    {
@@ -381,7 +381,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Lagoa&feed=rss2",
-    "read_at": "2026-11-29T18:31:25Z",
+    "read_at": "2026-11-30T07:31:23Z",
     "mentions_place": true
    }
   ]

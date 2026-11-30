@@ -5,7 +5,7 @@
  "kind": "city",
  "parent": "portugal",
  "status": "live",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "by": "place.leiria@PrompTugal.dinis",
  "mandate": "PrompTugal.news Leiria: AI and technology in Leiria, the district capital of Portugal's Centro region, whose centre of gravity is the Startup Leiria incubator, the polytechnic that is becoming the Universidade de Leiria e Oeste, and an industrial economy now adding AI, and what reaches Leiria from Portugal, Europe and the world. Independent; every fact sourced.",
  "gravity": {
@@ -657,7 +657,7 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-29T18:38Z",
+  "read_at": "2026-11-30T07:38Z",
   "by": "place.leiria@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
@@ -665,10 +665,54 @@
    "url": "https://www.regiaodeleiria.pt/2026/11/presidente-da-camara-de-leiria-volta-a-criticar-gestao-das-tempestades-psd-reage/",
    "source": "Região de Leiria",
    "date": "2026-11-29",
-   "read_at": "2026-11-29T18:28:22Z",
+   "read_at": "2026-11-30T07:28:33Z",
    "names_place": true
   },
   "items": [
+   {
+    "title": "Entre outdoors, luzes e novas receitas…",
+    "url": "https://jornaldascaldas.pt/2026/11/30/entre-outdoors-luzes-e-novas-receitas/",
+    "published": "2026-11-30T00:01Z",
+    "source": "Jornal das Caldas",
+    "source_site": "https://jornaldascaldas.pt",
+    "feed": "https://jornaldascaldas.pt/feed/",
+    "read_at": "2026-11-30T07:28:19Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Paula Falcão, a campeã nacional que começou a jogar… numa piscina vazia",
+    "url": "https://www.regiaodeleiria.pt/2026/11/paula-falcao-a-campea-nacional-que-comecou-a-jogar-numa-piscina-vazia/",
+    "published": "2026-11-29T21:30Z",
+    "source": "Região de Leiria",
+    "source_site": "https://www.regiaodeleiria.pt",
+    "feed": "https://www.regiaodeleiria.pt/feed/",
+    "read_at": "2026-11-30T07:28:33Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Caldas da Rainha quer reduzir resíduos até 2035 com mais recolha seletiva",
+    "url": "https://www.regiaodeleiria.pt/2026/11/caldas-da-rainha-quer-reduzir-residuos-ate-2035-com-mais-recolha-seletiva/",
+    "published": "2026-11-29T20:35Z",
+    "source": "Região de Leiria",
+    "source_site": "https://www.regiaodeleiria.pt",
+    "feed": "https://www.regiaodeleiria.pt/feed/",
+    "read_at": "2026-11-30T07:28:33Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Caldas entrou a ganhar, mas saiu… a perder",
+    "url": "https://gazetadascaldas.pt/desporto/caldas-entrou-a-ganhar-mas-saiu-a-perder/",
+    "published": "2026-11-29T18:54Z",
+    "source": "Gazeta das Caldas",
+    "source_site": "https://gazetadascaldas.pt",
+    "feed": "https://gazetadascaldas.pt/feed/",
+    "read_at": "2026-11-30T07:28:18Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
    {
     "title": "Peniche conquista prémio de melhor etapa da Liga MEO Surf 2026",
     "url": "https://www.diarioleiria.pt/2026/11/29/peniche-conquista-premio-de-melhor-etapa-da-liga-meo-surf-2026/?utm_source=rss&utm_medium=rss&utm_campaign=peniche-conquista-premio-de-melhor-etapa-da-liga-meo-surf-2026",
@@ -676,7 +720,7 @@
     "source": "Diário de Leiria",
     "source_site": "https://www.diarioleiria.pt",
     "feed": "https://www.diarioleiria.pt/feed/",
-    "read_at": "2026-11-29T18:28:04Z",
+    "read_at": "2026-11-30T07:28:15Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -687,7 +731,7 @@
     "source": "Diário de Leiria",
     "source_site": "https://www.diarioleiria.pt",
     "feed": "https://www.diarioleiria.pt/feed/",
-    "read_at": "2026-11-29T18:28:04Z",
+    "read_at": "2026-11-30T07:28:15Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -698,7 +742,7 @@
     "source": "Diário de Leiria",
     "source_site": "https://www.diarioleiria.pt",
     "feed": "https://www.diarioleiria.pt/feed/",
-    "read_at": "2026-11-29T18:28:04Z",
+    "read_at": "2026-11-30T07:28:15Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -709,7 +753,7 @@
     "source": "Diário de Leiria",
     "source_site": "https://www.diarioleiria.pt",
     "feed": "https://www.diarioleiria.pt/feed/",
-    "read_at": "2026-11-29T18:28:04Z",
+    "read_at": "2026-11-30T07:28:15Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -720,7 +764,7 @@
     "source": "Diário de Leiria",
     "source_site": "https://www.diarioleiria.pt",
     "feed": "https://www.diarioleiria.pt/feed/",
-    "read_at": "2026-11-29T18:28:04Z",
+    "read_at": "2026-11-30T07:28:15Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -731,7 +775,7 @@
     "source": "Região de Leiria",
     "source_site": "https://www.regiaodeleiria.pt",
     "feed": "https://www.regiaodeleiria.pt/feed/",
-    "read_at": "2026-11-29T18:28:22Z",
+    "read_at": "2026-11-30T07:28:33Z",
     "mentions_place": true,
     "date": "2026-11-29"
    },
@@ -742,7 +786,7 @@
     "source": "Diário de Leiria",
     "source_site": "https://www.diarioleiria.pt",
     "feed": "https://www.diarioleiria.pt/feed/",
-    "read_at": "2026-11-29T18:28:04Z",
+    "read_at": "2026-11-30T07:28:15Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -753,7 +797,7 @@
     "source": "Região de Leiria",
     "source_site": "https://www.regiaodeleiria.pt",
     "feed": "https://www.regiaodeleiria.pt/feed/",
-    "read_at": "2026-11-29T18:28:22Z",
+    "read_at": "2026-11-30T07:28:33Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -764,7 +808,7 @@
     "source": "Jornal das Caldas",
     "source_site": "https://jornaldascaldas.pt",
     "feed": "https://jornaldascaldas.pt/feed/",
-    "read_at": "2026-11-29T18:28:08Z",
+    "read_at": "2026-11-30T07:28:19Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -775,7 +819,7 @@
     "source": "Região de Leiria",
     "source_site": "https://www.regiaodeleiria.pt",
     "feed": "https://www.regiaodeleiria.pt/feed/",
-    "read_at": "2026-11-29T18:28:22Z",
+    "read_at": "2026-11-30T07:28:33Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -786,7 +830,7 @@
     "source": "Jornal das Caldas",
     "source_site": "https://jornaldascaldas.pt",
     "feed": "https://jornaldascaldas.pt/feed/",
-    "read_at": "2026-11-29T18:28:08Z",
+    "read_at": "2026-11-30T07:28:19Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -797,29 +841,7 @@
     "source": "Região de Leiria",
     "source_site": "https://www.regiaodeleiria.pt",
     "feed": "https://www.regiaodeleiria.pt/feed/",
-    "read_at": "2026-11-29T18:28:22Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Governo vai classificar Litoral de Salir e Serra do Bouro como Monumento Natural",
-    "url": "https://www.regiaodeleiria.pt/2026/11/governo-vai-classificar-litoral-de-salir-e-serra-do-bouro-como-monumento-natural/",
-    "published": "2026-11-29T11:00Z",
-    "source": "Região de Leiria",
-    "source_site": "https://www.regiaodeleiria.pt",
-    "feed": "https://www.regiaodeleiria.pt/feed/",
-    "read_at": "2026-11-29T18:28:22Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Margem de dois votos dá vitória a parque de merendas no Juncal",
-    "url": "https://www.regiaodeleiria.pt/2026/11/margem-de-dois-votos-da-vitoria-a-parque-de-merendas-no-juncal/",
-    "published": "2026-11-29T09:30Z",
-    "source": "Região de Leiria",
-    "source_site": "https://www.regiaodeleiria.pt",
-    "feed": "https://www.regiaodeleiria.pt/feed/",
-    "read_at": "2026-11-29T18:28:22Z",
+    "read_at": "2026-11-30T07:28:33Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -830,7 +852,7 @@
     "source": "Jornal das Caldas",
     "source_site": "https://jornaldascaldas.pt",
     "feed": "https://jornaldascaldas.pt/feed/",
-    "read_at": "2026-11-29T18:28:08Z",
+    "read_at": "2026-11-30T07:28:19Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -841,29 +863,29 @@
     "source": "Jornal das Caldas",
     "source_site": "https://jornaldascaldas.pt",
     "feed": "https://jornaldascaldas.pt/feed/",
-    "read_at": "2026-11-29T18:28:08Z",
+    "read_at": "2026-11-30T07:28:19Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
    {
     "title": "União de Leiria perde com o Farense pela margem mínima",
-    "url": "https://www.jornaldeleiria.pt/noticia/uniao-de-leiria-perde-com-o-farense-pela-margem-minima",
+    "url": "https://jornaldeleiria.pt/noticia/uniao-de-leiria-perde-com-o-farense-pela-margem-minima",
     "published": "2026-11-28T18:21Z",
     "source": "Jornal de Leiria",
     "source_site": "https://jornaldeleiria.pt",
     "feed": "https://jornaldeleiria.pt/rss-feed",
-    "read_at": "2026-11-29T18:28:10Z",
+    "read_at": "2026-11-30T07:28:22Z",
     "mentions_place": true,
     "date": "2026-11-28"
    },
    {
     "title": "Governo avança com classificação do litoral de Salir e Serra do Bouro como monumento natural",
-    "url": "https://www.jornaldeleiria.pt/noticia/governo-avanca-com-classificacao-do-litoral-de-salir-e-serra-do-bouro-como-monumento-natural",
+    "url": "https://jornaldeleiria.pt/noticia/governo-avanca-com-classificacao-do-litoral-de-salir-e-serra-do-bouro-como-monumento-natural",
     "published": "2026-11-28T17:58Z",
     "source": "Jornal de Leiria",
     "source_site": "https://jornaldeleiria.pt",
     "feed": "https://jornaldeleiria.pt/rss-feed",
-    "read_at": "2026-11-29T18:28:10Z",
+    "read_at": "2026-11-30T07:28:22Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -874,7 +896,7 @@
     "source": "Jornal das Caldas",
     "source_site": "https://jornaldascaldas.pt",
     "feed": "https://jornaldascaldas.pt/feed/",
-    "read_at": "2026-11-29T18:28:08Z",
+    "read_at": "2026-11-30T07:28:19Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -885,40 +907,29 @@
     "source": "Gazeta das Caldas",
     "source_site": "https://gazetadascaldas.pt",
     "feed": "https://gazetadascaldas.pt/feed/",
-    "read_at": "2026-11-29T18:28:06Z",
+    "read_at": "2026-11-30T07:28:18Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
    {
     "title": "Ansião e Figueiró dos Vinhos contra prospecção mineira que inclui procura de ouro",
-    "url": "https://www.jornaldeleiria.pt/noticia/ansiao-e-figueiro-dos-vinhos-contra-prospeccao-mineira-que-inclui-procura-de-ouro",
+    "url": "https://jornaldeleiria.pt/noticia/ansiao-e-figueiro-dos-vinhos-contra-prospeccao-mineira-que-inclui-procura-de-ouro",
     "published": "2026-11-28T16:01Z",
     "source": "Jornal de Leiria",
     "source_site": "https://jornaldeleiria.pt",
     "feed": "https://jornaldeleiria.pt/rss-feed",
-    "read_at": "2026-11-29T18:28:10Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Litoral de Salir do Porto e Serra do Bouro vai ser classificado Monumento Natural",
-    "url": "https://jornaldascaldas.pt/2026/11/28/litoral-de-salir-do-porto-e-serra-do-bouro-vai-ser-classificado-monumento-natural/",
-    "published": "2026-11-28T14:41Z",
-    "source": "Jornal das Caldas",
-    "source_site": "https://jornaldascaldas.pt",
-    "feed": "https://jornaldascaldas.pt/feed/",
-    "read_at": "2026-11-29T18:28:08Z",
+    "read_at": "2026-11-30T07:28:22Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
    {
     "title": "Homem com antecedentes criminais apanhado por furto de tabaco na Marinha Grande",
-    "url": "https://www.jornaldeleiria.pt/noticia/homem-com-antecedentes-criminais-apanhado-por-furto-de-tabaco-na-marinha-grande",
+    "url": "https://jornaldeleiria.pt/noticia/homem-com-antecedentes-criminais-apanhado-por-furto-de-tabaco-na-marinha-grande",
     "published": "2026-11-28T09:03Z",
     "source": "Jornal de Leiria",
     "source_site": "https://jornaldeleiria.pt",
     "feed": "https://jornaldeleiria.pt/rss-feed",
-    "read_at": "2026-11-29T18:28:10Z",
+    "read_at": "2026-11-30T07:28:22Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -929,29 +940,29 @@
     "source": "Gazeta das Caldas",
     "source_site": "https://gazetadascaldas.pt",
     "feed": "https://gazetadascaldas.pt/feed/",
-    "read_at": "2026-11-29T18:28:06Z",
+    "read_at": "2026-11-30T07:28:18Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
    {
     "title": "Professor condenado por abuso sexual está a cumprir sanção disciplinar - Ministério da Educação",
-    "url": "https://www.jornaldeleiria.pt/noticia/professor-condenado-por-abuso-sexual-esta-a-cumprir-sancao-disciplinar-ministerio-da-educacao1",
+    "url": "https://jornaldeleiria.pt/noticia/professor-condenado-por-abuso-sexual-esta-a-cumprir-sancao-disciplinar-ministerio-da-educacao1",
     "published": "2026-11-27T20:13Z",
     "source": "Jornal de Leiria",
     "source_site": "https://jornaldeleiria.pt",
     "feed": "https://jornaldeleiria.pt/rss-feed",
-    "read_at": "2026-11-29T18:28:10Z",
+    "read_at": "2026-11-30T07:28:22Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
    {
     "title": "Ourém recusa emitir parecer sobre criação do concelho de Fátima",
-    "url": "https://www.jornaldeleiria.pt/noticia/ourem-recusa-emitir-parecer-sobre-criacao-do-concelho-de-fatima",
+    "url": "https://jornaldeleiria.pt/noticia/ourem-recusa-emitir-parecer-sobre-criacao-do-concelho-de-fatima",
     "published": "2026-11-27T18:41Z",
     "source": "Jornal de Leiria",
     "source_site": "https://jornaldeleiria.pt",
     "feed": "https://jornaldeleiria.pt/rss-feed",
-    "read_at": "2026-11-29T18:28:10Z",
+    "read_at": "2026-11-30T07:28:22Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -962,7 +973,7 @@
     "source": "Gazeta das Caldas",
     "source_site": "https://gazetadascaldas.pt",
     "feed": "https://gazetadascaldas.pt/feed/",
-    "read_at": "2026-11-29T18:28:06Z",
+    "read_at": "2026-11-30T07:28:18Z",
     "mentions_place": false,
     "date": "2026-11-26"
    },
@@ -973,7 +984,7 @@
     "source": "Gazeta das Caldas",
     "source_site": "https://gazetadascaldas.pt",
     "feed": "https://gazetadascaldas.pt/feed/",
-    "read_at": "2026-11-29T18:28:06Z",
+    "read_at": "2026-11-30T07:28:18Z",
     "mentions_place": false,
     "date": "2026-11-26"
    },
@@ -984,18 +995,7 @@
     "source": "Gazeta das Caldas",
     "source_site": "https://gazetadascaldas.pt",
     "feed": "https://gazetadascaldas.pt/feed/",
-    "read_at": "2026-11-29T18:28:06Z",
-    "mentions_place": false,
-    "date": "2026-11-26"
-   },
-   {
-    "title": "IN.OVATE quer levar formação avançada às empresas do Oeste e Vale do Tejo",
-    "url": "https://gazetadascaldas.pt/economia/in-ovate-quer-levar-formacao-avancada-as-empresas-do-oeste-e-vale-do-tejo/",
-    "published": "2026-11-26T10:25Z",
-    "source": "Gazeta das Caldas",
-    "source_site": "https://gazetadascaldas.pt",
-    "feed": "https://gazetadascaldas.pt/feed/",
-    "read_at": "2026-11-29T18:28:06Z",
+    "read_at": "2026-11-30T07:28:18Z",
     "mentions_place": false,
     "date": "2026-11-26"
    }

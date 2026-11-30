@@ -5,7 +5,7 @@
  "kind": "city",
  "parent": "portugal",
  "status": "live",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "by": "place.viana-do-castelo@PrompTugal.dinis",
  "mandate": "PrompTugal.news Viana do Castelo: AI and technology in Viana do Castelo, a port city whose centre of gravity is its polytechnic, a data-innovation laboratory and a new factory for data-centre equipment, and what reaches Viana do Castelo from the Alto Minho, Portugal and the world. Independent; every fact sourced.",
  "gravity": {
@@ -482,18 +482,106 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-29T18:38Z",
+  "read_at": "2026-11-30T07:37Z",
   "by": "place.viana-do-castelo@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "Resultados do futebol distrital da A.F.V.C.",
-   "url": "https://radiogeice.com/2026/11/resultados-do-futebol-distrital-da-a-f-v-c-2/",
-   "source": "Rádio Geice",
-   "date": "2026-11-29",
-   "read_at": "2026-11-29T18:26:04Z",
-   "names_place": false
+   "title": "Câmara de Viana do Castelo discute orçamento para 2027 em reunião extraordinária",
+   "url": "https://vianatv.pt/camara-de-viana-do-castelo-discute-orcamento-para-2027-em-reuniao-extraordinaria/",
+   "source": "Viana TV",
+   "date": "2026-11-30",
+   "read_at": "2026-11-30T07:26:30Z",
+   "names_place": true
   },
   "items": [
+   {
+    "title": "UNIPVC inaugura Bairro Cultural com cinco espaços abertos à comunidade",
+    "url": "https://vianatv.pt/unipvc-inaugura-bairro-cultural-com-cinco-espacos-abertos-a-comunidade/",
+    "published": "2026-11-30T03:56Z",
+    "source": "Viana TV",
+    "source_site": "https://www.vianatv.pt",
+    "feed": "https://www.vianatv.pt/feed/",
+    "read_at": "2026-11-30T07:26:30Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Valença: Albergue de Peregrinos de São Teotónio encerra para obras",
+    "url": "https://vianatv.pt/valenca-albergue-de-peregrinos-de-sao-teotonio-encerra-para-obras/",
+    "published": "2026-11-30T03:55Z",
+    "source": "Viana TV",
+    "source_site": "https://www.vianatv.pt",
+    "feed": "https://www.vianatv.pt/feed/",
+    "read_at": "2026-11-30T07:26:30Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Ponte de Lima acende as luzes de Natal a 1 de dezembro e dá início à «NaTal Vila»",
+    "url": "https://vianatv.pt/ponte-de-lima-acende-as-luzes-de-natal-a-1-de-dezembro-e-da-inicio-a-natal-vila/",
+    "published": "2026-11-30T03:54Z",
+    "source": "Viana TV",
+    "source_site": "https://www.vianatv.pt",
+    "feed": "https://www.vianatv.pt/feed/",
+    "read_at": "2026-11-30T07:26:30Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Câmara de Viana do Castelo discute orçamento para 2027 em reunião extraordinária",
+    "url": "https://vianatv.pt/camara-de-viana-do-castelo-discute-orcamento-para-2027-em-reuniao-extraordinaria/",
+    "published": "2026-11-30T03:54Z",
+    "source": "Viana TV",
+    "source_site": "https://www.vianatv.pt",
+    "feed": "https://www.vianatv.pt/feed/",
+    "read_at": "2026-11-30T07:26:30Z",
+    "mentions_place": true,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Juventude Viana retida no Pico devido à greve dos trabalhadores da SATA Handling",
+    "url": "https://vianatv.pt/juventude-viana-retida-no-pico-devido-a-greve-dos-trabalhadores-da-sata-handling/",
+    "published": "2026-11-29T22:58Z",
+    "source": "Viana TV",
+    "source_site": "https://www.vianatv.pt",
+    "feed": "https://www.vianatv.pt/feed/",
+    "read_at": "2026-11-30T07:26:30Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Campeonato de Portugal: Ponte da Barca sobe ao sexto lugar e Limianos perde a liderança",
+    "url": "https://vianatv.pt/campeonato-de-portugal-ponte-da-barca-sobe-ao-sexto-lugar-e-limianos-perde-a-lideranca/",
+    "published": "2026-11-29T20:17Z",
+    "source": "Viana TV",
+    "source_site": "https://www.vianatv.pt",
+    "feed": "https://www.vianatv.pt/feed/",
+    "read_at": "2026-11-30T07:26:30Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "FUTEBOL RESULTADOS E CLASSIFICAÇÃO",
+    "url": "https://radioafifense.pt/futebol-resultados-e-classificacao/",
+    "published": "2026-11-29T19:57Z",
+    "source": "Rádio Afifense",
+    "source_site": "https://radioafifense.pt/",
+    "feed": "https://radioafifense.pt/feed/",
+    "read_at": "2026-11-30T07:26:09Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Atleta do Grupo Desportivo Castelense “conquista” os 90 kms da Gerês Extreme Marathon",
+    "url": "https://vianaaominuto.pt/atleta-do-grupo-desportivo-castelense-conquista-os-90-kms-da-geres-extreme-marathon/",
+    "published": "2026-11-29T18:46Z",
+    "source": "Viana ao Minuto",
+    "source_site": "https://vianaaominuto.pt",
+    "feed": "https://vianaaominuto.pt/feed/",
+    "read_at": "2026-11-30T07:26:27Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
    {
     "title": "Resultados do futebol distrital da A.F.V.C.",
     "url": "https://radiogeice.com/2026/11/resultados-do-futebol-distrital-da-a-f-v-c-2/",
@@ -501,7 +589,7 @@
     "source": "Rádio Geice",
     "source_site": "https://radiogeice.com/",
     "feed": "https://radiogeice.com/feed/",
-    "read_at": "2026-11-29T18:26:04Z",
+    "read_at": "2026-11-30T07:26:14Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -512,18 +600,7 @@
     "source": "Rádio Geice",
     "source_site": "https://radiogeice.com/",
     "feed": "https://radiogeice.com/feed/",
-    "read_at": "2026-11-29T18:26:04Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Vianense empata com o Fafe e fecha a jornada em quinto na Liga 3",
-    "url": "https://vianatv.pt/vianense-empata-com-o-fafe-e-fecha-a-jornada-em-quinto-na-liga-3/",
-    "published": "2026-11-29T17:42Z",
-    "source": "Viana TV",
-    "source_site": "https://www.vianatv.pt",
-    "feed": "https://www.vianatv.pt/feed/",
-    "read_at": "2026-11-29T18:26:21Z",
+    "read_at": "2026-11-30T07:26:14Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -534,51 +611,7 @@
     "source": "Rádio Alto Minho",
     "source_site": "https://radioaltominho.pt/",
     "feed": "https://radioaltominho.pt/feed/?post_type=noticias",
-    "read_at": "2026-11-29T18:26:02Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Santa Luzia fecha primeira volta com empate em casa do Torreense",
-    "url": "https://vianatv.pt/santa-luzia-fecha-primeira-volta-com-empate-em-casa-do-torreense/",
-    "published": "2026-11-29T14:44Z",
-    "source": "Viana TV",
-    "source_site": "https://www.vianatv.pt",
-    "feed": "https://www.vianatv.pt/feed/",
-    "read_at": "2026-11-29T18:26:21Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Atleta da Juventude Viana está estável após ser atingido pela bola no rosto",
-    "url": "https://vianatv.pt/atleta-da-juventude-viana-esta-estavel-apos-ser-atingido-pela-bola-no-rosto/",
-    "published": "2026-11-29T12:50Z",
-    "source": "Viana TV",
-    "source_site": "https://www.vianatv.pt",
-    "feed": "https://www.vianatv.pt/feed/",
-    "read_at": "2026-11-29T18:26:21Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Voleibol Clube de Viana vence em Espinho e soma primeiro triunfo no regresso à I Divisão",
-    "url": "https://vianatv.pt/voleibol-clube-de-viana-vence-em-espinho-e-soma-primeiro-triunfo-no-regresso-a-i-divisao/",
-    "published": "2026-11-29T12:21Z",
-    "source": "Viana TV",
-    "source_site": "https://www.vianatv.pt",
-    "feed": "https://www.vianatv.pt/feed/",
-    "read_at": "2026-11-29T18:26:21Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Vianense recebe Fafe no arranque da segunda volta da Liga 3",
-    "url": "https://vianatv.pt/vianense-recebe-fafe-no-arranque-da-segunda-volta-da-liga-3/",
-    "published": "2026-11-29T12:07Z",
-    "source": "Viana TV",
-    "source_site": "https://www.vianatv.pt",
-    "feed": "https://www.vianatv.pt/feed/",
-    "read_at": "2026-11-29T18:26:21Z",
+    "read_at": "2026-11-30T07:26:11Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -589,7 +622,7 @@
     "source": "Rádio Alto Minho",
     "source_site": "https://radioaltominho.pt/",
     "feed": "https://radioaltominho.pt/feed/?post_type=noticias",
-    "read_at": "2026-11-29T18:26:02Z",
+    "read_at": "2026-11-30T07:26:11Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -600,7 +633,7 @@
     "source": "Rádio Geice",
     "source_site": "https://radiogeice.com/",
     "feed": "https://radiogeice.com/feed/",
-    "read_at": "2026-11-29T18:26:04Z",
+    "read_at": "2026-11-30T07:26:14Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -611,7 +644,7 @@
     "source": "Rádio Alto Minho",
     "source_site": "https://radioaltominho.pt/",
     "feed": "https://radioaltominho.pt/feed/?post_type=noticias",
-    "read_at": "2026-11-29T18:26:02Z",
+    "read_at": "2026-11-30T07:26:11Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -622,7 +655,7 @@
     "source": "Rádio Geice",
     "source_site": "https://radiogeice.com/",
     "feed": "https://radiogeice.com/feed/",
-    "read_at": "2026-11-29T18:26:04Z",
+    "read_at": "2026-11-30T07:26:14Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -633,7 +666,7 @@
     "source": "Rádio Geice",
     "source_site": "https://radiogeice.com/",
     "feed": "https://radiogeice.com/feed/",
-    "read_at": "2026-11-29T18:26:04Z",
+    "read_at": "2026-11-30T07:26:14Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -644,18 +677,7 @@
     "source": "Rádio Alto Minho",
     "source_site": "https://radioaltominho.pt/",
     "feed": "https://radioaltominho.pt/feed/?post_type=noticias",
-    "read_at": "2026-11-29T18:26:02Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Hóquei em Patins: Juventude Viana perde no recinto do Candelária",
-    "url": "https://vianatv.pt/hoquei-em-patins-juventude-viana-perde-no-recinto-do-candelaria/",
-    "published": "2026-11-29T00:02Z",
-    "source": "Viana TV",
-    "source_site": "https://www.vianatv.pt",
-    "feed": "https://www.vianatv.pt/feed/",
-    "read_at": "2026-11-29T18:26:21Z",
+    "read_at": "2026-11-30T07:26:11Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -666,7 +688,7 @@
     "source": "Rádio Geice",
     "source_site": "https://radiogeice.com/",
     "feed": "https://radiogeice.com/feed/",
-    "read_at": "2026-11-29T18:26:04Z",
+    "read_at": "2026-11-30T07:26:14Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -677,7 +699,7 @@
     "source": "Rádio Alto Minho",
     "source_site": "https://radioaltominho.pt/",
     "feed": "https://radioaltominho.pt/feed/?post_type=noticias",
-    "read_at": "2026-11-29T18:26:02Z",
+    "read_at": "2026-11-30T07:26:11Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -688,7 +710,7 @@
     "source": "Viana ao Minuto",
     "source_site": "https://vianaaominuto.pt",
     "feed": "https://vianaaominuto.pt/feed/",
-    "read_at": "2026-11-29T18:26:17Z",
+    "read_at": "2026-11-30T07:26:27Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -699,7 +721,7 @@
     "source": "Viana ao Minuto",
     "source_site": "https://vianaaominuto.pt",
     "feed": "https://vianaaominuto.pt/feed/",
-    "read_at": "2026-11-29T18:26:17Z",
+    "read_at": "2026-11-30T07:26:27Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -710,7 +732,7 @@
     "source": "Viana ao Minuto",
     "source_site": "https://vianaaominuto.pt",
     "feed": "https://vianaaominuto.pt/feed/",
-    "read_at": "2026-11-29T18:26:17Z",
+    "read_at": "2026-11-30T07:26:27Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -721,7 +743,7 @@
     "source": "Viana ao Minuto",
     "source_site": "https://vianaaominuto.pt",
     "feed": "https://vianaaominuto.pt/feed/",
-    "read_at": "2026-11-29T18:26:17Z",
+    "read_at": "2026-11-30T07:26:27Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -732,7 +754,7 @@
     "source": "Rádio Alto Minho",
     "source_site": "https://radioaltominho.pt/",
     "feed": "https://radioaltominho.pt/feed/?post_type=noticias",
-    "read_at": "2026-11-29T18:26:02Z",
+    "read_at": "2026-11-30T07:26:11Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -743,7 +765,7 @@
     "source": "Rádio Afifense",
     "source_site": "https://radioafifense.pt/",
     "feed": "https://radioafifense.pt/feed/",
-    "read_at": "2026-11-29T18:25:59Z",
+    "read_at": "2026-11-30T07:26:09Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -754,7 +776,7 @@
     "source": "Rádio Afifense",
     "source_site": "https://radioafifense.pt/",
     "feed": "https://radioafifense.pt/feed/",
-    "read_at": "2026-11-29T18:25:59Z",
+    "read_at": "2026-11-30T07:26:09Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -765,7 +787,7 @@
     "source": "Rádio Afifense",
     "source_site": "https://radioafifense.pt/",
     "feed": "https://radioafifense.pt/feed/",
-    "read_at": "2026-11-29T18:25:59Z",
+    "read_at": "2026-11-30T07:26:09Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -776,7 +798,7 @@
     "source": "Rádio Afifense",
     "source_site": "https://radioafifense.pt/",
     "feed": "https://radioafifense.pt/feed/",
-    "read_at": "2026-11-29T18:25:59Z",
+    "read_at": "2026-11-30T07:26:09Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -787,18 +809,7 @@
     "source": "Viana ao Minuto",
     "source_site": "https://vianaaominuto.pt",
     "feed": "https://vianaaominuto.pt/feed/",
-    "read_at": "2026-11-29T18:26:17Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "UNIPVC debate inovação e tecnologia na promoção da saúde",
-    "url": "https://vianaaominuto.pt/unipvc-debate-inovacao-e-tecnologia-na-promocao-da-saude/",
-    "published": "2026-11-27T21:25Z",
-    "source": "Viana ao Minuto",
-    "source_site": "https://vianaaominuto.pt",
-    "feed": "https://vianaaominuto.pt/feed/",
-    "read_at": "2026-11-29T18:26:17Z",
+    "read_at": "2026-11-30T07:26:27Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -809,18 +820,7 @@
     "source": "Rádio Afifense",
     "source_site": "https://radioafifense.pt/",
     "feed": "https://radioafifense.pt/feed/",
-    "read_at": "2026-11-29T18:25:59Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Luís Nobre convida Ministra da Cultura a assistir a sessão especial do filme “Viana – A Lenda dos Corações de Ouro”",
-    "url": "https://radioafifense.pt/luis-nobre-convida-ministra-da-cultura-a-assistir-a-sessao-especial-do-filme-viana-a-lenda-dos-coracoes-de-ouro/",
-    "published": "2026-11-27T19:04Z",
-    "source": "Rádio Afifense",
-    "source_site": "https://radioafifense.pt/",
-    "feed": "https://radioafifense.pt/feed/",
-    "read_at": "2026-11-29T18:25:59Z",
+    "read_at": "2026-11-30T07:26:09Z",
     "mentions_place": false,
     "date": "2026-11-27"
    }

@@ -5,7 +5,7 @@
  "kind": "city",
  "parent": "portugal",
  "status": "live",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "by": "place.braga@PrompTugal.dinis",
  "mandate": "PrompTugal.news Braga: AI and technology in Braga, a university and industry city whose centre of gravity is the University of Minho, the nanotechnology laboratory INL, company R&D centres and the Startup Braga hub, and what reaches Braga from the Minho, Portugal and the world. Independent; every fact sourced.",
  "gravity": {
@@ -640,37 +640,147 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-29T18:38Z",
+  "read_at": "2026-11-30T07:37Z",
   "by": "place.braga@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "Braga: Pedro Lima ‘engoliu’ os anos 90 e fez de “1994” ponto de partida para novo álbum",
-   "url": "https://ominho.pt/braga-pedro-lima-engoliu-os-anos-90-e-fez-de-1994-ponto-de-partida-para-novo-album/",
-   "source": "O MINHO",
-   "date": "2026-11-29",
-   "read_at": "2026-11-29T18:26:28Z",
+   "title": "Desemprego desce no distrito de Braga em outubro, mas sobe em Esposende, Terras de Bouro e Vieira do Minho",
+   "url": "https://pressnet.pt/2026/11/30/desemprego-desce-no-distrito-de-braga-em-outubro-mas-sobe-em-esposende-terras-de-bouro-e-vieira-do-minho/",
+   "source": "Pressnet",
+   "date": "2026-11-30",
+   "read_at": "2026-11-30T07:26:40Z",
    "names_place": true
   },
   "items": [
    {
-    "title": "Milhares marcham em Lisboa em solidariedade com o povo palestiniano",
-    "url": "https://pressnet.pt/2026/11/29/milhares-marcham-em-lisboa-em-solidariedade-com-o-povo-palestiniano/",
-    "published": "2026-11-29T18:25Z",
+    "title": "Trabalhadores da saúde e não docentes em greve nacional esta segunda-feira",
+    "url": "https://pressnet.pt/2026/11/30/trabalhadores-da-saude-e-nao-docentes-em-greve-nacional-esta-segunda-feira/",
+    "published": "2026-11-30T07:24Z",
     "source": "Pressnet",
     "source_site": "https://www.pressnet.pt",
     "feed": "https://www.pressnet.pt/feed/",
-    "read_at": "2026-11-29T18:26:31Z",
+    "read_at": "2026-11-30T07:26:40Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Desemprego desce no distrito de Braga em outubro, mas sobe em Esposende, Terras de Bouro e Vieira do Minho",
+    "url": "https://pressnet.pt/2026/11/30/desemprego-desce-no-distrito-de-braga-em-outubro-mas-sobe-em-esposende-terras-de-bouro-e-vieira-do-minho/",
+    "published": "2026-11-30T07:24Z",
+    "source": "Pressnet",
+    "source_site": "https://www.pressnet.pt",
+    "feed": "https://www.pressnet.pt/feed/",
+    "read_at": "2026-11-30T07:26:40Z",
+    "mentions_place": true,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Ventura garante que não mexe na lei do aborto nem no casamento entre pessoas do mesmo sexo",
+    "url": "https://pressnet.pt/2026/11/30/ventura-garante-que-nao-mexe-na-lei-do-aborto-nem-no-casamento-entre-pessoas-do-mesmo-sexo/",
+    "published": "2026-11-30T00:25Z",
+    "source": "Pressnet",
+    "source_site": "https://www.pressnet.pt",
+    "feed": "https://www.pressnet.pt/feed/",
+    "read_at": "2026-11-30T07:26:40Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Montenegro, Costa, Von der Leyen e Trump reagem à vitória do PP nas eleições em Espanha",
+    "url": "https://pressnet.pt/2026/11/30/montenegro-costa-von-der-leyen-e-trump-reagem-a-vitoria-do-pp-nas-eleicoes-em-espanha/",
+    "published": "2026-11-30T00:25Z",
+    "source": "Pressnet",
+    "source_site": "https://www.pressnet.pt",
+    "feed": "https://www.pressnet.pt/feed/",
+    "read_at": "2026-11-30T07:26:40Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Famalicão: Carro totalmente destruído na A7 por incêndio",
+    "url": "https://cidadehoje.sapo.pt/famalicao-carro-totalmente-destruido-na-a7-por-incendio/",
+    "published": "2026-11-30T00:05Z",
+    "source": "Cidade Hoje",
+    "source_site": "https://www.cidadehoje.pt/",
+    "feed": "https://cidadehoje.sapo.pt/feed/",
+    "read_at": "2026-11-30T07:26:35Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Relatora da ONU critica “israelização da democracia” num evento no México",
+    "url": "https://pressnet.pt/2026/11/29/relatora-da-onu-critica-israelizacao-da-democracia-num-evento-no-mexico/",
+    "published": "2026-11-29T23:24Z",
+    "source": "Pressnet",
+    "source_site": "https://www.pressnet.pt",
+    "feed": "https://www.pressnet.pt/feed/",
+    "read_at": "2026-11-30T07:26:40Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
    {
-    "title": "Câmara de Lisboa diz que deu acolhimento aos sem-abrigo da acampada dos Restauradores",
-    "url": "https://pressnet.pt/2026/11/29/camara-de-lisboa-diz-que-deu-acolhimento-aos-sem-abrigo-da-acampada-dos-restauradores/",
-    "published": "2026-11-29T18:25Z",
+    "title": "Audi põe fim à produção do A8 ao fim de 32 anos",
+    "url": "https://pressnet.pt/2026/11/29/audi-poe-fim-a-producao-do-a8-ao-fim-de-32-anos/",
+    "published": "2026-11-29T23:24Z",
     "source": "Pressnet",
     "source_site": "https://www.pressnet.pt",
     "feed": "https://www.pressnet.pt/feed/",
-    "read_at": "2026-11-29T18:26:31Z",
+    "read_at": "2026-11-30T07:26:40Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Maria Fernanda de 90 anos cuida de uma capelinha de Nossa Senhora há 38 anos em Braga",
+    "url": "https://bragatv.pt/maria-fernanda-de-90-anos-cuida-de-uma-capelinha-de-nossa-senhora-ha-38-anos-em-braga/",
+    "published": "2026-11-29T21:45Z",
+    "source": "Braga TV",
+    "source_site": "https://bragatv.pt/",
+    "feed": "https://bragatv.pt/feed/",
+    "read_at": "2026-11-30T07:26:31Z",
+    "mentions_place": true,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Gil Vicente goleia Estoril Praia e sobe ao quinto lugar",
+    "url": "https://bragatv.pt/gil-vicente-goleia-estoril-praia-e-sobe-ao-quinto-lugar/",
+    "published": "2026-11-29T21:28Z",
+    "source": "Braga TV",
+    "source_site": "https://bragatv.pt/",
+    "feed": "https://bragatv.pt/feed/",
+    "read_at": "2026-11-30T07:26:31Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "“Demos uma demonstração da nossa capacidade”",
+    "url": "https://ominho.pt/demos-uma-demonstracao-da-nossa-capacidade/",
+    "published": "2026-11-29T21:10Z",
+    "source": "O MINHO",
+    "source_site": "https://ominho.pt/",
+    "feed": "https://ominho.pt/feed/",
+    "read_at": "2026-11-30T07:26:37Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Gil Vicente vence Estoril com goleada em Barcelos",
+    "url": "https://ominho.pt/gil-vicente-vence-estoril-com-goleada-em-barcelos/",
+    "published": "2026-11-29T19:53Z",
+    "source": "O MINHO",
+    "source_site": "https://ominho.pt/",
+    "feed": "https://ominho.pt/feed/",
+    "read_at": "2026-11-30T07:26:37Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "NaTal Vila de Ponte de Lima 2026 convida a viver a magia do Natal",
+    "url": "https://terrasdohomem.pt/2026/11/29/natal-vila-de-ponte-de-lima-2026-convida-a-viver-a-magia-do-natal/",
+    "published": "2026-11-29T19:40Z",
+    "source": "Terras do Homem",
+    "source_site": "https://www.terrasdohomem.pt",
+    "feed": "https://www.terrasdohomem.pt/feed/",
+    "read_at": "2026-11-30T07:26:55Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -681,7 +791,7 @@
     "source": "O MINHO",
     "source_site": "https://ominho.pt/",
     "feed": "https://ominho.pt/feed/",
-    "read_at": "2026-11-29T18:26:28Z",
+    "read_at": "2026-11-30T07:26:37Z",
     "mentions_place": true,
     "date": "2026-11-29"
    },
@@ -692,7 +802,7 @@
     "source": "O MINHO",
     "source_site": "https://ominho.pt/",
     "feed": "https://ominho.pt/feed/",
-    "read_at": "2026-11-29T18:26:28Z",
+    "read_at": "2026-11-30T07:26:37Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -703,29 +813,7 @@
     "source": "O MINHO",
     "source_site": "https://ominho.pt/",
     "feed": "https://ominho.pt/feed/",
-    "read_at": "2026-11-29T18:26:28Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Louis Vuitton prepara saída do responsável pela operação na China",
-    "url": "https://pressnet.pt/2026/11/29/louis-vuitton-prepara-saida-do-responsavel-pela-operacao-na-china/",
-    "published": "2026-11-29T17:25Z",
-    "source": "Pressnet",
-    "source_site": "https://www.pressnet.pt",
-    "feed": "https://www.pressnet.pt/feed/",
-    "read_at": "2026-11-29T18:26:31Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Nove municípios agravaram o IMI sobre 7.627 imóveis devolutos em 2025",
-    "url": "https://pressnet.pt/2026/11/29/nove-municipios-agravaram-o-imi-sobre-7-627-imoveis-devolutos-em-2025/",
-    "published": "2026-11-29T17:25Z",
-    "source": "Pressnet",
-    "source_site": "https://www.pressnet.pt",
-    "feed": "https://www.pressnet.pt/feed/",
-    "read_at": "2026-11-29T18:26:31Z",
+    "read_at": "2026-11-30T07:26:37Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -736,7 +824,7 @@
     "source": "Braga TV",
     "source_site": "https://bragatv.pt/",
     "feed": "https://bragatv.pt/feed/",
-    "read_at": "2026-11-29T18:26:22Z",
+    "read_at": "2026-11-30T07:26:31Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -747,7 +835,7 @@
     "source": "Cidade Hoje",
     "source_site": "https://www.cidadehoje.pt/",
     "feed": "https://cidadehoje.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:26:26Z",
+    "read_at": "2026-11-30T07:26:35Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -758,7 +846,7 @@
     "source": "Braga TV",
     "source_site": "https://bragatv.pt/",
     "feed": "https://bragatv.pt/feed/",
-    "read_at": "2026-11-29T18:26:22Z",
+    "read_at": "2026-11-30T07:26:31Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -769,7 +857,7 @@
     "source": "Braga TV",
     "source_site": "https://bragatv.pt/",
     "feed": "https://bragatv.pt/feed/",
-    "read_at": "2026-11-29T18:26:22Z",
+    "read_at": "2026-11-30T07:26:31Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -780,18 +868,7 @@
     "source": "O MINHO",
     "source_site": "https://ominho.pt/",
     "feed": "https://ominho.pt/feed/",
-    "read_at": "2026-11-29T18:26:28Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "De Paredes de Coura a Paris: “Podemos todos sair da nossa terra, mas ela nunca sairá de nós”",
-    "url": "https://ominho.pt/de-paredes-de-coura-a-paris-podemos-todos-sair-da-nossa-terra-mas-ela-nunca-saira-de-nos/",
-    "published": "2026-11-29T16:38Z",
-    "source": "O MINHO",
-    "source_site": "https://ominho.pt/",
-    "feed": "https://ominho.pt/feed/",
-    "read_at": "2026-11-29T18:26:28Z",
+    "read_at": "2026-11-30T07:26:37Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -802,62 +879,7 @@
     "source": "Braga TV",
     "source_site": "https://bragatv.pt/",
     "feed": "https://bragatv.pt/feed/",
-    "read_at": "2026-11-29T18:26:22Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Braga: Tribunal lê sentença de três homens que roubaram 52 mil euros de horas extraordinárias numa empresa",
-    "url": "https://ominho.pt/braga-tribunal-le-sentenca-de-tres-homens-que-roubaram-52-mil-euros-de-horas-extraordinarias-numa-empresa/",
-    "published": "2026-11-29T16:29Z",
-    "source": "O MINHO",
-    "source_site": "https://ominho.pt/",
-    "feed": "https://ominho.pt/feed/",
-    "read_at": "2026-11-29T18:26:28Z",
-    "mentions_place": true,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Ministro da Educação inaugura Secundária de Joane e destaca aposta de Famalicão no ensino",
-    "url": "https://bragatv.pt/ministro-da-educacao-inaugura-secundaria-de-joane-e-destaca-aposta-de-famalicao-no-ensino/",
-    "published": "2026-11-29T16:26Z",
-    "source": "Braga TV",
-    "source_site": "https://bragatv.pt/",
-    "feed": "https://bragatv.pt/feed/",
-    "read_at": "2026-11-29T18:26:22Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Governo negoceia com as CCDR a gestão de parte das estradas nacionais",
-    "url": "https://pressnet.pt/2026/11/29/governo-negoceia-com-as-ccdr-a-gestao-de-parte-das-estradas-nacionais/",
-    "published": "2026-11-29T16:25Z",
-    "source": "Pressnet",
-    "source_site": "https://www.pressnet.pt",
-    "feed": "https://www.pressnet.pt/feed/",
-    "read_at": "2026-11-29T18:26:31Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "IL leva ao Parlamento novas regras para a escolha de administradores do SNS",
-    "url": "https://pressnet.pt/2026/11/29/il-leva-ao-parlamento-novas-regras-para-a-escolha-de-administradores-do-sns/",
-    "published": "2026-11-29T16:25Z",
-    "source": "Pressnet",
-    "source_site": "https://www.pressnet.pt",
-    "feed": "https://www.pressnet.pt/feed/",
-    "read_at": "2026-11-29T18:26:31Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Famalicão recebe curso para árbitros de boccia sénior",
-    "url": "https://bragatv.pt/famalicao-recebe-curso-para-arbitros-de-boccia-senior/",
-    "published": "2026-11-29T16:19Z",
-    "source": "Braga TV",
-    "source_site": "https://bragatv.pt/",
-    "feed": "https://bragatv.pt/feed/",
-    "read_at": "2026-11-29T18:26:22Z",
+    "read_at": "2026-11-30T07:26:31Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -868,7 +890,7 @@
     "source": "Cidade Hoje",
     "source_site": "https://www.cidadehoje.pt/",
     "feed": "https://cidadehoje.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:26:26Z",
+    "read_at": "2026-11-30T07:26:35Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -879,7 +901,7 @@
     "source": "Terras do Homem",
     "source_site": "https://www.terrasdohomem.pt",
     "feed": "https://www.terrasdohomem.pt/feed/",
-    "read_at": "2026-11-29T18:26:46Z",
+    "read_at": "2026-11-30T07:26:55Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -890,7 +912,7 @@
     "source": "Cidade Hoje",
     "source_site": "https://www.cidadehoje.pt/",
     "feed": "https://cidadehoje.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:26:26Z",
+    "read_at": "2026-11-30T07:26:35Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -901,7 +923,7 @@
     "source": "Cidade Hoje",
     "source_site": "https://www.cidadehoje.pt/",
     "feed": "https://cidadehoje.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:26:26Z",
+    "read_at": "2026-11-30T07:26:35Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -912,7 +934,7 @@
     "source": "Terras do Homem",
     "source_site": "https://www.terrasdohomem.pt",
     "feed": "https://www.terrasdohomem.pt/feed/",
-    "read_at": "2026-11-29T18:26:46Z",
+    "read_at": "2026-11-30T07:26:55Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -923,18 +945,7 @@
     "source": "Cidade Hoje",
     "source_site": "https://www.cidadehoje.pt/",
     "feed": "https://cidadehoje.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:26:26Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Famalicão: FAC continua invicto e na frente da classificação",
-    "url": "https://cidadehoje.sapo.pt/famalicao-fac-continua-invicto-e-na-frente-da-classificacao/",
-    "published": "2026-11-29T14:21Z",
-    "source": "Cidade Hoje",
-    "source_site": "https://www.cidadehoje.pt/",
-    "feed": "https://cidadehoje.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:26:26Z",
+    "read_at": "2026-11-30T07:26:35Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -945,7 +956,7 @@
     "source": "Terras do Homem",
     "source_site": "https://www.terrasdohomem.pt",
     "feed": "https://www.terrasdohomem.pt/feed/",
-    "read_at": "2026-11-29T18:26:46Z",
+    "read_at": "2026-11-30T07:26:55Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -956,7 +967,7 @@
     "source": "Terras do Homem",
     "source_site": "https://www.terrasdohomem.pt",
     "feed": "https://www.terrasdohomem.pt/feed/",
-    "read_at": "2026-11-29T18:26:46Z",
+    "read_at": "2026-11-30T07:26:55Z",
     "mentions_place": true,
     "date": "2026-11-29"
    },
@@ -967,18 +978,7 @@
     "source": "Terras do Homem",
     "source_site": "https://www.terrasdohomem.pt",
     "feed": "https://www.terrasdohomem.pt/feed/",
-    "read_at": "2026-11-29T18:26:46Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Cancro das vias biliares: O cancro silencioso de que ninguém fala",
-    "url": "https://terrasdohomem.pt/2026/11/29/cancro-das-vias-biliares-o-cancro-silencioso-de-que-ninguem-fala/",
-    "published": "2026-11-29T08:57Z",
-    "source": "Terras do Homem",
-    "source_site": "https://www.terrasdohomem.pt",
-    "feed": "https://www.terrasdohomem.pt/feed/",
-    "read_at": "2026-11-29T18:26:46Z",
+    "read_at": "2026-11-30T07:26:55Z",
     "mentions_place": false,
     "date": "2026-11-29"
    }

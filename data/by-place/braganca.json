@@ -5,7 +5,7 @@
  "kind": "city",
  "parent": "portugal",
  "status": "live",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "by": "place.braganca@PrompTugal.dinis",
  "mandate": "PrompTugal.news Bragança: AI and technology in Bragança, a northeastern district capital whose centre of gravity is its polytechnic and its science park, Brigantia EcoPark, and what reaches Bragança from Portugal, Europe and the world. Independent; every fact sourced.",
  "gravity": {
@@ -580,7 +580,7 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-29T18:38Z",
+  "read_at": "2026-11-30T07:37Z",
   "by": "place.braganca@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
@@ -588,7 +588,7 @@
    "url": "https://www.universidade.fm/efeitos-secundarios-manuela-tender-28-novembro/",
    "source": "Universidade FM",
    "date": "2026-11-28",
-   "read_at": "2026-11-29T18:25:50Z",
+   "read_at": "2026-11-30T07:25:58Z",
    "names_place": false
   },
   "items": [
@@ -599,7 +599,7 @@
     "source": "Universidade FM",
     "source_site": "https://www.universidade.fm/",
     "feed": "https://www.universidade.fm/feed/",
-    "read_at": "2026-11-29T18:25:50Z",
+    "read_at": "2026-11-30T07:25:58Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -610,7 +610,7 @@
     "source": "Universidade FM",
     "source_site": "https://www.universidade.fm/",
     "feed": "https://www.universidade.fm/feed/",
-    "read_at": "2026-11-29T18:25:50Z",
+    "read_at": "2026-11-30T07:25:58Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -621,7 +621,7 @@
     "source": "Universidade FM",
     "source_site": "https://www.universidade.fm/",
     "feed": "https://www.universidade.fm/feed/",
-    "read_at": "2026-11-29T18:25:50Z",
+    "read_at": "2026-11-30T07:25:58Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -632,7 +632,7 @@
     "source": "Universidade FM",
     "source_site": "https://www.universidade.fm/",
     "feed": "https://www.universidade.fm/feed/",
-    "read_at": "2026-11-29T18:25:50Z",
+    "read_at": "2026-11-30T07:25:58Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -643,7 +643,7 @@
     "source": "Universidade FM",
     "source_site": "https://www.universidade.fm/",
     "feed": "https://www.universidade.fm/feed/",
-    "read_at": "2026-11-29T18:25:50Z",
+    "read_at": "2026-11-30T07:25:58Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -654,7 +654,7 @@
     "source": "Universidade FM",
     "source_site": "https://www.universidade.fm/",
     "feed": "https://www.universidade.fm/feed/",
-    "read_at": "2026-11-29T18:25:50Z",
+    "read_at": "2026-11-30T07:25:58Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -665,7 +665,7 @@
     "source": "A Voz de Bragança",
     "source_site": "https://avozdebraganca.sapo.pt/",
     "feed": "https://avozdebraganca.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:25:46Z",
+    "read_at": "2026-11-30T07:25:55Z",
     "mentions_place": true,
     "date": null
    },
@@ -676,7 +676,7 @@
     "source": "A Voz de Bragança",
     "source_site": "https://avozdebraganca.sapo.pt/",
     "feed": "https://avozdebraganca.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:25:46Z",
+    "read_at": "2026-11-30T07:25:55Z",
     "mentions_place": true,
     "date": null
    },
@@ -687,7 +687,7 @@
     "source": "A Voz de Bragança",
     "source_site": "https://avozdebraganca.sapo.pt/",
     "feed": "https://avozdebraganca.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:25:46Z",
+    "read_at": "2026-11-30T07:25:55Z",
     "mentions_place": true,
     "date": null
    },
@@ -698,7 +698,7 @@
     "source": "A Voz de Bragança",
     "source_site": "https://avozdebraganca.sapo.pt/",
     "feed": "https://avozdebraganca.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:25:46Z",
+    "read_at": "2026-11-30T07:25:55Z",
     "mentions_place": false,
     "date": null
    },
@@ -709,7 +709,7 @@
     "source": "A Voz de Bragança",
     "source_site": "https://avozdebraganca.sapo.pt/",
     "feed": "https://avozdebraganca.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:25:46Z",
+    "read_at": "2026-11-30T07:25:55Z",
     "mentions_place": true,
     "date": null
    },
@@ -720,7 +720,7 @@
     "source": "A Voz de Bragança",
     "source_site": "https://avozdebraganca.sapo.pt/",
     "feed": "https://avozdebraganca.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:25:46Z",
+    "read_at": "2026-11-30T07:25:55Z",
     "mentions_place": false,
     "date": null
    }

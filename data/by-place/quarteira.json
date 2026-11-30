@@ -5,7 +5,7 @@
  "kind": "city",
  "parent": "loule",
  "status": "live",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "by": "place.quarteira@PrompTugal.dinis",
  "mandate": "PrompTugal.news Quarteira: AI and technology in Quarteira, a beach and golf city whose parish holds Vilamoura, and what reaches Quarteira from Loulé, the Algarve, Portugal and the world. Independent; every fact sourced.",
  "gravity": {
@@ -384,18 +384,51 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-29T18:38Z",
+  "read_at": "2026-11-30T07:37Z",
   "by": "place.quarteira@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "Tem uma espada-de-são-jorge em casa? O truque do garfo ajuda a perceber se já precisa de água",
-   "url": "https://postal.pt/vida-lazer/tem-uma-espada-de-sao-jorge-em-casa-o-truque-do-garfo-ajuda-a-perceber-se-ja-precisa-de-agua/",
+   "title": "Ninpo Team de Olhão conquista Taça de Portugal de Kempo pelo segundo ano consecutivo",
+   "url": "https://postal.pt/algarve/ninpo-team-de-olhao-conquista-taca-de-portugal-de-kempo-pelo-segundo-ano-consecutivo/",
    "source": "Postal do Algarve",
-   "date": "2026-11-29",
-   "read_at": "2026-11-29T18:24:49Z",
+   "date": "2026-11-30",
+   "read_at": "2026-11-30T07:25:00Z",
    "names_place": false
   },
   "items": [
+   {
+    "title": "Ninpo Team de Olhão conquista Taça de Portugal de Kempo pelo segundo ano consecutivo",
+    "url": "https://postal.pt/algarve/ninpo-team-de-olhao-conquista-taca-de-portugal-de-kempo-pelo-segundo-ano-consecutivo/",
+    "published": "2026-11-30T07:00Z",
+    "source": "Postal do Algarve",
+    "source_site": "https://postal.pt/",
+    "feed": "https://postal.pt/feed/",
+    "read_at": "2026-11-30T07:25:00Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Esqueça a primavera: estas plantas dão cor ao seu jardim mesmo nos meses mais frios do ano",
+    "url": "https://postal.pt/vida-lazer/esqueca-a-primavera-estas-plantas-dao-cor-ao-seu-jardim-mesmo-nos-meses-mais-frios-do-ano/",
+    "published": "2026-11-29T20:20Z",
+    "source": "Postal do Algarve",
+    "source_site": "https://postal.pt/",
+    "feed": "https://postal.pt/feed/",
+    "read_at": "2026-11-30T07:25:00Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Faro é o segundo distrito do país com mais mulheres vítimas de crime apoiadas pela APAV: 184 tinham 65 ou mais anos",
+    "url": "https://postal.pt/algarve/faro-e-o-segundo-distrito-do-pais-com-mais-mulheres-vitimas-de-crime-apoiadas-pela-apav-184-tinham-65-ou-mais-anos/",
+    "published": "2026-11-29T19:40Z",
+    "source": "Postal do Algarve",
+    "source_site": "https://postal.pt/",
+    "feed": "https://postal.pt/feed/",
+    "read_at": "2026-11-30T07:25:00Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
    {
     "title": "Tem uma espada-de-são-jorge em casa? O truque do garfo ajuda a perceber se já precisa de água",
     "url": "https://postal.pt/vida-lazer/tem-uma-espada-de-sao-jorge-em-casa-o-truque-do-garfo-ajuda-a-perceber-se-ja-precisa-de-agua/",
@@ -403,7 +436,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/feed/",
-    "read_at": "2026-11-29T18:24:49Z",
+    "read_at": "2026-11-30T07:25:00Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -414,7 +447,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/feed/",
-    "read_at": "2026-11-29T18:24:49Z",
+    "read_at": "2026-11-30T07:25:00Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -425,40 +458,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/feed/",
-    "read_at": "2026-11-29T18:24:49Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Projeto nascido em Loulé já envolveu mais de 7.900 alunos no debate europeu",
-    "url": "https://postal.pt/politica/projeto-nascido-em-loule-ja-envolveu-mais-de-7-900-alunos-no-debate-europeu/",
-    "published": "2026-11-29T15:22Z",
-    "source": "Postal do Algarve",
-    "source_site": "https://postal.pt/",
-    "feed": "https://postal.pt/feed/",
-    "read_at": "2026-11-29T18:24:49Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Loulé lança plataforma digital para facilitar o acesso ao voluntariado",
-    "url": "https://postal.pt/algarve/loule-lanca-plataforma-digital-para-facilitar-o-acesso-ao-voluntariado/",
-    "published": "2026-11-29T12:45Z",
-    "source": "Postal do Algarve",
-    "source_site": "https://postal.pt/",
-    "feed": "https://postal.pt/feed/",
-    "read_at": "2026-11-29T18:24:49Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "José Costa e Andreia Vicente vencem o ALUT de 308 quilómetros",
-    "url": "https://postal.pt/algarve/jose-costa-e-andreia-vicente-vencem-o-alut-de-308-quilometros/",
-    "published": "2026-11-29T12:15Z",
-    "source": "Postal do Algarve",
-    "source_site": "https://postal.pt/",
-    "feed": "https://postal.pt/feed/",
-    "read_at": "2026-11-29T18:24:49Z",
+    "read_at": "2026-11-30T07:25:00Z",
     "mentions_place": false,
     "date": "2026-11-29"
    }

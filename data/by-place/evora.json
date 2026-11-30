@@ -5,7 +5,7 @@
  "kind": "city",
  "parent": "portugal",
  "status": "live",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "by": "place.evora@PrompTugal.dinis",
  "mandate": "PrompTugal.news Évora: AI and technology in Évora, a university city in the Alentejo whose centre of gravity is the Universidade de Évora, the PACT science park and the public hospital, and what reaches Évora from the Alentejo, Portugal and the world. Independent. Every fact sourced.",
  "gravity": {
@@ -471,82 +471,126 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-29T18:39Z",
+  "read_at": "2026-11-30T07:38Z",
   "by": "place.evora@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "Em Évora, Ordem dos Biólogos defende equipas permanentes nos municípios e novas medidas ambientais",
-   "url": "https://odigital.sapo.pt/carta-evora-2026-ordem-biologos-cinco-compromissos/",
+   "title": "Banco Alimentar recolheu 36,5 toneladas de alimentos no distrito de Évora",
+   "url": "https://odigital.sapo.pt/banco-alimentar-evora-recolha-alimentos-novembro-2026/",
    "source": "ODigital",
    "date": "2026-11-29",
-   "read_at": "2026-11-29T18:29:17Z",
+   "read_at": "2026-11-30T07:29:27Z",
    "names_place": true
   },
   "items": [
    {
-    "title": "Vila Viçosa: Inês cresceu com a Callipole em casa e tornou-se a primeira mulher na direção-adjunta",
-    "url": "https://odigital.sapo.pt/ines-borroes-direcao-callipole-mulher/",
-    "published": "2026-11-29T18:19Z",
+    "title": "Novos equipamentos de saúde e infância em Vila Nova de Milfontes",
+    "url": "https://correioalentejo.com/novos-equipamentos-de-saude-e-infancia-em-vila-nova-de-milfontes/",
+    "published": "2026-11-30T00:00Z",
+    "source": "Correio Alentejo",
+    "source_site": "https://correioalentejo.com/",
+    "feed": "https://correioalentejo.com/feed/",
+    "read_at": "2026-11-30T07:29:23Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Ourique premiou mérito escolar dos alunos do concelho",
+    "url": "https://correioalentejo.com/ourique-premiou-merito-escolar-dos-alunos-do-concelho/",
+    "published": "2026-11-30T00:00Z",
+    "source": "Correio Alentejo",
+    "source_site": "https://correioalentejo.com/",
+    "feed": "https://correioalentejo.com/feed/",
+    "read_at": "2026-11-30T07:29:23Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "PS assinala Dia Internacional para a Eliminação da Violência contra as Mulheres",
+    "url": "https://correioalentejo.com/ps-assinala-dia-internacional-para-a-eliminacao-da-violencia-contra-as-mulheres/",
+    "published": "2026-11-30T00:00Z",
+    "source": "Correio Alentejo",
+    "source_site": "https://correioalentejo.com/",
+    "feed": "https://correioalentejo.com/feed/",
+    "read_at": "2026-11-30T07:29:23Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Presidente da República lamenta a morte do presidente da EDIA, José Pedro Salema",
+    "url": "https://odigital.sapo.pt/antonio-jose-seguro-lamenta-morte-jose-pedro-salema/",
+    "published": "2026-11-29T23:29Z",
     "source": "ODigital",
     "source_site": "https://odigital.sapo.pt/",
     "feed": "https://odigital.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:29:17Z",
+    "read_at": "2026-11-30T07:29:27Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
    {
-    "title": "Vila Viçosa apresenta novo número da Callipole dedicado à padroeira de Portugal (c/fotos)",
-    "url": "https://odigital.sapo.pt/vila-vicosa-callipole-numero-32-padroeira-portugal/",
-    "published": "2026-11-29T17:59Z",
+    "title": "«Partiu cedo, demasiado cedo». Ministro da Agricultura recorda José Pedro Salema e apela à continuidade do seu trabalho",
+    "url": "https://odigital.sapo.pt/ministro-agricultura-homenagem-jose-pedro-salema-edia/",
+    "published": "2026-11-29T23:19Z",
     "source": "ODigital",
     "source_site": "https://odigital.sapo.pt/",
     "feed": "https://odigital.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:29:17Z",
+    "read_at": "2026-11-30T07:29:27Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
    {
-    "title": "Comporta vai ter novo empreendimento turístico de 50 milhões de euros com 66 moradias",
-    "url": "https://odigital.sapo.pt/comporta-novo-empreendimento-turistico-50-milhoes-euros/",
-    "published": "2026-11-29T17:00Z",
+    "title": "EDIA recorda José Pedro Salema e destaca o seu «legado de inegável importância para a região e para o país»",
+    "url": "https://odigital.sapo.pt/edia-pesar-morte-jose-pedro-salema/",
+    "published": "2026-11-29T23:09Z",
     "source": "ODigital",
     "source_site": "https://odigital.sapo.pt/",
     "feed": "https://odigital.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:29:17Z",
+    "read_at": "2026-11-30T07:29:27Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
    {
-    "title": "Há um novo movimento no Alentejo que quer defender toda a rede ferroviária",
-    "url": "https://odigital.sapo.pt/movimento-alentejo-nos-carris-ferrovia/",
-    "published": "2026-11-29T16:00Z",
+    "title": "Fronteira vai receber mais de 330 pilotos nas 24 Horas TT com inscrições esgotadas",
+    "url": "https://odigital.sapo.pt/24-horas-tt-fronteira-2026-inscricoes-esgotadas/",
+    "published": "2026-11-29T23:00Z",
     "source": "ODigital",
     "source_site": "https://odigital.sapo.pt/",
     "feed": "https://odigital.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:29:17Z",
+    "read_at": "2026-11-30T07:29:27Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
    {
-    "title": "ODigital.pt lança página de ocorrências da Proteção Civil no Alentejo",
-    "url": "https://odigital.sapo.pt/odigital-lanca-pagina-ocorrencias-alentejo/",
-    "published": "2026-11-29T15:29Z",
+    "title": "Banco Alimentar recolheu 36,5 toneladas de alimentos no distrito de Évora",
+    "url": "https://odigital.sapo.pt/banco-alimentar-evora-recolha-alimentos-novembro-2026/",
+    "published": "2026-11-29T22:52Z",
     "source": "ODigital",
     "source_site": "https://odigital.sapo.pt/",
     "feed": "https://odigital.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:29:17Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Em Évora, Ordem dos Biólogos defende equipas permanentes nos municípios e novas medidas ambientais",
-    "url": "https://odigital.sapo.pt/carta-evora-2026-ordem-biologos-cinco-compromissos/",
-    "published": "2026-11-29T15:00Z",
-    "source": "ODigital",
-    "source_site": "https://odigital.sapo.pt/",
-    "feed": "https://odigital.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:29:17Z",
+    "read_at": "2026-11-30T07:29:27Z",
     "mentions_place": true,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Dark Sky Alqueva volta a conquistar prémio de melhor experiência de turismo responsável na Europa",
+    "url": "https://odigital.sapo.pt/dark-sky-alqueva-premio-turismo-responsavel-2026/",
+    "published": "2026-11-29T22:10Z",
+    "source": "ODigital",
+    "source_site": "https://odigital.sapo.pt/",
+    "feed": "https://odigital.sapo.pt/feed/",
+    "read_at": "2026-11-30T07:29:27Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Morreu José Pedro Salema, presidente da EDIA, aos 53 anos",
+    "url": "https://www.tribunaalentejo.pt/artigos/morreu-jose-pedro-salema-presidente-da-edia-aos-53-anos",
+    "published": "2026-11-29T20:42Z",
+    "source": "Tribuna Alentejo",
+    "source_site": "https://www.tribunaalentejo.pt/",
+    "feed": "https://www.tribunaalentejo.pt/feed/",
+    "read_at": "2026-11-30T07:29:35Z",
+    "mentions_place": false,
     "date": "2026-11-29"
    },
    {
@@ -556,7 +600,7 @@
     "source": "Tribuna Alentejo",
     "source_site": "https://www.tribunaalentejo.pt/",
     "feed": "https://www.tribunaalentejo.pt/feed/",
-    "read_at": "2026-11-29T18:29:27Z",
+    "read_at": "2026-11-30T07:29:35Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -567,7 +611,7 @@
     "source": "Perspetiva",
     "source_site": "https://www.perspetiva.com/",
     "feed": "https://www.perspetiva.com/feed/",
-    "read_at": "2026-11-29T18:29:20Z",
+    "read_at": "2026-11-30T07:29:30Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -578,7 +622,7 @@
     "source": "Tribuna Alentejo",
     "source_site": "https://www.tribunaalentejo.pt/",
     "feed": "https://www.tribunaalentejo.pt/feed/",
-    "read_at": "2026-11-29T18:29:27Z",
+    "read_at": "2026-11-30T07:29:35Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -589,7 +633,7 @@
     "source": "Tribuna Alentejo",
     "source_site": "https://www.tribunaalentejo.pt/",
     "feed": "https://www.tribunaalentejo.pt/feed/",
-    "read_at": "2026-11-29T18:29:27Z",
+    "read_at": "2026-11-30T07:29:35Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -600,7 +644,7 @@
     "source": "Tribuna Alentejo",
     "source_site": "https://www.tribunaalentejo.pt/",
     "feed": "https://www.tribunaalentejo.pt/feed/",
-    "read_at": "2026-11-29T18:29:27Z",
+    "read_at": "2026-11-30T07:29:35Z",
     "mentions_place": true,
     "date": "2026-11-29"
    },
@@ -611,7 +655,7 @@
     "source": "Tribuna Alentejo",
     "source_site": "https://www.tribunaalentejo.pt/",
     "feed": "https://www.tribunaalentejo.pt/feed/",
-    "read_at": "2026-11-29T18:29:27Z",
+    "read_at": "2026-11-30T07:29:35Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -622,7 +666,7 @@
     "source": "TDS (Televisão do Sul)",
     "source_site": "https://televisaodosul.pt/",
     "feed": "https://televisaodosul.pt/feed/",
-    "read_at": "2026-11-29T18:29:21Z",
+    "read_at": "2026-11-30T07:29:32Z",
     "mentions_place": true,
     "date": "2026-11-28"
    },
@@ -633,7 +677,7 @@
     "source": "TDS (Televisão do Sul)",
     "source_site": "https://televisaodosul.pt/",
     "feed": "https://televisaodosul.pt/feed/",
-    "read_at": "2026-11-29T18:29:21Z",
+    "read_at": "2026-11-30T07:29:32Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -644,7 +688,7 @@
     "source": "TDS (Televisão do Sul)",
     "source_site": "https://televisaodosul.pt/",
     "feed": "https://televisaodosul.pt/feed/",
-    "read_at": "2026-11-29T18:29:21Z",
+    "read_at": "2026-11-30T07:29:32Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -655,7 +699,7 @@
     "source": "TDS (Televisão do Sul)",
     "source_site": "https://televisaodosul.pt/",
     "feed": "https://televisaodosul.pt/feed/",
-    "read_at": "2026-11-29T18:29:21Z",
+    "read_at": "2026-11-30T07:29:32Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -666,7 +710,7 @@
     "source": "TDS (Televisão do Sul)",
     "source_site": "https://televisaodosul.pt/",
     "feed": "https://televisaodosul.pt/feed/",
-    "read_at": "2026-11-29T18:29:21Z",
+    "read_at": "2026-11-30T07:29:32Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -677,18 +721,7 @@
     "source": "TDS (Televisão do Sul)",
     "source_site": "https://televisaodosul.pt/",
     "feed": "https://televisaodosul.pt/feed/",
-    "read_at": "2026-11-29T18:29:21Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Movimento «Alentejo nos Carris» reivindica mais comboios na região",
-    "url": "https://www.tribunaalentejo.pt/artigos/movimento-alentejo-nos-carris-reivindica-mais-comboios-na-regiao",
-    "published": "2026-11-28T16:08Z",
-    "source": "Tribuna Alentejo",
-    "source_site": "https://www.tribunaalentejo.pt/",
-    "feed": "https://www.tribunaalentejo.pt/feed/",
-    "read_at": "2026-11-29T18:29:27Z",
+    "read_at": "2026-11-30T07:29:32Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -699,7 +732,7 @@
     "source": "Perspetiva",
     "source_site": "https://www.perspetiva.com/",
     "feed": "https://www.perspetiva.com/feed/",
-    "read_at": "2026-11-29T18:29:20Z",
+    "read_at": "2026-11-30T07:29:30Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -710,7 +743,7 @@
     "source": "Perspetiva",
     "source_site": "https://www.perspetiva.com/",
     "feed": "https://www.perspetiva.com/feed/",
-    "read_at": "2026-11-29T18:29:20Z",
+    "read_at": "2026-11-30T07:29:30Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -721,29 +754,7 @@
     "source": "Perspetiva",
     "source_site": "https://www.perspetiva.com/",
     "feed": "https://www.perspetiva.com/feed/",
-    "read_at": "2026-11-29T18:29:20Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Antero Silva divulga “comeres do Alentejo” em novo livro",
-    "url": "https://correioalentejo.com/antero-silva-divulga-comeres-do-alentejo-em-novo-livro/",
-    "published": "2026-11-28T00:00Z",
-    "source": "Correio Alentejo",
-    "source_site": "https://correioalentejo.com/",
-    "feed": "https://correioalentejo.com/feed/",
-    "read_at": "2026-11-29T18:29:12Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Cross dos Cavaleiros em Vale de Santiago no sábado",
-    "url": "https://correioalentejo.com/cross-dos-cavaleiros-em-vale-de-santiago-no-sabado/",
-    "published": "2026-11-28T00:00Z",
-    "source": "Correio Alentejo",
-    "source_site": "https://correioalentejo.com/",
-    "feed": "https://correioalentejo.com/feed/",
-    "read_at": "2026-11-29T18:29:12Z",
+    "read_at": "2026-11-30T07:29:30Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -754,7 +765,29 @@
     "source": "Correio Alentejo",
     "source_site": "https://correioalentejo.com/",
     "feed": "https://correioalentejo.com/feed/",
-    "read_at": "2026-11-29T18:29:12Z",
+    "read_at": "2026-11-30T07:29:23Z",
+    "mentions_place": false,
+    "date": "2026-11-28"
+   },
+   {
+    "title": "Cross dos Cavaleiros em Vale de Santiago no sábado",
+    "url": "https://correioalentejo.com/cross-dos-cavaleiros-em-vale-de-santiago-no-sabado/",
+    "published": "2026-11-28T00:00Z",
+    "source": "Correio Alentejo",
+    "source_site": "https://correioalentejo.com/",
+    "feed": "https://correioalentejo.com/feed/",
+    "read_at": "2026-11-30T07:29:23Z",
+    "mentions_place": false,
+    "date": "2026-11-28"
+   },
+   {
+    "title": "Antero Silva divulga “comeres do Alentejo” em novo livro",
+    "url": "https://correioalentejo.com/antero-silva-divulga-comeres-do-alentejo-em-novo-livro/",
+    "published": "2026-11-28T00:00Z",
+    "source": "Correio Alentejo",
+    "source_site": "https://correioalentejo.com/",
+    "feed": "https://correioalentejo.com/feed/",
+    "read_at": "2026-11-30T07:29:23Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -765,29 +798,7 @@
     "source": "Perspetiva",
     "source_site": "https://www.perspetiva.com/",
     "feed": "https://www.perspetiva.com/feed/",
-    "read_at": "2026-11-29T18:29:20Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Alentejo entre os fundadores da Aliança Internacional de Olivoturismo",
-    "url": "https://correioalentejo.com/alentejo-integra-alianca-internacional-de-olivoturismo/",
-    "published": "2026-11-27T12:34Z",
-    "source": "Correio Alentejo",
-    "source_site": "https://correioalentejo.com/",
-    "feed": "https://correioalentejo.com/feed/",
-    "read_at": "2026-11-29T18:29:12Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Câmara de Castro Verde com orçamento de 23ME para 2027",
-    "url": "https://correioalentejo.com/camara-de-castro-verde-com-orcamento-de-23me-para-2027/",
-    "published": "2026-11-27T12:14Z",
-    "source": "Correio Alentejo",
-    "source_site": "https://correioalentejo.com/",
-    "feed": "https://correioalentejo.com/feed/",
-    "read_at": "2026-11-29T18:29:12Z",
+    "read_at": "2026-11-30T07:29:30Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -798,19 +809,8 @@
     "source": "Diário do Sul",
     "source_site": "https://diariodosul.pt/",
     "feed": "https://diariodosul.pt/feed/",
-    "read_at": "2026-11-29T18:29:14Z",
+    "read_at": "2026-11-30T07:29:25Z",
     "mentions_place": true,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Arronches destaca-se pela solidez financeira e ocupa o terceiro lugar no Alto Alentejo",
-    "url": "https://www.perspetiva.com/regional/arronches-destaca-se-pela-solidez-financeira-e-ocupa-o-terceiro-lugar-no-alto-alentejo",
-    "published": "2026-11-27T11:22Z",
-    "source": "Perspetiva",
-    "source_site": "https://www.perspetiva.com/",
-    "feed": "https://www.perspetiva.com/feed/",
-    "read_at": "2026-11-29T18:29:20Z",
-    "mentions_place": false,
     "date": "2026-11-27"
    }
   ]

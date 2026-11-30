@@ -5,7 +5,7 @@
  "kind": "municipality",
  "parent": "algarve",
  "status": "live",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "by": "place.olhao@PrompTugal.dinis",
  "mandate": "PrompTugal.news Olhão: AI and technology in Olhão, a fishing port and Ria Formosa town where the sea, aquaculture and biotech lead, and what reaches Olhão from the Algarve, Portugal and the world. Independent; every fact sourced.",
  "gravity": {
@@ -572,18 +572,29 @@
  },
  "contacts": [],
  "latest_news": {
-  "read_at": "2026-11-29T18:39:07Z",
+  "read_at": "2026-11-30T07:38:20Z",
   "by": "place.olhao@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "Três professores de Olhão em formação Erasmus+ na Ilha da Reunião",
-   "url": "https://postal.pt/cultura/ensino/tres-professores-de-olhao-em-formacao-erasmus-na-ilha-da-reuniao/",
+   "title": "Ninpo Team de Olhão conquista Taça de Portugal de Kempo pelo segundo ano consecutivo",
+   "url": "https://postal.pt/algarve/ninpo-team-de-olhao-conquista-taca-de-portugal-de-kempo-pelo-segundo-ano-consecutivo/",
    "source": "Postal do Algarve",
-   "date": "2026-11-28",
-   "read_at": "2026-11-29T18:32:40Z",
+   "date": "2026-11-30",
+   "read_at": "2026-11-30T07:25:00Z",
    "names_place": true
   },
   "items": [
+   {
+    "title": "Ninpo Team de Olhão conquista Taça de Portugal de Kempo pelo segundo ano consecutivo",
+    "url": "https://postal.pt/algarve/ninpo-team-de-olhao-conquista-taca-de-portugal-de-kempo-pelo-segundo-ano-consecutivo/",
+    "published": "2026-11-30T07:00Z",
+    "source": "Postal do Algarve",
+    "source_site": "https://postal.pt/",
+    "feed": "https://postal.pt/feed/",
+    "read_at": "2026-11-30T07:25:00Z",
+    "mentions_place": true,
+    "date": "2026-11-30"
+   },
    {
     "title": "Três professores de Olhão em formação Erasmus+ na Ilha da Reunião",
     "url": "https://postal.pt/cultura/ensino/tres-professores-de-olhao-em-formacao-erasmus-na-ilha-da-reuniao/",
@@ -592,7 +603,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Olhão&feed=rss2",
-    "read_at": "2026-11-29T18:32:40Z",
+    "read_at": "2026-11-30T07:32:36Z",
     "mentions_place": true
    },
    {
@@ -603,7 +614,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Olhão&feed=rss2",
-    "read_at": "2026-11-29T18:32:40Z",
+    "read_at": "2026-11-30T07:32:36Z",
     "mentions_place": true
    },
    {
@@ -614,7 +625,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Olhão&feed=rss2",
-    "read_at": "2026-11-29T18:32:34Z",
+    "read_at": "2026-11-30T07:32:29Z",
     "mentions_place": true
    },
    {
@@ -625,7 +636,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Olhão&feed=rss2",
-    "read_at": "2026-11-29T18:32:34Z",
+    "read_at": "2026-11-30T07:32:29Z",
     "mentions_place": true
    },
    {
@@ -636,7 +647,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Olhão&feed=rss2",
-    "read_at": "2026-11-29T18:32:40Z",
+    "read_at": "2026-11-30T07:32:36Z",
     "mentions_place": true
    },
    {
@@ -647,7 +658,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Olhão&feed=rss2",
-    "read_at": "2026-11-29T18:32:40Z",
+    "read_at": "2026-11-30T07:32:36Z",
     "mentions_place": true
    },
    {
@@ -658,7 +669,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Olhão&feed=rss2",
-    "read_at": "2026-11-29T18:32:40Z",
+    "read_at": "2026-11-30T07:32:36Z",
     "mentions_place": true
    },
    {
@@ -669,7 +680,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Olhão&feed=rss2",
-    "read_at": "2026-11-29T18:32:40Z",
+    "read_at": "2026-11-30T07:32:36Z",
     "mentions_place": true
    },
    {
@@ -680,18 +691,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Olhão&feed=rss2",
-    "read_at": "2026-11-29T18:32:34Z",
-    "mentions_place": true
-   },
-   {
-    "title": "PSP detém dois jovens e apreende três armas proibidas durante fiscalização em Olhão",
-    "url": "https://postal.pt/algarve/psp-detem-dois-jovens-e-apreende-tres-armas-proibidas-durante-fiscalizacao-em-olhao/",
-    "published": "2026-11-20T16:10Z",
-    "date": "2026-11-20",
-    "source": "Postal do Algarve",
-    "source_site": "https://postal.pt/",
-    "feed": "https://postal.pt/?s=Olhão&feed=rss2",
-    "read_at": "2026-11-29T18:32:40Z",
+    "read_at": "2026-11-30T07:32:29Z",
     "mentions_place": true
    }
   ]

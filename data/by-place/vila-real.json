@@ -5,7 +5,7 @@
  "kind": "city",
  "parent": "portugal",
  "status": "live",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "by": "place.vila-real@PrompTugal.dinis",
  "mandate": "PrompTugal.news Vila Real: AI and technology in Vila Real, a university and science-park city whose centre of gravity is the UTAD campus and the Regia Douro Park, and what reaches Vila Real from Trás-os-Montes, Portugal and the world. Independent; every fact sourced.",
  "gravity": {
@@ -593,18 +593,29 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-29T18:38Z",
+  "read_at": "2026-11-30T07:37Z",
   "by": "place.vila-real@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "Vila Real celebra 10 anos da Louça de Bisalhães como património UNESCO",
-   "url": "https://www.diariodetrasosmontes.com/noticia/vila-real-assinala-10-anos-de-reconhecimento-da-unesco-a-louca-preta-de-bisalhaes",
-   "source": "Diário de Trás-os-Montes",
-   "date": "2026-11-28",
-   "read_at": "2026-11-29T18:25:21Z",
+   "title": "Morreu José Pinto Nóbrega, antigo dirigente associativo e desportivo de Vila Real",
+   "url": "https://noticiasdevilareal.sapo.pt/morreu-jose-pinto-nobrega-antigo-dirigente-associativo-e-desportivo-de-vila-real/",
+   "source": "Notícias de Vila Real",
+   "date": "2026-11-27",
+   "read_at": "2026-11-30T07:25:40Z",
    "names_place": true
   },
   "items": [
+   {
+    "title": "Misericórdia de Vila Flor vai disponibilizar casas turisticas",
+    "url": "https://www.diariodetrasosmontes.com/noticia/misericordia-de-vila-flor-vai-disponibilizar-casas-turisticas-e-visitas-guiadas-de-utentes",
+    "published": "2026-11-29T20:46Z",
+    "source": "Diário de Trás-os-Montes",
+    "source_site": "https://www.diariodetrasosmontes.com/",
+    "feed": "https://www.diariodetrasosmontes.com/feed/rss.xml",
+    "read_at": "2026-11-30T07:25:32Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
    {
     "title": "Câmara de Mogadouro com orçamento de mais de 35,4 ME para 2027",
     "url": "https://www.diariodetrasosmontes.com/noticia/camara-de-mogadouro-com-orcamento-de-mais-de-354-me-para-2027",
@@ -612,7 +623,7 @@
     "source": "Diário de Trás-os-Montes",
     "source_site": "https://www.diariodetrasosmontes.com/",
     "feed": "https://www.diariodetrasosmontes.com/feed/rss.xml",
-    "read_at": "2026-11-29T18:25:21Z",
+    "read_at": "2026-11-30T07:25:32Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -623,7 +634,7 @@
     "source": "A Voz de Trás-os-Montes",
     "source_site": "https://www.avozdetrasosmontes.pt/",
     "feed": "https://www.avozdetrasosmontes.pt/feed/",
-    "read_at": "2026-11-29T18:25:20Z",
+    "read_at": "2026-11-30T07:25:31Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -634,7 +645,7 @@
     "source": "A Voz de Trás-os-Montes",
     "source_site": "https://www.avozdetrasosmontes.pt/",
     "feed": "https://www.avozdetrasosmontes.pt/feed/",
-    "read_at": "2026-11-29T18:25:20Z",
+    "read_at": "2026-11-30T07:25:31Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -645,7 +656,18 @@
     "source": "Diário de Trás-os-Montes",
     "source_site": "https://www.diariodetrasosmontes.com/",
     "feed": "https://www.diariodetrasosmontes.com/feed/rss.xml",
-    "read_at": "2026-11-29T18:25:21Z",
+    "read_at": "2026-11-30T07:25:32Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Cooperar para crescer",
+    "url": "https://www.avozdetrasosmontes.pt/cooperar-para-crescer/",
+    "published": "2026-11-29T13:44Z",
+    "source": "A Voz de Trás-os-Montes",
+    "source_site": "https://www.avozdetrasosmontes.pt/",
+    "feed": "https://www.avozdetrasosmontes.pt/feed/",
+    "read_at": "2026-11-30T07:25:31Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -656,7 +678,7 @@
     "source": "A Voz de Trás-os-Montes",
     "source_site": "https://www.avozdetrasosmontes.pt/",
     "feed": "https://www.avozdetrasosmontes.pt/feed/",
-    "read_at": "2026-11-29T18:25:20Z",
+    "read_at": "2026-11-30T07:25:31Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -667,7 +689,7 @@
     "source": "A Voz de Trás-os-Montes",
     "source_site": "https://www.avozdetrasosmontes.pt/",
     "feed": "https://www.avozdetrasosmontes.pt/feed/",
-    "read_at": "2026-11-29T18:25:20Z",
+    "read_at": "2026-11-30T07:25:31Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -678,18 +700,7 @@
     "source": "A Voz de Trás-os-Montes",
     "source_site": "https://www.avozdetrasosmontes.pt/",
     "feed": "https://www.avozdetrasosmontes.pt/feed/",
-    "read_at": "2026-11-29T18:25:20Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Dois feridos graves em colisão na zona de Abambres",
-    "url": "https://www.avozdetrasosmontes.pt/dois-feridos-graves-em-colisao-na-zona-de-abambres/",
-    "published": "2026-11-29T11:05Z",
-    "source": "A Voz de Trás-os-Montes",
-    "source_site": "https://www.avozdetrasosmontes.pt/",
-    "feed": "https://www.avozdetrasosmontes.pt/feed/",
-    "read_at": "2026-11-29T18:25:20Z",
+    "read_at": "2026-11-30T07:25:31Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -700,7 +711,7 @@
     "source": "Diário de Trás-os-Montes",
     "source_site": "https://www.diariodetrasosmontes.com/",
     "feed": "https://www.diariodetrasosmontes.com/feed/rss.xml",
-    "read_at": "2026-11-29T18:25:21Z",
+    "read_at": "2026-11-30T07:25:32Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -711,7 +722,7 @@
     "source": "Diário de Trás-os-Montes",
     "source_site": "https://www.diariodetrasosmontes.com/",
     "feed": "https://www.diariodetrasosmontes.com/feed/rss.xml",
-    "read_at": "2026-11-29T18:25:21Z",
+    "read_at": "2026-11-30T07:25:32Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -722,7 +733,7 @@
     "source": "Notícias de Vila Real",
     "source_site": "https://noticiasdevilareal.sapo.pt/",
     "feed": "https://noticiasdevilareal.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:25:31Z",
+    "read_at": "2026-11-30T07:25:40Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -733,7 +744,7 @@
     "source": "Notícias de Vila Real",
     "source_site": "https://noticiasdevilareal.sapo.pt/",
     "feed": "https://noticiasdevilareal.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:25:31Z",
+    "read_at": "2026-11-30T07:25:40Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -744,19 +755,8 @@
     "source": "Diário de Trás-os-Montes",
     "source_site": "https://www.diariodetrasosmontes.com/",
     "feed": "https://www.diariodetrasosmontes.com/feed/rss.xml",
-    "read_at": "2026-11-29T18:25:21Z",
+    "read_at": "2026-11-30T07:25:32Z",
     "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Vila Real celebra 10 anos da Louça de Bisalhães como património UNESCO",
-    "url": "https://www.diariodetrasosmontes.com/noticia/vila-real-assinala-10-anos-de-reconhecimento-da-unesco-a-louca-preta-de-bisalhaes",
-    "published": "2026-11-28T19:50Z",
-    "source": "Diário de Trás-os-Montes",
-    "source_site": "https://www.diariodetrasosmontes.com/",
-    "feed": "https://www.diariodetrasosmontes.com/feed/rss.xml",
-    "read_at": "2026-11-29T18:25:21Z",
-    "mentions_place": true,
     "date": "2026-11-28"
    },
    {
@@ -766,7 +766,7 @@
     "source": "Notícias de Vila Real",
     "source_site": "https://noticiasdevilareal.sapo.pt/",
     "feed": "https://noticiasdevilareal.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:25:31Z",
+    "read_at": "2026-11-30T07:25:40Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -777,7 +777,7 @@
     "source": "Notícias de Vila Real",
     "source_site": "https://noticiasdevilareal.sapo.pt/",
     "feed": "https://noticiasdevilareal.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:25:31Z",
+    "read_at": "2026-11-30T07:25:40Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -788,7 +788,7 @@
     "source": "Notícias de Vila Real",
     "source_site": "https://noticiasdevilareal.sapo.pt/",
     "feed": "https://noticiasdevilareal.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:25:31Z",
+    "read_at": "2026-11-30T07:25:40Z",
     "mentions_place": true,
     "date": "2026-11-27"
    },
@@ -799,7 +799,7 @@
     "source": "Notícias de Vila Real",
     "source_site": "https://noticiasdevilareal.sapo.pt/",
     "feed": "https://noticiasdevilareal.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:25:31Z",
+    "read_at": "2026-11-30T07:25:40Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -810,7 +810,7 @@
     "source": "Douro Interior Jornal",
     "source_site": "https://www.dourointeriorjornal.pt",
     "feed": "https://www.dourointeriorjornal.pt/feed/",
-    "read_at": "2026-11-29T18:25:28Z",
+    "read_at": "2026-11-30T07:25:38Z",
     "mentions_place": false,
     "date": null
    },
@@ -821,7 +821,7 @@
     "source": "Douro Interior Jornal",
     "source_site": "https://www.dourointeriorjornal.pt",
     "feed": "https://www.dourointeriorjornal.pt/feed/",
-    "read_at": "2026-11-29T18:25:28Z",
+    "read_at": "2026-11-30T07:25:38Z",
     "mentions_place": true,
     "date": null
    },
@@ -832,7 +832,7 @@
     "source": "Douro Interior Jornal",
     "source_site": "https://www.dourointeriorjornal.pt",
     "feed": "https://www.dourointeriorjornal.pt/feed/",
-    "read_at": "2026-11-29T18:25:28Z",
+    "read_at": "2026-11-30T07:25:38Z",
     "mentions_place": true,
     "date": null
    },
@@ -843,7 +843,7 @@
     "source": "Douro Interior Jornal",
     "source_site": "https://www.dourointeriorjornal.pt",
     "feed": "https://www.dourointeriorjornal.pt/feed/",
-    "read_at": "2026-11-29T18:25:28Z",
+    "read_at": "2026-11-30T07:25:38Z",
     "mentions_place": false,
     "date": null
    },
@@ -854,7 +854,7 @@
     "source": "Douro Interior Jornal",
     "source_site": "https://www.dourointeriorjornal.pt",
     "feed": "https://www.dourointeriorjornal.pt/feed/",
-    "read_at": "2026-11-29T18:25:28Z",
+    "read_at": "2026-11-30T07:25:38Z",
     "mentions_place": false,
     "date": null
    },
@@ -865,7 +865,7 @@
     "source": "Douro Interior Jornal",
     "source_site": "https://www.dourointeriorjornal.pt",
     "feed": "https://www.dourointeriorjornal.pt/feed/",
-    "read_at": "2026-11-29T18:25:28Z",
+    "read_at": "2026-11-30T07:25:38Z",
     "mentions_place": false,
     "date": null
    }

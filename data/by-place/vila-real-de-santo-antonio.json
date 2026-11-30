@@ -5,7 +5,7 @@
  "kind": "municipality",
  "parent": "algarve",
  "status": "live",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "by": "place.vila-real-de-santo-antonio@PrompTugal.dinis",
  "mandate": "PrompTugal.news Vila Real de Santo António: AI and technology in Vila Real de Santo António, a Pombaline border town on the Guadiana where cross-border projects count, and what reaches it from the Algarve, Portugal and the world. Independent; every fact sourced.",
  "gravity": {
@@ -579,7 +579,7 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-29T18:39:07Z",
+  "read_at": "2026-11-30T07:38:20Z",
   "by": "place.vila-real-de-santo-antonio@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
@@ -587,7 +587,7 @@
    "url": "https://postal.pt/algarve/musica-e-fogo-de-artificio-marcam-passagem-de-ano-em-monte-gordo-e-vila-real-de-santo-antonio/",
    "source": "Postal do Algarve",
    "date": "2026-11-29",
-   "read_at": "2026-11-29T18:24:49Z",
+   "read_at": "2026-11-30T07:25:00Z",
    "names_place": true
   },
   "items": [
@@ -598,7 +598,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/feed/",
-    "read_at": "2026-11-29T18:24:49Z",
+    "read_at": "2026-11-30T07:25:00Z",
     "mentions_place": true,
     "date": "2026-11-29"
    },
@@ -610,7 +610,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Vila Real de Santo António&feed=rss2",
-    "read_at": "2026-11-29T18:34:53Z",
+    "read_at": "2026-11-30T07:34:47Z",
     "mentions_place": true
    },
    {
@@ -621,7 +621,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Vila Real de Santo António&feed=rss2",
-    "read_at": "2026-11-29T18:34:53Z",
+    "read_at": "2026-11-30T07:34:47Z",
     "mentions_place": true
    },
    {
@@ -632,7 +632,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Vila Real de Santo António&feed=rss2",
-    "read_at": "2026-11-29T18:34:53Z",
+    "read_at": "2026-11-30T07:34:47Z",
     "mentions_place": true
    },
    {
@@ -643,7 +643,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Vila Real de Santo António&feed=rss2",
-    "read_at": "2026-11-29T18:34:53Z",
+    "read_at": "2026-11-30T07:34:47Z",
     "mentions_place": true
    },
    {
@@ -654,7 +654,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Vila Real de Santo António&feed=rss2",
-    "read_at": "2026-11-29T18:34:47Z",
+    "read_at": "2026-11-30T07:34:42Z",
     "mentions_place": true
    },
    {
@@ -665,7 +665,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Vila Real de Santo António&feed=rss2",
-    "read_at": "2026-11-29T18:34:53Z",
+    "read_at": "2026-11-30T07:34:47Z",
     "mentions_place": true
    },
    {
@@ -676,7 +676,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Vila Real de Santo António&feed=rss2",
-    "read_at": "2026-11-29T18:34:53Z",
+    "read_at": "2026-11-30T07:34:47Z",
     "mentions_place": true
    },
    {
@@ -687,7 +687,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Vila Real de Santo António&feed=rss2",
-    "read_at": "2026-11-29T18:34:53Z",
+    "read_at": "2026-11-30T07:34:47Z",
     "mentions_place": true
    },
    {
@@ -698,7 +698,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/?s=Vila Real de Santo António&feed=rss2",
-    "read_at": "2026-11-29T18:34:47Z",
+    "read_at": "2026-11-30T07:34:42Z",
     "mentions_place": true
    }
   ]

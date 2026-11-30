@@ -5,7 +5,7 @@
  "kind": "municipality",
  "parent": "algarve",
  "status": "live",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "by": "place.faro@PrompTugal.dinis",
  "mandate": "PrompTugal.news Faro: AI and technology in Faro, a university city whose centre of gravity is the Universidade do Algarve, its research and its startup campus, and what reaches Faro from the Algarve, Portugal and the world. Independent; every fact sourced.",
  "gravity": {
@@ -1239,18 +1239,40 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-29T18:38Z",
+  "read_at": "2026-11-30T07:37Z",
   "by": "place.faro@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "SINTARQ propõe recuperar imóveis desocupados e reforçar a oferta de habitação pública",
-   "url": "https://www.barlavento.pt/sintarq-habitacao-publica-imoveis-desocupados/",
+   "title": "Polícia Marítima e GNR fiscalizam seis embarcações e nove pessoas na Ria de Alvor",
+   "url": "https://www.barlavento.pt/fiscalizacao-ria-alvor-policia-maritima-gnr/",
    "source": "Barlavento",
    "date": "2026-11-29",
-   "read_at": "2026-11-29T18:24:47Z",
+   "read_at": "2026-11-30T07:24:57Z",
    "names_place": false
   },
   "items": [
+   {
+    "title": "Polícia Marítima e GNR fiscalizam seis embarcações e nove pessoas na Ria de Alvor",
+    "url": "https://www.barlavento.pt/fiscalizacao-ria-alvor-policia-maritima-gnr/",
+    "published": "2026-11-29T18:33Z",
+    "source": "Barlavento",
+    "source_site": "https://www.barlavento.pt/",
+    "feed": "https://www.barlavento.pt/feed/",
+    "read_at": "2026-11-30T07:24:57Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Alunos de Almancil vão participar em ações para proteger as camarinhas da Ria Formosa",
+    "url": "https://www.barlavento.pt/camarinhas-ria-formosa-alunos-almancil-icnf-emc2/",
+    "published": "2026-11-29T18:26Z",
+    "source": "Barlavento",
+    "source_site": "https://www.barlavento.pt/",
+    "feed": "https://www.barlavento.pt/feed/",
+    "read_at": "2026-11-30T07:24:57Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
    {
     "title": "SINTARQ propõe recuperar imóveis desocupados e reforçar a oferta de habitação pública",
     "url": "https://www.barlavento.pt/sintarq-habitacao-publica-imoveis-desocupados/",
@@ -1258,7 +1280,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/feed/",
-    "read_at": "2026-11-29T18:24:47Z",
+    "read_at": "2026-11-30T07:24:57Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -1269,7 +1291,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/feed/",
-    "read_at": "2026-11-29T18:24:47Z",
+    "read_at": "2026-11-30T07:24:57Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -1280,7 +1302,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/feed/",
-    "read_at": "2026-11-29T18:24:47Z",
+    "read_at": "2026-11-30T07:24:57Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -1291,29 +1313,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/feed/",
-    "read_at": "2026-11-29T18:24:47Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Loulé quer atrair mais jovens para o voluntariado com nova plataforma digital",
-    "url": "https://www.barlavento.pt/plataforma-voluntariado-loule/",
-    "published": "2026-11-29T15:33Z",
-    "source": "Barlavento",
-    "source_site": "https://www.barlavento.pt/",
-    "feed": "https://www.barlavento.pt/feed/",
-    "read_at": "2026-11-29T18:24:47Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "PS de Aljezur acusa Câmara de desrespeitar direito de oposição na preparação do orçamento",
-    "url": "https://www.barlavento.pt/ps-aljezur-direito-oposicao-orcamento/",
-    "published": "2026-11-29T13:06Z",
-    "source": "Barlavento",
-    "source_site": "https://www.barlavento.pt/",
-    "feed": "https://www.barlavento.pt/feed/",
-    "read_at": "2026-11-29T18:24:47Z",
+    "read_at": "2026-11-30T07:24:57Z",
     "mentions_place": false,
     "date": "2026-11-29"
    }

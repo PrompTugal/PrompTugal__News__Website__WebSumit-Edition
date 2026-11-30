@@ -5,7 +5,7 @@
  "kind": "municipality",
  "parent": "algarve",
  "status": "live",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "by": "place.monchique@PrompTugal.dinis",
  "mandate": "PrompTugal.news Monchique: AI and technology in Monchique, a forested mountain municipality where wildfire risk and a small municipal business incubator set the agenda, and what reaches Monchique from the Algarve, Portugal and the world. Independent; every fact sourced.",
  "gravity": {
@@ -322,7 +322,7 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-29T18:39:07Z",
+  "read_at": "2026-11-30T07:38:20Z",
   "by": "place.monchique@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
@@ -330,7 +330,7 @@
    "url": "https://postal.pt/algarve/festival-de-caminhadas-de-monchique-regressa-com-trilhos-yoga-e-observacao-das-estrelas/",
    "source": "Postal do Algarve",
    "date": "2026-11-16",
-   "read_at": "2026-11-29T18:32:14Z",
+   "read_at": "2026-11-30T07:32:10Z",
    "names_place": true
   },
   "items": [
@@ -342,7 +342,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Monchique&feed=rss2",
-    "read_at": "2026-11-29T18:32:14Z",
+    "read_at": "2026-11-30T07:32:10Z",
     "mentions_place": true
    },
    {
@@ -353,7 +353,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Monchique&feed=rss2",
-    "read_at": "2026-11-29T18:32:14Z",
+    "read_at": "2026-11-30T07:32:10Z",
     "mentions_place": true
    },
    {
@@ -364,7 +364,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Monchique&feed=rss2",
-    "read_at": "2026-11-29T18:32:14Z",
+    "read_at": "2026-11-30T07:32:10Z",
     "mentions_place": true
    },
    {
@@ -375,7 +375,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Monchique&feed=rss2",
-    "read_at": "2026-11-29T18:32:14Z",
+    "read_at": "2026-11-30T07:32:10Z",
     "mentions_place": true
    },
    {
@@ -386,7 +386,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/?s=Monchique&feed=rss2",
-    "read_at": "2026-11-29T18:32:14Z",
+    "read_at": "2026-11-30T07:32:10Z",
     "mentions_place": true
    }
   ]

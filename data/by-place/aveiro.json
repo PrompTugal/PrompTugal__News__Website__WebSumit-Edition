@@ -5,7 +5,7 @@
  "kind": "city",
  "parent": "portugal",
  "status": "live",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "by": "place.aveiro@PrompTugal.dinis",
  "mandate": "PrompTugal.news Aveiro: AI and technology in Aveiro, a university and telecoms city whose centre of gravity is the Universidade de Aveiro, the Instituto de Telecomunicações and the council's Aveiro Tech City push, and what reaches Aveiro from Portugal, Brazil and the world. Independent; every fact sourced.",
  "gravity": {
@@ -508,26 +508,114 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-29T18:38Z",
+  "read_at": "2026-11-30T07:37Z",
   "by": "place.aveiro@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "Comboio histórico do Vouga regressa com oito viagens de Natal entre Aveiro e Águeda",
-   "url": "https://www.diarioaveiro.pt/2026/11/29/comboio-historico-do-vouga-regressa-com-oito-viagens-de-natal-entre-aveiro-e-agueda/?utm_source=rss&utm_medium=rss&utm_campaign=comboio-historico-do-vouga-regressa-com-oito-viagens-de-natal-entre-aveiro-e-agueda",
-   "source": "Diário de Aveiro",
-   "date": "2026-11-29",
-   "read_at": "2026-11-29T18:25:35Z",
+   "title": "Estreia da Red Cloud Teatro de Marionetas em Aveiro",
+   "url": "https://www.noticiasdeaveiro.pt/estreia-da-red-cloud-teatro-de-marionetas-em-aveiro/",
+   "source": "Notícias de Aveiro",
+   "date": "2026-11-30",
+   "read_at": "2026-11-30T07:25:47Z",
    "names_place": true
   },
   "items": [
    {
-    "title": "Campeonato Sabseg: Líder Argoncilhe empata com o Espinho 1-1",
-    "url": "https://www.noticiasdeaveiro.pt/campeonato-sabseg-lider-argoncilhe-empata-com-o-espinho-1-1/",
-    "published": "2026-11-29T18:22Z",
+    "title": "Município de Ílhavo distingue mérito e talento na Gala da Educação e do Desporto",
+    "url": "https://www.diarioaveiro.pt/2026/11/30/municipio-de-ilhavo-distingue-merito-e-talento-na-gala-da-educacao-e-do-desporto/?utm_source=rss&utm_medium=rss&utm_campaign=municipio-de-ilhavo-distingue-merito-e-talento-na-gala-da-educacao-e-do-desporto",
+    "published": "2026-11-30T07:15Z",
+    "source": "Diário de Aveiro",
+    "source_site": "https://www.diarioaveiro.pt/",
+    "feed": "https://www.diarioaveiro.pt/feed/",
+    "read_at": "2026-11-30T07:25:45Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Estreia da Red Cloud Teatro de Marionetas em Aveiro",
+    "url": "https://www.noticiasdeaveiro.pt/estreia-da-red-cloud-teatro-de-marionetas-em-aveiro/",
+    "published": "2026-11-30T00:09Z",
     "source": "Notícias de Aveiro",
     "source_site": "https://www.noticiasdeaveiro.pt",
     "feed": "https://www.noticiasdeaveiro.pt/feed/",
-    "read_at": "2026-11-29T18:25:37Z",
+    "read_at": "2026-11-30T07:25:47Z",
+    "mentions_place": true,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "‘Crónicas de Lisboa’: Cartas Escritas na Saudade",
+    "url": "https://www.noticiasdeaveiro.pt/cronicas-de-lisboa-cartas-escritas-na-saudade/",
+    "published": "2026-11-30T00:08Z",
+    "source": "Notícias de Aveiro",
+    "source_site": "https://www.noticiasdeaveiro.pt",
+    "feed": "https://www.noticiasdeaveiro.pt/feed/",
+    "read_at": "2026-11-30T07:25:47Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Birdwatching no Baixo Vouga Lagunar",
+    "url": "https://www.noticiasdeaveiro.pt/birdwatching-no-baixo-vouga-lagunar/",
+    "published": "2026-11-30T00:07Z",
+    "source": "Notícias de Aveiro",
+    "source_site": "https://www.noticiasdeaveiro.pt",
+    "feed": "https://www.noticiasdeaveiro.pt/feed/",
+    "read_at": "2026-11-30T07:25:47Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Aveiro: Câmara reduz taxas de IRS e a derrama para as pequenas empresas",
+    "url": "https://www.noticiasdeaveiro.pt/aveiro-camara-reduz-taxas-de-irs-e-a-derrama-para-as-pequenas-empresas/",
+    "published": "2026-11-30T00:05Z",
+    "source": "Notícias de Aveiro",
+    "source_site": "https://www.noticiasdeaveiro.pt",
+    "feed": "https://www.noticiasdeaveiro.pt/feed/",
+    "read_at": "2026-11-30T07:25:47Z",
+    "mentions_place": true,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Projeto do CESAM distinguido com Prémio Prova de Conceito no âmbito do INOVC+",
+    "url": "https://www.noticiasdeaveiro.pt/projeto-do-cesam-distinguido-com-premio-prova-de-conceito-no-ambito-do-inovc/",
+    "published": "2026-11-30T00:05Z",
+    "source": "Notícias de Aveiro",
+    "source_site": "https://www.noticiasdeaveiro.pt",
+    "feed": "https://www.noticiasdeaveiro.pt/feed/",
+    "read_at": "2026-11-30T07:25:47Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Ílhavo: Orçamento de 64 milhões de euros e as GOP para 2027 aprovados",
+    "url": "https://www.noticiasdeaveiro.pt/ilhavo-orcamento-de-64-milhoes-de-euros-e-as-gop-para-2027-aprovados/",
+    "published": "2026-11-30T00:04Z",
+    "source": "Notícias de Aveiro",
+    "source_site": "https://www.noticiasdeaveiro.pt",
+    "feed": "https://www.noticiasdeaveiro.pt/feed/",
+    "read_at": "2026-11-30T07:25:47Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Góis aprova orçamento de 15,4 milhões para 2027 com as acessibilidades no topo das prioridades",
+    "url": "https://www.campeaoprovincias.pt/2026/11/29/gois-aprova-orcamento-de-154-milhoes-para-2027-com-as-acessibilidades-no-topo-das-prioridades/",
+    "published": "2026-11-29T19:56Z",
+    "source": "Campeão das Províncias",
+    "source_site": "https://www.campeaoprovincias.pt",
+    "feed": "https://www.campeaoprovincias.pt/rss",
+    "read_at": "2026-11-30T07:25:43Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Acampada de Coimbra levanta tendas mas não desmobiliza da luta pelo direito à habitação",
+    "url": "https://www.campeaoprovincias.pt/2026/11/29/acampada-de-coimbra-levanta-tendas-mas-nao-desmobiliza-da-luta-pelo-direito-a-habitacao/",
+    "published": "2026-11-29T19:54Z",
+    "source": "Campeão das Províncias",
+    "source_site": "https://www.campeaoprovincias.pt",
+    "feed": "https://www.campeaoprovincias.pt/rss",
+    "read_at": "2026-11-30T07:25:43Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -538,7 +626,7 @@
     "source": "Diário de Aveiro",
     "source_site": "https://www.diarioaveiro.pt/",
     "feed": "https://www.diarioaveiro.pt/feed/",
-    "read_at": "2026-11-29T18:25:35Z",
+    "read_at": "2026-11-30T07:25:45Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -549,7 +637,7 @@
     "source": "Diário de Aveiro",
     "source_site": "https://www.diarioaveiro.pt/",
     "feed": "https://www.diarioaveiro.pt/feed/",
-    "read_at": "2026-11-29T18:25:35Z",
+    "read_at": "2026-11-30T07:25:45Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -560,7 +648,7 @@
     "source": "Diário de Aveiro",
     "source_site": "https://www.diarioaveiro.pt/",
     "feed": "https://www.diarioaveiro.pt/feed/",
-    "read_at": "2026-11-29T18:25:35Z",
+    "read_at": "2026-11-30T07:25:45Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -571,7 +659,7 @@
     "source": "Diário de Aveiro",
     "source_site": "https://www.diarioaveiro.pt/",
     "feed": "https://www.diarioaveiro.pt/feed/",
-    "read_at": "2026-11-29T18:25:35Z",
+    "read_at": "2026-11-30T07:25:45Z",
     "mentions_place": true,
     "date": "2026-11-29"
    },
@@ -582,18 +670,7 @@
     "source": "Diário de Aveiro",
     "source_site": "https://www.diarioaveiro.pt/",
     "feed": "https://www.diarioaveiro.pt/feed/",
-    "read_at": "2026-11-29T18:25:35Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Filme \"Aqui\", de Tiago Guedes, chega às salas portuguesas de cinema a 7 de janeiro",
-    "url": "https://www.diarioaveiro.pt/2026/11/29/filme-aqui-de-tiago-guedes-chega-as-salas-portuguesas-de-cinema-a-7-de-janeiro/?utm_source=rss&utm_medium=rss&utm_campaign=filme-aqui-de-tiago-guedes-chega-as-salas-portuguesas-de-cinema-a-7-de-janeiro",
-    "published": "2026-11-29T15:00Z",
-    "source": "Diário de Aveiro",
-    "source_site": "https://www.diarioaveiro.pt/",
-    "feed": "https://www.diarioaveiro.pt/feed/",
-    "read_at": "2026-11-29T18:25:35Z",
+    "read_at": "2026-11-30T07:25:45Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -604,62 +681,7 @@
     "source": "Campeão das Províncias",
     "source_site": "https://www.campeaoprovincias.pt",
     "feed": "https://www.campeaoprovincias.pt/rss",
-    "read_at": "2026-11-29T18:25:34Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Cineteatro António Lamoso: ‘Cultura Presente’ dinamiza programação",
-    "url": "https://www.noticiasdeaveiro.pt/cineteatro-antonio-lamoso-cultura-presente-dinamiza-programacao/",
-    "published": "2026-11-29T00:09Z",
-    "source": "Notícias de Aveiro",
-    "source_site": "https://www.noticiasdeaveiro.pt",
-    "feed": "https://www.noticiasdeaveiro.pt/feed/",
-    "read_at": "2026-11-29T18:25:37Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Murtosa: “Natal na Praça”",
-    "url": "https://www.noticiasdeaveiro.pt/murtosa-natal-na-praca-2/",
-    "published": "2026-11-29T00:08Z",
-    "source": "Notícias de Aveiro",
-    "source_site": "https://www.noticiasdeaveiro.pt",
-    "feed": "https://www.noticiasdeaveiro.pt/feed/",
-    "read_at": "2026-11-29T18:25:37Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "A Ria de Aveiro começa na serra",
-    "url": "https://www.noticiasdeaveiro.pt/a-ria-de-aveiro-comeca-na-serra/",
-    "published": "2026-11-29T00:07Z",
-    "source": "Notícias de Aveiro",
-    "source_site": "https://www.noticiasdeaveiro.pt",
-    "feed": "https://www.noticiasdeaveiro.pt/feed/",
-    "read_at": "2026-11-29T18:25:37Z",
-    "mentions_place": true,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Estado De Espírito – Music Podcast (Ep.21)",
-    "url": "https://www.noticiasdeaveiro.pt/estado-de-espirito-music-podcast-ep-21-2/",
-    "published": "2026-11-29T00:05Z",
-    "source": "Notícias de Aveiro",
-    "source_site": "https://www.noticiasdeaveiro.pt",
-    "feed": "https://www.noticiasdeaveiro.pt/feed/",
-    "read_at": "2026-11-29T18:25:37Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Anadia reforça o compromisso com a qualificação do Caminho de Santiago",
-    "url": "https://www.noticiasdeaveiro.pt/anadia-reforca-o-compromisso-com-a-qualificacao-do-caminho-de-santiago/",
-    "published": "2026-11-29T00:03Z",
-    "source": "Notícias de Aveiro",
-    "source_site": "https://www.noticiasdeaveiro.pt",
-    "feed": "https://www.noticiasdeaveiro.pt/feed/",
-    "read_at": "2026-11-29T18:25:37Z",
+    "read_at": "2026-11-30T07:25:43Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -670,7 +692,7 @@
     "source": "Campeão das Províncias",
     "source_site": "https://www.campeaoprovincias.pt",
     "feed": "https://www.campeaoprovincias.pt/rss",
-    "read_at": "2026-11-29T18:25:34Z",
+    "read_at": "2026-11-30T07:25:43Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -681,7 +703,7 @@
     "source": "Campeão das Províncias",
     "source_site": "https://www.campeaoprovincias.pt",
     "feed": "https://www.campeaoprovincias.pt/rss",
-    "read_at": "2026-11-29T18:25:34Z",
+    "read_at": "2026-11-30T07:25:43Z",
     "mentions_place": false,
     "date": "2026-11-28"
    },
@@ -692,31 +714,9 @@
     "source": "Campeão das Províncias",
     "source_site": "https://www.campeaoprovincias.pt",
     "feed": "https://www.campeaoprovincias.pt/rss",
-    "read_at": "2026-11-29T18:25:34Z",
+    "read_at": "2026-11-30T07:25:43Z",
     "mentions_place": false,
     "date": "2026-11-28"
-   },
-   {
-    "title": "ANMP desafia os 308 municípios a rumarem a Lisboa em Maio",
-    "url": "https://www.campeaoprovincias.pt/2026/11/28/anmp-desafia-os-308-municipios-a-rumarem-a-lisboa-em-maio-2/",
-    "published": "2026-11-28T09:05Z",
-    "source": "Campeão das Províncias",
-    "source_site": "https://www.campeaoprovincias.pt",
-    "feed": "https://www.campeaoprovincias.pt/rss",
-    "read_at": "2026-11-29T18:25:34Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Miranda do Corvo vai ter laboratório para apoiar a reflorestação do Pinhal Interior",
-    "url": "https://www.campeaoprovincias.pt/2026/11/27/miranda-do-corvo-vai-ter-laboratorio-para-apoiar-a-reflorestacao-do-pinhal-interior/",
-    "published": "2026-11-27T17:13Z",
-    "source": "Campeão das Províncias",
-    "source_site": "https://www.campeaoprovincias.pt",
-    "feed": "https://www.campeaoprovincias.pt/rss",
-    "read_at": "2026-11-29T18:25:34Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
    },
    {
     "title": "Novidades no Whatsapp: vais poder agendar mensagens!",
@@ -725,7 +725,7 @@
     "source": "Mega Hits Aveiro",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-11-29T18:25:40Z",
+    "read_at": "2026-11-30T07:25:49Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -736,7 +736,7 @@
     "source": "Mega Hits Aveiro",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-11-29T18:25:40Z",
+    "read_at": "2026-11-30T07:25:49Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -747,7 +747,7 @@
     "source": "Mega Hits Aveiro",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-11-29T18:25:40Z",
+    "read_at": "2026-11-30T07:25:49Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -758,7 +758,7 @@
     "source": "Mega Hits Aveiro",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-11-29T18:25:40Z",
+    "read_at": "2026-11-30T07:25:49Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -769,7 +769,7 @@
     "source": "Mega Hits Aveiro",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-11-29T18:25:40Z",
+    "read_at": "2026-11-30T07:25:49Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -780,7 +780,7 @@
     "source": "Mega Hits Aveiro",
     "source_site": "https://megahits.fm/",
     "feed": "https://megahits.fm/rssfeed",
-    "read_at": "2026-11-29T18:25:40Z",
+    "read_at": "2026-11-30T07:25:49Z",
     "mentions_place": false,
     "date": "2026-11-27"
    }

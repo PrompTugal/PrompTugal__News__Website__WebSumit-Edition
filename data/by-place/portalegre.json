@@ -5,7 +5,7 @@
  "kind": "city",
  "parent": "portugal",
  "status": "live",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "by": "place.portalegre@PrompTugal.dinis",
  "mandate": "PrompTugal.news Portalegre: AI and technology in Portalegre, the Alto Alentejo capital whose centre of gravity is its polytechnic university and the IoT, agriculture and defence-tech ambitions around it, and what reaches Portalegre from the Alentejo, Portugal and the world. Independent; every fact sourced.",
  "gravity": {
@@ -543,27 +543,93 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-29T18:38Z",
+  "read_at": "2026-11-30T07:38Z",
   "by": "place.portalegre@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "Portalegre recebeu uma das maiores edições de sempre do Mercadinho das Artes",
-   "url": "https://radioportalegre.pt/portalegre-recebeu-uma-das-maiores-edicoes-de-sempre-do-mercadinho-das-artes/",
+   "title": "Futebol/Distrital Portalegre: liderança a quatro após terceira jornada",
+   "url": "https://radioportalegre.pt/futebol-distrital-portalegre-lideranca-a-quatro-apos-terceira-jornada/",
    "source": "Rádio Portalegre",
    "date": "2026-11-29",
-   "read_at": "2026-11-29T18:28:46Z",
+   "read_at": "2026-11-30T07:28:56Z",
    "names_place": true
   },
   "items": [
    {
-    "title": "Vídeo EuroparlTV – Como funciona a desinformação | Episódio 4: Confirmação de convicções existentes",
-    "url": "https://canalalentejo.sapo.pt/video-europarltv-como-funciona-a-desinformacao-episodio-4-confirmacao-de-conviccoes-existentes/",
-    "published": "2026-11-29T18:21Z",
+    "title": "NOTA DE PESAR\n\nO Município de Portel manifesta o seu profundo pesar pelo falecim…",
+    "url": "https://canalalentejo.sapo.pt/nota-de-pesaro-municipio-de-portel-manifesta-o-seu-profundo-pesar-pelo-falecim/",
+    "published": "2026-11-30T00:46Z",
     "source": "Canal Alentejo",
     "source_site": "https://canalalentejo.sapo.pt/",
     "feed": "https://canalalentejo.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:28:38Z",
+    "read_at": "2026-11-30T07:28:48Z",
     "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "O Município de Viana está presente na Feira do Montado, que decorre até dia 1 de…",
+    "url": "https://canalalentejo.sapo.pt/o-municipio-de-viana-esta-presente-na-feira-do-montado-que-decorre-ate-dia-1-de/",
+    "published": "2026-11-29T22:12Z",
+    "source": "Canal Alentejo",
+    "source_site": "https://canalalentejo.sapo.pt/",
+    "feed": "https://canalalentejo.sapo.pt/feed/",
+    "read_at": "2026-11-30T07:28:48Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "NOTA DE PESAR | Eng.º José Pedro Salema\n\nO Município de Reguengos de Monsaraz ma…",
+    "url": "https://canalalentejo.sapo.pt/nota-de-pesar-eng-o-jose-pedro-salemao-municipio-de-reguengos-de-monsaraz-ma/",
+    "published": "2026-11-29T20:54Z",
+    "source": "Canal Alentejo",
+    "source_site": "https://canalalentejo.sapo.pt/",
+    "feed": "https://canalalentejo.sapo.pt/feed/",
+    "read_at": "2026-11-30T07:28:48Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Vídeo EuroparlTV – Como funciona a desinformação | Episódio 4: Confirmação de convicções existentes  9:16",
+    "url": "https://canalalentejo.sapo.pt/video-europarltv-como-funciona-a-desinformacao-episodio-4-confirmacao-de-conviccoes-existentes-916/",
+    "published": "2026-11-29T19:39Z",
+    "source": "Canal Alentejo",
+    "source_site": "https://canalalentejo.sapo.pt/",
+    "feed": "https://canalalentejo.sapo.pt/feed/",
+    "read_at": "2026-11-30T07:28:48Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "VENDAS NOVAS ILUMINA-SE PARA O NATAL A 4 DE DEZEMBRO \n\nÉ já no próximo dia 4 de…",
+    "url": "https://canalalentejo.sapo.pt/vendas-novas-ilumina-se-para-o-natal-a-4-de-dezembro-e-ja-no-proximo-dia-4-de/",
+    "published": "2026-11-29T19:24Z",
+    "source": "Canal Alentejo",
+    "source_site": "https://canalalentejo.sapo.pt/",
+    "feed": "https://canalalentejo.sapo.pt/feed/",
+    "read_at": "2026-11-30T07:28:48Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Apoie os nossos comerciantes e habilite-se a ganhar vales até 1000€\n\nA partir d…",
+    "url": "https://canalalentejo.sapo.pt/apoie-os-nossos-comerciantes-e-habilite-se-a-ganhar-vales-ate-1000ea-partir-d/",
+    "published": "2026-11-29T19:00Z",
+    "source": "Canal Alentejo",
+    "source_site": "https://canalalentejo.sapo.pt/",
+    "feed": "https://canalalentejo.sapo.pt/feed/",
+    "read_at": "2026-11-30T07:28:48Z",
+    "mentions_place": false,
+    "date": "2026-11-29"
+   },
+   {
+    "title": "Futebol/Distrital Portalegre: liderança a quatro após terceira jornada",
+    "url": "https://radioportalegre.pt/futebol-distrital-portalegre-lideranca-a-quatro-apos-terceira-jornada/",
+    "published": "2026-11-29T19:00Z",
+    "source": "Rádio Portalegre",
+    "source_site": "https://radioportalegre.pt/",
+    "feed": "https://radioportalegre.pt/feed/",
+    "read_at": "2026-11-30T07:28:56Z",
+    "mentions_place": true,
     "date": "2026-11-29"
    },
    {
@@ -573,63 +639,8 @@
     "source": "Rádio Portalegre",
     "source_site": "https://radioportalegre.pt/",
     "feed": "https://radioportalegre.pt/feed/",
-    "read_at": "2026-11-29T18:28:46Z",
+    "read_at": "2026-11-30T07:28:56Z",
     "mentions_place": true,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Vídeo EuroparlTV – Como funciona a desinformação | Episódio 5: Apresentação de factos fora de contexto",
-    "url": "https://canalalentejo.sapo.pt/video-europarltv-como-funciona-a-desinformacao-episodio-5-apresentacao-de-factos-fora-de-contexto/",
-    "published": "2026-11-29T17:11Z",
-    "source": "Canal Alentejo",
-    "source_site": "https://canalalentejo.sapo.pt/",
-    "feed": "https://canalalentejo.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:28:38Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Vídeo EuroparlTV – Como funciona a desinformação | Episódio 5: Apresentação de factos fora de contexto  – 9:16",
-    "url": "https://canalalentejo.sapo.pt/video-europarltv-como-funciona-a-desinformacao-episodio-5-apresentacao-de-factos-fora-de-contexto-916/",
-    "published": "2026-11-29T15:58Z",
-    "source": "Canal Alentejo",
-    "source_site": "https://canalalentejo.sapo.pt/",
-    "feed": "https://canalalentejo.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:28:38Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Curta-metragem «R3537 (RESET)» integra ciclo de exibição de animação portuguesa…",
-    "url": "https://canalalentejo.sapo.pt/curta-metragem-r3537-reset-integra-ciclo-de-exibicao-de-animacao-portuguesa/",
-    "published": "2026-11-29T15:00Z",
-    "source": "Canal Alentejo",
-    "source_site": "https://canalalentejo.sapo.pt/",
-    "feed": "https://canalalentejo.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:28:38Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Vídeo EuroparlTV – Como funciona a desinformação | Episódio 6: Silenciando as vozes críticas",
-    "url": "https://canalalentejo.sapo.pt/video-europarltv-como-funciona-a-desinformacao-episodio-6-silenciando-as-vozes-criticas-2/",
-    "published": "2026-11-29T14:43Z",
-    "source": "Canal Alentejo",
-    "source_site": "https://canalalentejo.sapo.pt/",
-    "feed": "https://canalalentejo.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:28:38Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Vídeo EuroparlTV – Como funciona a desinformação | Episódio 6: Silenciando as vozes críticas",
-    "url": "https://canalalentejo.sapo.pt/video-europarltv-como-funciona-a-desinformacao-episodio-6-silenciando-as-vozes-criticas/",
-    "published": "2026-11-29T13:29Z",
-    "source": "Canal Alentejo",
-    "source_site": "https://canalalentejo.sapo.pt/",
-    "feed": "https://canalalentejo.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:28:38Z",
-    "mentions_place": false,
     "date": "2026-11-29"
    },
    {
@@ -639,7 +650,7 @@
     "source": "Rádio Portalegre",
     "source_site": "https://radioportalegre.pt/",
     "feed": "https://radioportalegre.pt/feed/",
-    "read_at": "2026-11-29T18:28:46Z",
+    "read_at": "2026-11-30T07:28:56Z",
     "mentions_place": true,
     "date": "2026-11-29"
    },
@@ -650,7 +661,7 @@
     "source": "Rádio Portalegre",
     "source_site": "https://radioportalegre.pt/",
     "feed": "https://radioportalegre.pt/feed/",
-    "read_at": "2026-11-29T18:28:46Z",
+    "read_at": "2026-11-30T07:28:56Z",
     "mentions_place": true,
     "date": "2026-11-29"
    },
@@ -661,7 +672,7 @@
     "source": "Rádio Portalegre",
     "source_site": "https://radioportalegre.pt/",
     "feed": "https://radioportalegre.pt/feed/",
-    "read_at": "2026-11-29T18:28:46Z",
+    "read_at": "2026-11-30T07:28:56Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -672,19 +683,8 @@
     "source": "Rádio Portalegre",
     "source_site": "https://radioportalegre.pt/",
     "feed": "https://radioportalegre.pt/feed/",
-    "read_at": "2026-11-29T18:28:46Z",
+    "read_at": "2026-11-30T07:28:56Z",
     "mentions_place": true,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Suspeito de coação sexual e pornografia de menores fica em prisão preventiva",
-    "url": "https://radioportalegre.pt/suspeito-de-coacao-sexual-e-pornografia-de-menores-fica-em-prisao-preventiva/",
-    "published": "2026-11-29T09:38Z",
-    "source": "Rádio Portalegre",
-    "source_site": "https://radioportalegre.pt/",
-    "feed": "https://radioportalegre.pt/feed/",
-    "read_at": "2026-11-29T18:28:46Z",
-    "mentions_place": false,
     "date": "2026-11-29"
    },
    {
@@ -694,7 +694,7 @@
     "source": "Jornal de Portalegre",
     "source_site": "https://jornaldeportalegre.sapo.pt/",
     "feed": "https://jornaldeportalegre.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:28:44Z",
+    "read_at": "2026-11-30T07:28:54Z",
     "mentions_place": false,
     "date": null
    },
@@ -705,7 +705,7 @@
     "source": "Jornal de Portalegre",
     "source_site": "https://jornaldeportalegre.sapo.pt/",
     "feed": "https://jornaldeportalegre.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:28:44Z",
+    "read_at": "2026-11-30T07:28:54Z",
     "mentions_place": true,
     "date": null
    },
@@ -716,7 +716,7 @@
     "source": "Jornal de Portalegre",
     "source_site": "https://jornaldeportalegre.sapo.pt/",
     "feed": "https://jornaldeportalegre.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:28:44Z",
+    "read_at": "2026-11-30T07:28:54Z",
     "mentions_place": true,
     "date": null
    },
@@ -727,7 +727,7 @@
     "source": "Jornal de Portalegre",
     "source_site": "https://jornaldeportalegre.sapo.pt/",
     "feed": "https://jornaldeportalegre.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:28:44Z",
+    "read_at": "2026-11-30T07:28:54Z",
     "mentions_place": true,
     "date": null
    },
@@ -738,7 +738,7 @@
     "source": "Jornal de Portalegre",
     "source_site": "https://jornaldeportalegre.sapo.pt/",
     "feed": "https://jornaldeportalegre.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:28:44Z",
+    "read_at": "2026-11-30T07:28:54Z",
     "mentions_place": true,
     "date": null
    },
@@ -749,7 +749,7 @@
     "source": "Jornal de Portalegre",
     "source_site": "https://jornaldeportalegre.sapo.pt/",
     "feed": "https://jornaldeportalegre.sapo.pt/feed/",
-    "read_at": "2026-11-29T18:28:44Z",
+    "read_at": "2026-11-30T07:28:54Z",
     "mentions_place": false,
     "date": null
    }
