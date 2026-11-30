@@ -1,5 +1,13 @@
 [
   {
+    "version": "v0.1.2528",
+    "date": "2026-11-30",
+    "time": "2026-11-30T15:59:51Z",
+    "what": "reviewer@PrompTugal.vicky: derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh)",
+    "by": "reviewer@PrompTugal.vicky",
+    "from": "8ea5dca78"
+  },
+  {
     "version": "v0.1.2527",
     "date": "2026-11-30",
     "time": "2026-11-30T15:48:27Z",
