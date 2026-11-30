@@ -67,7 +67,7 @@ function summitSection(ctx, rel, c, desk) {
 function peopleSection(ctx, rel, c) {
     const g = ctx.graph(), cid = `company:${c.id}`
     const ps = g.inOf(cid, 'listed_under').map(e => ({ e, p: ctx.store.get(e.from) })).filter(x => x.p).sort((a, b) => a.p.name.localeCompare(b.p.name))
-    if (!ps.length) return `No one is listed under ${ctx.md.cell(c.name)} in the summit pages we have read.`
+    if (!ps.length) return `No one is listed under ${ctx.md.cell(c.name)} in the pages we cite.`
     return '{.rows}\n' + ps.map(({ e, p }) => { const l = p.listings.find(x => x.org === cid) || p.listings[0]; return `- ${refLink(ctx, rel, e.from)}, ${ctx.md.cell(l.role || 'role not listed')}, as listed under "${ctx.md.cell(l.organisation)}" (${sourceLine(l.source, l.read_at)}).` }).join('\n')
 }
 
