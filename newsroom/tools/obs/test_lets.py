@@ -49,6 +49,7 @@ def main():
         assert ['/algarve/', '/algarve/faro/', 1] in pl['faro']['flows'], pl['faro']['flows']
         assert os.path.exists(os.path.join(pub, 'latest', 'places', 'faro.json')) and os.path.exists(os.path.join(pub, 'latest', 'datacentre.json'))
         assert L.place_of('/algarve/costs/') == 'algarve' and L.place_of('/algarve/faro/costs/') == 'faro' and L.place_of('/portugal/x/') == 'portugal' and L.place_of('/events/') is None
+    assert L.site_class('weather.promptugal.news') == 'network' and L.site_class('promptugal.news') == 'web' and L.site_class('ios.app.promptugal.news') == 'ios' and L.site_class('localhost:8765') == 'test' and L.site_class('evilpromptugal.news') == 'test'
     print('OK')
 
 if __name__ == '__main__': main()

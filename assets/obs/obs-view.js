@@ -249,8 +249,8 @@
         if (!J) return out.append(h('p', { class: 'obsv-m', text: 'None yet.' }))
         const T = J.totals, cell = (c = {}) => `${c.up || 0} up, ${c.down || 0} down`
         out.append(h('p', { class: 'obsv-m', text: J.about }),
-            table(['Where', 'Thumbs'], ['web', 'ios', 'test'].map(c => [c, cell(T[c])])),
-            h('h3', { text: 'Pages' }), table(['Page', 'web', 'ios', 'test'], J.pages.map(p => [pageLink(p.page), cell(p.web), cell(p.ios), cell(p.test)])),
+            table(['Where', 'Thumbs'], ['web', 'network', 'ios', 'test'].map(c => [c, cell(T[c])])),
+            h('h3', { text: 'Pages' }), table(['Page', 'web', 'network', 'ios', 'test'], J.pages.map(p => [pageLink(p.page), cell(p.web), cell(p.network), cell(p.ios), cell(p.test)])),
             h('h3', { text: 'Stories' }), table(['Story', 'Up', 'Down'], J.stories.map(x => [x.story, fmt(x.up), fmt(x.down)]), [1, 2]),
             h('h3', { text: 'Places' }), h('p', { class: 'obsv-m', text: PS.about }),
             table(['Place', 'Readers', 'Views', 'Reads', 'Read s', 'web', 'ios', 'test'], Object.values(PS.places).sort((a, b) => b.views - a.views).map(p =>

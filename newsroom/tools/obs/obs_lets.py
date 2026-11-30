@@ -276,9 +276,10 @@ def save_drains(data_vault, pub_vault, entry):
 
 # ---------------------------------------------------------------- sites, votes, places, data-centre towns (counts only)
 def site_class(site):
-    """web: this site; ios: the iPhone app (its site field starts ios.app.); test: anything else (a local build or a preview)."""
-    s = str(site or '')
-    return 'web' if s == SITE else 'ios' if s.startswith('ios.app.') else 'test'
+    """web: this site; network: another *.promptugal.news site (weather, civic, travel ...), counted apart from this site's pages and places;
+    ios: the iPhone app (its site field starts ios.app.); test: anything else (a local build or a preview)."""
+    s = str(site or '').lower()
+    return 'web' if s == SITE else 'ios' if s.startswith('ios.app.') else 'network' if s.endswith('.' + SITE) else 'test'
 
 def place_of(path):
     """/algarve/ and its own pages (costs, api, newsroom) are 'algarve'; /algarve/<town>/... is that town; /portugal/... is 'portugal'."""
@@ -347,7 +348,7 @@ def extras(data_vault, pub_vault, hours, groups, gen):
             if a == b: continue
             for pl in {place_of(a), place_of(b)} - {None}: PV[pl]['flows'][(a, b)] += 1
     jsave(os.path.join(L, 'sites.json'), {'v': 1, 'generated': gen,
-        'about': 'Every site that sends to this lane, by the host its browser reports. promptugal.news is the site; ios.app.* is the iPhone app; anything else (localhost:..., a preview) is a test build, kept visible on purpose (Dinis, 18 November 2026). Counts only.',
+        'about': 'Every site that sends to this lane, by the host its browser reports. promptugal.news is the site; *.promptugal.news are the other sites of the network (kind network), each with its own row; ios.app.* is the iPhone app; anything else (localhost:..., a preview) is a test build, kept visible on purpose (Dinis, 18 November 2026). Counts only.',
         'sites': sorted([{'site': k, 'class': site_class(k), 'tabs': len(v['tabs']), 'views': v['views'], 'reads': v['reads'], 'first': v['first'], 'last': v['last']} for k, v in sites.items()],
                         key=lambda s: -sum(s['views'].values()))})
     jsave(os.path.join(L, 'votes.json'), {'v': 1, 'generated': gen,
