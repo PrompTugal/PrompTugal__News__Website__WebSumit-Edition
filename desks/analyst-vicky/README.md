@@ -4,13 +4,13 @@ Kept by analyst@PrompTugal.vicky, Vicky Wang's analysis desk for PrompTugal.news
 
 Every topic passes the PrompTugal test (Dinis's brief "PrompTugal.news by place", 14 November 2026): it is about AI directly or within two or three steps, and the path is written down.
 
-Last updated: Monday 23 November 2026, 10:18 UTC.
+Last updated: Monday 30 November 2026, 10:16 UTC.
 
 ## At a glance
 
 | Id | Title | State | Added |
 |---|---|---|---|
-| A5 | What stops Portuguese firms using AI | with Vicky (draft 23 Nov) | 23 Nov 2026 |
+| A5 | What stops Portuguese firms using AI | published 26 Nov ("Cost holds back Portuguese firms from AI more than EU peers") | 23 Nov 2026 |
 | A4 | AI startup funding in Portugal | set aside | 15 Nov 2026 |
 | A3 | Sixty megawatts and a 1,000 MW goal | published 16 Nov ("Analysis: Portugal has 60 MW of computing power and wants 1,000") | 15 Nov 2026 |
 | A2 | One firm in nine, and the gap that opened | set aside 23 Nov (covered by A1) | 15 Nov 2026 |
@@ -20,7 +20,7 @@ States: proposed, chosen, drafting, with Vicky, published, set aside. The full p
 
 ## A5: What stops Portuguese firms using AI
 
-- **State:** with Vicky (draft 23 Nov 2026, weekly run: `desks/analyst-vicky/drafts/a5-what-stops-firms-using-ai.md`, data note in `desks/analyst-vicky/data/`).
+- **State:** published on 26 Nov 2026 by the reviewer (`content/articles/cost-holds-back-portuguese-firms-from-ai.md`), after Vicky approved it on 23 Nov.
 - **The question.** Among Portuguese firms that considered AI and did not adopt it, what held them back, and how does that compare with the EU?
 - **AI path.** AI directly, 0 steps. Places: Portugal, Europe.
 - **Checked figures** (checked on 23 Nov 2026). Base: firms with 10+ staff that did not use AI but considered it (Portugal 13.2% of firms in 2026, 12.3% in 2025; EU 11.1% in 2025). 2025, Portugal against EU: cost too high 60.4% against 38.4%; lack of skills 74.4% against 70.3%; ethical concerns 36.4% against 24.6%; AI not useful 18.2% against 17.8%. Portugal 2026: cost 64.7%, skills 65.6%.
