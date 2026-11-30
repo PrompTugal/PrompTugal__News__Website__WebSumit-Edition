@@ -1,5 +1,13 @@
 [
   {
+    "version": "v0.1.2513",
+    "date": "2026-11-30",
+    "time": "2026-11-30T04:25:44Z",
+    "what": "c.maestro (account-c): relay CRM v0.1.59 recaptures to account B",
+    "by": "maestro.c (account-c)",
+    "from": "cd8977bd6"
+  },
+  {
     "version": "v0.1.2512",
     "date": "2026-11-30",
     "time": "2026-11-30T02:34:15Z",
