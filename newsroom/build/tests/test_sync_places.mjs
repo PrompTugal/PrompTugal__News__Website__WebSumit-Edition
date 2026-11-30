@@ -20,11 +20,11 @@ let bad = 0
 const t = (what, got, want) => { if (JSON.stringify(got) !== JSON.stringify(want)) { bad++; console.error(`FAIL ${what}: ${JSON.stringify(got)}, want ${JSON.stringify(want)}`) } }
 
 function home(name) { const d = path.join(tmp, name); fs.mkdirSync(d); run(d, ['init', '-q', '-b', 'dev']); return d }
-function commit(d, files, msg, key) {
+function commit(d, files, msg, key, when = null) {
     for (const [f, c] of Object.entries(files)) { fs.mkdirSync(path.dirname(path.join(d, f)), { recursive: true }); fs.writeFileSync(path.join(d, f), c) }
     run(d, ['add', '-A'])
     const sign = key ? ['-c', 'gpg.format=ssh', '-c', `user.signingkey=${key.file}`, 'commit', '-S'] : ['-c', 'commit.gpgsign=false', 'commit']
-    run(d, [...sign, '-q', '-m', msg]); return run(d, ['rev-parse', 'HEAD']).trim()
+    run(d, [...sign, '-q', '-m', msg], when ? { GIT_COMMITTER_DATE: when, GIT_AUTHOR_DATE: when } : {}); return run(d, ['rev-parse', 'HEAD']).trim()
 }
 const place = (v, id = 'x') => JSON.stringify({ id, name: 'X', v }) + '\n'
 const KEYFILE = k => JSON.stringify({ agent: AGENT, ssh: k.pub })
@@ -125,6 +125,23 @@ const F = 'data/by-place/x.json'
     const pins = readPins(f)
     t('only the default and the fully named later signer are kept', pins.map(x => x.agent), [AGENT, A2])
     t('pinFor: a named place goes to its signer, any other to the default', [pinFor(pins, 'london').agent, pinFor(pins, 'faro').agent], [A2, AGENT])
+}
+// --- a refresh in two steps: the news-read commit alone is held while young, taken when old or once the dated headline lands (28 and 30 Nov)
+{
+    const NOW = Date.parse('2026-11-30T08:00:00Z'), at = m => new Date(NOW - m * 60000).toISOString()
+    const key = { 'site/keys/cl-6.places.json': KEYFILE(K1) }, step1 = `Local signals and news read for X\n\n${TR}`, step2 = `Dated main headline for X\n\n${TR}`
+    const run1 = (name, build) => { const d = home(name), site = path.join(tmp, 's-' + name); fs.mkdirSync(site); build(d); return { d, site, r: syncHome({ dir: d, id: 'x', pin, siteRoot: site, nowMs: NOW }) } }
+    const a = run1('mid-young', d => { commit(d, { ...key, [F]: place(1) }, `done\n\n${TR}`, K1, at(600)); commit(d, { [F]: place(2) }, step1, K1, at(5)) })
+    t('a young news-read step is held', [a.r.wrote.length, fs.existsSync(path.join(a.site, F))], [0, false])
+    t('and says it is mid-refresh', /mid-refresh/.test(a.r.notes.join(' ')), true)
+    const b = run1('mid-old', d => { commit(d, { ...key, [F]: place(1) }, `done\n\n${TR}`, K1, at(600)); commit(d, { [F]: place(2) }, step1, K1, at(20)) })
+    t('an old news-read step is taken (a place with no headline step)', [b.r.wrote.length, JSON.parse(fs.readFileSync(path.join(b.site, F), 'utf8')).v], [1, 2])
+    const c = run1('both-steps', d => { commit(d, { ...key, [F]: place(1) }, step1, K1, at(3)); commit(d, { [F]: place(2) }, step2, K1, at(2)) })
+    t('once the dated headline lands the place is taken', [c.r.wrote.length, JSON.parse(fs.readFileSync(path.join(c.site, F), 'utf8')).v], [1, 2])
+    const e = run1('other-young', d => { commit(d, { ...key, [F]: place(1) }, `Some other step\n\n${TR}`, K1, at(1)) })
+    t('a young commit that is not the news-read step is taken', e.r.wrote.length, 1)
+    const f = run1('future', d => { commit(d, { ...key, [F]: place(1) }, step1, K1, at(-30)) })
+    t('a news-read step dated in the future is held', f.r.wrote.length, 0)
 }
 fs.rmSync(tmp, { recursive: true, force: true })
 if (bad) { console.error(`${bad} failed`); process.exit(1) }

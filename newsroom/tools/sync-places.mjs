@@ -27,6 +27,10 @@ import crypto from 'node:crypto'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..')
 const trailerOf = agent => new RegExp('^Agent: ' + String(agent).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '$', 'm')   // the trailer a signer's commits carry: its own agent name
+// a refresh by cl-6.places is two commits per home, a minute or so apart: first 'Local signals and news read for <place>', then 'Dated main headline for <place>'. A file whose newest good
+// commit is the first step, and young, is mid-refresh (28 and 30 Nov: a run between the steps shipped places with no headline), so it is held for the next run; an old one is taken, for a place that has no headline step.
+export const MID_REFRESH = /^Local signals and news read for /
+export const MID_MINUTES = 15
 const HOME_URL = /^https:\/\/github\.com\/PrompTugal\/PrompTugal__Agent__Place__[A-Za-z0-9-]+$/
 
 const sha = b => crypto.createHash('sha256').update(b).digest('hex')
@@ -80,7 +84,7 @@ export function signedVersion(dir, head, pin, file, depth = 30) {
         for (const c of shas) {
             const good = tryGit(dir, ['-c', 'gpg.format=ssh', '-c', 'gpg.ssh.program=ssh-keygen', '-c', `gpg.ssh.allowedSignersFile=${allowed}`, 'verify-commit', c]) !== null   // the verifier is named here, not taken from whatever git config is around
             const msg = tryGit(dir, ['show', '-s', '--format=%B', c]) || ''
-            if (good && trailerOf(pin.agent).test(msg)) { const bytes = tryGit(dir, ['show', `${c}:${file}`]); if (bytes != null) return { commit: c, bytes, skipped } }
+            if (good && trailerOf(pin.agent).test(msg)) { const bytes = tryGit(dir, ['show', `${c}:${file}`]); if (bytes != null) return { commit: c, bytes, skipped, subject: msg.split('\n')[0], at: (tryGit(dir, ['show', '-s', '--format=%cI', c]) || '').trim() } }
             skipped++
         }
         return null
@@ -88,7 +92,7 @@ export function signedVersion(dir, head, pin, file, depth = 30) {
 }
 
 // one home: returns { id, wrote: [...], skipped: [...], stop: '...'|null }
-export function syncHome({ dir, id, pin, siteRoot = ROOT, validate = null, dry = false }) {
+export function syncHome({ dir, id, pin, siteRoot = ROOT, validate = null, dry = false, nowMs = Date.now() }) {
     const out = { id, wrote: [], same: [], notes: [], stop: null }
     const head = (tryGit(dir, ['rev-parse', 'HEAD']) || '').trim()
     if (!head) { out.stop = 'no commit in the home'; return out }
@@ -100,6 +104,7 @@ export function syncHome({ dir, id, pin, siteRoot = ROOT, validate = null, dry =
         if (tryGit(dir, ['cat-file', '-e', `${head}:${srcPath}`]) === null) continue   // the home has no such file (a now/ file only the Algarve has)
         const v = signedVersion(dir, head, pin, srcPath)
         if (!v) { out.notes.push(`${rel}: no commit signed by the pin with the trailer; nothing written`); continue }
+        if (MID_REFRESH.test(v.subject || '') && !(nowMs - Date.parse(v.at) >= MID_MINUTES * 60000)) { out.notes.push(`${rel}: mid-refresh (the news read at ${v.commit.slice(0, 9)} is under ${MID_MINUTES} minutes old and its dated headline has not landed); nothing written, the next run takes it`); continue }
         let j; try { j = JSON.parse(v.bytes) } catch { out.notes.push(`${rel}: not JSON at ${v.commit.slice(0, 9)}; nothing written`); continue }
         if (rel.indexOf('/now/') < 0 && j.id !== id) { out.notes.push(`${rel}: id is ${j.id}, not ${id}; nothing written`); continue }
         const errs = validate ? validate(j, rel) : []
