@@ -5,7 +5,7 @@
   "title": "Update to S90: where the Iberian gigafactory idea came from",
   "beat": "Europe",
   "topic": null,
-  "status": "draft",
+  "status": "review",
   "rests_on": [
     "evidence:v-lamoncloa-iberian-gigafactory-candidacy",
     "evidence:v-ec-ai-gigafactories-expressions-of-interest"
@@ -17,7 +17,8 @@
     "by": "newsroom/tools/derive.mjs",
     "from": [
       "desks/curator/2026-11-30-1550.json",
-      "desks/journalist-vicky/drafts/S91-iberian-gigafactory-idea-origin-update.md"
+      "desks/journalist-vicky/drafts/S91-iberian-gigafactory-idea-origin-update.md",
+      "desks/reviewer-vicky/reviews/S91.md"
     ]
   },
   "assignee": "journalist-europe@PrompTugal.vicky",
@@ -25,10 +26,23 @@
   "held": null,
   "draft": "desks/journalist-vicky/drafts/S91-iberian-gigafactory-idea-origin-update.md",
   "check": null,
-  "reviews": [],
+  "reviews": [
+    {
+      "file": "desks/reviewer-vicky/reviews/S91.md",
+      "verdict": null,
+      "by": null,
+      "at": null
+    }
+  ],
   "article": null,
-  "next": "the fact-check: every fact re-opened at its source",
+  "next": "the writer answers the review",
   "history": [
+    {
+      "column": "review",
+      "at": null,
+      "by": null,
+      "file": "desks/reviewer-vicky/reviews/S91.md"
+    },
     {
       "column": "idea",
       "at": "2026-11-30T15:50Z",
