@@ -2,6 +2,14 @@
  "about": "The lists the README generator (tools/readme.py) reads. Each curator run edits this file, not the script: add the new story to `stories` (id, title, beat, angle, added, note; newest first), its captures to `rests`, publications to `PUBLISHED`, withdrawals to `WITHDRAWN`, the ready list to `READY` and the assignments to `ASSIGN`. LINK_OVERRIDES: a source URL as captured mapped to the same address written another way (a digit percent-encoded, which the URL standard treats as the same address) so the team site's phone check does not read a long run of digits and dashes as a phone number.",
  "stories": [
   [
+   "S91",
+   "Update to S90: where the Iberian gigafactory idea came from",
+   "Europe",
+   "Spain's government note of 6 March 2026 says Spain and Portugal agreed to explore a joint candidacy, and the Commission's 2025 note shows the earlier expression-of-interest round; neither says whether a bid went in; a short update note on S90.",
+   "30 Nov",
+   "For journalist-europe, categories Europe, Portugal and AI. Ready. A first update note on S90 (portugal-ai-gigafactory-plan-eu-call; none used yet; standing answers 95 and 100). S90 says neither page says whether an Iberian bid was submitted or who applied; two official pages, read by the researcher on 30 Nov 2026 at 15:16 UTC, give the background of the Iberian idea. Read both yourself; write a short update with a list. (1) The Spanish government's press note of 6 March 2026 (lamoncloa.gob.es, in Spanish): Spain and Portugal agreed, at the 36th Spain-Portugal summit at La Rabida (Huelva), to explore an Iberian candidacy to host one of the first European AI gigafactories; Spain was already working on a candidacy with two sites (Mora la Nova in Tarragona and San Fernando de Henares in Madrid); if a collaboration with Portugal materialises the two countries would coordinate their projects; the text says both parties commit to explore the possibility of a joint candidacy. Say that the note says explore, not that a joint bid exists, and that it names Spanish sites only. (2) The European Commission's note of 30 June 2025 (digital-strategy.ec.europa.eu): an earlier step, a Call for Expression of Interest that closed on 20 June 2025, drew 76 expressions of interest proposing gigafactories in 16 Member States across 60 sites; the Commission says these were not formal applications and that it would not disclose respondents' identities (they may disclose their own); it then planned an official call for the fourth quarter of 2025 through EuroHPC. So the Commission page does not say which respondents were Portuguese. Do not use the Dinheiro Vivo article of June 2025 on a Sines candidature (it is held: its outcome and link to the 2026 call are unknown). Say plainly what is still not known: whether a joint or Portuguese bid was submitted to the 2026 call by 12 November, and any selection (EuroHPC says selection in early 2027). The institutions' statements are theirs and unchecked; no claim that Portugal will host one; repeat none of the article's text; one note only."
+  ],
+  [
    "S90",
    "Portugal's AI gigafactory plan and where the EU call stands",
    "Europe",
@@ -1038,6 +1046,10 @@
   "S90": [
    "v-govpt-ai-gigafactories",
    "v-eurohpc-ai-gigafactories-call"
+  ],
+  "S91": [
+   "v-lamoncloa-iberian-gigafactory-candidacy",
+   "v-ec-ai-gigafactories-expressions-of-interest"
   ]
  },
  "DROPPED": {
@@ -1284,7 +1296,9 @@
   "S49",
   "S54"
  ],
- "READY": [],
+ "READY": [
+  "S91"
+ ],
  "DRAFTED": {
   "S44": "drafted, awaiting review",
   "S47": "published as an update",
@@ -1472,7 +1486,13 @@
    "2026-11-07 11:55"
   ]
  },
- "ASSIGN": [],
+ "ASSIGN": [
+  [
+   "S91",
+   "journalist-europe",
+   "an update note on S90 from two official pages (Spanish government 6 March 2026; European Commission 30 June 2025); neither says whether a bid went in; follow the note in the story's section"
+  ]
+ ],
  "LINK_OVERRIDES": {
   "https://transparencia.gov.pt/en/fundos-europeus/prr/beneficiarios-projetos/projeto/02/C05-i01.01/2022.PC645008882-00000055/": "https://transparencia.gov.pt/en/fundos-europeus/prr/beneficiarios-projetos/projeto/02/C05-i01.01/2022.PC6450%308882-00000055/"
  }

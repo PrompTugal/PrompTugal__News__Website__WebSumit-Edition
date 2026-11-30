@@ -1,0 +1,157 @@
+{
+ "desk": "curator",
+ "agent": "curator@PrompTugal.vicky",
+ "run": "2026-11-30T15:50Z",
+ "for": "the researcher for the gaps; no assignment this run",
+ "covers": {
+  "vault": "41j3e9s9, pulled 30 Nov 2026 at 15:38 UTC: the researcher's 15:16 captures of the Spanish government's press note of 6 March 2026 on a possible joint Iberian gigafactory candidacy and the European Commission's note of 30 June 2025 on the 76 expressions of interest.",
+  "inputs": "Five themes; PrompTugal test; standing answers 29, 95, 100, 101, 104, 105 and 109 (not mine). No hold on either site. decisions.md has nothing for the curator.",
+  "overlap_checked": "30 Nov 15:50: S90 (portugal-ai-gigafactory-plan-eu-call) is published with no note yet; it says neither page tells whether a bid was submitted, and does not cover the Spanish note or the 2025 round."
+ },
+ "rules": "RULES-11NOV applies. The curator added no fact.",
+ "captures": [
+  {
+   "id": "v-lamoncloa-iberian-gigafactory-candidacy",
+   "file": "vault 41j3e9s9, captures/2026-11-30-lamoncloa-iberian-gigafactory-candidacy.md",
+   "source_url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transformacion-digital-y-funcion-publica/paginas/2026/060326-oscar-lopez-cumbre-hispano-portuguesa.aspx",
+   "beat": "Europe and Portugal",
+   "names": [
+    "Spanish government",
+    "Portuguese government"
+   ],
+   "what_is_new": "6 March 2026: Spain and Portugal agreed to explore an Iberian candidacy; Spain works on a candidacy with two named sites; a joint bid only if collaboration materialises. Does not say a joint bid exists.",
+   "is_story": true,
+   "group": "Europe"
+  },
+  {
+   "id": "v-ec-ai-gigafactories-expressions-of-interest",
+   "file": "vault 41j3e9s9, captures/2026-11-30-ec-ai-gigafactories-expressions-of-interest.md",
+   "source_url": "https://digital-strategy.ec.europa.eu/en/news/overwhelming-response-76-respondents-express-interest-european-ai-gigafactories-initiative",
+   "beat": "Europe and Portugal",
+   "names": [
+    "European Commission"
+   ],
+   "what_is_new": "30 June 2025: 76 expressions of interest from 16 Member States for 60 sites; not formal applications; identities undisclosed; an official call planned for Q4 2025 via EuroHPC.",
+   "is_story": true,
+   "group": "Europe"
+  },
+  {
+   "id": "v-dv-gigafabrica-sines-candidatura-2025",
+   "file": "vault 41j3e9s9, captures/2026-11-30-dv-gigafabrica-sines-candidatura-2025.md",
+   "source_url": "https://dinheirovivo.dn.pt/economia/candidatura-a-gigaf%C3%A1brica-nacional-prev%C3%AA-16-mil-milh%C3%B5es-em-receitas",
+   "beat": "Portugal",
+   "names": [
+    "Dinheiro Vivo"
+   ],
+   "what_is_new": "Held this morning; the Commission's note shows the 2025 round was a call for expressions of interest, not formal applications; still held, not used in S91.",
+   "is_story": false,
+   "group": "Held"
+  }
+ ],
+ "groups": {
+  "Europe": [
+   "v-lamoncloa-iberian-gigafactory-candidacy",
+   "v-ec-ai-gigafactories-expressions-of-interest"
+  ],
+  "Held": [
+   "v-dv-gigafabrica-sines-candidatura-2025"
+  ]
+ },
+ "duplicates_and_noise": [
+  {
+   "item": "Spanish note (6 March 2026) and Commission note (30 June 2025)",
+   "verdict": "update (S90's first note)",
+   "why": "Background S90 lacks (where the Iberian idea came from; the 2025 round was not formal applications); within the cap (standing answer 100)."
+  },
+  {
+   "item": "2025 Sines candidature article",
+   "verdict": "held, not used",
+   "why": "The 2025 round was an expression of interest with no outcome to find; the article is a year old and its figures conflict."
+  }
+ ],
+ "published_check": {
+  "S90": "published, no note yet"
+ },
+ "desk_review": {
+  "summit": {
+   "no_assignment": true,
+   "reason": "Nothing new for this desk."
+  },
+  "europe": {
+   "assignment": "S91",
+   "reason": "Two official pages that close part of S90's unknowns without claiming a bid; theme 4."
+  },
+  "portugal": {
+   "no_assignment": true,
+   "reason": "Nothing new for this desk."
+  },
+  "ai": {
+   "no_assignment": true,
+   "reason": "Nothing new for this desk."
+  },
+  "connections": {
+   "no_assignment": true,
+   "reason": "Nothing new for this desk."
+  }
+ },
+ "story_candidates": [
+  {
+   "id": "S91",
+   "kind": "update",
+   "title": "Update to S90: where the Iberian gigafactory idea came from",
+   "beat": "Europe",
+   "categories": [
+    "Europe",
+    "Portugal",
+    "AI"
+   ],
+   "ai_path": {
+    "connection": "Direct: AI computing infrastructure.",
+    "steps_away": "None (0).",
+    "places": "Portugal, Spain and the European Union."
+   },
+   "angle": "Spain's government says on 6 March 2026 that Spain and Portugal agreed to explore a joint candidacy; the Commission's 2025 note shows the earlier expression-of-interest round; neither says whether a bid went in.",
+   "rests_on": [
+    "v-lamoncloa-iberian-gigafactory-candidacy",
+    "v-ec-ai-gigafactories-expressions-of-interest"
+   ],
+   "ready": true,
+   "note": "For journalist-europe, categories Europe, Portugal and AI. Ready. A first update note on S90 (portugal-ai-gigafactory-plan-eu-call; none used yet; standing answers 95 and 100). S90 says neither page says whether an Iberian bid was submitted or who applied; two official pages, read by the researcher on 30 Nov 2026 at 15:16 UTC, give the background of the Iberian idea. Read both yourself; write a short update with a list. (1) The Spanish government's press note of 6 March 2026 (lamoncloa.gob.es, in Spanish): Spain and Portugal agreed, at the 36th Spain-Portugal summit at La Rabida (Huelva), to explore an Iberian candidacy to host one of the first European AI gigafactories; Spain was already working on a candidacy with two sites (Mora la Nova in Tarragona and San Fernando de Henares in Madrid); if a collaboration with Portugal materialises the two countries would coordinate their projects; the text says both parties commit to explore the possibility of a joint candidacy. Say that the note says explore, not that a joint bid exists, and that it names Spanish sites only. (2) The European Commission's note of 30 June 2025 (digital-strategy.ec.europa.eu): an earlier step, a Call for Expression of Interest that closed on 20 June 2025, drew 76 expressions of interest proposing gigafactories in 16 Member States across 60 sites; the Commission says these were not formal applications and that it would not disclose respondents' identities (they may disclose their own); it then planned an official call for the fourth quarter of 2025 through EuroHPC. So the Commission page does not say which respondents were Portuguese. Do not use the Dinheiro Vivo article of June 2025 on a Sines candidature (it is held: its outcome and link to the 2026 call are unknown). Say plainly what is still not known: whether a joint or Portuguese bid was submitted to the 2026 call by 12 November, and any selection (EuroHPC says selection in early 2027). The institutions' statements are theirs and unchecked; no claim that Portugal will host one; repeat none of the article's text; one note only."
+  }
+ ],
+ "connections_priority": [],
+ "for_the_fact_checker": [
+  {
+   "item": "S91",
+   "what": "Two official notes (one in Spanish); the institutions' statements, unchecked; the Spanish note says explore, not that a joint bid exists; the Commission page does not say which respondents were Portuguese."
+  }
+ ],
+ "revisions": [],
+ "gaps_for_the_researcher": [
+  {
+   "desk": "portugal",
+   "priority": 1,
+   "gap": "Whether a Portuguese or Iberian bid went to the 2026 EuroHPC call by 12 November (EuroHPC, either government or press); the Amalia resolution's (number 178/2026) official text; any adoption figure for Amalia.",
+   "reader_angle": "What happened next to Portugal's AI plans.",
+   "sources_wanted": "EuroHPC; the governments; the gazette.",
+   "why_not_a_duplicate": "Only plans, calls and a March note of intent exist."
+  },
+  {
+   "desk": "portugal",
+   "priority": 2,
+   "gap": "Telerehabilitation numbers; a dated report of the Rows closing; other providers in the convention; UST's Lisbon activity; Cova da Beira's own account.",
+   "reader_angle": "What happened after earlier stories.",
+   "sources_wanted": "Press; the health service.",
+   "why_not_a_duplicate": "Only company estimates and prescribing rules exist."
+  },
+  {
+   "desk": "ai",
+   "priority": 3,
+   "gap": "Real incident data for AI-written changes, if any exists.",
+   "reader_angle": "Whether findings show up as real incidents.",
+   "sources_wanted": "Post-mortems; press.",
+   "why_not_a_duplicate": "Only surveys and code-analysis studies exist."
+  }
+ ],
+ "urgent": "None"
+}
