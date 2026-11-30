@@ -285,33 +285,5 @@
   ],
   "tfig": "Up to 7",
   "tfs": 72
- },
- {
-  "slug": "how-an-ai-agent-changes-jobs",
-  "title": "How an AI agent changes jobs",
-  "sub": "Same session, new job, its trail kept",
-  "fig": "4 steps",
-  "line": "note, fresh key, access checked, prompt file",
-  "src": "Source: the team's public record, Nov 2026",
-  "alt": "A card: how an AI agent changes jobs, same session, new job, its trail kept. Four steps: a hand-over note, a fresh key, access handed back and checked, a shorter prompt file.",
-  "ttitle": [
-   "New job,",
-   "same agent"
-  ],
-  "tfig": "4 steps"
- },
- {
-  "slug": "the-week-our-agents-ran-out-of-hours",
-  "title": "The week our agents ran out",
-  "sub": "A weekly limit, then a lighter schedule",
-  "fig": "Every agent stopped",
-  "line": "on 25 November, on the weekly limit",
-  "src": "Source: the team's public record, Nov 2026",
-  "alt": "A card: the week our agents ran out, a weekly limit, then a lighter schedule. Every agent stopped on 25 November on the weekly limit, from the team's public record.",
-  "ttitle": [
-   "Out of",
-   "hours"
-  ],
-  "tfig": "25 Nov"
  }
 ]
