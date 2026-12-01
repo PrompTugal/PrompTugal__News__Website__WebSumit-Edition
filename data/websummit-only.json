@@ -68,9 +68,9 @@
       "no_source": 0
     },
     "places": {
-      "total": 150,
-      "websummit_only": 43,
-      "other_source": 107,
+      "total": 148,
+      "websummit_only": 37,
+      "other_source": 111,
       "no_source": 0
     }
   },
@@ -345,16 +345,7 @@
       "place": "place:developer-lounge"
     },
     {
-      "place": "place:disco-bar"
-    },
-    {
-      "place": "place:fil"
-    },
-    {
       "place": "place:gale-patio"
-    },
-    {
-      "place": "place:humberto-delgado-airport-terminal-1"
     },
     {
       "place": "place:ibm-portugal"
@@ -399,12 +390,6 @@
       "place": "place:palacete-dos-condes-de-monte-real"
     },
     {
-      "place": "place:parque-das-nacoes"
-    },
-    {
-      "place": "place:pavilhao-de-portugal"
-    },
-    {
       "place": "place:pavilion-5"
     },
     {
@@ -415,9 +400,6 @@
     },
     {
       "place": "place:rua-das-portas-de-santo-antao"
-    },
-    {
-      "place": "place:social-club"
     },
     {
       "place": "place:soul-kitchen-and-bar"

@@ -8,6 +8,20 @@
   "matches": [
     "Pavilhão de Portugal, Alameda dos Oceanos, Parque das Nações, Lisbon"
   ],
-  "source": "https://websummit.com/essentials/registration-essentials/",
-  "note": "A registration point, Alameda dos Oceanos, as the summit lists it."
+  "source": "https://www.ulisboa.pt/en/info/pavilhao-de-portugal",
+  "note": "A building by Álvaro Siza Vieira on Alameda dos Oceanos, built for Portugal at Expo 98; part of the Universidade de Lisboa's heritage since 2015, as its owner says.",
+  "sources": [
+    {
+      "url": "https://www.ulisboa.pt/en/info/pavilhao-de-portugal",
+      "read_on": "2026-12-01",
+      "by": "researcher@PrompTugal.dinis",
+      "how": "the owner's own page (Universidade de Lisboa): part of the university's heritage since 1 August 2015"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pavilh%C3%A3o_de_Portugal",
+      "read_on": "2026-12-01",
+      "by": "researcher@PrompTugal.dinis",
+      "how": "Wikipedia (revision 1358081826, 6 June 2026): a building by the architect Álvaro Siza Vieira on Alameda dos Oceanos in Parque das Nações, built for Portugal at Expo 98, a classified Monument of Public Interest; Wikidata Q1892495"
+    }
+  ]
 }

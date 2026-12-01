@@ -6,6 +6,14 @@
   "kind": "building",
   "located_in": "place:meo-arena-and-fil",
   "matches": [],
-  "source": "https://websummit.com/essentials/venue-essentials/",
-  "note": "Feira Internacional de Lisboa, one of the summit's two buildings."
+  "source": "https://www.fil.pt/sobre-a-fil/",
+  "note": "Feira Internacional de Lisboa: an events space with four large pavilions, run by an organisation of the Fundação AIP, as its own page says.",
+  "sources": [
+    {
+      "url": "https://www.fil.pt/sobre-a-fil/",
+      "read_on": "2026-12-01",
+      "by": "researcher@PrompTugal.dinis",
+      "how": "the operator's own page (Portuguese): Feira Internacional de Lisboa, a space in Parque das Nações designed for events, with four large pavilions; an organisation of the Fundação AIP"
+    }
+  ]
 }

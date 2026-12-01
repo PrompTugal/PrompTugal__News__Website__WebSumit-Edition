@@ -8,6 +8,20 @@
   "matches": [
     "Humberto Delgado Airport, Terminal 1, Lisbon"
   ],
-  "source": "https://websummit.com/essentials/registration-essentials/",
-  "note": "A registration point (lanyards and wristbands), as the summit lists it."
+  "source": "https://en.wikipedia.org/wiki/Lisbon_Humberto_Delgado_Airport",
+  "note": "Terminal 1 of Lisbon's international airport, run by ANA (a VINCI Airports company); a new South Pier is being added, as VINCI Airports says. Airport-level facts: no page describes the terminal as a separate place.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lisbon_Humberto_Delgado_Airport",
+      "read_on": "2026-12-01",
+      "by": "researcher@PrompTugal.dinis",
+      "how": "Wikipedia (revision 1387581796, 24 November 2026): Lisbon's international airport, in Olivais, opened 1942, run by ANA Aeroportos de Portugal under a concession for 2012 to 2062; Wikidata Q403671"
+    },
+    {
+      "url": "https://en.newsroom.vinci-airports.com/news/ana-vinci-airports-signs-the-main-contract-to-launch-modernisation-works-at-lisbon-humberto-delgado-airport-7ddb4-46ae7.html",
+      "read_on": "2026-12-01",
+      "by": "researcher@PrompTugal.dinis",
+      "how": "VINCI Airports release: Terminal 1 is being expanded with a new South Pier of 33,000 square metres, a EUR 233 million contract, works expected to complete by 2027"
+    }
+  ]
 }
