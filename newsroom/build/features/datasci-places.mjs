@@ -312,7 +312,7 @@ export function api(ctx) {
     const arts = articlesData(ctx)
     add('api/v1/articles.json', { about: A.articles, version: ctx.VERSION, count: arts.length, items: arts.map(a => ({ id: a.id, title: a.title, date: a.date, author: a.author, town: a.town, region: a.region, level: a.level, builds_on: a.builds_on, sources: a.sources.length, api: `${SITE_URL}api/v1/articles/${a.id}.json`, page: a.page })),
         // the pages taken down (data/site/withdrawn.json): their address answers with the notice, and there is no file for them here; slug and notice only
-        withdrawn: { notice: withdrawn().notice, articles: [...withdrawn().articles].sort() } }, null)
+        withdrawn: { notice: withdrawn().notice, ...(Object.keys(withdrawn().notices).length ? { notices: withdrawn().notices } : {}), articles: [...withdrawn().articles].sort() } }, null)
     for (const a of arts) add(`api/v1/articles/${a.id}.json`, { version: ctx.VERSION, ...a }, null)
     return out
 }

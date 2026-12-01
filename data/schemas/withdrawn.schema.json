@@ -8,6 +8,7 @@
   "properties": {
     "about": { "type": "string" },
     "notice": { "type": "string", "minLength": 1 },
+    "notices": { "type": "object", "additionalProperties": { "type": "string", "minLength": 1 }, "propertyNames": { "pattern": "^[a-z0-9][a-z0-9-]*$" } },
     "articles": { "type": "array", "items": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" } },
     "stories": { "type": "array", "items": { "type": "string", "pattern": "^[A-Z]+[0-9]+$" } }
   }

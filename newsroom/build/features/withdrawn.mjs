@@ -10,10 +10,12 @@ export const order = 1
 export const relsOf = () => { const W = withdrawn(); return [...[...W.articles].map(s => `articles/${s}.html`), ...[...W.stories].map(id => `newsroom/stories/${id}/index.html`)] }
 export const sigsOf = () => [...withdrawn().articles].map(s => `articles/${s}.md.sig`)
 
+// the notice at one address: its own line in data/site/withdrawn.json "notices" (an article withdrawn on another day), else the shared one
+export const noticeOf = (W, rel) => W.notices[String(rel).replace(/^articles\//, '').replace(/\.html$/, '')] || W.notice
 export function pages(ctx) {
     const W = withdrawn()
     if (!W.notice) return []
-    return relsOf().map(rel => ({ rel, title: W.notice, summary: '', md: '', meta: { title: W.notice }, type: 'site', listed: false, noindex: true, withdrawn: true, crumbs: [] }))
+    return relsOf().map(rel => ({ rel, title: noticeOf(W, rel), summary: '', md: '', meta: { title: noticeOf(W, rel) }, type: 'site', listed: false, noindex: true, withdrawn: true, crumbs: [] }))
 }
 
 export function validate(gate) {
@@ -23,7 +25,7 @@ export function validate(gate) {
     for (const rel of relsOf()) {
         if (!gate.generated.has(rel)) { out.push(`withdrawn: ${rel} was not built`); continue }
         const h = gate.text(rel)
-        if (!h.includes(W.notice)) out.push(`withdrawn: ${rel} does not show the notice`)
+        if (!h.includes(noticeOf(W, rel))) out.push(`withdrawn: ${rel} does not show the notice`)
         if (!/<meta name="robots" content="noindex/.test(h)) out.push(`withdrawn: ${rel} is not noindex`)
     }
     // the home page lists no withdrawn article (cl-6.designer's homepage review, item 1): a link to one, or a stub titled Withdrawn as a row, a chip or in the Your town data, is a failure

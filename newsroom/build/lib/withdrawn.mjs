@@ -11,7 +11,7 @@ export function withdrawn() {
     if (W) return W
     let j = {}
     try { j = JSON.parse(fs.readFileSync(R('data/site/withdrawn.json'), 'utf8')) } catch { }
-    W = { notice: String(j.notice || ''), articles: new Set(j.articles || []), stories: new Set(j.stories || []) }
+    W = { notice: String(j.notice || ''), notices: Object.fromEntries(Object.entries(j.notices || {}).map(([k, v]) => [k, String(v)])), articles: new Set(j.articles || []), stories: new Set(j.stories || []) }
     return W
 }
 // an article's source file or slug (content/articles/<slug>.md, or <slug>)

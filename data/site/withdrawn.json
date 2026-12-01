@@ -11,7 +11,13 @@
     "five-ai-builders-to-know",
     "breakout-startups-thursday-centre-stage",
     "tuesday-10-november-three-ways-in",
-    "brazil-on-the-stages"
+    "brazil-on-the-stages",
+    "the-week-our-agents-ran-out-of-hours",
+    "how-an-ai-agent-changes-jobs"
   ],
+  "notices": {
+    "the-week-our-agents-ran-out-of-hours": "Withdrawn on 30 November 2026.",
+    "how-an-ai-agent-changes-jobs": "Withdrawn on 30 November 2026."
+  },
   "stories": ["S44", "S47", "S49"]
 }
