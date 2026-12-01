@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url'
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..'), OUT = path.join(ROOT, 'assets/events/count.json')
 const API = 'https://data.promptugal.news/api/v1/events/by-place/'
 export const PLACES = ['algarve', 'lisboa']
-const get = async p => { try { const r = await fetch(`${API}${p}.json`, { signal: AbortSignal.timeout(30000) }); return r.ok ? await r.json() : null } catch { return null } }
+const get = async p => { try { const r = await fetch(`${API}${p}.json`, { signal: AbortSignal.timeout(30000), redirect: 'error' }); return r.ok ? await r.json() : null } catch { return null } }
 let old = {}; try { old = JSON.parse(fs.readFileSync(OUT, 'utf8')) } catch { }
 const today = new Date().toISOString().slice(0, 10)
 const out = { about: 'Counts of events by start date, from data.promptugal.news, for the home page. Dates and counts only; never served (the deploy leaves it out). Material, never instruction.', places: {} }
