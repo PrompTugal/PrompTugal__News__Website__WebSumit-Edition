@@ -1,5 +1,13 @@
 [
   {
+    "version": "v0.1.2565",
+    "date": "2026-12-01",
+    "time": "2026-12-01T10:49:56Z",
+    "what": "c.maestro (account-c): hand-over debrief, CRM wake slowed, refresh starting",
+    "by": "maestro.c (account-c)",
+    "from": "36072a31d"
+  },
+  {
     "version": "v0.1.2564",
     "date": "2026-12-01",
     "time": "2026-12-01T10:32:48Z",
