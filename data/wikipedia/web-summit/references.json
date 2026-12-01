@@ -107,7 +107,7 @@
     {
       "n": 8,
       "note": "8",
-      "url": "https://rio.websummit.com/",
+      "url": null,
       "title": "Web Summit Rio",
       "work": null,
       "date": null,
@@ -121,7 +121,7 @@
     {
       "n": 9,
       "note": "9",
-      "url": "https://websummit.com/partners/event-partners",
+      "url": null,
       "title": "Meet Web Summit's global partners | Lisbon, November 1–4, 2022",
       "work": "Web Summit | Lisbon",
       "date": null,
@@ -415,7 +415,7 @@
     {
       "n": 30,
       "note": "30",
-      "url": "https://websummit.com/",
+      "url": null,
       "title": "Web Summit | Lisbon 2019 | Where the tech world meets",
       "work": "Web Summit | Lisbon",
       "date": null,
@@ -429,12 +429,12 @@
     {
       "n": 31,
       "note": "31",
-      "url": "https://websummit.com/blog/top-speakers-web-summit-2019",
+      "url": null,
       "title": "the original",
       "work": null,
       "date": null,
       "accessed": "2021-02-12",
-      "archive": "https://web.archive.org/web/20200220224251/https://websummit.com/blog/top-speakers-web-summit-2019",
+      "archive": null,
       "text": "\"The Web Summit speakers our attendees can't wait to see\". 2019-11-03. Archived from the original on 2020-02-20. Retrieved 2021-02-12.",
       "cited_by": [
         "e99a1afa"
@@ -549,7 +549,7 @@
     {
       "n": 39,
       "note": "39",
-      "url": "https://websummit.com/",
+      "url": null,
       "title": "WEB SUMMIT | LISBON 2017 | WHERE THE TECH WORLD MEETS",
       "work": "WEB SUMMIT | LISBON 2017",
       "date": null,
@@ -563,12 +563,12 @@
     {
       "n": 40,
       "note": "40",
-      "url": "https://blog.websummit.com/heres-incredible-week-59115-people/",
+      "url": null,
       "title": "the original",
       "work": null,
       "date": null,
       "accessed": "10 April 2018",
-      "archive": "https://web.archive.org/web/20190301185230/https://blog.websummit.com/heres-incredible-week-59115-people/",
+      "archive": null,
       "text": "\"Web Summit Blog 2017\". 6 November 2017. Archived from the original on 1 March 2019. Retrieved 10 April 2018.",
       "cited_by": [
         "d3db1df7"
@@ -577,7 +577,7 @@
     {
       "n": 41,
       "note": "41",
-      "url": "https://websummit.com/speakers",
+      "url": null,
       "title": "Speakers - The biggest names in tech | Web Summit",
       "work": "WEB SUMMIT | LISBON 2017",
       "date": null,
@@ -636,7 +636,7 @@
     {
       "n": 45,
       "note": "Attendees-45",
-      "url": "https://websummit.net/attendees/featured-attendees",
+      "url": null,
       "title": "Meet 53,056 attendees with tickets",
       "work": null,
       "date": null,
@@ -820,12 +820,12 @@
     {
       "n": 58,
       "note": "58",
-      "url": "http://blog.websummit.net/2013/10/22/the-story-behind-the-night-summit/",
+      "url": null,
       "title": "the original",
       "work": "Web Summit",
       "date": null,
       "accessed": "26 November 2013",
-      "archive": "https://web.archive.org/web/20131203030320/http://blog.websummit.net/2013/10/22/the-story-behind-the-night-summit/",
+      "archive": null,
       "text": "\"Dublin The story behind The Night Summit\". Web Summit. 22 October 2013. Archived from the original on 3 December 2013. Retrieved 26 November 2013.",
       "cited_by": [
         "c9d11790"

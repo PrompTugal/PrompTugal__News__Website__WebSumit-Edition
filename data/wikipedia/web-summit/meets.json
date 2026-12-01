@@ -170,21 +170,20 @@
       "id": "W-02",
       "kind": "gap",
       "table_row": 17,
-      "text": "The timeline ends at the November 2024 edition, though the article has a section headed 2025. AICEP's Portugal Global (12 November 2025, from Jornal Económico) reports that the 2025 edition began on the Monday night in Lisbon and ended on the Thursday, with the organiser's figures: 71,386 attendees from 157 countries, 1,857 investors and 2,725 startups; Web Summit's own post of 13 November 2025 gives the same figures.",
+      "text": "The timeline ends at the November 2024 edition, though the article has a section headed 2025. AICEP's Portugal Global (12 November 2025, from Jornal Económico) reports that the 2025 edition began on the Monday night in Lisbon and ended on the Thursday, with the organiser's figures: 71,386 attendees from 157 countries, 1,857 investors and 2,725 startups.",
       "rests_on": [
-        "https://portugalglobal.pt/noticias/2025/novembro/web-summit-evento-tecnologico-com-recorde-de-71386-participantes/",
-        "https://websummit.com/blog/news/record-investors-at-web-summit-2025-bucking-industry-trends/"
+        "https://portugalglobal.pt/noticias/2025/novembro/web-summit-evento-tecnologico-com-recorde-de-71386-participantes/"
       ],
-      "proposal": "A 2025 row: November 10 to 13, MEO Arena and Lisbon Exhibition & Congress Centre, citing the organiser's post; the figures in the 2025 section."
+      "proposal": "A 2025 row: November 10 to 13, MEO Arena and Lisbon Exhibition & Congress Centre, citing AICEP's Portugal Global; the figures in the 2025 section."
     },
     {
       "id": "W-03",
       "kind": "gap",
-      "text": "Nothing on the 2026 edition: Web Summit's venue page gives 9 to 12 November 2026 at the MEO Arena and FIL.",
+      "text": "Nothing on the 2026 edition: the European Health and Digital Executive Agency's event page gives 9 to 12 November 2026 at MEO Arena and FIL.",
       "rests_on": [
-        "https://websummit.com/essentials/venue-essentials/"
+        "https://hadea.ec.europa.eu/events/web-summit-2026-2026-11-09_en"
       ],
-      "proposal": "A 2026 row, citing the organiser; whether it goes in before the edition takes place is for the article's editors to weigh (WP:CRYSTAL allows a scheduled event that is almost certain to take place)."
+      "proposal": "A 2026 row, citing the Agency's event page; whether it goes in before the edition takes place is for the article's editors to weigh (WP:CRYSTAL allows a scheduled event that is almost certain to take place)."
     },
     {
       "id": "W-04",
