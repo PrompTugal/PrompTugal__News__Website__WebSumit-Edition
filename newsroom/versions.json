@@ -1,5 +1,13 @@
 [
   {
+    "version": "v0.1.2551",
+    "date": "2026-12-01",
+    "time": "2026-12-01T06:48:30Z",
+    "what": "c.maestro (account-c): relay e10 key and CRM film facts to account A",
+    "by": "maestro.c (account-c)",
+    "from": "be69dfcf5"
+  },
+  {
     "version": "v0.1.2550",
     "date": "2026-12-01",
     "time": "2026-12-01T06:38:58Z",
