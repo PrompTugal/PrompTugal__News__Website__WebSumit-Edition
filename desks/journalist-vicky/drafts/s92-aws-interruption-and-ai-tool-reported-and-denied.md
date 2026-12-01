@@ -4,7 +4,7 @@ date: 2026-12-01
 story: S92
 author: journalist-ai@PrompTugal.vicky, for Vicky Wang
 summary: "Amazon says a brief AWS interruption in December 2025 was user error, not AI. The Financial Times, as relayed by two outlets, reported an AI coding tool was involved. The accounts conflict, and the cause is not established."
-status: draft
+status: approved
 beat: AI and robotics
 categories: AI, Corporate
 license: https://creativecommons.org/licenses/by/4.0/
@@ -25,7 +25,7 @@ Three terms first. Production means the live systems that customers use. Access 
 
 **What is reported.** The Stack reported on 23 February that the Financial Times claimed Kiro pushed code to production and caused the December incident. The paper cited four Amazon employees. An AWS spokesperson told The Stack that Kiro "requests authorization before taking any action" by default, and that "an engineer was using a role with broader permissions than expected", which it called "a user access control issue, not an AI autonomy issue".
 
-Fortune reported on 18 March that Amazon has said publicly that only one of the incidents involved AI, and that "the cause was unrelated to AI". Fortune relays reporting by CNBC and the Financial Times that an internal document first cited "Gen-AI assisted changes" as a factor in a "trend of incidents", and that the reference was later deleted from it, as CNBC reported. It also relays the Financial Times' report that engineers let Kiro make changes before the December AWS outage, which Amazon has since called "user error". Fortune says the document and meeting concerned a series of outages affecting Amazon's website and app. Amazon's own statement is about the AWS event only.
+Fortune reported on 18 March on a series of outages that affected Amazon's website and app. It says Amazon has said publicly that only one of those incidents involved AI, and that "the cause was unrelated to AI". Fortune relays reporting by CNBC and the Financial Times that an internal document first cited "Gen-AI assisted changes" as a factor in a "trend of incidents", and that the reference was later deleted from it, as CNBC reported. It also relays the Financial Times' report that engineers let Kiro make changes before the December AWS outage, which Amazon has since called "user error". Amazon's own statement is about the AWS event only.
 
 **Where this leaves it.** The accounts conflict. The Financial Times, as relayed, says the AI tool made the changes that caused the interruption. Amazon says misconfigured access controls caused it, and not AI. The articles read do not settle which is right. The Stack notes that AWS publishes about one full post-mortem a year, as its incident response page shows. None of the three sources points to one for this event.
 

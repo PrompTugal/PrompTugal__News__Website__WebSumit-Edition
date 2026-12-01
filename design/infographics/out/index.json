@@ -5033,6 +5033,62 @@
     "source": "desks/reviewer-vicky/covers/portugal-ai-gigafactory-plan-eu-call/portugal-ai-gigafactory-plan-eu-call--thumb.svg (desks/reviewer-vicky/covers/tools/make-cover.js, IBM Plex Sans embedded); rendered with Chromium",
     "checked": "up to seven AI gigafactories and selection in early 2027, against the article and EuroHPC's press release of 30 July 2026 (read 29 November 2026); every line measured inside its limit; 29 November 2026, by reviewer@PrompTugal.vicky"
    }
+  },
+  {
+   "slug": "aws-interruption-and-ai-tool-reported-and-denied",
+   "theme": "paper",
+   "layout": "figures",
+   "size": "card",
+   "file": "aws-interruption-and-ai-tool-reported-and-denied--paper--card.png",
+   "auto": false,
+   "hand": {
+    "by": "reviewer@PrompTugal.vicky",
+    "made": "2026-12-01",
+    "source": "desks/reviewer-vicky/covers/aws-interruption-and-ai-tool-reported-and-denied/aws-interruption-and-ai-tool-reported-and-denied--card.svg (desks/reviewer-vicky/covers/tools/make-cover.js, IBM Plex Sans embedded); rendered with Chromium",
+    "checked": "no figure; the two accounts (an AI tool, as reported; user error, as Amazon says) against the article and the three sources (read 1 December 2026); no company claim on the thumb; every line measured inside its limit; 1 December 2026, by reviewer@PrompTugal.vicky"
+   }
+  },
+  {
+   "slug": "aws-interruption-and-ai-tool-reported-and-denied",
+   "theme": "ink",
+   "layout": "figures",
+   "size": "card",
+   "file": "aws-interruption-and-ai-tool-reported-and-denied--ink--card.png",
+   "auto": false,
+   "hand": {
+    "by": "reviewer@PrompTugal.vicky",
+    "made": "2026-12-01",
+    "source": "desks/reviewer-vicky/covers/aws-interruption-and-ai-tool-reported-and-denied/aws-interruption-and-ai-tool-reported-and-denied--card.svg (desks/reviewer-vicky/covers/tools/make-cover.js, IBM Plex Sans embedded); rendered with Chromium",
+    "checked": "no figure; the two accounts (an AI tool, as reported; user error, as Amazon says) against the article and the three sources (read 1 December 2026); no company claim on the thumb; every line measured inside its limit; 1 December 2026, by reviewer@PrompTugal.vicky"
+   }
+  },
+  {
+   "slug": "aws-interruption-and-ai-tool-reported-and-denied",
+   "theme": "paper",
+   "layout": "figures",
+   "size": "thumb",
+   "file": "aws-interruption-and-ai-tool-reported-and-denied--paper--thumb.png",
+   "auto": false,
+   "hand": {
+    "by": "reviewer@PrompTugal.vicky",
+    "made": "2026-12-01",
+    "source": "desks/reviewer-vicky/covers/aws-interruption-and-ai-tool-reported-and-denied/aws-interruption-and-ai-tool-reported-and-denied--thumb.svg (desks/reviewer-vicky/covers/tools/make-cover.js, IBM Plex Sans embedded); rendered with Chromium",
+    "checked": "no figure; the two accounts (an AI tool, as reported; user error, as Amazon says) against the article and the three sources (read 1 December 2026); no company claim on the thumb; every line measured inside its limit; 1 December 2026, by reviewer@PrompTugal.vicky"
+   }
+  },
+  {
+   "slug": "aws-interruption-and-ai-tool-reported-and-denied",
+   "theme": "ink",
+   "layout": "figures",
+   "size": "thumb",
+   "file": "aws-interruption-and-ai-tool-reported-and-denied--ink--thumb.png",
+   "auto": false,
+   "hand": {
+    "by": "reviewer@PrompTugal.vicky",
+    "made": "2026-12-01",
+    "source": "desks/reviewer-vicky/covers/aws-interruption-and-ai-tool-reported-and-denied/aws-interruption-and-ai-tool-reported-and-denied--thumb.svg (desks/reviewer-vicky/covers/tools/make-cover.js, IBM Plex Sans embedded); rendered with Chromium",
+    "checked": "no figure; the two accounts (an AI tool, as reported; user error, as Amazon says) against the article and the three sources (read 1 December 2026); no company claim on the thumb; every line measured inside its limit; 1 December 2026, by reviewer@PrompTugal.vicky"
+   }
   }
  ]
 }

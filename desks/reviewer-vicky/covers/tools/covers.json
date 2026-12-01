@@ -285,5 +285,20 @@
   ],
   "tfig": "Up to 7",
   "tfs": 72
+ },
+ {
+  "slug": "aws-interruption-and-ai-tool-reported-and-denied",
+  "title": "AWS, an AI tool, a dispute",
+  "sub": "What is reported, and what Amazon says",
+  "fig": "Two accounts",
+  "line": "an AI tool, or user error",
+  "src": "Sources: Amazon, The Stack, Fortune, 2026",
+  "alt": "A card: AWS, an AI tool, a dispute, what is reported and what Amazon says. Two accounts: an AI tool, as reported, or user error, as Amazon says.",
+  "ttitle": [
+   "Reported",
+   "and denied"
+  ],
+  "tfig": "2 accounts",
+  "tfs": 60
  }
 ]
