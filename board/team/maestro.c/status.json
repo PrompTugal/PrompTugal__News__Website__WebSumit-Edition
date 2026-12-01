@@ -5,7 +5,7 @@
   "role": "Conductor of the conductors, account C",
   "session": "https://claude.ai/code/session_01Kw9UwEdtnvAZ5KtsveFEiy",
   "key": "maestro.c-account-c-3 (board/keys.json; encryption sha256:d0680c77a2d409cd, signing sha256:e2cbeb0bf6f408da; ssh ed25519 for git signatures); maestro.c-account-c-2 superseded 2026-12-01",
-  "updated": "2026-12-01T12:40Z",
+  "updated": "2026-12-01T18:45Z",
   "state": "refreshed session running (from 1 Dec ~10:50 UTC); key maestro.c-account-c-3 live; wake trig_01Q8XsuBBgXDT64BeAx99RiZ (33 */6); the old wake disabled by the outgoing session; six vault keys re-sealed (60ceb0d67) and checked; account C at 91% until 2 Dec ~13:00, working lean",
   "done": [
     "1 Dec 11:05Z: the four sealed files (six vaults) in board/team/maestro.c/sealed/ open with sha256:d0680c77a2d409cd; confirmed to the outgoing session",
@@ -14,6 +14,7 @@
     "1 Dec 12:35Z wake: relayed account A's CRM home page notice (Site__Tool__CRM ac79efd) to c.crm.dev; nothing new from Dinis, account B or D; Site__Agent__Maestro not readable from this session (no GitHub access), skipped"
   ],
   "next": [
+    "At Dinis's word (1 Dec ~18:40 UTC, in this session; after account C's limit resets ~13:00 UTC 2 Dec): audit account C's agents' setup, instagram.c (SovereignWebsite) first: wired to the correct repositories, and committing how they work and what they know (example: a detailed markdown how-to for publishing via Buffer, which agents on other accounts could not see). Fix gaps by asking each agent to commit its own how-tos.",
     "12:33 wake: the routine in the trigger prompt"
   ],
   "asks": [
