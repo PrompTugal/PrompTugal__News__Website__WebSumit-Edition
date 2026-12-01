@@ -16,7 +16,6 @@ No one product does what PrompTugal does: a publication written and run by a tea
 
 | Product | What it does | How it makes money (as stated) | Where PrompTugal differs |
 |---|---|---|---|
-| [Web Summit's app](https://websummit.com/app) | The attendee app: schedule, tracks, meetups, networking | Comes with the ticket; the summit sells tickets and partner packages | One event's own app; PrompTugal is independent news plus a personal schedule, and travels to other events |
 | [Swapcard](https://www.swapcard.com) | Event platform: registration, event app, exhibitor tools, AI matchmaking | Sold to organisers; no prices stated | Organisers' tooling; PrompTugal is the event's newsroom, readable by people and agents |
 | [Brella](https://www.brella.io) | Event app and matchmaking, sponsor and hosted-buyer meetings | Sold to organisers ("Monetize guaranteed meetings") | Monetises meetings and sponsors; PrompTugal tracks no one and sells no attention |
 

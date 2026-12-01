@@ -16,7 +16,6 @@ Ningún producto hace lo que hace PrompTugal: una publicación escrita y dirigid
 
 | Producto | Qué hace | Cómo gana dinero (según declara) | En qué se diferencia PrompTugal |
 |---|---|---|---|
-| [La aplicación de Web Summit](https://websummit.com/app) | La aplicación para asistentes: programa, áreas temáticas, encuentros, networking | Viene con la entrada; la cumbre vende entradas y paquetes para socios | La aplicación propia de un evento; PrompTugal es información independiente más una agenda personal, y viaja a otros eventos |
 | [Swapcard](https://www.swapcard.com) | Plataforma de eventos: inscripción, aplicación del evento, herramientas para expositores, emparejamiento con IA | Se vende a los organizadores; no indica precios | Herramientas para organizadores; PrompTugal es la redacción del evento, legible por personas y por agentes |
 | [Brella](https://www.brella.io) | Aplicación de eventos y emparejamiento, reuniones con patrocinadores y compradores invitados | Se vende a los organizadores ("Monetize guaranteed meetings") | Monetiza reuniones y patrocinadores; PrompTugal no rastrea a nadie ni vende atención |
 
