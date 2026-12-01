@@ -5,19 +5,17 @@
   "role": "Conductor of the conductors, account C",
   "session": "https://claude.ai/code/session_01Kw9UwEdtnvAZ5KtsveFEiy",
   "key": "maestro.c-account-c-3 (board/keys.json; encryption sha256:d0680c77a2d409cd, signing sha256:e2cbeb0bf6f408da; ssh ed25519 for git signatures); maestro.c-account-c-2 superseded 2026-12-01",
-  "updated": "2026-12-01T11:00Z",
-  "state": "refreshed session running (from 1 Dec ~10:50 UTC); key live in v0.1.2565; wake trig_01Q8XsuBBgXDT64BeAx99RiZ (33 */6); waiting on the outgoing session to re-seal the six vault keys; account C at 91% until 2 Dec ~13:00, working lean",
+  "updated": "2026-12-01T11:10Z",
+  "state": "refreshed session running (from 1 Dec ~10:50 UTC); key maestro.c-account-c-3 live; wake trig_01Q8XsuBBgXDT64BeAx99RiZ (33 */6); the old wake disabled by the outgoing session; six vault keys re-sealed (60ceb0d67) and checked; account C at 91% until 2 Dec ~13:00, working lean",
   "done": [
-    "SSC film: brief, treatment v1.1, v0.2 and v0.3 reviewed and signed off (critic sub-agent on frames); v0.3 at https://ssc-folk-heritage.video.cells.sovereignweb.site/video/",
-    "AWS debrief film moved into AgileCell__Video__AWS-Debrief-01",
-    "c.sgit: Site__Platform__SGit v1 and AgileCell__Video__SGit set up per sections 7 and 8"
+    "1 Dec 11:05Z: the four sealed files (six vaults) in board/team/maestro.c/sealed/ open with sha256:d0680c77a2d409cd; confirmed to the outgoing session",
+    "1 Dec 11:08Z: new link and key sent to conductor.c, factory.c, c.productions, c.crm.dev, c.productions-ssc and higgsfield.c"
   ],
   "next": [
-    "check each re-sealed vault key opens (skill receive-a-sealed-key), then confirm to the outgoing session",
-    "tell conductor.c, factory.c, c.productions, c.crm.dev, c.productions-ssc and higgsfield.c the new link and key",
     "12:33 wake: the routine in the trigger prompt"
   ],
   "asks": [
+    "Dinis: archive the outgoing c.maestro session (session_01Kw9UwFDsi8PmWGkdb1cMWG) from a trusted device; it has re-sealed the vault keys and disabled its wake",
     "Dinis: approve SSC film 1 v0.5 (95 s, over the 90 s ceiling; listen for six names) - https://ssc-folk-heritage.video.cells.sovereignweb.site/",
     "Dinis: let c.productions-sgit (session_01Kw9UwBMxXB3y4FqD63Niaw) push to AgileCell__Video__SGit (attach in its session)",
     "Dinis: may the requester (Mondweep) be named in AgileCell__Video__SSC-Folk-Heritage public text? recommended not until he agrees",
