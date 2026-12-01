@@ -193,6 +193,28 @@
     "phase": "after +0",
     "context_tokens": 0,
     "api_equiv_usd_lifetime": 0
+   },
+   {
+    "at": "2026-12-01T11:07Z",
+    "phase": "end of the fourth session (+37.7 h), being refreshed",
+    "model": "claude-opus-5-5",
+    "context_tokens": 678245,
+    "cache_read_tokens": 39138481,
+    "cache_write_tokens": 9018138,
+    "output_tokens": 62530,
+    "api_equiv_usd_lifetime": 81.26,
+    "note": "~2.2 an hour. cache_write is 9.0M against 39M read (in the third session it was 3.1M against 128M): this one woke many times after idles longer than the cache lifetime, each wake rewriting a large context. Idle gaps plus a big context are the dearest pattern measured."
+   }
+  ]
+ },
+ "sixth": {
+  "agent": "conductor.c, fourth refresh (fifth session)",
+  "readings": [
+   {
+    "at": "2026-12-01T11:04Z",
+    "phase": "after +0",
+    "context_tokens": 0,
+    "api_equiv_usd_lifetime": 0
    }
   ]
  }

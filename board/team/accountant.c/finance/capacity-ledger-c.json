@@ -167,6 +167,15 @@
    "five_hour_resets_utc": "2026-11-29T22:10Z",
    "weekly_percent": null,
    "notes": "rate_limit_info shows five_hour allowed again, no seven_day warning (it showed allowed_warning from 24 Nov to at least 29 Nov 02:25). The weekly reset is still Wed 2 Dec 13:00Z; the warning lifting suggests usage fell back below its threshold, not a reset. A percent from Dinis would confirm."
+  },
+  {
+   "at": "2026-12-01T11:07Z",
+   "account": "C",
+   "source": "read",
+   "five_hour_status": null,
+   "weekly_percent": null,
+   "weekly_resets_utc": "2026-12-02T13:00Z",
+   "notes": "seven_day allowed_warning again (weekly limit near), resets in ~26 h. At least Red until then."
   }
  ]
 }
