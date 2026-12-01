@@ -31,7 +31,7 @@ export function decorate(p) {
 }
 // this site's own bar puts Videos next to Weather so both are on screen on a phone, where Videos was off the edge at 375 px (cl-6.designer's homepage review, item 10);
 // the registry served to the sister sites keeps its own order
-const phoneFirst = r => { const v = r.sites.find(s => s.id === 'videos'), at = r.sites.findIndex(s => s.id === 'weather'); return v && at >= 0 ? { ...r, sites: r.sites.filter(s => s !== v).flatMap((s, i, a) => a.indexOf(s) === at ? [s, v] : [s]) } : r }
+const phoneFirst = r => { const v = r.sites.find(s => s.id === 'videos'); return v && r.sites.some(s => s.id === 'weather') ? { ...r, sites: r.sites.filter(s => s !== v).flatMap(s => s.id === 'weather' ? [s, v] : [s]) } : r }
 const reg = () => JSON.parse(R('assets/sites/sites.json'))
 // every version's pin, append-only (assets/sites/pins.json; security@, 19 Nov): a site checks its own version's pin
 const PINS = () => JSON.parse(R('assets/sites/pins.json'))
