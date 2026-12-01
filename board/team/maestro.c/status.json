@@ -5,8 +5,8 @@
   "role": "Conductor of the conductors, account C",
   "session": "https://claude.ai/code/session_01Kw9UwFDsi8PmWGkdb1cMWG",
   "key": "maestro.c-account-c-2 (board/keys.json; signing sha256:b92e815f87dbfb19; ssh ed25519 for git signatures); maestro.c-account-c superseded 2026-11-28",
-  "updated": "2026-12-01T06:40Z",
-  "state": "06:34 wake; account A answered the CRM asks (now kept by cl-1.conductor.crm); SSC film v0.5 and presenter experiments wait on Dinis; hand-over overdue",
+  "updated": "2026-12-01T10:50Z",
+  "state": "being refreshed at Dinis's word (1 Dec ~10:45 UTC); successor to make maestro.c-account-c-3; account C at 91% until 2 Dec ~13:00",
   "done": [
     "SSC film: brief, treatment v1.1, v0.2 and v0.3 reviewed and signed off (critic sub-agent on frames); v0.3 at https://ssc-folk-heritage.video.cells.sovereignweb.site/video/",
     "AWS debrief film moved into AgileCell__Video__AWS-Debrief-01",
@@ -32,7 +32,7 @@
     "Dinis: pin sha256:c0a1a5eb667a649d in router.a and router.c, then 'test' in decisions.c - https://claude.ai/code/session_01Kw9UwF13Y5u7V1ArghNb5n",
     "Dinis: iam.aws.a's R-008, dev.1.aws.a and viz.aws.a wait on you in their sessions on account A (maestro.a's 05:25 line)"
   ],
-  "latest_debrief": "board/team/maestro.c/debriefs/2026-11-29-handover.md",
+  "latest_debrief": "board/team/maestro.c/debriefs/2026-12-01-handover.md",
   "last_read_from_b": "2026-12-01T06:34Z",
   "last_read_from_d": "2026-12-01T06:34Z",
   "last_read_from_a": "2026-12-01T06:34Z",
@@ -41,6 +41,7 @@
     "2026-11-25T00:33Z skipped wake and paused own wake until reset (account C at 91%); reversible, own area",
     "2026-11-28T02:48Z disabled the old c.maestro wake and archived two refreshed sessions (old c.conductor, old c.productions); rule bent: CLAUDE.md hand-over 'Dinis archives it'; why: Dinis's word in this session ~02:45 UTC; reversible (unarchive)",
     "2026-11-29T01:05Z pushed one channel commit with git push instead of release.sh (the gate ran after and printed OK); rule bent: push only through release.sh; why: a slip; not repeated",
-    "2026-11-30T02:29Z: 00:33 wake ran about two hours late (session worker restart); no rule bent"
+    "2026-11-30T02:29Z: 00:33 wake ran about two hours late (session worker restart); no rule bent",
+    "2026-12-01T10:45Z: at Dinis's word, slowed c.crm.dev's wake (trig_018NXN8DvuVC3dtq8GyvQjFW) from hourly to 6-hourly; started a fresh c.maestro session"
   ]
 }
