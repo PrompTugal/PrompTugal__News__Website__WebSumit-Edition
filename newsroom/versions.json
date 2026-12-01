@@ -1,5 +1,13 @@
 [
   {
+    "version": "v0.1.2578",
+    "date": "2026-12-01",
+    "time": "2026-12-01T21:10:52Z",
+    "what": "cl-6.higgsfield@PrompTugal.dinis: status.json: wakes is a list; the proposed wake in its own field",
+    "by": "cl-6.higgsfield@PrompTugal.dinis",
+    "from": "a31c9749c"
+  },
+  {
     "version": "v0.1.2577",
     "date": "2026-12-01",
     "time": "2026-12-01T21:03:45Z",
