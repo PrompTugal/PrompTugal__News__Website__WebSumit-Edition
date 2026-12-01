@@ -2,6 +2,7 @@
 // this newsroom's folder per company. Pure functions, shared by newsroom/tools/companies.mjs (which writes the folders)
 // and newsroom/tools/derive.mjs (which reads the people and the organisation names out of the sources).
 import { ident } from './ids.mjs'
+import { isWs } from './wsonly.mjs'
 
 // the public fields of a company in the team's map; everything else (why_it_matters, decision, priority, owner,
 // status, assets) is the team's own notes, not facts about the company, and is never read
@@ -99,4 +100,34 @@ export function companyFolder(c, read, by) {
         ...sources.filter(s => s.kind === 'summit-session').map(s => ({ verb: hostsSession(s, sources) ? 'hosts' : 'appears_in', to_url: s.url, source: s.id, by })),
     ]
     return { company, sources, facts, edges }
+}
+
+// What rests only on websummit.com is never written (Dinis's 11 Nov rule; cl-6.rights D16 and D17, 30 Nov 2026): a source whose host is websummit.com or one of its subdomains, the fact and the edge that
+// cite it, the alias that cites it, and a company field whose every source it is (the field is left out, never blanked or guessed; its name, id, type and website stay). A source of another host stays.
+// Returns the folder without them, and what was left out, so a re-run of the tool cannot restore what the newsroom took off.
+const KEEP_ALWAYS = new Set(['id', 'type', 'name', 'website'])
+// a websummit.com address as the team's notes write it: a full URL, or bare ("websummit.com/attendees/x", "www.websummit.com/..."), which does not parse as a URL (cl-6.security, 1 Dec). Host-anchored: websummit.com.evil.io is not Web Summit
+export const isWsAddr = u => isWs(u) || /^(?:www\.)?websummit\.(?:com|net)(?:[/?#]|$)/i.test(String(u || '').trim())
+export function withoutWs(f) {
+    const drop = new Set(f.sources.filter(s => isWsAddr(s.url)).map(s => s.id))
+    if (!drop.size) return { ...f, dropped: [], omitted: [] }
+    const ok = id => !drop.has(id)
+    const fsrc = Object.fromEntries(Object.entries(f.company.field_sources || {}).map(([k, v]) => [k, (Array.isArray(v) ? v : [v]).filter(ok)]))
+    const omitted = Object.keys(fsrc).filter(k => !fsrc[k].length && !KEEP_ALWAYS.has(k))
+    const company = { ...f.company, field_sources: Object.fromEntries(Object.entries(fsrc).filter(([k]) => !omitted.includes(k))), aliases: (f.company.aliases || []).filter(a => !a.source || ok(a.source)) }
+    for (const k of omitted) delete company[k]
+    return { company, sources: f.sources.filter(x => ok(x.id)), facts: f.facts.filter(x => ok(x.source)), edges: f.edges.filter(e => !e.source || ok(e.source)), dropped: [...drop], omitted }
+}
+
+// what a company folder already holds that was added by hand (a source whose id is not s<n>, and the facts, edges and aliases that cite it), without what rests on a websummit.com address:
+// a re-run of the companies tool keeps the hand's work, but not a Web Summit source (cl-6.security, 1 Dec: 34 hand sources sat on websummit.com)
+export function handKept(was, by) {
+    const sources = (was.sources?.sources || []).filter(s => !/^s\d+$/.test(s.id)), ws = new Set(sources.filter(s => isWsAddr(s.url)).map(s => s.id))
+    return {
+        sources: sources.filter(s => !ws.has(s.id)),
+        facts: (was.facts?.facts || []).filter(x => !/^f-s\d+$/.test(x.id) && !ws.has(x.source)),
+        edges: (was.edges?.edges || []).filter(e => e.by !== by && !ws.has(e.source)),
+        aliases: (was.company?.aliases || []).filter(a => a.hand && !ws.has(a.source)),
+        dropped: ws.size,
+    }
 }

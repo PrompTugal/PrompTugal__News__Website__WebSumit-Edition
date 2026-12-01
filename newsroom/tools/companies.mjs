@@ -24,7 +24,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { companyFolder, PUBLIC } from '../build/lib/companies-map.mjs'
+import { companyFolder, withoutWs, handKept, isWsAddr, PUBLIC } from '../build/lib/companies-map.mjs'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..')
 const BY = 'newsroom/tools/companies.mjs'
@@ -47,30 +47,30 @@ async function status(url) {
 }
 const sleep = ms => new Promise(r => setTimeout(r, ms))
 
-let n = 0
+let n = 0, dropped = 0, hand = 0, omitted = []
 for (const raw of input.companies) {
     if (only && !only.has(raw.id)) continue
     const c = Object.fromEntries(PUBLIC.map(k => [k, raw[k]]))
     const dir = `data/companies/${c.id}`
-    const f = companyFolder(c, read, BY)
+    const f = withoutWs(companyFolder(c, read, BY))   // nothing that rests only on websummit.com is written
     const was = { company: old(`${dir}/company.json`), sources: old(`${dir}/sources.json`), facts: old(`${dir}/facts.json`), edges: old(`${dir}/edges.json`), recheck: old(`${dir}/recheck.json`) }
-    const handAliases = (was.company?.aliases || []).filter(a => a.hand)
-    out(`${dir}/company.json`, { $schema: '../../schemas/company.schema.json', ...f.company, aliases: [...f.company.aliases, ...handAliases] })
-    out(`${dir}/sources.json`, { $schema: '../../schemas/company-sources.schema.json', company: c.id, sources: [...f.sources, ...(was.sources?.sources || []).filter(s => !/^s\d+$/.test(s.id))] })
-    out(`${dir}/facts.json`, { $schema: '../../schemas/company-facts.schema.json', company: c.id, facts: [...f.facts, ...(was.facts?.facts || []).filter(x => !/^f-s\d+$/.test(x.id))] })
-    out(`${dir}/edges.json`, { $schema: '../../schemas/company-edges.schema.json', company: c.id, edges: [...f.edges, ...(was.edges?.edges || []).filter(e => e.by !== BY)] })
+    dropped += f.dropped.length; for (const k of f.omitted) omitted.push(`${c.id}.${k}`)
+    const hk = handKept(was, BY); hand += hk.dropped   // what was added by hand is kept, but not what rests on a websummit.com address
+    out(`${dir}/company.json`, { $schema: '../../schemas/company.schema.json', ...f.company, aliases: [...f.company.aliases, ...hk.aliases] })
+    out(`${dir}/sources.json`, { $schema: '../../schemas/company-sources.schema.json', company: c.id, sources: [...f.sources, ...hk.sources] })
+    out(`${dir}/facts.json`, { $schema: '../../schemas/company-facts.schema.json', company: c.id, facts: [...f.facts, ...hk.facts] })
+    out(`${dir}/edges.json`, { $schema: '../../schemas/company-edges.schema.json', company: c.id, edges: [...f.edges, ...hk.edges] })
     const log = was.recheck?.log || []
     let entry = null
     if (process.argv.includes('--recheck')) {
-        const ws = f.sources.find(s => /websummit\.com\/(appearances|attendees|sessions)\/lis26\//.test(s.url))
         entry = { checked_at: new Date().toISOString().slice(0, 16) + 'Z', by: AGENT }
-        if (ws) { entry.summit_page = { url: ws.url, status: await status(ws.url) }; await sleep(1500) }
+        // no request to websummit.com: a machine read of its pages is against the rule (cl-6.rights); the company's own website is the only re-check
         if (c.website) { entry.website = { url: c.website, status: await status(c.website) }; await sleep(1500) }
     } else if (raw.recheck && !log.some(e => e.checked_at === raw.recheck.checked_at)) {
-        entry = { checked_at: raw.recheck.checked_at, by: AGENT, ...(raw.recheck.summit_page ? { summit_page: raw.recheck.summit_page } : {}), ...(raw.recheck.website?.url ? { website: raw.recheck.website } : {}) }
+        entry = { checked_at: raw.recheck.checked_at, by: AGENT, ...(raw.recheck.summit_page && !isWsAddr(raw.recheck.summit_page.url) ? { summit_page: raw.recheck.summit_page } : {}), ...(raw.recheck.website?.url ? { website: raw.recheck.website } : {}) }
     }
     out(`${dir}/recheck.json`, { $schema: '../../schemas/company-recheck.schema.json', company: c.id, log: entry ? [...log, entry] : log })
     n++
 }
 const gone = fs.existsSync(path.join(ROOT, 'data/companies')) ? fs.readdirSync(path.join(ROOT, 'data/companies')).filter(d => !input.companies.some(c => c.id === d)) : []
-console.log(`${n} companies written to data/companies/` + (gone.length ? `; not in the map, left as they are: ${gone.join(', ')}` : ''))
+console.log(`${n} companies written to data/companies/` + (dropped || hand ? `; ${dropped + hand} websummit.com source(s) left out (${hand} added by hand), and ${omitted.length} field(s) that rested only on them${omitted.length ? ' (' + omitted.slice(0, 8).join(', ') + (omitted.length > 8 ? ', ...' : '') + ')' : ''}` : '') + (gone.length ? `; not in the map, left as they are: ${gone.join(', ')}` : ''))
