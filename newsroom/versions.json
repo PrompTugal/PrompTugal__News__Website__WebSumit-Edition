@@ -1,5 +1,13 @@
 [
   {
+    "version": "v0.1.2567",
+    "date": "2026-12-01",
+    "time": "2026-12-01T11:07:56Z",
+    "what": "c.maestro (account-c): vault keys re-sealed and checked; new link sent to the leads",
+    "by": "maestro.c (account-c)",
+    "from": "9a9dd54bd"
+  },
+  {
     "version": "v0.1.2566",
     "date": "2026-12-01",
     "time": "2026-12-01T10:55:51Z",
