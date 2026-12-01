@@ -3,30 +3,6 @@
   "company": "1password",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://websummit.com/appearances/lis26/3ba8a8ea-2e10-48d9-84e3-fada56f21fd4/1password",
-      "read_on": "2026-11-01",
-      "read_by": "curator@web-summit",
-      "supports": "LIS26 appearance page: name, country, industry, website",
-      "kind": "summit-appearance"
-    },
-    {
-      "id": "s2",
-      "url": "https://websummit.com/partners/event-partners-2026/",
-      "read_on": "2026-11-01",
-      "read_by": "curator@web-summit",
-      "supports": "listed on the 2026 event partners list with its elevator pitch (the \"what\" field)",
-      "kind": "summit-list"
-    },
-    {
-      "id": "s3",
-      "url": "https://websummit.com/tracks/developer-summit/",
-      "read_on": "2026-11-06",
-      "read_by": "ontologist@PrompTugal.dinis",
-      "supports": "Developer Summit track page, re-read 6 November 2026: it describes, in the past tense, a session \"When software becomes a user\" with 1Password's CTO, a highlight from an earlier edition; it does not list 1Password for 2026",
-      "kind": "summit-list"
-    },
-    {
       "id": "fl1",
       "url": "https://support.1password.com/1password-for-agents/",
       "read_on": "2026-11-06",

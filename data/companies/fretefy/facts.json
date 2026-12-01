@@ -3,20 +3,6 @@
   "company": "fretefy",
   "facts": [
     {
-      "id": "f-r1",
-      "claim": "Listed for Web Summit Lisbon 2026 (LIS26) on its own appearance page: FRETEFY TECNOLOGIA S.A., Brazil, SaaS, a startup in the Growth track.",
-      "source": "r1",
-      "read_on": "2026-11-06",
-      "by": "ontologist@PrompTugal.dinis"
-    },
-    {
-      "id": "f-ai",
-      "claim": "Its Web Summit pitch (logtech SaaS with automated freight quotes and tracking) mentions automation, not AI or agents.",
-      "source": "c2",
-      "read_on": "2026-11-05",
-      "by": "crm@web-summit.dinis"
-    },
-    {
       "id": "f-own1",
       "claim": "The company's own site, its home page (read 7 November 2026, 01:25 UTC; rendered by script, so only its title was read): its website; and a description of what the company does, in its title: logistics solutions in TMS, YMS and DMS. It does not state shippers, carriers, automated quotes or real-time tracking.",
       "source": "own1",

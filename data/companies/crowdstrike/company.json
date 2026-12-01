@@ -7,12 +7,8 @@
   "what": "Global cybersecurity company with a cloud-native, AI-native platform protecting endpoints, cloud workloads, identities and data.",
   "category": "security",
   "country": "United States",
-  "attending": "confirmed: George Kurtz (Co-founder & CEO) is a public speaker listed by Web Summit for LIS26",
-  "attending_as": "speaker's company",
   "field_sources": {
     "name": [
-      "s1",
-      "s2",
       "s3"
     ],
     "website": [
@@ -22,32 +18,14 @@
       "s3"
     ],
     "category": [
-      "s1",
-      "s2",
       "s3"
     ],
     "country": [
-      "s1",
-      "s2",
       "s3"
-    ],
-    "attending": [
-      "s1",
-      "s2"
-    ],
-    "attending_as": [
-      "s1",
-      "s2"
     ]
   },
   "field_sources_method": "Keyword match on each source's \"supports\" note (newsroom/build/lib/companies-map.mjs, FIELD_RULES); a field that no note names cites every source.",
-  "aliases": [
-    {
-      "name": "CrowdStrike",
-      "source": "s1",
-      "how": "the name in the team's map"
-    }
-  ],
+  "aliases": [],
   "from": {
     "repository": "SGit-AI/SGit-AI__Website__Web-Summit",
     "path": "data/companies.json",

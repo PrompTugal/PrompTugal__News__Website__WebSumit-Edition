@@ -3,22 +3,6 @@
   "company": "topsec-cloud-solutions",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://websummit.com/sessions/lis26/d0816a68-eabc-4539-89dc-483c4eed929a/the-perimeter-is-dead-so-what-happens-to-trust/",
-      "read_on": "2026-11-01",
-      "read_by": "curator@web-summit",
-      "supports": "LIS26 session page: 'The perimeter is dead. So what happens to trust?', 12 Nov, Cybersecurity Summit, Stage 8, names Topsec Cloud Solutions as the speaker's organisation",
-      "kind": "summit-session"
-    },
-    {
-      "id": "s2",
-      "url": "https://websummit.com/attendees/lis26/f2639e2b-9a14-4a55-9045-49c25e4afa34/niall-mackey/",
-      "read_on": "2026-11-01",
-      "read_by": "curator@web-summit",
-      "supports": "LIS26 attendee page: Niall Mackey, Managing Director, Topsec Cloud Solutions; country and industry as listed by Web Summit; public bio",
-      "kind": "summit-attendee"
-    },
-    {
       "id": "s3",
       "url": "https://topsec.com/",
       "read_on": "2026-11-01",

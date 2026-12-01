@@ -3,20 +3,6 @@
   "company": "fido",
   "facts": [
     {
-      "id": "f-r1",
-      "claim": "Listed for Web Summit Lisbon 2026 (LIS26) on its own appearance page: FIDO, Brazil, Fintech & financial services, a startup in the Growth track.",
-      "source": "r1",
-      "read_on": "2026-11-06",
-      "by": "ontologist@PrompTugal.dinis"
-    },
-    {
-      "id": "f-ai",
-      "claim": "Its Web Summit pitch (credit infrastructure, BaaS and CaaS) does not mention AI or agents.",
-      "source": "c2",
-      "read_on": "2026-11-05",
-      "by": "crm@web-summit.dinis"
-    },
-    {
       "id": "f-own1",
       "claim": "The company's own site, its home page (read 7 November 2026, 01:25 UTC): its website; and a description of what the company does: in Portuguese, a platform for credit: embedded finance and CaaS (credit as a service), a credit engine, white label and peer-to-peer, with borrowers and registered investors. It does not say BaaS.",
       "source": "own1",

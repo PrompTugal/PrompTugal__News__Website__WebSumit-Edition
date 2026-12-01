@@ -3,22 +3,6 @@
   "company": "proton",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://websummit.com/sessions/lis26/e8ad3cf3-06b8-451a-bc7f-0ba6786588dc/big-tech-detox/",
-      "read_on": "2026-11-01",
-      "read_by": "curator@web-summit",
-      "supports": "LIS26 session page: 'Big Tech detox', 12 Nov, Cybersecurity Summit, Stage 8, names Proton as the speaker's organisation",
-      "kind": "summit-session"
-    },
-    {
-      "id": "s2",
-      "url": "https://websummit.com/attendees/lis26/5475282a-017b-4bc9-a1e3-01363282c02e/raphael-auphan/",
-      "read_on": "2026-11-01",
-      "read_by": "curator@web-summit",
-      "supports": "LIS26 attendee page: Raphael Auphan, Chief Operating Officer, Proton; country and industry as listed by Web Summit; public bio",
-      "kind": "summit-attendee"
-    },
-    {
       "id": "s3",
       "url": "https://proton.me/",
       "read_on": "2026-11-01",

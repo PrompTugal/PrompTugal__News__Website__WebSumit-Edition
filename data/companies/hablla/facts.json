@@ -3,20 +3,6 @@
   "company": "hablla",
   "facts": [
     {
-      "id": "f-r1",
-      "claim": "Listed for Web Summit Lisbon 2026 (LIS26) on its own appearance page: Hablla, Brazil, Advertising, content & marketing, a startup in the Growth track.",
-      "source": "r1",
-      "read_on": "2026-11-06",
-      "by": "ontologist@PrompTugal.dinis"
-    },
-    {
-      "id": "f-ai",
-      "claim": "Its Web Summit pitch says Hablla One \"automates customer conversations with AI across WhatsApp, Instagram, Messenger, email and phone\"; it does not use the word agent.",
-      "source": "c2",
-      "read_on": "2026-11-05",
-      "by": "crm@web-summit.dinis"
-    },
-    {
       "id": "f-apex",
       "claim": "On ApexBrasil's list of companies approved for its Web Summit Lisboa 2026 mission (by CNPJ), status \"Confirmado\" on 28 August 2026.",
       "source": "c3",

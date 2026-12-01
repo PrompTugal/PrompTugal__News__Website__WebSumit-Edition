@@ -5,53 +5,16 @@
   "name": "Data Protection Commission (Ireland)",
   "website": "https://www.dataprotection.ie/",
   "what": "Ireland's national independent data protection authority, lead EU regulator for many large tech companies.",
-  "category": "grc",
-  "country": "Ireland",
-  "attending": "confirmed: Des Hogan (Commissioner) is listed on the LIS26 session page 'Regulating big tech'",
-  "attending_as": "speaker's company",
   "field_sources": {
-    "name": [
-      "s2"
-    ],
     "website": [
       "s3"
     ],
     "what": [
       "s3"
-    ],
-    "category": [
-      "s2"
-    ],
-    "country": [
-      "s2"
-    ],
-    "attending": [
-      "s1",
-      "s2"
-    ],
-    "attending_as": [
-      "s1",
-      "s2"
     ]
   },
   "field_sources_method": "Keyword match on each source's \"supports\" note (newsroom/build/lib/companies-map.mjs, FIELD_RULES); a field that no note names cites every source.",
-  "aliases": [
-    {
-      "name": "Data Protection Commission (Ireland)",
-      "source": "s1",
-      "how": "the name in the team's map"
-    },
-    {
-      "name": "Data Protection Commission",
-      "source": "s1",
-      "how": "the name in the team's map, before the brackets"
-    },
-    {
-      "name": "Ireland",
-      "source": "s1",
-      "how": "the name in the team's map, in the brackets"
-    }
-  ],
+  "aliases": [],
   "from": {
     "repository": "SGit-AI/SGit-AI__Website__Web-Summit",
     "path": "data/companies.json",

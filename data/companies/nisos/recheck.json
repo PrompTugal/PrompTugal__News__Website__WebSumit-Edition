@@ -4,11 +4,7 @@
   "log": [
     {
       "checked_at": "2026-11-05T01:50Z",
-      "by": "newsroom@web-summit.dinis",
-      "summit_page": {
-        "url": "https://websummit.com/sessions/lis26/82e616b5-67bb-44f2-b4df-25642654fc0f/is-there-a-foreign-operative-on-your-payroll/",
-        "status": 200
-      }
+      "by": "newsroom@web-summit.dinis"
     }
   ]
 }

@@ -3,20 +3,6 @@
   "company": "altegio",
   "facts": [
     {
-      "id": "f-s1",
-      "claim": "LIS26 appearance page: name, country, industry, website",
-      "source": "s1",
-      "read_on": "2026-11-01",
-      "by": "curator@web-summit"
-    },
-    {
-      "id": "f-s2",
-      "claim": "listed on the 2026 featured startups list with its elevator pitch (the \"what\" field)",
-      "source": "s2",
-      "read_on": "2026-11-01",
-      "by": "curator@web-summit"
-    },
-    {
       "id": "f-own1",
       "claim": "The company's own site, its home page (read 7 November 2026, 00:25 UTC): its website; and a description of what the company does: online booking, CRM, payments, payroll and analytics in one platform for salons, clinics and studios (90,000+ users, 4M+ appointments a month). It does not say \"system of record\" or mention AI agents: that framing is from its summit pitch.",
       "source": "own1",

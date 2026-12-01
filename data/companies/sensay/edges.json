@@ -1,18 +1,5 @@
 {
   "$schema": "../../schemas/company-edges.schema.json",
   "company": "sensay",
-  "edges": [
-    {
-      "verb": "filed_under",
-      "to": "topic:ai-agents",
-      "source": "s1",
-      "by": "newsroom/tools/companies.mjs"
-    },
-    {
-      "verb": "based_in",
-      "to": "place:singapore",
-      "source": "s1",
-      "by": "newsroom/tools/companies.mjs"
-    }
-  ]
+  "edges": []
 }

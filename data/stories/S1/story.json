@@ -7,12 +7,6 @@
   "topic": "topic:the-summit",
   "status": "published",
   "rests_on": [
-    "evidence:r1255-01",
-    "evidence:r1255-02",
-    "evidence:r1255-03",
-    "evidence:r1255-04",
-    "evidence:r1255-05",
-    "evidence:r1255-08",
     "evidence:v-metro-web-summit-transport-pass",
     "evidence:v-metro-web-summit-service"
   ],

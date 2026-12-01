@@ -5,10 +5,6 @@
     {
       "checked_at": "2026-11-05T01:49Z",
       "by": "newsroom@web-summit.dinis",
-      "summit_page": {
-        "url": "https://websummit.com/sessions/lis26/1520fda2-92bb-4e9c-8843-1582aa04c031/why-ai-agents-stall-at-the-production-line/",
-        "status": 200
-      },
       "website": {
         "url": "https://aaif.io/",
         "status": 200

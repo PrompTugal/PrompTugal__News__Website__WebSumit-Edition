@@ -5,43 +5,16 @@
   "name": "Trent AI",
   "website": "https://trent.ai/",
   "what": "Agentic AI security platform that works like an AI security engineer: finds the real risk in code, cloud and AI agents and verifies every fix.",
-  "category": "security",
-  "country": "United Kingdom",
-  "attending": "confirmed: Neil Lawrence (Co-founder & Chief Scientist) is listed on the LIS26 session page 'Viable systems, judgement, and AI safety'",
-  "attending_as": "speaker's company",
   "field_sources": {
-    "name": [
-      "s2"
-    ],
     "website": [
       "s3"
     ],
     "what": [
       "s3"
-    ],
-    "category": [
-      "s2"
-    ],
-    "country": [
-      "s2"
-    ],
-    "attending": [
-      "s1",
-      "s2"
-    ],
-    "attending_as": [
-      "s1",
-      "s2"
     ]
   },
   "field_sources_method": "Keyword match on each source's \"supports\" note (newsroom/build/lib/companies-map.mjs, FIELD_RULES); a field that no note names cites every source.",
-  "aliases": [
-    {
-      "name": "Trent AI",
-      "source": "s1",
-      "how": "the name in the team's map"
-    }
-  ],
+  "aliases": [],
   "from": {
     "repository": "SGit-AI/SGit-AI__Website__Web-Summit",
     "path": "data/companies.json",

@@ -7,12 +7,9 @@
   "what": "Venture capital firm; Lusa reports partner Marcus Segal among the announced 2026 speakers.",
   "category": "investor",
   "country": "United States",
-  "attending": "confirmed: Lusa (25 Jun 2026) names a16z partner Marcus Segal as a speaker; the AI Summit track page also shows an a16z logo",
-  "attending_as": "speaker's company",
   "field_sources": {
     "name": [
       "s1",
-      "s2",
       "own1"
     ],
     "website": [
@@ -24,19 +21,11 @@
     ],
     "category": [
       "s1",
-      "s2",
       "own1"
     ],
     "country": [
       "s1",
-      "s2",
       "own1"
-    ],
-    "attending": [
-      "s2"
-    ],
-    "attending_as": [
-      "s2"
     ]
   },
   "field_sources_method": "Keyword match on each source's \"supports\" note (newsroom/build/lib/companies-map.mjs, FIELD_RULES); a field that no note names cites every source.",

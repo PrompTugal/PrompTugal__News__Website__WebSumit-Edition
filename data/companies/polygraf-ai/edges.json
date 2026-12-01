@@ -1,18 +1,5 @@
 {
   "$schema": "../../schemas/company-edges.schema.json",
   "company": "polygraf-ai",
-  "edges": [
-    {
-      "verb": "filed_under",
-      "to": "topic:security",
-      "source": "s1",
-      "by": "newsroom/tools/companies.mjs"
-    },
-    {
-      "verb": "based_in",
-      "to": "place:united-states",
-      "source": "s1",
-      "by": "newsroom/tools/companies.mjs"
-    }
-  ]
+  "edges": []
 }

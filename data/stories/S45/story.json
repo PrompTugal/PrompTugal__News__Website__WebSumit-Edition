@@ -6,10 +6,7 @@
   "beat": "The summit",
   "topic": null,
   "status": "published",
-  "rests_on": [
-    "evidence:x-ws-event-update-refunds",
-    "evidence:x-ws-terms"
-  ],
+  "rests_on": [],
   "desk_files": [
     "desks/curator/2026-11-10-2230.json"
   ],

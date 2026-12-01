@@ -6,9 +6,7 @@
   "beat": "The summit",
   "topic": null,
   "status": "review",
-  "rests_on": [
-    "evidence:x-ws-event-update"
-  ],
+  "rests_on": [],
   "desk_files": [
     "desks/curator/2026-11-10-2050.json"
   ],

@@ -5,61 +5,16 @@
   "name": "Open VSX (Eclipse Foundation)",
   "website": "https://open-vsx.org/",
   "what": "Open VSX Registry: the vendor-neutral open-source registry of editor extensions run under the Eclipse Foundation, used by VS Code-compatible editors.",
-  "category": "devtools",
-  "country": "Canada",
-  "attending": "confirmed: Jamie Ayala (Senior Product Marketing Manager) is listed on the LIS26 session page 'Building AI products without building everything [Hosted by Open VSX]'",
-  "attending_as": "speaker's company (masterclass host)",
   "field_sources": {
-    "name": [
-      "s2",
-      "s3",
-      "s5"
-    ],
     "website": [
       "s4"
     ],
     "what": [
       "s4"
-    ],
-    "category": [
-      "s3",
-      "s5"
-    ],
-    "country": [
-      "s3",
-      "s5"
-    ],
-    "attending": [
-      "s1",
-      "s2",
-      "s3",
-      "s5"
-    ],
-    "attending_as": [
-      "s1",
-      "s2",
-      "s3",
-      "s5"
     ]
   },
   "field_sources_method": "Keyword match on each source's \"supports\" note (newsroom/build/lib/companies-map.mjs, FIELD_RULES); a field that no note names cites every source.",
-  "aliases": [
-    {
-      "name": "Open VSX (Eclipse Foundation)",
-      "source": "s1",
-      "how": "the name in the team's map"
-    },
-    {
-      "name": "Open VSX",
-      "source": "s1",
-      "how": "the name in the team's map, before the brackets"
-    },
-    {
-      "name": "Eclipse Foundation",
-      "source": "s1",
-      "how": "the name in the team's map, in the brackets"
-    }
-  ],
+  "aliases": [],
   "from": {
     "repository": "SGit-AI/SGit-AI__Website__Web-Summit",
     "path": "data/companies.json",

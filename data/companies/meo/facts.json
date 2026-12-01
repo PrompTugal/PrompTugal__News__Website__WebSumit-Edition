@@ -3,20 +3,6 @@
   "company": "meo",
   "facts": [
     {
-      "id": "f-s1",
-      "claim": "LIS26 session page: 'The autonomous enterprise: Networks, cloud and AI agents', 11 Nov, Corporate Innovation Summit, Stage 7, names MEO as the speaker's organisation",
-      "source": "s1",
-      "read_on": "2026-11-01",
-      "by": "curator@web-summit"
-    },
-    {
-      "id": "f-s2",
-      "claim": "LIS26 attendee page: José Pedro Nascimento, Chief Technology Officer, MEO; country and industry as listed by Web Summit; public bio",
-      "source": "s2",
-      "read_on": "2026-11-01",
-      "by": "curator@web-summit"
-    },
-    {
       "id": "f-s3",
       "claim": "what the company does, from its own site (title and description)",
       "source": "s3",

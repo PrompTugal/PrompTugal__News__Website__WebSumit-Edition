@@ -3,20 +3,6 @@
   "company": "testmu-ai",
   "facts": [
     {
-      "id": "f-s1",
-      "claim": "LIS26 session page: 'When AI verifies AI', 11 Nov, Developer Summit, Stage 10, names TestMu AI as the speaker's organisation",
-      "source": "s1",
-      "read_on": "2026-11-01",
-      "by": "curator@web-summit"
-    },
-    {
-      "id": "f-s2",
-      "claim": "LIS26 attendee page: Mohammad Asad Khan, Co-founder & CEO, TestMu AI; country and industry as listed by Web Summit; public bio",
-      "source": "s2",
-      "read_on": "2026-11-01",
-      "by": "curator@web-summit"
-    },
-    {
       "id": "f-s3",
       "claim": "what the company does, from its own site (title and description)",
       "source": "s3",

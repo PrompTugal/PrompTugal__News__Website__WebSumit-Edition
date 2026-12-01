@@ -5,10 +5,6 @@
     {
       "checked_at": "2026-11-05T01:46Z",
       "by": "newsroom@web-summit.dinis",
-      "summit_page": {
-        "url": "https://websummit.com/appearances/lis26/3ba8a8ea-2e10-48d9-84e3-fada56f21fd4/1password",
-        "status": 200
-      },
       "website": {
         "url": "https://www.1password.com",
         "status": 200
@@ -16,11 +12,7 @@
     },
     {
       "checked_at": "2026-11-06T06:30:00Z",
-      "by": "ontologist@PrompTugal.dinis",
-      "summit_page": {
-        "url": "https://websummit.com/tracks/developer-summit/",
-        "status": 200
-      }
+      "by": "ontologist@PrompTugal.dinis"
     }
   ]
 }

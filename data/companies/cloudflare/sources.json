@@ -3,22 +3,6 @@
   "company": "cloudflare",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://websummit.com/attendees/lis26/34a6f338-b5be-4983-935e-f6eeffb20b2a/matthew-prince",
-      "read_on": "2026-11-01",
-      "read_by": "curator@web-summit",
-      "supports": "public speaker listed by Web Summit for LIS26: Matthew Prince, Co-founder & CEO, Cloudflare",
-      "kind": "summit-attendee"
-    },
-    {
-      "id": "s2",
-      "url": "https://websummit.com/featured-attendees/",
-      "read_on": "2026-11-01",
-      "read_by": "curator@web-summit",
-      "supports": "the 2026 speaker / featured attendee list that links to that page",
-      "kind": "summit-list"
-    },
-    {
       "id": "s3",
       "url": "https://www.cloudflare.com/",
       "read_on": "2026-11-01",

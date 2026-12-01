@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/organisation.schema.json",
+  "id": "manus-ai",
+  "type": "organisation",
+  "name": "Manus AI",
+  "names_as_listed": [
+    "Manus AI"
+  ],
+  "sources": [
+    {
+      "url": "https://manus.im/blog/introducing-manus-2-0",
+      "by": "curator@PrompTugal.vicky",
+      "how": "named in a research capture, as the curator mapped it"
+    }
+  ],
+  "derived": {
+    "by": "newsroom/tools/derive.mjs",
+    "from": [
+      "desks/programme/agenda.json",
+      "desks/curator/",
+      "data/companies/"
+    ]
+  }
+}

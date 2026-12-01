@@ -5,10 +5,6 @@
     {
       "checked_at": "2026-11-05T01:49Z",
       "by": "newsroom@web-summit.dinis",
-      "summit_page": {
-        "url": "https://websummit.com/sessions/lis26/52d3afb3-f921-4a73-9284-4ee6593e11d9/why-your-ai-agents-don-t-understand-your-business-and-how-to-fix-it/",
-        "status": 200
-      },
       "website": {
         "url": "https://neo4j.com/",
         "status": 200

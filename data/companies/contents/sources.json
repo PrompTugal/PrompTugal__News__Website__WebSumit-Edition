@@ -3,22 +3,6 @@
   "company": "contents",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://websummit.com/appearances/lis26/3e6c8ced-8628-4d44-b35a-326bcd921879/contents-",
-      "read_on": "2026-11-01",
-      "read_by": "curator@web-summit",
-      "supports": "LIS26 appearance page: name, country, industry, website",
-      "kind": "summit-appearance"
-    },
-    {
-      "id": "s2",
-      "url": "https://websummit.com/startups/featured-startups/",
-      "read_on": "2026-11-01",
-      "read_by": "curator@web-summit",
-      "supports": "listed on the 2026 featured startups list with its elevator pitch (the \"what\" field)",
-      "kind": "summit-list"
-    },
-    {
       "id": "own1",
       "url": "https://www.contents.com/",
       "read_on": "2026-11-07",

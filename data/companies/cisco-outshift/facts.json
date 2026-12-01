@@ -3,20 +3,6 @@
   "company": "cisco-outshift",
   "facts": [
     {
-      "id": "f-s1",
-      "claim": "LIS26 appearance page: name, country, industry, website",
-      "source": "s1",
-      "read_on": "2026-11-01",
-      "by": "curator@web-summit"
-    },
-    {
-      "id": "f-s2",
-      "claim": "listed on the 2026 event partners list with its elevator pitch (the \"what\" field)",
-      "source": "s2",
-      "read_on": "2026-11-01",
-      "by": "curator@web-summit"
-    },
-    {
       "id": "f-own1",
       "claim": "The company's own site, Outshift's home page (read 7 November 2026, 00:25 UTC; the page is rendered by script, so only its title and meta description were read): its website; and a description of what Outshift does: it \"accelerates emerging technologies into real solutions\" with agentic AI, quantum and future-ready infrastructure. It does not state DevNet or open source.",
       "source": "own1",

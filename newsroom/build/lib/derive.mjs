@@ -223,8 +223,9 @@ export function derive({ agenda, curator, companies, places, topics, handEvents,
 
     // ---- the curator's captures and story candidates (later runs revise earlier ones)
     const evidence = new Map(), stories = new Map()
+    const wsEvidence = new Set(curator.flatMap(f => (f.data.captures || []).filter(c => isWebSummit(c.source_url)).map(c => c.id)))
     for (const f of curator) {
-        for (const c of f.data.captures || []) {
+        for (const c of (f.data.captures || []).filter(c => !isWebSummit(c.source_url))) {   // a capture of a websummit.com page is not derived (11 Nov rule, D17), like an agenda item
             const names = (c.names || []).map(n => {
                 const ref = resolveOrg(n, { url: c.source_url, read_at: (String(f.data.run).match(/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}Z/) || [null])[0], by: f.data.agent, how: "named in a research capture, as the curator mapped it" })
                 ;(ref.startsWith('company:') ? report.evidence_names.matched : report.evidence_names.unmatched).push({ as_listed: n, ref, evidence: `evidence:${c.id}` })
@@ -241,7 +242,7 @@ export function derive({ agenda, curator, companies, places, topics, handEvents,
             const topic = topics.find(t => t.beat === s.beat)
             stories.set(s.id, {
                 id: s.id, type: 'story', title: s.title, beat: s.beat, topic: topic ? `topic:${topic.id}` : null, status: 'idea',
-                rests_on: s.rests_on.map(r => `evidence:${r}`),
+                rests_on: s.rests_on.filter(r => !wsEvidence.has(r)).map(r => `evidence:${r}`),   // not the captures of websummit.com pages, which are not derived
                 desk_files: [...(was ? was.desk_files : []), f.path],
                 derived: { by: BY, from: [...(was ? was.derived.from : []), f.path] },
             })

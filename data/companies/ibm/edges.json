@@ -3,18 +3,6 @@
   "company": "ibm",
   "edges": [
     {
-      "verb": "filed_under",
-      "to": "topic:platform",
-      "source": "s1",
-      "by": "newsroom/tools/companies.mjs"
-    },
-    {
-      "verb": "based_in",
-      "to": "place:united-states",
-      "source": "s1",
-      "by": "newsroom/tools/companies.mjs"
-    },
-    {
       "verb": "sells_on",
       "to": "organisation:aws",
       "source": "mp1",

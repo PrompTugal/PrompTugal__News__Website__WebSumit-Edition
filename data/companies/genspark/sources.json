@@ -3,22 +3,6 @@
   "company": "genspark",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://websummit.com/appearances/lis26/6cfaa9bf-3e59-4b76-83a2-0cb735fdedff/genspark",
-      "read_on": "2026-11-01",
-      "read_by": "curator@web-summit",
-      "supports": "LIS26 appearance page: name, country, industry, website",
-      "kind": "summit-appearance"
-    },
-    {
-      "id": "s2",
-      "url": "https://websummit.com/partners/event-partners-2026/",
-      "read_on": "2026-11-01",
-      "read_by": "curator@web-summit",
-      "supports": "listed on the 2026 event partners list with its elevator pitch (the \"what\" field)",
-      "kind": "summit-list"
-    },
-    {
       "id": "bo1",
       "url": "https://customers.twilio.com/en-us/genspark",
       "read_on": "2026-11-07",

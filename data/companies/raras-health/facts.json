@@ -3,20 +3,6 @@
   "company": "raras-health",
   "facts": [
     {
-      "id": "f-r1",
-      "claim": "Listed for Web Summit Lisbon 2026 (LIS26) on its own appearance page: Raras Health, Brazil, Healthtech & wellness, a startup in the Growth track.",
-      "source": "r1",
-      "read_on": "2026-11-06",
-      "by": "ontologist@PrompTugal.dinis"
-    },
-    {
-      "id": "f-ai",
-      "claim": "Its Web Summit pitch says \"Our AI assistant, Rara, already talks to 300+ families a week on WhatsApp\", and uses AI and genomics for diagnosis.",
-      "source": "c2",
-      "read_on": "2026-11-05",
-      "by": "crm@web-summit.dinis"
-    },
-    {
       "id": "f-own1",
       "claim": "The company's own site, its home page (read 7 November 2026, 03:25 UTC): its website; and a description of what the company does: rare disease diagnosis and care in Brazil, with a clinical team and AI: Raras Genomics, Raras Care, Raras Intelligence. It does not state the 300 million figure.",
       "source": "own1",

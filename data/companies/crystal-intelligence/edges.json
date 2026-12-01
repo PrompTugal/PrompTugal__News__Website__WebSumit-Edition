@@ -1,24 +1,5 @@
 {
   "$schema": "../../schemas/company-edges.schema.json",
   "company": "crystal-intelligence",
-  "edges": [
-    {
-      "verb": "filed_under",
-      "to": "topic:grc",
-      "source": "s2",
-      "by": "newsroom/tools/companies.mjs"
-    },
-    {
-      "verb": "based_in",
-      "to": "place:netherlands",
-      "source": "s2",
-      "by": "newsroom/tools/companies.mjs"
-    },
-    {
-      "verb": "appears_in",
-      "to_url": "https://websummit.com/sessions/lis26/e76fb932-a260-464d-b56a-cf6af8c4b271/an-ai-identity-crisis/",
-      "source": "s1",
-      "by": "newsroom/tools/companies.mjs"
-    }
-  ]
+  "edges": []
 }

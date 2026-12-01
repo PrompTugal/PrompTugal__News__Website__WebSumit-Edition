@@ -3,20 +3,6 @@
   "company": "prohound",
   "facts": [
     {
-      "id": "f-r1",
-      "claim": "Listed for Web Summit Lisbon 2026 (LIS26) on its own appearance page: ProHound, Brazil, Hardware, robotics & IoT, a startup in the Growth track.",
-      "source": "r1",
-      "read_on": "2026-11-06",
-      "by": "ontologist@PrompTugal.dinis"
-    },
-    {
-      "id": "f-ai",
-      "claim": "Its Web Summit pitch (modular IoT for HVAC with smart diagnostics and failure prediction) does not mention AI or agents by name.",
-      "source": "c2",
-      "read_on": "2026-11-05",
-      "by": "crm@web-summit.dinis"
-    },
-    {
       "id": "f-own1",
       "claim": "The company's own site, its home page (read 7 November 2026, 03:25 UTC): its website; and a description of what the company does: in Portuguese, modular IoT devices, applications and solutions for smart environments: monitoring, control, energy and diagnostics, climate control. It does not mention refrigeration.",
       "source": "own1",

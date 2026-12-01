@@ -6,13 +6,7 @@
   "beat": "Portugal",
   "topic": null,
   "status": "published",
-  "rests_on": [
-    "evidence:v-session-startup-portugal-guide",
-    "evidence:v-session-founders-in-portugal-meetup",
-    "evidence:v-session-discord-lisbon-press",
-    "evidence:v-session-unicorn-factory-scaleups-press",
-    "evidence:v-session-road-2-web-summit-winner-press"
-  ],
+  "rests_on": [],
   "desk_files": [
     "desks/curator/2026-11-09-1850.json"
   ],

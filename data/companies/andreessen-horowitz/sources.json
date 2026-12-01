@@ -11,14 +11,6 @@
       "kind": "other"
     },
     {
-      "id": "s2",
-      "url": "https://websummit.com/tracks/ai-summit/",
-      "read_on": "2026-11-01",
-      "read_by": "curator@web-summit",
-      "supports": "AI Summit track page logos include a16z (may include past-edition content)",
-      "kind": "summit-list"
-    },
-    {
       "id": "own1",
       "url": "https://a16z.com/",
       "read_on": "2026-11-07",

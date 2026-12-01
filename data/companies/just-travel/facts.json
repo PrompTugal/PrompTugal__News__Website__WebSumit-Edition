@@ -3,20 +3,6 @@
   "company": "just-travel",
   "facts": [
     {
-      "id": "f-r1",
-      "claim": "Listed for Web Summit Lisbon 2026 (LIS26) on its own appearance page: Just Travel, Brazil, Travel & hospitality, a startup in the Growth track.",
-      "source": "r1",
-      "read_on": "2026-11-06",
-      "by": "ontologist@PrompTugal.dinis"
-    },
-    {
-      "id": "f-ai",
-      "claim": "Its Web Summit pitch lists \"automation, and AI\" among the platform's parts; it does not say agents.",
-      "source": "c2",
-      "read_on": "2026-11-05",
-      "by": "crm@web-summit.dinis"
-    },
-    {
       "id": "f-own1",
       "claim": "The company's own site, its home page (read 7 November 2026, 02:25 UTC): its website; and a description of what the company does: in Portuguese, travel tech for travel agencies: white-label e-commerce under the agency's brand, 1 million+ travel products, built-in anti-fraud, payments. It does not mention creators.",
       "source": "own1",

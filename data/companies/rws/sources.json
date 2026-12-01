@@ -3,22 +3,6 @@
   "company": "rws",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://websummit.com/sessions/lis26/9c3c972f-ab62-4fe3-ab66-9e98d3017168/your-ai-agent-just-got-a-passport/",
-      "read_on": "2026-11-01",
-      "read_by": "curator@web-summit",
-      "supports": "LIS26 session page: 'Your AI agent just got a passport', 10 Nov, Corporate Innovation Summit, Stage 7, names RWS Group as the speaker's organisation",
-      "kind": "summit-session"
-    },
-    {
-      "id": "s2",
-      "url": "https://websummit.com/attendees/lis26/535fa865-2d71-4d67-a2d3-94dcd390384d/benjamin-faes/",
-      "read_on": "2026-11-01",
-      "read_by": "curator@web-summit",
-      "supports": "LIS26 attendee page: Benjamin Faes, CEO, RWS Group; country and industry as listed by Web Summit; public bio",
-      "kind": "summit-attendee"
-    },
-    {
       "id": "own1",
       "url": "https://www.rws.com/",
       "read_on": "2026-11-07",

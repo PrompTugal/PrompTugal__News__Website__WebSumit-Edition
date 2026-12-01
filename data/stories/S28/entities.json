@@ -21,22 +21,6 @@
       ]
     },
     {
-      "ref": "organisation:minimax",
-      "label": "MiniMax",
-      "kind": "organisation",
-      "sources": [
-        "minimax-home"
-      ]
-    },
-    {
-      "ref": "organisation:modelbest",
-      "label": "ModelBest",
-      "kind": "organisation",
-      "sources": [
-        "modelbest-home"
-      ]
-    },
-    {
       "ref": "company:you-com",
       "label": "You.com",
       "kind": "company",

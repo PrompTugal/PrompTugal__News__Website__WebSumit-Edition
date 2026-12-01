@@ -7,8 +7,7 @@
   "topic": null,
   "status": "published",
   "rests_on": [
-    "evidence:x-lovable-blog",
-    "evidence:x-websummit-future-of-ai"
+    "evidence:x-lovable-blog"
   ],
   "desk_files": [
     "desks/curator/2026-11-10-1410.json"

@@ -1,19 +1,5 @@
 {
   "$schema": "../../schemas/company-edges.schema.json",
   "company": "air-apps",
-  "edges": [
-    {
-      "verb": "filed_under",
-      "to": "topic:portugal-startup",
-      "source": "s2",
-      "by": "ontologist@PrompTugal.dinis",
-      "note": "its own pitch on Web Summit's featured startups list calls it \"Portuguese-rooted\", with a San Francisco hub; its LIS26 page gives the United States as its country"
-    },
-    {
-      "verb": "based_in",
-      "to": "place:united-states",
-      "source": "s1",
-      "by": "newsroom/tools/companies.mjs"
-    }
-  ]
+  "edges": []
 }

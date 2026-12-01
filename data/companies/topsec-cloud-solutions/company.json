@@ -5,43 +5,16 @@
   "name": "Topsec Cloud Solutions",
   "website": "https://www.topsec.com/",
   "what": "Fully managed email security service against phishing, malware and ransomware.",
-  "category": "security",
-  "country": "Ireland",
-  "attending": "confirmed: Niall Mackey (Managing Director) is listed on the LIS26 session page 'The perimeter is dead. So what happens to trust?'",
-  "attending_as": "speaker's company",
   "field_sources": {
-    "name": [
-      "s2"
-    ],
     "website": [
       "s3"
     ],
     "what": [
       "s3"
-    ],
-    "category": [
-      "s2"
-    ],
-    "country": [
-      "s2"
-    ],
-    "attending": [
-      "s1",
-      "s2"
-    ],
-    "attending_as": [
-      "s1",
-      "s2"
     ]
   },
   "field_sources_method": "Keyword match on each source's \"supports\" note (newsroom/build/lib/companies-map.mjs, FIELD_RULES); a field that no note names cites every source.",
-  "aliases": [
-    {
-      "name": "Topsec Cloud Solutions",
-      "source": "s1",
-      "how": "the name in the team's map"
-    }
-  ],
+  "aliases": [],
   "from": {
     "repository": "SGit-AI/SGit-AI__Website__Web-Summit",
     "path": "data/companies.json",

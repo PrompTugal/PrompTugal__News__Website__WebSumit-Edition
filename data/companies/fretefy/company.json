@@ -5,49 +5,16 @@
   "name": "FRETEFY TECNOLOGIA S.A.",
   "website": "https://fretefy.com.br",
   "what": "Logtech SaaS que conecta embarcadores e transportadoras com gestão, cotação automatizada e rastreamento de fretes em tempo real.",
-  "category": "other",
-  "country": "Brazil",
-  "attending": "confirmed: a LIS26 appearance page on websummit.com (re-checked 6 November 2026)",
-  "attending_as": "startup (growth)",
   "field_sources": {
-    "name": [
-      "r1"
-    ],
     "website": [
-      "r1",
       "own1"
     ],
     "what": [
-      "r1",
       "own1"
-    ],
-    "category": [
-      "r1"
-    ],
-    "country": [
-      "r1"
-    ],
-    "attending": [
-      "r1"
-    ],
-    "attending_as": [
-      "r1"
     ]
   },
   "field_sources_method": "Read by hand from the summit's appearance page (r1); the team CRM's record is the other sources.",
-  "aliases": [
-    {
-      "name": "FRETEFY TECNOLOGIA S.A.",
-      "source": "r1",
-      "how": "the name on the summit's appearance page"
-    },
-    {
-      "name": "Fretefy",
-      "source": "c1",
-      "how": "the name in the team CRM's record",
-      "hand": true
-    }
-  ],
+  "aliases": [],
   "from": {
     "repository": "ws-team-crm-public (SG/Send vault pqm9vtul)",
     "path": "companies/fretefy/company.json",

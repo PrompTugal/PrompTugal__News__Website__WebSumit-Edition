@@ -1,18 +1,5 @@
 {
   "$schema": "../../schemas/company-edges.schema.json",
   "company": "keewano",
-  "edges": [
-    {
-      "verb": "filed_under",
-      "to": "topic:ai-agents",
-      "source": "s1",
-      "by": "newsroom/tools/companies.mjs"
-    },
-    {
-      "verb": "based_in",
-      "to": "place:israel",
-      "source": "s1",
-      "by": "newsroom/tools/companies.mjs"
-    }
-  ]
+  "edges": []
 }

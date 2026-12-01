@@ -6,9 +6,7 @@
   "beat": "Connections: the summit",
   "topic": null,
   "status": "published",
-  "rests_on": [
-    "evidence:v-websummit-featured-startups-p1"
-  ],
+  "rests_on": [],
   "desk_files": [
     "desks/curator/2026-11-08-1845.json"
   ],

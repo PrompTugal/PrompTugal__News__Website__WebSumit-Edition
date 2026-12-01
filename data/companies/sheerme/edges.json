@@ -1,18 +1,5 @@
 {
   "$schema": "../../schemas/company-edges.schema.json",
   "company": "sheerme",
-  "edges": [
-    {
-      "verb": "filed_under",
-      "to": "topic:portugal-startup",
-      "source": "s1",
-      "by": "newsroom/tools/companies.mjs"
-    },
-    {
-      "verb": "based_in",
-      "to": "place:portugal",
-      "source": "s1",
-      "by": "newsroom/tools/companies.mjs"
-    }
-  ]
+  "edges": []
 }

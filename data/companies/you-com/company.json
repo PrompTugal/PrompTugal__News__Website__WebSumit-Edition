@@ -7,12 +7,8 @@
   "what": "You.com provides search and inference infrastructure for AI (\"the core AI infrastructure you need to maximize accuracy while reducing latency and costs\").",
   "category": "ai-agents",
   "country": "United States",
-  "attending": "confirmed: Richard Socher (Co-founder & CEO) is a public speaker listed by Web Summit for LIS26",
-  "attending_as": "speaker's company",
   "field_sources": {
     "name": [
-      "s1",
-      "s2",
       "s3"
     ],
     "website": [
@@ -22,42 +18,14 @@
       "s3"
     ],
     "category": [
-      "s1",
-      "s2",
       "s3"
     ],
     "country": [
-      "s1",
-      "s2",
       "s3"
-    ],
-    "attending": [
-      "s1",
-      "s2"
-    ],
-    "attending_as": [
-      "s1",
-      "s2"
     ]
   },
   "field_sources_method": "Keyword match on each source's \"supports\" note (newsroom/build/lib/companies-map.mjs, FIELD_RULES); a field that no note names cites every source.",
-  "aliases": [
-    {
-      "name": "You.com (Recursive & You.com)",
-      "source": "s1",
-      "how": "the name in the team's map"
-    },
-    {
-      "name": "You.com",
-      "source": "s1",
-      "how": "the name in the team's map, before the brackets"
-    },
-    {
-      "name": "Recursive & You.com",
-      "source": "s1",
-      "how": "the name in the team's map, in the brackets"
-    }
-  ],
+  "aliases": [],
   "from": {
     "repository": "SGit-AI/SGit-AI__Website__Web-Summit",
     "path": "data/companies.json",

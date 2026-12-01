@@ -3,18 +3,6 @@
   "company": "vtex",
   "edges": [
     {
-      "verb": "filed_under",
-      "to": "topic:portugal-startup",
-      "source": "s1",
-      "by": "newsroom/tools/companies.mjs"
-    },
-    {
-      "verb": "based_in",
-      "to": "place:portugal",
-      "source": "s1",
-      "by": "newsroom/tools/companies.mjs"
-    },
-    {
       "verb": "sells_on",
       "to": "organisation:aws",
       "source": "mp1",

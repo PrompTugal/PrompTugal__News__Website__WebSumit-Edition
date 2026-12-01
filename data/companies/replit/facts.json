@@ -3,27 +3,6 @@
   "company": "replit",
   "facts": [
     {
-      "id": "f-s1",
-      "claim": "LIS26 appearance page: name, country, industry, website",
-      "source": "s1",
-      "read_on": "2026-11-01",
-      "by": "curator@web-summit"
-    },
-    {
-      "id": "f-s2",
-      "claim": "listed on the 2026 event partners list with its elevator pitch (the \"what\" field)",
-      "source": "s2",
-      "read_on": "2026-11-01",
-      "by": "curator@web-summit"
-    },
-    {
-      "id": "f-s3",
-      "claim": "Michele Catasta, President, Replit: public speaker listed by Web Summit for LIS26",
-      "source": "s3",
-      "read_on": "2026-11-01",
-      "by": "curator@web-summit"
-    },
-    {
       "id": "f-s4",
       "claim": "Lusa, 25 Jun 2026: Michele Catasta, President and Head of AI at Replit, announced as speaker",
       "source": "s4",

@@ -1,24 +1,5 @@
 {
   "$schema": "../../schemas/company-edges.schema.json",
   "company": "deque",
-  "edges": [
-    {
-      "verb": "filed_under",
-      "to": "topic:devtools",
-      "source": "s3",
-      "by": "newsroom/tools/companies.mjs"
-    },
-    {
-      "verb": "based_in",
-      "to": "place:united-states",
-      "source": "s3",
-      "by": "newsroom/tools/companies.mjs"
-    },
-    {
-      "verb": "hosts",
-      "to_url": "https://websummit.com/sessions/lis26/74aa4557-4a99-4624-b2e7-0e1ca1b388d4/can-you-trust-your-ai-agent-s-accessibility-hosted-by-deque/",
-      "source": "s1",
-      "by": "newsroom/tools/companies.mjs"
-    }
-  ]
+  "edges": []
 }

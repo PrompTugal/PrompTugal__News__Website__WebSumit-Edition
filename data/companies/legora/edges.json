@@ -1,24 +1,5 @@
 {
   "$schema": "../../schemas/company-edges.schema.json",
   "company": "legora",
-  "edges": [
-    {
-      "verb": "filed_under",
-      "to": "topic:ai-agents",
-      "source": "s2",
-      "by": "newsroom/tools/companies.mjs"
-    },
-    {
-      "verb": "based_in",
-      "to": "place:sweden",
-      "source": "s2",
-      "by": "newsroom/tools/companies.mjs"
-    },
-    {
-      "verb": "appears_in",
-      "to_url": "https://websummit.com/sessions/lis26/fad36198-b0af-4295-bec3-b7671b62e786/beyond-the-model-scaling-ai-agents-for-professional-work/",
-      "source": "s1",
-      "by": "newsroom/tools/companies.mjs"
-    }
-  ]
+  "edges": []
 }

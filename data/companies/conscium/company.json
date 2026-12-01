@@ -5,43 +5,16 @@
   "name": "Conscium",
   "website": "https://conscium.com/",
   "what": "AI safety lab and agent verification platform: simulation testing and verification so AI agents can be deployed with more confidence, plus research on conscious AI.",
-  "category": "ai-agents",
-  "country": "United Kingdom",
-  "attending": "confirmed: Calum Chace (Co-founder) is listed on the LIS26 session page 'The biological bottleneck'",
-  "attending_as": "speaker's company",
   "field_sources": {
-    "name": [
-      "s2"
-    ],
     "website": [
       "s3"
     ],
     "what": [
       "s3"
-    ],
-    "category": [
-      "s2"
-    ],
-    "country": [
-      "s2"
-    ],
-    "attending": [
-      "s1",
-      "s2"
-    ],
-    "attending_as": [
-      "s1",
-      "s2"
     ]
   },
   "field_sources_method": "Keyword match on each source's \"supports\" note (newsroom/build/lib/companies-map.mjs, FIELD_RULES); a field that no note names cites every source.",
-  "aliases": [
-    {
-      "name": "Conscium",
-      "source": "s1",
-      "how": "the name in the team's map"
-    }
-  ],
+  "aliases": [],
   "from": {
     "repository": "SGit-AI/SGit-AI__Website__Web-Summit",
     "path": "data/companies.json",

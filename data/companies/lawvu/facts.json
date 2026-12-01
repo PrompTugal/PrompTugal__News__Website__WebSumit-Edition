@@ -3,20 +3,6 @@
   "company": "lawvu",
   "facts": [
     {
-      "id": "f-s1",
-      "claim": "LIS26 session page: 'Who takes the fall for autonomous AI?', 10 Nov, Future of Work Summit, Stage 4, names LawVu as the speaker's organisation",
-      "source": "s1",
-      "read_on": "2026-11-01",
-      "by": "curator@web-summit"
-    },
-    {
-      "id": "f-s2",
-      "claim": "LIS26 attendee page: Sam Kidd, CEO and Co-Founder, LawVu; country and industry as listed by Web Summit; public bio",
-      "source": "s2",
-      "read_on": "2026-11-01",
-      "by": "curator@web-summit"
-    },
-    {
       "id": "f-s3",
       "claim": "what the company does, from its own site (title and description)",
       "source": "s3",

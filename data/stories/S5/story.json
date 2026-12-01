@@ -7,9 +7,6 @@
   "topic": "topic:announcements",
   "status": "published",
   "rests_on": [
-    "evidence:r1255-09",
-    "evidence:r1255-07",
-    "evidence:r1255-11",
     "evidence:v-apexbrasil-delegation"
   ],
   "desk_files": [

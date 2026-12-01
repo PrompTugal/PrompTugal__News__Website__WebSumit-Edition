@@ -3,27 +3,6 @@
   "company": "make",
   "facts": [
     {
-      "id": "f-s1",
-      "claim": "LIS26 session page: 'Make AI agents work beyond the demo [Hosted by Make]', 11 Nov, Masterclasses, Masterclass 2, names Make as the speaker's organisation",
-      "source": "s1",
-      "read_on": "2026-11-01",
-      "by": "curator@web-summit"
-    },
-    {
-      "id": "f-s2",
-      "claim": "LIS26 appearance page: Make, Czechia, AI & machine learning, as listed by Web Summit; hosts the session",
-      "source": "s2",
-      "read_on": "2026-11-01",
-      "by": "curator@web-summit"
-    },
-    {
-      "id": "f-s3",
-      "claim": "LIS26 attendee page: Valery Mezencev, Senior Product Marketing Manager, Make; country and industry as listed by Web Summit; public bio",
-      "source": "s3",
-      "read_on": "2026-11-01",
-      "by": "curator@web-summit"
-    },
-    {
       "id": "f-s4",
       "claim": "what the company does, from its own site (title and description)",
       "source": "s4",

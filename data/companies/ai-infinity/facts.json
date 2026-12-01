@@ -3,20 +3,6 @@
   "company": "ai-infinity",
   "facts": [
     {
-      "id": "f-r1",
-      "claim": "Listed for Web Summit Lisbon 2026 (LIS26) on its own appearance page: AI Infinity, Brazil, AI & machine learning, a startup in the Growth track.",
-      "source": "r1",
-      "read_on": "2026-11-06",
-      "by": "ontologist@PrompTugal.dinis"
-    },
-    {
-      "id": "f-ai",
-      "claim": "Its Web Summit pitch describes an \"AI-Enabled Service\" that designs and implements tailor-made AI solutions for clients; it does not say agents.",
-      "source": "c2",
-      "read_on": "2026-11-05",
-      "by": "crm@web-summit.dinis"
-    },
-    {
       "id": "f-own1",
       "claim": "The company's own site, its home page (read 7 November 2026, 00:25 UTC): its website; and a description of what the company does: it builds and operates outsourced AI departments for mid-sized and large organisations (strategy, build, integration), \"keeping the intellectual property owned by your company\". It does not use the words \"AI-Enabled Service\" or \"extension of your team\".",
       "source": "own1",

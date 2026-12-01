@@ -4,44 +4,9 @@
   "type": "company",
   "name": "ChatPlace",
   "website": "https://chatplace.io/",
-  "what": "Platform for creators and small businesses: AI content studio, an AI manager that answers DMs and comments 24/7, chatbot funnels and gamification on Instagram, TikTok, Telegram and WhatsApp.",
-  "category": "portugal-startup",
-  "country": "Portugal",
-  "attending": "confirmed: listed for LIS26 on Web Summit's featured startups page",
-  "attending_as": "startup (growth)",
-  "field_sources": {
-    "name": [
-      "s1"
-    ],
-    "website": [
-      "s1"
-    ],
-    "what": [
-      "s2"
-    ],
-    "category": [
-      "s1"
-    ],
-    "country": [
-      "s1"
-    ],
-    "attending": [
-      "s1",
-      "s2"
-    ],
-    "attending_as": [
-      "s1",
-      "s2"
-    ]
-  },
+  "field_sources": {},
   "field_sources_method": "Keyword match on each source's \"supports\" note (newsroom/build/lib/companies-map.mjs, FIELD_RULES); a field that no note names cites every source.",
-  "aliases": [
-    {
-      "name": "ChatPlace",
-      "source": "s1",
-      "how": "the name in the team's map"
-    }
-  ],
+  "aliases": [],
   "from": {
     "repository": "SGit-AI/SGit-AI__Website__Web-Summit",
     "path": "data/companies.json",

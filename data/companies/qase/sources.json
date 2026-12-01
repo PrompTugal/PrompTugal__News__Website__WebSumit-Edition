@@ -3,22 +3,6 @@
   "company": "qase",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://websummit.com/appearances/lis26/72ac9bd5-9275-4c1d-bbc6-56e8d732e2b0/qase",
-      "read_on": "2026-11-01",
-      "read_by": "curator@web-summit",
-      "supports": "LIS26 appearance page: name, country, industry, website",
-      "kind": "summit-appearance"
-    },
-    {
-      "id": "s2",
-      "url": "https://websummit.com/startups/featured-startups/",
-      "read_on": "2026-11-01",
-      "read_by": "curator@web-summit",
-      "supports": "listed on the 2026 featured startups list with its elevator pitch (the \"what\" field)",
-      "kind": "summit-list"
-    },
-    {
       "id": "fl1",
       "url": "https://www.qase.io/",
       "read_on": "2026-11-06",

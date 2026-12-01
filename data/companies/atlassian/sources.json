@@ -3,30 +3,6 @@
   "company": "atlassian",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://websummit.com/appearances/lis26/6cce6c44-be71-48b5-814e-b320efc7cb7e/atlassian",
-      "read_on": "2026-11-01",
-      "read_by": "curator@web-summit",
-      "supports": "LIS26 appearance page: name, country, industry, website",
-      "kind": "summit-appearance"
-    },
-    {
-      "id": "s2",
-      "url": "https://websummit.com/partners/event-partners-2026/",
-      "read_on": "2026-11-01",
-      "read_by": "curator@web-summit",
-      "supports": "listed on the 2026 event partners list with its elevator pitch (the \"what\" field)",
-      "kind": "summit-list"
-    },
-    {
-      "id": "s3",
-      "url": "https://websummit.com/attendees/lis26/d0ce77d9-7b32-4c84-99ad-d0d9388a5ab3/mike-cannon-brookes",
-      "read_on": "2026-11-01",
-      "read_by": "curator@web-summit",
-      "supports": "Mike Cannon-Brookes, Co-founder & CEO, Atlassian: public speaker listed by Web Summit for LIS26",
-      "kind": "summit-attendee"
-    },
-    {
       "id": "own1",
       "url": "https://www.atlassian.com/",
       "read_on": "2026-11-07",

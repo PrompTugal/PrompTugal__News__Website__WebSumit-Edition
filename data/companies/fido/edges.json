@@ -1,19 +1,5 @@
 {
   "$schema": "../../schemas/company-edges.schema.json",
   "company": "fido",
-  "edges": [
-    {
-      "verb": "filed_under",
-      "to": "topic:other",
-      "source": "r1",
-      "by": "ontologist@PrompTugal.dinis",
-      "note": "the summit files it under Fintech & financial services, which is none of PrompTugal's eight fields"
-    },
-    {
-      "verb": "based_in",
-      "to": "place:brazil",
-      "source": "r1",
-      "by": "ontologist@PrompTugal.dinis"
-    }
-  ]
+  "edges": []
 }

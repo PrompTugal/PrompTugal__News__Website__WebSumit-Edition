@@ -3,22 +3,6 @@
   "company": "melious-ai",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://websummit.com/appearances/lis26/b28bfd6e-6182-4f6f-8de8-72b5caa57097/melious-ai-gmbh",
-      "read_on": "2026-11-01",
-      "read_by": "curator@web-summit",
-      "supports": "LIS26 appearance page: name, country, industry, website",
-      "kind": "summit-appearance"
-    },
-    {
-      "id": "s2",
-      "url": "https://websummit.com/startups/featured-startups/",
-      "read_on": "2026-11-01",
-      "read_by": "curator@web-summit",
-      "supports": "listed on the 2026 featured startups list with its elevator pitch (the \"what\" field)",
-      "kind": "summit-list"
-    },
-    {
       "id": "own1",
       "url": "https://melious.ai/",
       "read_on": "2026-11-07",

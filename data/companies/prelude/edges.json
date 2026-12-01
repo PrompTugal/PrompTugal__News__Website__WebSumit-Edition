@@ -3,18 +3,6 @@
   "company": "prelude",
   "edges": [
     {
-      "verb": "filed_under",
-      "to": "topic:devtools",
-      "source": "s1",
-      "by": "newsroom/tools/companies.mjs"
-    },
-    {
-      "verb": "based_in",
-      "to": "place:france",
-      "source": "s1",
-      "by": "newsroom/tools/companies.mjs"
-    },
-    {
       "verb": "offers_alternative_to",
       "to": "company:twilio",
       "source": "vs1",

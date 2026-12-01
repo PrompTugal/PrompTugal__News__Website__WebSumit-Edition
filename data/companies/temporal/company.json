@@ -7,11 +7,8 @@
   "what": "Open-source durable execution platform for building reliable applications and long-running workflows.",
   "category": "devtools",
   "country": "United States",
-  "attending": "confirmed: session \"Bet on the foundation, not the framework\" (AI Summit, Stage 13, 10 Nov 2026) with Samar Abbas, co-founder, Temporal, on the public Web Summit schedule",
-  "attending_as": "speaker's company",
   "field_sources": {
     "name": [
-      "s1",
       "s2"
     ],
     "website": [
@@ -21,28 +18,14 @@
       "s2"
     ],
     "category": [
-      "s1",
       "s2"
     ],
     "country": [
-      "s1",
       "s2"
-    ],
-    "attending": [
-      "s1"
-    ],
-    "attending_as": [
-      "s1"
     ]
   },
   "field_sources_method": "Keyword match on each source's \"supports\" note (newsroom/build/lib/companies-map.mjs, FIELD_RULES); a field that no note names cites every source.",
-  "aliases": [
-    {
-      "name": "Temporal",
-      "source": "s1",
-      "how": "the name in the team's map"
-    }
-  ],
+  "aliases": [],
   "from": {
     "repository": "SGit-AI/SGit-AI__Website__Web-Summit",
     "path": "data/companies.json",

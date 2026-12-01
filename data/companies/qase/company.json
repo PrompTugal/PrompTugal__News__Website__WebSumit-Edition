@@ -4,44 +4,9 @@
   "type": "company",
   "name": "Qase",
   "website": "https://www.qase.io/",
-  "what": "Test management platform used by 2,000+ engineering teams; launching Tiden, which records what was asked and checks every change made by coding agents against it.",
-  "category": "devtools",
-  "country": "United States",
-  "attending": "confirmed: listed for LIS26 on Web Summit's featured startups page",
-  "attending_as": "startup (growth)",
-  "field_sources": {
-    "name": [
-      "s1"
-    ],
-    "website": [
-      "s1"
-    ],
-    "what": [
-      "s2"
-    ],
-    "category": [
-      "s1"
-    ],
-    "country": [
-      "s1"
-    ],
-    "attending": [
-      "s1",
-      "s2"
-    ],
-    "attending_as": [
-      "s1",
-      "s2"
-    ]
-  },
+  "field_sources": {},
   "field_sources_method": "Keyword match on each source's \"supports\" note (newsroom/build/lib/companies-map.mjs, FIELD_RULES); a field that no note names cites every source.",
-  "aliases": [
-    {
-      "name": "Qase",
-      "source": "s1",
-      "how": "the name in the team's map"
-    }
-  ],
+  "aliases": [],
   "from": {
     "repository": "SGit-AI/SGit-AI__Website__Web-Summit",
     "path": "data/companies.json",

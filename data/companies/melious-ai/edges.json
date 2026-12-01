@@ -1,18 +1,5 @@
 {
   "$schema": "../../schemas/company-edges.schema.json",
   "company": "melious-ai",
-  "edges": [
-    {
-      "verb": "filed_under",
-      "to": "topic:platform",
-      "source": "s1",
-      "by": "newsroom/tools/companies.mjs"
-    },
-    {
-      "verb": "based_in",
-      "to": "place:germany",
-      "source": "s1",
-      "by": "newsroom/tools/companies.mjs"
-    }
-  ]
+  "edges": []
 }

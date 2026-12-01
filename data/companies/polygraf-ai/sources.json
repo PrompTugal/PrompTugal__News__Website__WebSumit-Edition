@@ -1,22 +1,5 @@
 {
   "$schema": "../../schemas/company-sources.schema.json",
   "company": "polygraf-ai",
-  "sources": [
-    {
-      "id": "s1",
-      "url": "https://websummit.com/appearances/lis26/45b9b830-84f5-4355-be30-9ae4f5704946/polygraf-ai",
-      "read_on": "2026-11-01",
-      "read_by": "curator@web-summit",
-      "supports": "LIS26 appearance page: name, country, industry, website",
-      "kind": "summit-appearance"
-    },
-    {
-      "id": "s2",
-      "url": "https://websummit.com/startups/featured-startups/",
-      "read_on": "2026-11-01",
-      "read_by": "curator@web-summit",
-      "supports": "listed on the 2026 featured startups list with its elevator pitch (the \"what\" field)",
-      "kind": "summit-list"
-    }
-  ]
+  "sources": []
 }

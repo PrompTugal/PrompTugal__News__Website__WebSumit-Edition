@@ -5,10 +5,6 @@
     {
       "checked_at": "2026-11-05T01:48Z",
       "by": "newsroom@web-summit.dinis",
-      "summit_page": {
-        "url": "https://websummit.com/appearances/lis26/f139c5b3-528e-4542-9a51-1fe1a99c1fed/sheerme",
-        "status": 200
-      },
       "website": {
         "url": "https://sheerme.com/",
         "status": 200

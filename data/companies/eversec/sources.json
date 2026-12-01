@@ -1,22 +1,5 @@
 {
   "$schema": "../../schemas/company-sources.schema.json",
   "company": "eversec",
-  "sources": [
-    {
-      "id": "s1",
-      "url": "https://websummit.com/sessions/lis26/2685d2a1-c9d6-4a49-bd39-342c03e627f4/building-security-for-the-human-machine-era/",
-      "read_on": "2026-11-01",
-      "read_by": "curator@web-summit",
-      "supports": "LIS26 session page: 'Building security for the human-machine era', 10 Nov, Policy Summit, Stage 11, names Eversec Technology as the speaker's organisation",
-      "kind": "summit-session"
-    },
-    {
-      "id": "s2",
-      "url": "https://websummit.com/attendees/lis26/f9b5a879-ac24-4b2d-9f40-176f189a5d37/xiaoguang-chen/",
-      "read_on": "2026-11-01",
-      "read_by": "curator@web-summit",
-      "supports": "LIS26 attendee page: Xiaoguang Chen, Co-founder & CEO, Eversec Technology; country and industry as listed by Web Summit; public bio",
-      "kind": "summit-attendee"
-    }
-  ]
+  "sources": []
 }

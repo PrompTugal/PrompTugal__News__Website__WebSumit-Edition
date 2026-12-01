@@ -3,22 +3,6 @@
   "company": "itrecruiter",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://websummit.com/appearances/lis26/7bb34358-e824-4ba9-8230-b5224117d717/itrecruiter",
-      "read_on": "2026-11-01",
-      "read_by": "curator@web-summit",
-      "supports": "LIS26 appearance page: name, country, industry, website",
-      "kind": "summit-appearance"
-    },
-    {
-      "id": "s2",
-      "url": "https://websummit.com/startups/featured-startups/",
-      "read_on": "2026-11-01",
-      "read_by": "curator@web-summit",
-      "supports": "listed on the 2026 featured startups list with its elevator pitch (the \"what\" field)",
-      "kind": "summit-list"
-    },
-    {
       "id": "own1",
       "url": "https://itrtechgroup.com/",
       "read_on": "2026-11-07",

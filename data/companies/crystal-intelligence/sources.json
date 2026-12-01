@@ -3,22 +3,6 @@
   "company": "crystal-intelligence",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://websummit.com/sessions/lis26/e76fb932-a260-464d-b56a-cf6af8c4b271/an-ai-identity-crisis/",
-      "read_on": "2026-11-01",
-      "read_by": "curator@web-summit",
-      "supports": "LIS26 session page: 'An AI identity crisis', 12 Nov, Cybersecurity Summit, Stage 8, names Crystal Intelligence as the speaker's organisation",
-      "kind": "summit-session"
-    },
-    {
-      "id": "s2",
-      "url": "https://websummit.com/attendees/lis26/4ae05bc1-5a7c-43ae-9105-a7c415dcee58/marina-khaustova/",
-      "read_on": "2026-11-01",
-      "read_by": "curator@web-summit",
-      "supports": "LIS26 attendee page: Marina Khaustova, COO & Executive Director, Crystal Intelligence; country and industry as listed by Web Summit; public bio",
-      "kind": "summit-attendee"
-    },
-    {
       "id": "s3",
       "url": "https://crystalintelligence.com/",
       "read_on": "2026-11-01",

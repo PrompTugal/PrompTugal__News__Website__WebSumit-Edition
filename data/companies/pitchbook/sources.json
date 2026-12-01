@@ -3,22 +3,6 @@
   "company": "pitchbook",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://websummit.com/appearances/lis26/815ec7d5-b829-477e-abd6-bd6620641a36/pitchbook",
-      "read_on": "2026-11-01",
-      "read_by": "curator@web-summit",
-      "supports": "LIS26 appearance page: name, country, industry, website",
-      "kind": "summit-appearance"
-    },
-    {
-      "id": "s2",
-      "url": "https://websummit.com/partners/event-partners-2026/",
-      "read_on": "2026-11-01",
-      "read_by": "curator@web-summit",
-      "supports": "listed on the 2026 event partners list with its elevator pitch (the \"what\" field)",
-      "kind": "summit-list"
-    },
-    {
       "id": "sec1",
       "url": "https://www.sec.gov/Archives/edgar/data/1289419/000110465916150147/a16-19902_1ex99d2.htm",
       "read_on": "2026-11-12",

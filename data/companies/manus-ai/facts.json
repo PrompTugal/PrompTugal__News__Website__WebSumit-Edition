@@ -3,20 +3,6 @@
   "company": "manus-ai",
   "facts": [
     {
-      "id": "f-s1",
-      "claim": "public speaker listed by Web Summit for LIS26: Tao Zhang, Co-founder & CPO, Manus AI",
-      "source": "s1",
-      "read_on": "2026-11-01",
-      "by": "curator@web-summit"
-    },
-    {
-      "id": "f-s2",
-      "claim": "the 2026 speaker / featured attendee list that links to that page",
-      "source": "s2",
-      "read_on": "2026-11-01",
-      "by": "curator@web-summit"
-    },
-    {
       "id": "f-s3",
       "claim": "what the company does, from its own site",
       "source": "s3",

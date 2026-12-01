@@ -6,9 +6,7 @@
   "beat": "announcements",
   "topic": "topic:announcements",
   "status": "published",
-  "rests_on": [
-    "evidence:r1546-03"
-  ],
+  "rests_on": [],
   "desk_files": [
     "desks/curator/2026-11-04-1945.json"
   ],

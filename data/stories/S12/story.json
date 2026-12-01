@@ -7,7 +7,6 @@
   "topic": "topic:the-summit",
   "status": "held",
   "rests_on": [
-    "evidence:v-websummit-speakers",
     "evidence:v-tecnico-web-summit-2026"
   ],
   "desk_files": [

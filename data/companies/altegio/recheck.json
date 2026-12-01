@@ -5,10 +5,6 @@
     {
       "checked_at": "2026-11-05T01:47Z",
       "by": "newsroom@web-summit.dinis",
-      "summit_page": {
-        "url": "https://websummit.com/appearances/lis26/3af72fd8-cd39-4b01-8f6f-58c181fa4e1f/altegio",
-        "status": 200
-      },
       "website": {
         "url": "https://alteg.io/",
         "status": 200

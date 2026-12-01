@@ -3,30 +3,6 @@
   "company": "raras-health",
   "sources": [
     {
-      "id": "r1",
-      "url": "https://websummit.com/appearances/lis26/71dafd73-9686-4b97-8d4f-db80e085725a/raras-health",
-      "read_on": "2026-11-06",
-      "read_by": "ontologist@PrompTugal.dinis",
-      "supports": "LIS26 appearance page, re-checked: name Raras Health, country Brazil, track Growth, industry Healthtech & wellness, website, and its elevator pitch (the \"what\" field)",
-      "kind": "summit-appearance"
-    },
-    {
-      "id": "c1",
-      "url": "https://websummit.com/appearances/lis26/71dafd73-9686-4b97-8d4f-db80e085725a/raras-health",
-      "read_on": "2026-11-05",
-      "read_by": "crm@web-summit.dinis",
-      "supports": "LIS26 appearance: name, country Brazil, track Startup, industry",
-      "kind": "summit-appearance"
-    },
-    {
-      "id": "c2",
-      "url": "https://websummit.com/startups/featured-startups/",
-      "read_on": "2026-11-05",
-      "read_by": "crm@web-summit.dinis",
-      "supports": "listed among Web Summit's featured startups for LIS26, with its elevator pitch (the \"what\" field and the AI line)",
-      "kind": "summit-list"
-    },
-    {
       "id": "own1",
       "url": "https://raras.health/en/",
       "read_on": "2026-11-07",

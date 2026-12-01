@@ -3,13 +3,6 @@
   "company": "temporal",
   "facts": [
     {
-      "id": "f-s1",
-      "claim": "2026 schedule page lists the session and speaker",
-      "source": "s1",
-      "read_on": "2026-11-01",
-      "by": "curator@web-summit"
-    },
-    {
       "id": "f-s2",
       "claim": "what the company does, from its own site",
       "source": "s2",

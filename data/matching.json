@@ -9,7 +9,7 @@
     "tracks_mapped": 0,
     "tracks_unmapped": 0,
     "company_sessions_resolved": 0,
-    "company_sessions_unresolved": 50
+    "company_sessions_unresolved": 0
   },
   "speaker_organisations": {
     "matched": [],
@@ -25,319 +25,13 @@
   },
   "company_sessions": {
     "resolved": [],
-    "unresolved": [
-      {
-        "company": "company:aicep",
-        "verb": "hosts",
-        "url": "https://websummit.com/sessions/lis26/2f8c4adf-ebea-46d7-b876-1b9bd5a6c1dc/aicep-connecting-portuguese-startups-to-global-markets-hosted-by-aicep/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:airia",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/0753d94e-3227-408e-b04d-a095ee327061/ai-sprawl-is-exploding-get-ahead-of-governance-and-security-challenges-before-it-s-boo-late/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:aisle",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/7e66baa2-493f-4228-90d9-42861cd46717/securing-the-software-foundation-of-civilisation-with-ai/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:austriacard",
-        "verb": "hosts",
-        "url": "https://websummit.com/sessions/lis26/2230e1d4-188d-4ab0-9f3d-a418dff6c20b/ai-sovereignty-data-control-governance-and-predictable-ai-costs-hosted-by-austriacard-holdings/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:c4ail",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/9351ba39-a48a-45c4-b147-8688ea48ba4a/beyond-the-ai-agent-hype/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:cognizant",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/e6276948-d2f7-4565-95e4-9caccd1a5211/be-part-of-history-help-build-the-first-pages-of-the-agentic-web/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:conscium",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/553f8328-1300-406a-887a-b139455238c7/the-biological-bottleneck/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:crystal-intelligence",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/e76fb932-a260-464d-b56a-cf6af8c4b271/an-ai-identity-crisis/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:data-protection-commission",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/ad121169-9e44-4f1a-b5a8-7d804851f472/regulating-big-tech/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:defined-ai",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/c23c0b87-7b82-492f-a46b-af652fe6529e/give-me-a-brake-coding-without-crashing/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:deque",
-        "verb": "hosts",
-        "url": "https://websummit.com/sessions/lis26/74aa4557-4a99-4624-b2e7-0e1ca1b388d4/can-you-trust-your-ai-agent-s-accessibility-hosted-by-deque/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:descope",
-        "verb": "hosts",
-        "url": "https://websummit.com/sessions/lis26/2701a938-524f-4c24-b0da-cb8fdd4e030b/a-identity-auth-tips-to-secure-ai-agents-and-mcp-servers/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:directus",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/858c105c-7c26-4196-bbc1-5a6ef6a35f55/don-t-feed-shit-to-agents/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:easydmarc",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/d0816a68-eabc-4539-89dc-483c4eed929a/the-perimeter-is-dead-so-what-happens-to-trust/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:emergence-ai",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/afe1fd71-2a98-41e4-8707-9101353797b3/when-ai-agents-go-rogue/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:eversec",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/2685d2a1-c9d6-4a49-bd39-342c03e627f4/building-security-for-the-human-machine-era/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:exa",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/a433a1bc-b53a-4689-a8f8-c7eb8088148c/search-built-for-ai-agents/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:exein",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/e1587abd-ee14-4af3-8703-d02df1ba1f78/securing-the-ai-frontline/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:factorial",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/106fd2e8-f41f-4e52-85d7-ed6d0e5ecd9f/double-agents-are-your-employees-ai-agents-working-for-or-against-your-business/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:jetbrains",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/9fd40607-9fe9-4805-9831-dfffb69c5e35/taming-the-agent-swarm/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:launchdarkly",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/53d083ac-79f1-48e0-8862-e236167233d8/who-holds-the-kill-switch/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:lawvu",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/0d8d5be9-0778-4aa5-833b-e112a669ecfa/who-takes-the-fall-for-autonomous-ai/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:ledger",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/fee750f6-f935-464b-a11d-aebd458d9805/in-bots-we-trust-defending-money-against-ai-powered-fraud/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:legora",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/fad36198-b0af-4295-bec3-b7671b62e786/beyond-the-model-scaling-ai-agents-for-professional-work/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:linux-foundation-aaif",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/1520fda2-92bb-4e9c-8843-1582aa04c031/why-ai-agents-stall-at-the-production-line/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:make",
-        "verb": "hosts",
-        "url": "https://websummit.com/sessions/lis26/65eb8e8f-60b8-4772-ab2a-d1a11807aa33/make-ai-agents-work-beyond-the-demo-hosted-by-make/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:meo",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/5847852b-93e5-4590-b1f8-eb657b7fae4c/the-autonomous-enterprise-networks-cloud-and-ai-agents/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:ncsc-uk",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/060f80ea-044f-46f2-a67d-e6c9dc67b106/it-takes-two-to-trust-operationalizing-public-private-security/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:neo4j",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/52d3afb3-f921-4a73-9284-4ee6593e11d9/why-your-ai-agents-don-t-understand-your-business-and-how-to-fix-it/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:nisos",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/82e616b5-67bb-44f2-b4df-25642654fc0f/is-there-a-foreign-operative-on-your-payroll/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:nordvpn",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/2fad9e2b-9933-4f05-a09e-d4dda60587cb/zombie-data-how-your-data-comes-back-to-haunt-you/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:open-vsx",
-        "verb": "hosts",
-        "url": "https://websummit.com/sessions/lis26/828790e8-5f4b-4869-bb79-e1114cbd9365/building-ai-products-without-building-everything-hosted-by-open-vsx/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:persona",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/fee750f6-f935-464b-a11d-aebd458d9805/in-bots-we-trust-defending-money-against-ai-powered-fraud/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:persona",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/5a32be7c-7846-4880-be27-d0782c3b83dc/beyond-the-front-door-identity-access-and-user-trust/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:polyai",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/8c1c7b41-7711-424d-9214-20d2d29d32f0/coaching-an-ai-agent-like-human-talent/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:prisma",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/b742e8f7-343c-4868-8eac-4b488f1351d9/rebuilding-open-source-with-ai-lessons-learned/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:proofpoint",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/9374ad36-05ca-4ed0-8f48-b86c09fca8ff/outsmarting-ai-defence-at-machine-speed/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:proton",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/e8ad3cf3-06b8-451a-bc7f-0ba6786588dc/big-tech-detox/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:qualcomm",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/7bd19b8b-b399-42d5-b94f-df528a27696a/the-ai-agent-economy/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:roost",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/913b8fc9-7e6c-4a2f-96a4-df52b6bd2942/the-attackers-are-open-source-the-defences-aren-t/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:rws",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/9c3c972f-ab62-4fe3-ab66-9e98d3017168/your-ai-agent-just-got-a-passport/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:sageox",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/e2d68390-d300-42d0-ac9a-bb730e4f5988/agents-don-t-need-prompts-they-need-context/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:scrut-automation",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/553f8328-1300-406a-887a-b139455238c7/the-biological-bottleneck/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:sumsub",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/e76fb932-a260-464d-b56a-cf6af8c4b271/an-ai-identity-crisis/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:testmu-ai",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/159fe8f9-7900-4f36-93e1-8b794cd11949/when-ai-verifies-ai/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:the-hacking-games",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/e70c32c5-0639-4bde-b105-f77b39b49419/the-real-threat-isn-t-a-nation-state-it-s-a-teenager/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:topsec-cloud-solutions",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/d0816a68-eabc-4539-89dc-483c4eed929a/the-perimeter-is-dead-so-what-happens-to-trust/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:trent-ai",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/3c980247-e062-492c-823a-11d388db1439/viable-systems-judgement-and-ai-safety/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:trustscale",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/4a442f4c-c3da-4c62-89ad-b65cc22f988b/whose-ai-is-it-anyway/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      },
-      {
-        "company": "company:whitespace",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/e1587abd-ee14-4af3-8703-d02df1ba1f78/securing-the-ai-frontline/",
-        "why": "no event in the programme has this page: the programme desk found it answering 404 on 4 November, or has not read it"
-      }
-    ]
+    "unresolved": []
   },
   "people": {
     "merged_listings": []
   },
   "evidence_names": {
     "matched": [
-      {
-        "as_listed": "Cloudflare",
-        "ref": "company:cloudflare",
-        "count": 2
-      },
       {
         "as_listed": "European Commission",
         "ref": "company:european-commission",
@@ -349,39 +43,9 @@
         "count": 1
       },
       {
-        "as_listed": "Eversec Technology",
-        "ref": "company:eversec",
-        "count": 1
-      },
-      {
-        "as_listed": "Google Cloud",
-        "ref": "company:google-cloud",
-        "count": 1
-      },
-      {
-        "as_listed": "IBM",
-        "ref": "company:ibm",
-        "count": 1
-      },
-      {
-        "as_listed": "Manus AI",
-        "ref": "company:manus-ai",
-        "count": 4
-      },
-      {
-        "as_listed": "Replit",
-        "ref": "company:replit",
-        "count": 2
-      },
-      {
         "as_listed": "Startup Portugal",
         "ref": "company:startup-portugal",
         "count": 5
-      },
-      {
-        "as_listed": "You.com",
-        "ref": "company:you-com",
-        "count": 2
       }
     ],
     "unmatched": [
@@ -441,11 +105,6 @@
         "count": 1
       },
       {
-        "as_listed": "AgiBot",
-        "ref": "organisation:agibot",
-        "count": 2
-      },
-      {
         "as_listed": "AgroGrINTech",
         "ref": "organisation:agrogrintech",
         "count": 1
@@ -496,11 +155,6 @@
         "count": 3
       },
       {
-        "as_listed": "Bagel Labs",
-        "ref": "organisation:bagel-labs",
-        "count": 1
-      },
-      {
         "as_listed": "Banco Português de Fomento",
         "ref": "organisation:banco-portugues-de-fomento",
         "count": 1
@@ -538,7 +192,7 @@
       {
         "as_listed": "Carris",
         "ref": "organisation:carris",
-        "count": 6
+        "count": 5
       },
       {
         "as_listed": "Center for Responsible AI",
@@ -691,11 +345,6 @@
         "count": 1
       },
       {
-        "as_listed": "Galbot",
-        "ref": "organisation:galbot",
-        "count": 2
-      },
-      {
         "as_listed": "Galp",
         "ref": "organisation:galp",
         "count": 2
@@ -718,6 +367,11 @@
       {
         "as_listed": "Google",
         "ref": "organisation:google",
+        "count": 1
+      },
+      {
+        "as_listed": "Google Cloud",
+        "ref": "organisation:google-cloud",
         "count": 1
       },
       {
@@ -749,6 +403,11 @@
         "as_listed": "Humanos",
         "ref": "organisation:humanos",
         "count": 2
+      },
+      {
+        "as_listed": "IBM",
+        "ref": "organisation:ibm",
+        "count": 1
       },
       {
         "as_listed": "INESC-ID",
@@ -821,11 +480,6 @@
         "count": 1
       },
       {
-        "as_listed": "Kamino",
-        "ref": "organisation:kamino",
-        "count": 1
-      },
-      {
         "as_listed": "Keel",
         "ref": "organisation:keel",
         "count": 1
@@ -843,22 +497,17 @@
       {
         "as_listed": "Lovable",
         "ref": "organisation:lovable",
-        "count": 2
+        "count": 1
+      },
+      {
+        "as_listed": "Manus AI",
+        "ref": "organisation:manus-ai",
+        "count": 1
       },
       {
         "as_listed": "Metropolitano de Lisboa",
         "ref": "organisation:metropolitano-de-lisboa",
-        "count": 4
-      },
-      {
-        "as_listed": "MiniMax",
-        "ref": "organisation:minimax",
-        "count": 2
-      },
-      {
-        "as_listed": "ModelBest",
-        "ref": "organisation:modelbest",
-        "count": 2
+        "count": 3
       },
       {
         "as_listed": "Moola",
@@ -926,11 +575,6 @@
         "count": 1
       },
       {
-        "as_listed": "Pony.ai",
-        "ref": "organisation:pony-ai",
-        "count": 2
-      },
-      {
         "as_listed": "Portugal Startup News",
         "ref": "organisation:portugal-startup-news",
         "count": 1
@@ -984,11 +628,6 @@
         "as_listed": "RipeNew",
         "ref": "organisation:ripenew",
         "count": 1
-      },
-      {
-        "as_listed": "Rokid",
-        "ref": "organisation:rokid",
-        "count": 2
       },
       {
         "as_listed": "Rows",
@@ -1066,11 +705,6 @@
         "count": 1
       },
       {
-        "as_listed": "Tencent",
-        "ref": "organisation:tencent",
-        "count": 2
-      },
-      {
         "as_listed": "Testwaves",
         "ref": "organisation:testwaves",
         "count": 1
@@ -1111,18 +745,8 @@
         "count": 2
       },
       {
-        "as_listed": "Unframe",
-        "ref": "organisation:unframe",
-        "count": 1
-      },
-      {
         "as_listed": "Unicorn Factory Lisboa",
         "ref": "organisation:unicorn-factory-lisboa",
-        "count": 2
-      },
-      {
-        "as_listed": "Unitree",
-        "ref": "organisation:unitree",
         "count": 2
       },
       {
@@ -1148,32 +772,12 @@
       {
         "as_listed": "Web Summit",
         "ref": "organisation:web-summit",
-        "count": 42
+        "count": 11
       },
       {
         "as_listed": "William Fry",
         "ref": "organisation:william-fry",
         "count": 2
-      },
-      {
-        "as_listed": "Xiaomi",
-        "ref": "organisation:xiaomi",
-        "count": 2
-      },
-      {
-        "as_listed": "Xpeng",
-        "ref": "organisation:xpeng",
-        "count": 1
-      },
-      {
-        "as_listed": "Xpeng Aridge",
-        "ref": "organisation:xpeng-aridge",
-        "count": 1
-      },
-      {
-        "as_listed": "Xynova",
-        "ref": "organisation:xynova",
-        "count": 1
       },
       {
         "as_listed": "Zalando",
@@ -1209,11 +813,6 @@
         "as_listed": "national health service",
         "ref": "organisation:national-health-service",
         "count": 6
-      },
-      {
-        "as_listed": "norriv",
-        "ref": "organisation:norriv",
-        "count": 1
       }
     ]
   },

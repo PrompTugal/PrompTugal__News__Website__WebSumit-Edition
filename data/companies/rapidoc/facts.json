@@ -3,20 +3,6 @@
   "company": "rapidoc",
   "facts": [
     {
-      "id": "f-r1",
-      "claim": "Listed for Web Summit Lisbon 2026 (LIS26) on its own appearance page: Rapidoc, Brazil, Healthtech & wellness, a startup in the Growth track.",
-      "source": "r1",
-      "read_on": "2026-11-06",
-      "by": "ontologist@PrompTugal.dinis"
-    },
-    {
-      "id": "f-ai",
-      "claim": "Its Web Summit pitch (white-label telemedicine) does not mention AI or agents.",
-      "source": "c2",
-      "read_on": "2026-11-05",
-      "by": "crm@web-summit.dinis"
-    },
-    {
       "id": "f-own1",
       "claim": "The company's own site, its home page (read 7 November 2026, 03:25 UTC): its website; and a description of what the company does: in Portuguese, telemedicine and digital health with a 24-hour service, tailored solutions \"com a sua marca\" (under your brand) for employers, health plans and insurers, partners in Brazil and the world. It does not mention Angola or the US.",
       "source": "own1",

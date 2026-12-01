@@ -3,22 +3,6 @@
   "company": "twilio",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://websummit.com/appearances/lis26/fc4af8fa-8be5-4d3e-921f-31b3ccdac456/twilio",
-      "read_on": "2026-11-01",
-      "read_by": "curator@web-summit",
-      "supports": "LIS26 appearance page: name, country, industry, website",
-      "kind": "summit-appearance"
-    },
-    {
-      "id": "s2",
-      "url": "https://websummit.com/partners/event-partners-2026/",
-      "read_on": "2026-11-01",
-      "read_by": "curator@web-summit",
-      "supports": "listed on the 2026 event partners list with its elevator pitch (the \"what\" field)",
-      "kind": "summit-list"
-    },
-    {
       "id": "own1",
       "url": "https://www.twilio.com/en-us/solutions/startups",
       "read_on": "2026-11-07",

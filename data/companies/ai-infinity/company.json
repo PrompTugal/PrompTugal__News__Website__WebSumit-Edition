@@ -5,43 +5,16 @@
   "name": "AI Infinity",
   "website": "https://ai-infinity.io/",
   "what": "As an AI-Enabled Service, we become your dedicated AI department, designing and implementing tailor-made solutions around your business, processes and goals. We work as an extension of your team, integrating AI into your operation with strategy, execution and ongoing support. You own all intellectual property.",
-  "category": "other",
-  "country": "Brazil",
-  "attending": "confirmed: a LIS26 appearance page on websummit.com (re-checked 6 November 2026)",
-  "attending_as": "startup (growth)",
   "field_sources": {
-    "name": [
-      "r1"
-    ],
     "website": [
-      "r1",
       "own1"
     ],
     "what": [
-      "r1",
       "own1"
-    ],
-    "category": [
-      "r1"
-    ],
-    "country": [
-      "r1"
-    ],
-    "attending": [
-      "r1"
-    ],
-    "attending_as": [
-      "r1"
     ]
   },
   "field_sources_method": "Read by hand from the summit's appearance page (r1); the team CRM's record is the other sources.",
-  "aliases": [
-    {
-      "name": "AI Infinity",
-      "source": "r1",
-      "how": "the name on the summit's appearance page"
-    }
-  ],
+  "aliases": [],
   "from": {
     "repository": "ws-team-crm-public (SG/Send vault pqm9vtul)",
     "path": "companies/ai-infinity/company.json",

@@ -3,30 +3,6 @@
   "company": "ola-doutor",
   "sources": [
     {
-      "id": "r1",
-      "url": "https://websummit.com/appearances/lis26/2709a39c-3dfa-427e-ad7c-aebbdc052024/ol%C3%A1-doutor",
-      "read_on": "2026-11-06",
-      "read_by": "ontologist@PrompTugal.dinis",
-      "supports": "LIS26 appearance page, re-checked: name Olá Doutor, country Brazil, track Growth, industry Healthtech & wellness, website, and its elevator pitch (the \"what\" field)",
-      "kind": "summit-appearance"
-    },
-    {
-      "id": "c1",
-      "url": "https://websummit.com/appearances/lis26/2709a39c-3dfa-427e-ad7c-aebbdc052024/ol%C3%A1-doutor",
-      "read_on": "2026-11-05",
-      "read_by": "crm@web-summit.dinis",
-      "supports": "LIS26 appearance: name, country Brazil, track Startup, industry",
-      "kind": "summit-appearance"
-    },
-    {
-      "id": "c2",
-      "url": "https://websummit.com/startups/featured-startups/",
-      "read_on": "2026-11-05",
-      "read_by": "crm@web-summit.dinis",
-      "supports": "listed among Web Summit's featured startups for LIS26, with its elevator pitch (the \"what\" field and the AI line)",
-      "kind": "summit-list"
-    },
-    {
       "id": "own1",
       "url": "https://oladoutor.app/websummit/",
       "read_on": "2026-11-07",

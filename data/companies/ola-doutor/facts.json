@@ -3,20 +3,6 @@
   "company": "ola-doutor",
   "facts": [
     {
-      "id": "f-r1",
-      "claim": "Listed for Web Summit Lisbon 2026 (LIS26) on its own appearance page: Olá Doutor, Brazil, Healthtech & wellness, a startup in the Growth track.",
-      "source": "r1",
-      "read_on": "2026-11-06",
-      "by": "ontologist@PrompTugal.dinis"
-    },
-    {
-      "id": "f-ai",
-      "claim": "Its Web Summit pitch (chat consultations with licensed doctors) does not mention AI or agents.",
-      "source": "c2",
-      "read_on": "2026-11-05",
-      "by": "crm@web-summit.dinis"
-    },
-    {
       "id": "f-own1",
       "claim": "The company's own Web Summit page (read 7 November 2026, 02:25 UTC): its website (the page recorded); and a description of what the company does: Brazil's asynchronous, chat-first medical care, 2M+ consultations, looking for partners for a first European pilot. It does not mention prescriptions.",
       "source": "own1",

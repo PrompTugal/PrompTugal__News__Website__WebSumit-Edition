@@ -3,22 +3,6 @@
   "company": "factorial",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://websummit.com/sessions/lis26/106fd2e8-f41f-4e52-85d7-ed6d0e5ecd9f/double-agents-are-your-employees-ai-agents-working-for-or-against-your-business/",
-      "read_on": "2026-11-01",
-      "read_by": "curator@web-summit",
-      "supports": "LIS26 session page: 'Double agents: Are your employees' AI agents working for or against your business?', 10 Nov, Future of Work Summit, Stage 4, names Factorial as the speaker's organisation",
-      "kind": "summit-session"
-    },
-    {
-      "id": "s2",
-      "url": "https://websummit.com/attendees/lis26/c80d8d41-c386-48d6-94e4-47e848d01849/jordi-romero/",
-      "read_on": "2026-11-01",
-      "read_by": "curator@web-summit",
-      "supports": "LIS26 attendee page: Jordi Romero, Co-founder & CEO, Factorial; country and industry as listed by Web Summit; public bio",
-      "kind": "summit-attendee"
-    },
-    {
       "id": "s3",
       "url": "https://factorial.com/",
       "read_on": "2026-11-01",

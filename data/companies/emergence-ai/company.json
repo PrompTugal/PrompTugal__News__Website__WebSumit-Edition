@@ -5,43 +5,16 @@
   "name": "Emergence",
   "website": "https://www.emergence.ai/",
   "what": "Builds agentic infrastructure for enterprise: verified, governed AI agents that plan, reason and act across complex systems.",
-  "category": "ai-agents",
-  "country": "United States",
-  "attending": "confirmed: Satya Nitta (Co-founder, Executive Chairman & Chief Scientist) is listed on the LIS26 session page 'When AI agents go rogue'",
-  "attending_as": "speaker's company",
   "field_sources": {
-    "name": [
-      "s2"
-    ],
     "website": [
       "s3"
     ],
     "what": [
       "s3"
-    ],
-    "category": [
-      "s2"
-    ],
-    "country": [
-      "s2"
-    ],
-    "attending": [
-      "s1",
-      "s2"
-    ],
-    "attending_as": [
-      "s1",
-      "s2"
     ]
   },
   "field_sources_method": "Keyword match on each source's \"supports\" note (newsroom/build/lib/companies-map.mjs, FIELD_RULES); a field that no note names cites every source.",
-  "aliases": [
-    {
-      "name": "Emergence",
-      "source": "s1",
-      "how": "the name in the team's map"
-    }
-  ],
+  "aliases": [],
   "from": {
     "repository": "SGit-AI/SGit-AI__Website__Web-Summit",
     "path": "data/companies.json",

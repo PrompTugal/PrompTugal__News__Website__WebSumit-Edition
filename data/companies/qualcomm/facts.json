@@ -3,13 +3,6 @@
   "company": "qualcomm",
   "facts": [
     {
-      "id": "f-s1",
-      "claim": "LIS26 session page: 'The AI agent economy', 11 Nov, AI Summit, Stage 13, names Qualcomm as the speaker's organisation",
-      "source": "s1",
-      "read_on": "2026-11-01",
-      "by": "curator@web-summit"
-    },
-    {
       "id": "f-s2",
       "claim": "what the company does, from its own site (title and description)",
       "source": "s2",

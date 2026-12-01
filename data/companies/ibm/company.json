@@ -5,47 +5,16 @@
   "name": "IBM",
   "website": "https://www.ibm.com/us-en",
   "what": "AI solutions including watsonx, IBM Research and consulting to scale responsible AI across the enterprise.",
-  "category": "platform",
-  "country": "United States",
-  "attending": "confirmed: listed for LIS26 on Web Summit's event partners page",
-  "attending_as": "partner",
   "field_sources": {
-    "name": [
-      "s1"
-    ],
     "website": [
-      "s1",
       "own1"
     ],
     "what": [
-      "s2",
       "own1"
-    ],
-    "category": [
-      "s1"
-    ],
-    "country": [
-      "s1"
-    ],
-    "attending": [
-      "s1",
-      "s2",
-      "s3"
-    ],
-    "attending_as": [
-      "s1",
-      "s2",
-      "s3"
     ]
   },
   "field_sources_method": "Keyword match on each source's \"supports\" note (newsroom/build/lib/companies-map.mjs, FIELD_RULES); a field that no note names cites every source.",
-  "aliases": [
-    {
-      "name": "IBM",
-      "source": "s1",
-      "how": "the name in the team's map"
-    }
-  ],
+  "aliases": [],
   "from": {
     "repository": "SGit-AI/SGit-AI__Website__Web-Summit",
     "path": "data/companies.json",
