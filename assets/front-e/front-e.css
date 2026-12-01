@@ -322,3 +322,5 @@
 @media (min-width: 761px) { .fe > .fe-town { margin-top: 12px; } }
 .fe-fresh { font: 11px/1.3 var(--sans); gap: 8px; } @media (max-width: 760px) { .fe-fresh .fe-ago { display: none; } .fe-wchip { padding: 3px 9px; } }
 @media (max-width: 760px) { .fe-fresh { gap: 6px; } .fe-wchip { font-size: 11px; padding: 3px 8px; } } @media (max-width: 380px) { .fe-fresh { font-size: 10px; } }
+/* the lead nearer the top on a phone (cl-6.designer v5, N20): less margin above the lead band and less padding inside it, and tighter furniture rows; the shared masthead is a separate patch */
+@media (max-width: 760px) { .fe > .fe-band { margin-top: 8px; } .fe-band > .fe-w { padding-top: 14px; } .fe-fresh { margin: 2px 0 4px; } .fe-run { height: 34px; } }
