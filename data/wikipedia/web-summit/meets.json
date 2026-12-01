@@ -6,36 +6,6 @@
   "updated": "2026-11-06",
   "links": [
     {
-      "wikipedia": "CNBC",
-      "ref": "organisation:cnbc",
-      "how": "exact name"
-    },
-    {
-      "wikipedia": "CNN",
-      "ref": "organisation:cnn",
-      "how": "exact name"
-    },
-    {
-      "wikipedia": "Intel",
-      "ref": "organisation:intel",
-      "how": "exact name"
-    },
-    {
-      "wikipedia": "Reddit",
-      "ref": "organisation:reddit",
-      "how": "exact name"
-    },
-    {
-      "wikipedia": "Sky News",
-      "ref": "organisation:sky-news",
-      "how": "exact name"
-    },
-    {
-      "wikipedia": "Paddy Cosgrave",
-      "ref": "person:paddy-cosgrave",
-      "how": "exact name"
-    },
-    {
       "wikipedia": "Dublin",
       "ref": "place:dublin",
       "how": "exact name"

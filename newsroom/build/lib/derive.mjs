@@ -126,7 +126,8 @@ export function derive({ agenda, curator, companies, places, topics, handEvents,
 
     // ---- events
     const handEventIds = new Set(handEvents.map(e => e.id))
-    const items = agenda.items.map((it, index) => ({ it, index }))
+    // a session whose only source is websummit.com is not derived (Dinis, 11 November 2026, board/guidance/2026-11-11-only-websummit-sourced-comes-off.md; rights' D17): no event, no speaker, no organisation from it
+    const items = agenda.items.map((it, index) => ({ it, index })).filter(({ it }) => !isWebSummit(it.session_url || it.source_url))
     const baseOf = ({ it }) => (sessionSlug(it.session_url || it.source_url) || {}).slug || titleBase(it.what)
     const counts = new Map()
     for (const x of items) counts.set(baseOf(x), (counts.get(baseOf(x)) || 0) + 1)

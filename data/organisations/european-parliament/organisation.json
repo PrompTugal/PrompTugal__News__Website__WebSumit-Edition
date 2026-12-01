@@ -4,8 +4,7 @@
   "type": "organisation",
   "name": "European Parliament",
   "names_as_listed": [
-    "European Parliament",
-    "The European Parliament"
+    "European Parliament"
   ],
   "sources": [
     {
@@ -13,18 +12,6 @@
       "read_at": "2026-11-22T15:50Z",
       "by": "curator@PrompTugal.vicky",
       "how": "named in a research capture, as the curator mapped it"
-    },
-    {
-      "url": "https://websummit.com/sessions/lis26/33c61f4c-b906-4056-aefa-ca2f45c27d55/free-or-controlled-internet-the-great-dsa-debate/",
-      "read_at": "2026-11-10T05:08Z",
-      "by": "programme@web-summit.vicky",
-      "how": "a speaker card on the event page"
-    },
-    {
-      "url": "https://websummit.com/sessions/lis26/66c13c83-4b26-4655-95a9-051b17258832/chat-control-2-0-the-government-in-your-dms/",
-      "read_at": "2026-11-10T05:08Z",
-      "by": "programme@web-summit.vicky",
-      "how": "a speaker card on the event page"
     },
     {
       "url": "https://www.europarl.europa.eu/legislative-train/package-digital-package/file-digital-omnibus-on-ai",

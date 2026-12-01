@@ -4,16 +4,9 @@
   "type": "organisation",
   "name": "Xiaomi",
   "names_as_listed": [
-    "Xiaomi",
-    "Xiaomi Group"
+    "Xiaomi"
   ],
   "sources": [
-    {
-      "url": "https://websummit.com/sessions/lis26/d5e17a6c-b8b1-41a2-b009-1e9b6dd8d6b7/build-for-people-a-human-x-car-x-home-approach/",
-      "read_at": "2026-11-11T12:45Z",
-      "by": "programme@web-summit.vicky",
-      "how": "a speaker card on the event page"
-    },
     {
       "url": "https://websummit.com/speakers/",
       "read_at": "2026-11-05T11:45Z",

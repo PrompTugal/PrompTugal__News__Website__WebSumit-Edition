@@ -11,24 +11,6 @@
       "role": "CEO",
       "organisation": "RWS Group",
       "org": "company:rws",
-      "event": "event:press-conference-rws-launches-the-world-s-first-culturally",
-      "source": "https://websummit.com/sessions/lis26/c1fc9b24-b85a-4ca3-8e14-11c3454a34a2/press-conference-rws-launches-the-world-s-first-culturally-intelligent-content-platform/",
-      "read_at": "2026-11-11T12:45Z",
-      "by": "programme@web-summit.vicky"
-    },
-    {
-      "role": "CEO",
-      "organisation": "RWS Group",
-      "org": "company:rws",
-      "event": "event:your-ai-agent-just-got-a-passport",
-      "source": "https://websummit.com/sessions/lis26/9c3c972f-ab62-4fe3-ab66-9e98d3017168/your-ai-agent-just-got-a-passport/",
-      "read_at": "2026-11-10T05:06Z",
-      "by": "programme@web-summit.vicky"
-    },
-    {
-      "role": "CEO",
-      "organisation": "RWS Group",
-      "org": "company:rws",
       "event": null,
       "source": "https://websummit.com/attendees/lis26/535fa865-2d71-4d67-a2d3-94dcd390384d/benjamin-faes/",
       "read_at": "2026-11-01T00:00Z",

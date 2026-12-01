@@ -35,16 +35,6 @@
       "note": "Brazil's small business service; co-runs the mission"
     },
     {
-      "ref": "organisation:serpro",
-      "label": "Serpro",
-      "kind": "organisation",
-      "sources": [
-        "apexbrasil-hub-rules-2026",
-        "startups-2025-11-03-340"
-      ],
-      "note": "the federal data service; supports the mission; its CEO speaks on 12 November"
-    },
-    {
       "ref": "company:mobile-brain",
       "label": "Mobile Brain",
       "kind": "company",

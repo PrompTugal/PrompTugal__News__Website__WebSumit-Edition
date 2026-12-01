@@ -11,24 +11,6 @@
       "role": "CTO",
       "organisation": "Neo4j",
       "org": "company:neo4j",
-      "event": "event:open-or-closed-ai-models-which-types-of-future-do-they",
-      "source": "https://websummit.com/sessions/lis26/2465ed74-ae9c-4705-93dc-54bb7f8ae26d/open-or-closed-ai-models-which-types-of-future-do-they-represent-press-conference/",
-      "read_at": "2026-11-11T12:45Z",
-      "by": "programme@web-summit.vicky"
-    },
-    {
-      "role": "CTO",
-      "organisation": "Neo4j",
-      "org": "company:neo4j",
-      "event": "event:why-your-ai-agents-don-t-understand-your-business-and-how",
-      "source": "https://websummit.com/sessions/lis26/52d3afb3-f921-4a73-9284-4ee6593e11d9/why-your-ai-agents-don-t-understand-your-business-and-how-to-fix-it/",
-      "read_at": "2026-11-10T05:07Z",
-      "by": "programme@web-summit.vicky"
-    },
-    {
-      "role": "CTO",
-      "organisation": "Neo4j",
-      "org": "company:neo4j",
       "event": null,
       "source": "https://websummit.com/attendees/lis26/d2cb7264-cbb0-473b-b048-7bf55a624d2b/philip-rathle/",
       "read_at": "2026-11-01T00:00Z",

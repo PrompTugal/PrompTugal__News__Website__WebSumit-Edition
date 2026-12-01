@@ -37,8 +37,7 @@
       "kind": "publication",
       "about": [
         "organisation:apexbrasil",
-        "organisation:sebrae-startups",
-        "organisation:serpro"
+        "organisation:sebrae-startups"
       ],
       "source": "startups-2025-11-03-340",
       "claim": "c17"
@@ -193,9 +192,7 @@
       "at": "2026-11-10",
       "what": "German-Brazilian Startup Night, 17:30 to 22:30 at the Gale patio (the programme page names no hosts); also the day of an AI pitch competition with Brazil, France, Portugal and Germany, and the announcement of the second Lisbon Incubation Programme's startups.",
       "kind": "event",
-      "about": [
-        "event:german-brazilian-startup-night"
-      ],
+      "about": [],
       "source": [
         "iol-brasil-chega-a-lisboa"
       ],

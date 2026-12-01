@@ -4,27 +4,9 @@
   "type": "person",
   "name": "Mazin Gilbert",
   "role": "Executive Director",
-  "organisation": "Agentic AI Foundation",
+  "organisation": "Linux Foundation",
   "org": "company:linux-foundation-aaif",
   "listings": [
-    {
-      "role": "Executive Director",
-      "organisation": "Agentic AI Foundation",
-      "org": "company:linux-foundation-aaif",
-      "event": "event:open-or-closed-ai-models-which-types-of-future-do-they",
-      "source": "https://websummit.com/sessions/lis26/2465ed74-ae9c-4705-93dc-54bb7f8ae26d/open-or-closed-ai-models-which-types-of-future-do-they-represent-press-conference/",
-      "read_at": "2026-11-11T12:45Z",
-      "by": "programme@web-summit.vicky"
-    },
-    {
-      "role": "Executive Director",
-      "organisation": "Agentic AI Foundation",
-      "org": "company:linux-foundation-aaif",
-      "event": "event:why-ai-agents-stall-at-the-production-line",
-      "source": "https://websummit.com/sessions/lis26/1520fda2-92bb-4e9c-8843-1582aa04c031/why-ai-agents-stall-at-the-production-line/",
-      "read_at": "2026-11-10T05:07Z",
-      "by": "programme@web-summit.vicky"
-    },
     {
       "role": "Executive Director",
       "organisation": "Linux Foundation",

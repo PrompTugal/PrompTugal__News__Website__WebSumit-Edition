@@ -11,24 +11,6 @@
       "role": "CTO",
       "organisation": "Legora",
       "org": "company:legora",
-      "event": "event:western-tech-all-is-not-lost",
-      "source": "https://websummit.com/sessions/lis26/f37463f8-5aab-4dfa-9c95-2c91596ebd38/western-tech-all-is-not-lost/",
-      "read_at": "2026-11-11T12:45Z",
-      "by": "programme@web-summit.vicky"
-    },
-    {
-      "role": "CTO",
-      "organisation": "Legora",
-      "org": "company:legora",
-      "event": "event:beyond-the-model-scaling-ai-agents-for-professional-work",
-      "source": "https://websummit.com/sessions/lis26/fad36198-b0af-4295-bec3-b7671b62e786/beyond-the-model-scaling-ai-agents-for-professional-work/",
-      "read_at": "2026-11-10T05:08Z",
-      "by": "programme@web-summit.vicky"
-    },
-    {
-      "role": "CTO",
-      "organisation": "Legora",
-      "org": "company:legora",
       "event": null,
       "source": "https://websummit.com/attendees/lis26/f57385bd-ae81-4cc7-980c-dbc45e0f99f3/jacob-lauritzen/",
       "read_at": "2026-11-01T00:00Z",
