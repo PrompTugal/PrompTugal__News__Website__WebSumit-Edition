@@ -164,7 +164,7 @@
       "id": "js-2026-12-01-05",
       "title": "Follow-up: Portugal 'will surely' bid for an EU AI gigafactory, now in a group with Spain, Italy, Greece and Germany",
       "summary": "Speaking in Brussels on 1 December, Gonçalo Matias, Minister Adjunct and of State Reform, said Portugal is in a group with Spain, Italy, Greece and Germany, is still negotiating, and will surely submit a bid for one of the EU's AI gigafactories; Lusa reported the call's deadline was postponed to 30 December.",
-      "why_it_matters": "Updates candidate js-2026-11-10-09 (the Iberian bid): a wider group, and a new date that does not match the EuroHPC call page.",
+      "why_it_matters": "Updates candidate js-2026-11-10-09 (the Iberian bid): a wider five-country group, and the Lot 2 deadline now 30 December after a 25 November notice.",
       "beat": "portugal",
       "sources": [
         {
@@ -180,7 +180,7 @@
         "source": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/portugal-continua-na-corrida-por-uma-gigafabrica-de-ia-continuamos-a-negociar-diz-ministro"
       },
       "claims_to_check": [
-        "Deadline: Lusa says 30 December; the EuroHPC page read on 11 November said Lot 1 to 4 February 2027 and Lot 2 at 3 December 2026; re-read the call page",
+        "SETTLED again at the EuroHPC call page (read 2026-12-01T18:22Z): a notice of 25 November 2026 extended Lot 2 to 30 December 2026 at 17:00 Luxembourg time (questions by 9 December); Lot 1 stays at 4 February 2027 (notice of 5 November). Lusa's 30 December is Lot 2. Which lot the bid is for is still not said",
         "Whether a bid was already filed: the article contradicts itself"
       ],
       "importance": {
