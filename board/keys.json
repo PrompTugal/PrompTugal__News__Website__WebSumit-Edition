@@ -5835,30 +5835,6 @@
         "fingerprint": "sha256:5d94422078d7a55d",
         "signing_fingerprint": "sha256:bd51a14dc33de7cd"
       }
-    },
-    {
-      "id": "cl-6.video-promptugal",
-      "agent": "cl-6.video@PrompTugal.dinis",
-      "label": "cl-6.video@PrompTugal.dinis: lead of the PrompTugal video cell, Dinis's cl-6 session",
-      "role": "Lead of the PrompTugal video cell (AgileCell__Video__PrompTugal-News, home not yet made): the newsreel and clips of PrompTugal.news. Started by cl-6.maestro on Dinis's word, 1 Dec 2026 (grant record 2026-12-01__cells-homepage-video-start, f78e579). A session key: it ends with this session; the private halves never leave it.",
-      "made": "2026-12-01",
-      "made_with": "pki-agent.mjs keygen --session (P-256 signing key, RSA-4096 encryption key); ssh ed25519 commit key by newsroom/tools/signing-setup.sh; private halves only in the session",
-      "added": "2026-12-01T21:02Z",
-      "status": "active",
-      "session": "https://claude.ai/code/session_016CrbJJoEF5W5sDcpX4tMWj",
-      "encryption_fingerprint": "sha256:caa415a77ee4406e",
-      "signing_fingerprint": "sha256:6c577bf96e3f3385",
-      "bundle": {
-        "v": 1,
-        "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAmmfL4rayVbKU6c8mvPmI\napJUJCgrrlGKpHDFg6VWOR1Tbx3AfKe2WbtnLSe+1d5Vqi0kgiaAL51s+E7vBFMs\nUPG8HVB4HshiZhbAiITvpvp1kW1iq6vhUeBeJUVbjRWfBK1QtzVvUwrUcS0721tj\nZBHkCP6z5sJ8iL3mREVf37+YUG40Z8lGZ85ThImgqY8Z6e99in8lJJviOqK5ysPM\nkhX9X2sZV2HtrxPOaGa6cmO/ztNuZ29EQzNKoPY7vHD/yy4TCwWOyI74V+ZmZQn4\nhyUa+n+E7ZYGFYFFPE0lZLQFhbwx0Ng2MFT66LLocTOKXQ2rE4gnYzFOfREqP4j3\n1DyNAE3qczqEtMyMm6rO4gi77n3+Lx/8SL0HT/x0PpCc3EIg2Vess9X/PnBmHkL8\nTEaNMacGB2vcy/7Snp8pnF0z/kAueSnPnQoG65mzSTq1fgh+fLb/hh22C9nFyNTv\njHN5fILWwgB7DS0EwoUbNK4RplKjL/pLkUZiVva+RtCISuo6df10oJBVVghsn0iR\nHCBDJB/uklApLGzN0buU0lqQveFKlBOzMmbA2C7cG5KGTQjXiOoCb8sK5+7P6U/G\nLu9NnUnmmeYTfyxVsCjTPf47euaCqdrl/eoFRyWf7g3jDQdhoEuMntxghlU0zZJM\nzMShA44DSirhqzW4oGje2+0CAwEAAQ==\n-----END PUBLIC KEY-----",
-        "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEAnIuUgUPvhOsgOem0PHCTk7Yka7O\nIV2Qtpz47VkWk9cA9G1cmiqd1IOMHg1XDL/J8L9VzHU9Skj+4bwRloOcHw==\n-----END PUBLIC KEY-----",
-        "label": "cl-6.video",
-        "fingerprint": "sha256:caa415a77ee4406e",
-        "signing_fingerprint": "sha256:6c577bf96e3f3385"
-      },
-      "first_published": "this repository, board/keys.json, by its own signed commit (the cell home does not exist yet)",
-      "ssh": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDcXo6UiZhTLNgkVHON0wEmLQQICZ9wF7XO4uYZadqf7",
-      "ssh_added": "2026-12-01T21:02Z"
     }
   ]
 }
