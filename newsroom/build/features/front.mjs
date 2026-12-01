@@ -34,7 +34,8 @@ export const firstSentence = (t, max = 150) => { const s = (t.match(/^.*?[.!?](?
 const FRONT = read('desks/correspondent/front-page.json')
 const slugOf = a => a.rel.replace(/^articles\//, '').replace(/\.html$/, '')
 export function frontOrder(ctx) {
-    const all = articlesOf(ctx), by = new Map(all.map(a => [slugOf(a), a]))
+    const all = articlesOf(ctx).filter(a => !/^withdrawn$/i.test(String(a.meta?.title || '').trim())), by = new Map(   // a stub left at a withdrawn story's address (title "Withdrawn") is not a story to list (cl-6.conductor, 1 Dec 2026)
+        all.map(a => [slugOf(a), a]))
     const picks = [FRONT?.lead?.article, ...(FRONT?.top || []).map(t => t.article)].filter(s => s && by.has(s))
     const seen = new Set(picks)
     return [...picks.map(s => by.get(s)), ...all.filter(a => !seen.has(slugOf(a)))]

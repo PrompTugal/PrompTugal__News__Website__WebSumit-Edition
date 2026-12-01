@@ -27,7 +27,7 @@ export function validate(gate) {
         if (!/<meta name="robots" content="noindex/.test(h)) out.push(`withdrawn: ${rel} is not noindex`)
     }
     // the home page lists no withdrawn article (cl-6.designer's homepage review, item 1): a link to one is a failure
-    if (gate.generated.has('index.html')) { const home = gate.text('index.html'); for (const s of W.articles) if (home.includes(`articles/${s}.html`)) out.push(`withdrawn: the home page links the withdrawn article ${s}`) }
+    if (gate.generated.has('index.html')) { const home = gate.text('index.html'); for (const s of W.articles) if (home.includes(`articles/${s}.html`)) out.push(`withdrawn: the home page links the withdrawn article ${s}`); if (/>Withdrawn</.test(home)) out.push('withdrawn: the home page lists a stub titled Withdrawn') }
     for (const s of sigsOf()) if (!drop.has(s)) out.push(`withdrawn: ${s} is not left out of the deploy`)
     for (const f of ['llms.txt', 'sitemap.xml']) { const t = gate.text(f); for (const rel of relsOf()) if (t.includes(rel)) out.push(`withdrawn: ${f} still names ${rel}`) }
     return out
