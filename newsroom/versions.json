@@ -1,5 +1,13 @@
 [
   {
+    "version": "v0.1.2570",
+    "date": "2026-12-01",
+    "time": "2026-12-01T12:38:18Z",
+    "what": "c.maestro (account-c): 12:33 wake: relay account A's CRM home page notice to c.crm.dev",
+    "by": "maestro.c (account-c)",
+    "from": "f94d0ef6a"
+  },
+  {
     "version": "v0.1.2569",
     "date": "2026-12-01",
     "time": "2026-12-01T12:13:22Z",
