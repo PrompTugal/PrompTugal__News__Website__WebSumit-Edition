@@ -5,7 +5,7 @@
   "title": "A disputed AWS interruption and an AI coding tool: reported and denied",
   "beat": "AI and robotics",
   "topic": null,
-  "status": "draft",
+  "status": "published",
   "rests_on": [
     "evidence:v-amazon-statement-correcting-ft-kiro",
     "evidence:v-thestack-aws-denies-ai-agent-outage",
@@ -18,7 +18,9 @@
     "by": "newsroom/tools/derive.mjs",
     "from": [
       "desks/curator/2026-12-01-1550.json",
-      "desks/journalist-vicky/drafts/s92-aws-interruption-and-ai-tool-reported-and-denied.md"
+      "desks/journalist-vicky/drafts/s92-aws-interruption-and-ai-tool-reported-and-denied.md",
+      "desks/reviewer-vicky/reviews/S92.md",
+      "content/articles/aws-interruption-and-ai-tool-reported-and-denied.md"
     ]
   },
   "assignee": "journalist-ai@PrompTugal.vicky",
@@ -26,10 +28,27 @@
   "held": null,
   "draft": "desks/journalist-vicky/drafts/s92-aws-interruption-and-ai-tool-reported-and-denied.md",
   "check": null,
-  "reviews": [],
-  "article": null,
-  "next": "the fact-check: every fact re-opened at its source",
+  "reviews": [
+    {
+      "file": "desks/reviewer-vicky/reviews/S92.md",
+      "verdict": null,
+      "by": null,
+      "at": null
+    }
+  ],
+  "article": {
+    "path": "content/articles/aws-interruption-and-ai-tool-reported-and-denied.md",
+    "status": "published",
+    "signed": true
+  },
+  "next": "nothing: live and signed",
   "history": [
+    {
+      "column": "review",
+      "at": null,
+      "by": null,
+      "file": "desks/reviewer-vicky/reviews/S92.md"
+    },
     {
       "column": "idea",
       "at": "2026-12-01T15:50Z",
@@ -41,6 +60,12 @@
       "at": "2026-12-01",
       "by": "journalist-ai@PrompTugal.vicky",
       "file": "desks/journalist-vicky/drafts/s92-aws-interruption-and-ai-tool-reported-and-denied.md"
+    },
+    {
+      "column": "published",
+      "at": "2026-12-01",
+      "by": "journalist-ai@PrompTugal.vicky",
+      "file": "content/articles/aws-interruption-and-ai-tool-reported-and-denied.md"
     }
   ]
 }

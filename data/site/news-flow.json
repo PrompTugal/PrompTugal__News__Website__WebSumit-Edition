@@ -8,7 +8,7 @@
     "unplaced"
   ],
   "totals": {
-    "articles": 120,
+    "articles": 121,
     "placed": 18,
     "with_builds_on": 0,
     "feeds_links": 0
@@ -148,6 +148,15 @@
       "places": [
         "portugal"
       ],
+      "builds_on": [],
+      "feeds": []
+    },
+    "aws-interruption-and-ai-tool-reported-and-denied": {
+      "date": "2026-12-01",
+      "level": "unplaced",
+      "town": null,
+      "region": null,
+      "places": [],
       "builds_on": [],
       "feeds": []
     },

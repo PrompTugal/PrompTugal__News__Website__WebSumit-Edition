@@ -9,7 +9,7 @@
   ],
   "totals": {
     "stories_distinct": 299,
-    "articles_total": 120,
+    "articles_total": 121,
     "articles_placed": 18,
     "spanning_stories": 11,
     "undated": {
@@ -42,7 +42,7 @@
       },
       "unplaced": {
         "stories": 0,
-        "articles": 102
+        "articles": 103
       }
     }
   },
@@ -7605,6 +7605,40 @@
           "how-an-ai-agent-changes-jobs",
           "portugal-ai-gigafactory-plan-eu-call",
           "the-week-our-agents-ran-out-of-hours"
+        ]
+      }
+    },
+    "2026-12-01": {
+      "local": {
+        "stories": 0,
+        "articles": 0,
+        "story_ids": [],
+        "article_ids": []
+      },
+      "regional": {
+        "stories": 0,
+        "articles": 0,
+        "story_ids": [],
+        "article_ids": []
+      },
+      "national": {
+        "stories": 0,
+        "articles": 0,
+        "story_ids": [],
+        "article_ids": []
+      },
+      "europe": {
+        "stories": 0,
+        "articles": 0,
+        "story_ids": [],
+        "article_ids": []
+      },
+      "unplaced": {
+        "stories": 0,
+        "articles": 1,
+        "story_ids": [],
+        "article_ids": [
+          "aws-interruption-and-ai-tool-reported-and-denied"
         ]
       }
     }
