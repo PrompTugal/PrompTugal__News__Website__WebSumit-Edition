@@ -29,9 +29,11 @@ export function pages(ctx) {
     out.push('::: storm-checked', `${D.ipma_read ? `IPMA's warnings were re-read at ${stamp(D.ipma_read)}; every other line carries the time it was read (the weather desk's last full check was ${stamp(D.desk_last_check)}).` : `Last checked by the weather desk at ${stamp(D.desk_last_check)}.`} Lisbon time is UTC in November. Everything below is what the official sources say, with the time we read each one; we make no forecast of our own and give no advice beyond the authorities'. Where we cite the press, it is labelled.`, ':::', '')
     out.push('## The official alerts', '')
     for (const a of D.alerts) out.push(`::: storm-alert ${a.level}`, `**${a.who}** · read ${stamp(a.read)} ·${src(a.src)}`, '', a.what, ':::', '')
-    out.push("## Web Summit's Wednesday", '')
-    if (!summitDropped) out.push('::: storm-alert summit', `**Web Summit** · read ${stamp(D.summit.read)} ·${src(D.summit.src)}`, '', D.summit.status, ':::', '')
-    out.push('**Not announced, and not inferred:**', '', ...D.summit.open.map(t => `- ${t}`), '')
+    if (!summitDropped) {   // the open list rests on the same Web Summit post, so the whole section goes with it
+        out.push("## Web Summit's Wednesday", '')
+        out.push('::: storm-alert summit', `**Web Summit** · read ${stamp(D.summit.read)} ·${src(D.summit.src)}`, '', D.summit.status, ':::', '')
+        out.push('**Not announced, and not inferred:**', '', ...D.summit.open.map(t => `- ${t}`), '')
+    }
     out.push('## What attendees need to know', '', '**From the authorities:**', '')
     for (const a of D.attendees.from_authorities) out.push(`- ${a.text} (read ${stamp(a.read)};${src(a.src)})`)
     out.push('', '**Transport, from each operator:**', '')
@@ -46,7 +48,7 @@ export function pages(ctx) {
     for (const x of D.extra_sources || []) if (safe(x.url) && x.name && x.text) out.push('', `[${x.name}](${safe(x.url)}), ${x.text}`)
     return [{
         rel: 'storm/charles/index.html', title: D.lead ? 'Web Summit Day 2 will not take place' : 'Storm Charles and Web Summit: what the authorities have said for Wednesday',
-        summary: D.lead ? `Storm Charles: what Web Summit has said, the official alerts, what attendees need to know, and a timeline with sources.` : `The official alerts, Web Summit's Wednesday status and what attendees need to know, with a timeline. Last checked ${hhmm(D.desk_last_check)} UTC.`,
+        summary: D.lead ? `Storm Charles: what Web Summit has said, the official alerts, what attendees need to know, and a timeline with sources.` : `The official alerts${summitDropped ? '' : ', Web Summit\'s Wednesday status'} and what attendees need to know, with a timeline. Last checked ${hhmm(D.desk_last_check)} UTC.`,
         md: out.join('\n'), type: 'story', section: 'news', layout: 'wide', assets: { css: ['assets/storm/storm.css'], js: ['assets/storm/storm.js'] },   // S3: a story page marks News, not Now
         postHtml: h => h.replace('<div class="storm-checked">', `<div class="storm-checked" data-at="${D.ipma_read || D.desk_last_check}">`)
             .replace(/<div class="storm-earlier">([\s\S]*?)<\/div>/, (m, inner) => `<details class="storm-earlier"><summary>Earlier (${D.timeline.length - SHOWN})</summary>${inner}</details>`),
