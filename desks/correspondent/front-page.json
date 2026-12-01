@@ -1,7 +1,7 @@
 {
   "about": "The front page as the editor wants it: what leads, what sits under it, what is service, the beats and the order of the bands. Kept by correspondent@PrompTugal.dinis and rewritten at each run, up to the last minute of the summit. Not yet read by the build: until dev@ wires newsroom/build/features/front.mjs to it (the ask in board/team/correspondent/status.json), the lead is simply the newest article, and when several share a date the order is an accident of file names. Articles are named by their slug in content/articles/.",
   "by": "cl-6.correspondent@PrompTugal.dinis",
-  "updated": "2026-12-01T08:58Z",
+  "updated": "2026-12-01T19:57Z",
   "edition": "The after-the-summit edition (Dinis, 26 Nov 2026: make the site look as good and up to date as it can): the summit is over, so the week's Portugal and Europe tech news leads, with the guides to the data and the rules behind it. Set by cl-6.journalist@ for cl-6.conductor@.",
   "lead": {
     "article": "portugal-ai-gigafactory-plan-eu-call",
@@ -56,6 +56,11 @@
       "article": "europe-startup-funding-81-billion-atomico",
       "why": "The European frame for the Portuguese number: record founders and money, shrinking first rounds, and Europe's 7 per cent of world computing capacity.",
       "date": "2026-11-26"
+    },
+    {
+      "article": "aws-interruption-and-ai-tool-reported-and-denied",
+      "date": "2026-12-01",
+      "why": "Amazon says a brief AWS interruption in December 2025 was user error, not AI. The Financial Times, as relayed by two outlets, reported an AI coding tool was involved. The accounts conflict, and the cause is not established."
     },
     {
       "article": "eu-quantum-act-and-sovereign-tech-equity-fund",
@@ -125,6 +130,7 @@
     {
       "beat": "AI",
       "articles": [
+        "aws-interruption-and-ai-tool-reported-and-denied",
         "what-99-9-uptime-covers",
         "two-studies-agent-code-size-and-review",
         "reach-ai-lisbon-brands-in-ai-answers",
@@ -642,6 +648,18 @@
   },
   "running": [
     {
+      "name": "Coding agents and review",
+      "articles": [
+        "aws-interruption-and-ai-tool-reported-and-denied",
+        "two-studies-agent-code-size-and-review",
+        "five-coding-agents-reverts-security-waits",
+        "spotify-ai-change-outran-checks",
+        "intercom-ai-approves-code-changes",
+        "crewai-trust-starts-with-human-review"
+      ],
+      "updated": "2026-12-01"
+    },
+    {
       "name": "EU AI gigafactory",
       "articles": [
         "portugal-ai-gigafactory-plan-eu-call"
@@ -652,17 +670,6 @@
       "name": "London Tube strikes",
       "articles": [
         "london-tube-drivers-strikes-dates-and-dispute"
-      ],
-      "updated": "2026-11-26"
-    },
-    {
-      "name": "Coding agents and review",
-      "articles": [
-        "two-studies-agent-code-size-and-review",
-        "five-coding-agents-reverts-security-waits",
-        "spotify-ai-change-outran-checks",
-        "intercom-ai-approves-code-changes",
-        "crewai-trust-starts-with-human-review"
       ],
       "updated": "2026-11-26"
     },
