@@ -33,39 +33,52 @@
         try { h = +new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Lisbon', hour: 'numeric', hourCycle: 'h23' }).format(new Date()) } catch (e) { return }
         if (brf && h >= 0 && h < 12) brf.classList.add('is-morning')
     }
-    // "Your town": the list is in the page as JSON; the choice is kept in this browser only (localStorage, nothing sent) and shows our newest story for that town
+    // "Your town": a small control beside the date opens a search pop-up over every place; the choice is kept in this browser only (localStorage, nothing sent) and the card with our newest
+    // story for that town sits after the lead (homepage review v5, N20). The list is in the page as inert JSON.
     function town() {
-        var box = document.querySelector('.fe-town'), data = box && box.querySelector('.fe-town-data'), body = box && box.querySelector('.fe-town-body'), list
+        var box = document.querySelector('.fe-town'), tools = document.querySelector('.emast .em-tools'), data = box && box.querySelector('.fe-town-data'), body = box && box.querySelector('.fe-town-body'), list, ctl
+        if (!box || !tools || !data) return
+        ctl = document.createElement('button'); ctl.type = 'button'; ctl.className = 'em-pill fe-town-ctl'; ctl.hidden = true; ctl.setAttribute('aria-haspopup', 'true'); ctl.setAttribute('aria-expanded', 'false'); tools.insertBefore(ctl, tools.firstChild)   // one more pill in the masthead's row, beside Search
         try { list = JSON.parse(data.textContent) } catch (e) { return }
         if (!list || !list.length) return
-        var T = function (k) { return box.getAttribute('data-' + k) || '' }, KEY = 'pt-town', mine
+        var T = function (k) { return box.getAttribute('data-' + k) || '' }, KEY = 'pt-town', mine, pop
         function get() { try { return localStorage.getItem(KEY) } catch (e) { return null } }
         function put(v) { try { if (v) localStorage.setItem(KEY, v); else localStorage.removeItem(KEY) } catch (e) { } }
         function el(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n }
         function fmt(d) { var t = Date.parse(d); return t ? new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' }) : '' }
         function btn(text, fn) { var b = el('button', 'fe-town-b', text); b.type = 'button'; b.addEventListener('click', fn); return b }
+        function close() { if (pop) { pop.hidden = true; ctl.setAttribute('aria-expanded', 'false') } }
         function chooser() {
-            body.textContent = ''
+            if (!pop) { pop = el('div', 'fe-town-pop'); pop.hidden = true; (ctl.closest('.emast') || document.body).appendChild(pop) }
+            pop.textContent = ''
             var q = el('input', 'fe-town-q'); q.type = 'search'; q.placeholder = T('search'); q.setAttribute('aria-label', T('search'))
             var ul = el('ul', 'fe-town-l')
             function fill() { ul.textContent = ''; var v = q.value.trim().toLowerCase()
-                list.filter(function (r) { return !v || r.name.toLowerCase().indexOf(v) >= 0 }).slice(0, 40).forEach(function (r) { var li = el('li'); li.appendChild(btn(r.name, function () { put(r.id); show() })); ul.appendChild(li) }) }
-            q.addEventListener('input', fill); fill(); body.appendChild(q); body.appendChild(ul); q.focus()
+                list.filter(function (r) { return !v || r.name.toLowerCase().indexOf(v) >= 0 }).slice(0, 40).forEach(function (r) { var li = el('li'); li.appendChild(btn(r.name, function () { put(r.id); close(); show() })); ul.appendChild(li) }) }
+            q.addEventListener('input', fill); fill(); pop.appendChild(q); pop.appendChild(ul)
+            pop.hidden = false; ctl.setAttribute('aria-expanded', 'true'); q.focus()
         }
         function show() {
             var id = get(); mine = null; list.forEach(function (r) { if (r.id === id) mine = r })
-            body.textContent = ''
-            if (!mine) { body.appendChild(btn(T('choose'), chooser)); return }
+            ctl.textContent = mine ? mine.name : T('label'); ctl.hidden = false
+            body.textContent = ''; box.hidden = !mine
+            if (!mine) return
             body.appendChild(el('h2', 'fe-town-h', T('label') + ': ' + mine.name))
             var p = el('p', 'fe-town-s')
-            if (mine.a) { p.appendChild(document.createTextNode(T('newest') + ': ')); var a = el('a', null, mine.a.title); a.href = mine.a.href; p.appendChild(a); p.appendChild(document.createTextNode(' · ' + fmt(mine.a.date))) } else p.textContent = T('none').replace('{name}', mine.name)
+            if (mine.a) { p.appendChild(document.createTextNode(T('newest') + ': ')); var a = el('a', null, mine.a.title); a.href = mine.a.href; p.appendChild(a); p.appendChild(document.createTextNode(' \u00b7 ' + fmt(mine.a.date))) } else p.textContent = T('none').replace('{name}', mine.name)
             body.appendChild(p)
             body.appendChild(el('p', 'fe-town-c', T('count').replace('{n}', mine.n).replace('{m}', mine.m)))
             var row = el('p', 'fe-town-r'), o = el('a', null, T('open').replace('{name}', mine.name)); o.href = mine.path; row.appendChild(o)
             row.appendChild(btn(T('change'), chooser)); row.appendChild(btn(T('clear'), function () { put(null); show() })); body.appendChild(row)
             body.appendChild(el('p', 'fe-town-n', T('note')))
         }
-        box.hidden = false; show()
+        ctl.addEventListener('click', function () { if (pop && !pop.hidden) close(); else chooser() })
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close() })
+        show()
+    }
+    // the running-story chips are one row of whole chips; when more do not fit, a fade at the right edge says so (homepage review v5, N20)
+    function more() {
+        var r = document.querySelector('.fe-run'); if (r && r.scrollHeight > r.clientHeight + 2) r.classList.add('is-more')
     }
     // the interviews band (features/interviews.mjs) is in the page's body, which E's design hides: bring it into E,
     // right after the lead (sherpa@'s R5, 10 November: on a phone no reader saw either interview)
@@ -74,5 +87,5 @@
         if (!band || !lead || lead.parentNode.querySelector(':scope > .fe-iv')) return
         var box = document.createElement('section'); box.className = 'fe-iv fe-w'; box.appendChild(band); lead.parentNode.insertBefore(box, lead.nextSibling)
     }
-    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { ready(); interviews(); fresh(); town(); morning() }); else { ready(); interviews(); fresh(); town(); morning() }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { ready(); interviews(); fresh(); town(); morning(); more() }); else { ready(); interviews(); fresh(); town(); morning(); more() }
 })()

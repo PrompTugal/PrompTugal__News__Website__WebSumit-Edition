@@ -311,3 +311,14 @@
     .fe-ev .fe-lr { white-space: nowrap; flex-wrap: nowrap; } .fe-ev .fe-lr small { display: none; }
     .fe-brf li:nth-child(n+7) { display: none; }   /* a 30-second briefing: six lines on a phone */
 }
+
+/* the first phone screen (cl-6.designer's v5, N20): furniture above the lead is one budget. The freshness line and the Weather chip share a row; the running chips are one row of whole chips with a fade
+   when more do not fit; the town control sits beside the date and its card after the lead; the lead's topic line is one line. */
+.fe-fresh { display: flex; align-items: center; gap: 10px; white-space: nowrap; margin: 4px 0 8px; } .fe-ft { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.fe-wchip { flex: none; border: 1px solid var(--hair); border-radius: 999px; padding: 4px 11px; font: 600 12px var(--sans); color: var(--ink); background: var(--panel); text-decoration: none; } .fe-wchip.is-old { opacity: .6; }
+.fe-run { flex-wrap: wrap; overflow: hidden; height: 38px; margin-bottom: 6px; } .fe-run.is-more { -webkit-mask-image: linear-gradient(to right, #000 88%, transparent); mask-image: linear-gradient(to right, #000 88%, transparent); }
+.emast { position: relative; } .fe-town-pop { position: absolute; left: var(--gutter, 16px); right: var(--gutter, 16px); top: 100%; z-index: 30; border: 1px solid var(--hair); border-radius: 12px; background: var(--paper, #fff); padding: 10px 12px; box-shadow: 0 8px 24px rgba(0, 0, 0, .18); }
+@media (max-width: 760px) { .fe > .fe-town { order: 11; margin: 10px var(--gutter, 16px) 0; } .fe-band .fe-kk { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } }
+@media (min-width: 761px) { .fe > .fe-town { margin-top: 12px; } }
+.fe-fresh { font: 11px/1.3 var(--sans); gap: 8px; } @media (max-width: 760px) { .fe-fresh .fe-ago { display: none; } .fe-wchip { padding: 3px 9px; } }
+@media (max-width: 760px) { .fe-fresh { gap: 6px; } .fe-wchip { font-size: 11px; padding: 3px 8px; } } @media (max-width: 380px) { .fe-fresh { font-size: 10px; } }

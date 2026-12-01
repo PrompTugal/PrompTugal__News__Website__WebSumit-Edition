@@ -246,20 +246,6 @@ function fillE(page, ctx) {
         '#nav': many('nav', ctx.NAV.nav.map(n => ({ href: n.href, label: esc(n.label), cur: n.id === 'now' ? ' aria-current="page"' : '' }))),
         lead: lead(ctx, theLead),
         // the freshness line (cl-6.designer's homepage review, item 2): when the page was set, and by dates, never "today", which goes stale in a built page
-        // the Signals strip (homepage review item 3): chips that carry no IPMA value, only that the weather page exists and when it was read (IPMA's values stay on the free /weather/ page, cl-6.rights R1), and the calendar's own count
-        signals: (() => {
-            const chips = []
-            try {
-                const at = JSON.parse(fs.readFileSync(path.join(ctx.ROOT, 'assets/weather/snapshot.json'), 'utf8')).warnings?.read_at, ms = Date.parse(at), age = Date.parse(ctx.NOW || new Date().toISOString()) - ms
-                if (ms && age < 48 * 36e5) chips.push(put(item('sigweather'), { old: age > 24 * 36e5 ? ' is-old' : '', when: `${new Date(ms).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' })} ${at.slice(11, 16)} UTC` }))
-            } catch { }
-            try {   // the data site's own counts (newsroom/tools/sync-events-count.mjs): events starting today or later, Algarve and Lisbon; not shown when the read is over 48 h old
-                const E = JSON.parse(fs.readFileSync(path.join(ctx.ROOT, 'assets/events/count.json'), 'utf8')), P = Object.values(E.places || {}).filter(p => p.read_at && Date.now() - Date.parse(p.read_at) < 48 * 36e5)
-                const dates = P.flatMap(p => Object.entries(p.starts || {})).filter(([d]) => d >= ctx.TODAY), n = dates.reduce((a, [, c]) => a + c, 0), m = dates.filter(([d]) => d === ctx.TODAY).reduce((a, [, c]) => a + c, 0)
-                if (n) chips.push(put(item('sigevents'), { n: String(n), m: String(m), day: nice(ctx, ctx.TODAY).replace(/<[^>]+>/g, '') }))
-            } catch { }
-            return chips.length ? many('signals', [{ chips: chips.join('') }]) : ''
-        })(),
         // "Your town" (homepage review item 4): every place with a page, its newest signed story of ours and its counts, as inert JSON; the choice is made in the browser and kept there
         // (assets/front-e/front-e.js). Only our own stories and counts: no outside headline, no IPMA value.
         mytown: many('mytown', [{ json: JSON.stringify(PR.filter(r => r.p.path).map(r => ({ id: r.p.id, name: r.p.name, path: r.p.path + 'index.html', n: r.news, m: r.map, a: r.a ? { href: r.a.rel, title: String(r.a.meta.title || ''), date: dayOf(dateOf(ctx, r.a) || r.a.meta.date) } : null }))).replace(/</g, '\\u003c') }]),
@@ -310,7 +296,13 @@ function fillE(page, ctx) {
             if (newest) notes.push(ageDays(ctx, newest) >= 1 ? { text: 'Nothing new since', date: nice(ctx, newest) } : { text: 'Newest story', date: nice(ctx, newest) })
             if (ld && ageDays(ctx, ld) > 2) notes.push({ text: 'Lead from', date: nice(ctx, ld) })
             const upd = U ? `<time class="fe-up" datetime="${U}">${dayOf(U).slice(8).replace(/^0/, '')} ${new Date(dayOf(U) + 'T00:00:00Z').toLocaleDateString('en-GB', { month: 'short', timeZone: 'UTC' })} ${U.slice(11, 16)} UTC</time>` : ''
-            return upd || notes.length ? many('fresh', [{ upd, notes: many('freshnote', notes) }]) : ''
+            // the weather chip shares the row (homepage review v5, N20): no IPMA value, only that the weather page exists and when it was read; greyed over 24 h, gone over 48 h (cl-6.rights R1)
+            let chip = ''
+            try {
+                const at = JSON.parse(fs.readFileSync(path.join(ctx.ROOT, 'assets/weather/snapshot.json'), 'utf8')).warnings?.read_at, ms = Date.parse(at), age = Date.now() - ms
+                if (ms && age < 48 * 36e5) chip = put(item('wchip'), { old: age > 24 * 36e5 ? ' is-old' : '', when: `${new Date(ms).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' })} ${at.slice(11, 16)} UTC` })
+            } catch { }
+            return upd || notes.length || chip ? many('fresh', [{ upd, notes: many('freshnote', notes), chip }]) : ''
         })(),
         explainer: (() => { const x = FP && FP.explainer, rel = x && typeof x.path === 'string' ? x.path : ''   // the correspondent's link to the pay-for-what-you-read page: shown only for a page that exists
             return /^[a-z0-9-]+(\/[a-z0-9-]+)*\/index\.html$/.test(rel) && typeof x.label === 'string' && x.label.trim() && fs.existsSync(path.join(ctx.ROOT, 'content', rel.replace(/index\.html$/, 'index.md'))) ? many('explainer', [{ href: esc(rel), label: esc(cut(x.label.trim(), 80)) }]) : '' })(),

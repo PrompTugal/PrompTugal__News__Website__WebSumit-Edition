@@ -7,8 +7,9 @@
 <div class="fe-w"><div class="fe-dl"><time datetime="{{today}}">{{date}}</time><span class="fe-where">Portugal · town by town · Independent</span></div>
 <header class="fe-mast"><a href="index.html" aria-label="{{name}}, the home page">{{wordmark}}</a></header>
 <nav class="fe-nav" aria-label="Sections">{{#nav}}</nav></div>
-<div class="fe-w fe-fw">{{fresh}}{{signals}}{{running}}{{mytown}}</div>
+<div class="fe-w fe-fw">{{fresh}}{{running}}</div>
 {{lead}}
+{{mytown}}
 {{latest}}
 {{events}}
 <div class="fe-w">{{nowline}}{{explainer}}</div>
@@ -58,11 +59,9 @@
 <!-- item:mlbl --><text class="lbl" x="{{x}}" y="{{y}}" text-anchor="{{anchor}}">{{name}}</text>
 <!-- item:mcnt --><text class="cnt" x="{{x}}" y="{{y}}">{{n}}</text>
 <!-- item:mnext --><g class="next"><title>{{title}}: coming next</title><circle cx="{{x}}" cy="{{y}}" r="3.2"/><text x="{{lx}}" y="{{ly}}">{{title}}</text></g>
-<!-- item:fresh --><p class="fe-fresh"><b>Front page updated</b> {{upd}}{{notes}}</p>
+<!-- item:fresh --><p class="fe-fresh"><span class="fe-ft"><b>Updated</b> {{upd}}{{notes}}</span>{{chip}}</p>
 <!-- item:freshnote --> · {{text}} {{date}}
-<!-- item:signals --><ul class="fe-sig" aria-label="Signals">{{chips}}</ul>
-<!-- item:sigweather --><li class="fe-chip{{old}}"><a href="weather/index.html">Weather and warnings <small>read {{when}}</small></a></li>
-<!-- item:sigevents --><li class="fe-chip"><a href="https://events.promptugal.news/" target="_blank" rel="noopener">{{n}} events coming up <small>{{m}} on {{day}}</small></a></li>
+<!-- item:wchip --><a class="fe-wchip{{old}}" href="weather/index.html" title="Weather warnings, read {{when}}">Weather</a>
 <!-- item:mytown --><section class="fe-town" hidden data-choose="Your town: choose" data-label="Your town" data-change="Change" data-clear="Forget my town" data-search="Search a town" data-none="Nothing from us yet for {name}." data-newest="Newest story" data-open="Open {name}" data-count="{n} local items from other outlets and {m} on the AI map." data-note="Kept only in this browser. It is not sent anywhere." aria-label="Your town"><script type="application/json" class="fe-town-data">{{json}}</script><div class="fe-town-body"></div></section>
 <!-- item:running --><ul class="fe-sig fe-run" aria-label="Running stories">{{chips}}</ul>
 <!-- item:runcnt --> <small>{{n}}</small>
