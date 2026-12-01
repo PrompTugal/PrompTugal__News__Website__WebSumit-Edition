@@ -5,12 +5,14 @@ import fs from 'node:fs'
 import { execFileSync } from 'node:child_process'
 import { R } from '../lib/config.mjs'
 import { servedCitations } from '../lib/ws-served.mjs'
+import { RULE } from '../lib/ws-cite.mjs'
 
 export const order = 98
 const FILE = 'newsroom/build/ws-citations-baseline.json'
 const MAX = 20
 
 export const baselineOf = () => { try { return JSON.parse(fs.readFileSync(R(FILE), 'utf8')).files || {} } catch { return null } }
+const ruleOf = () => { try { return JSON.parse(fs.readFileSync(R(FILE), 'utf8')).rule || null } catch { return null } }
 
 // problems: a served citing file that is not on the baseline, or one that cites more than it did
 export function problems(cur, base) {
@@ -28,7 +30,7 @@ export function parentBaseline(root) {
     const head = sh(['rev-parse', 'HEAD']); if (!head) return null
     let ref = sh(['rev-parse', '--verify', '-q', 'origin/dev']); if (!ref || ref === head) ref = sh(['rev-parse', '--verify', '-q', 'HEAD^'])
     const txt = ref && sh(['show', `${ref}:${FILE}`]); if (!txt) return null
-    try { return JSON.parse(txt).files || null } catch { return null }
+    try { const j = JSON.parse(txt); return j.files ? { files: j.files, rule: j.rule || null } : null } catch { return null }
 }
 
 // the baseline only goes down: a path added to it, or a count raised, against the parent's baseline (a hand edit cannot make room for a citation)
@@ -43,12 +45,15 @@ export function raised(base, parent) {
 
 export function validate(gate) {
     const base = baselineOf(); if (!base) return [`${FILE} is missing or not JSON`]
-    const parent = parentBaseline(gate.ROOT), out = [...(parent ? raised(base, parent) : []), ...problems(servedCitations(gate.ROOT), base)]
+    // the baseline is made under the definition in lib/ws-cite.mjs; a baseline from another one is stale. The comparison with the parent applies only between baselines of the same rule: changing the rule
+    // (the only way a path may be added) is a change to lib/ws-cite.mjs, which cl-6.security reviews.
+    if (ruleOf() !== RULE) return [`${FILE} was made under the rule ${ruleOf()}, the code's rule is ${RULE}: re-make it with node newsroom/tools/ws-baseline.mjs --init`]
+    const parent = parentBaseline(gate.ROOT), out = [...(parent && parent.rule === RULE ? raised(base, parent.files) : []), ...problems(servedCitations(gate.ROOT), base)]
     return out.length > MAX ? [...out.slice(0, MAX), `and ${out.length - MAX} more`] : out
 }
 
 export function warn(gate) {
     const base = baselineOf(); if (!base) return []
     const cur = servedCitations(gate.ROOT), lower = Object.keys(base).filter(p => (cur.get(p) || 0) < base[p]).length
-    return [`${cur.size} served files cite a Web Summit attendee or session page (baseline ${Object.keys(base).length}${lower ? `; ${lower} can be lowered: node newsroom/tools/ws-baseline.mjs` : ''})`, ...(parentBaseline(gate.ROOT) ? [] : ['the baseline could not be compared with its parent commit (none there, or no git history)'])]
+    return [`${cur.size} served files cite a Web Summit page (any path but /schedule; baseline ${Object.keys(base).length}${lower ? `; ${lower} can be lowered: node newsroom/tools/ws-baseline.mjs` : ''})`, ...((parentBaseline(gate.ROOT) || {}).rule === RULE ? [] : ['the baseline was not compared with its parent commit (none there, made under another rule, or no git history)'])]
 }

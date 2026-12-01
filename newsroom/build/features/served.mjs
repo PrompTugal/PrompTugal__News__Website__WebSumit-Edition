@@ -9,6 +9,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { execFileSync } from 'node:child_process'
 import { sigsOf } from './withdrawn.mjs'
+import { CITE, BINARY } from '../lib/ws-cite.mjs'
 export const order = 97
 export const DIRS = ['desks', 'data', 'board', 'design'], EXT = ['js', 'mjs', 'cjs', 'py', 'sh', 'htm', 'html', 'xhtml', 'wasm']
 export const DROP = 'api/v1/deploy-exclude.txt'
@@ -56,6 +57,11 @@ export function final(ctx) {
         for (const f of execFileSync('git', ['ls-files', 'desks/'], { cwd: ctx.ROOT }).toString().split('\n'))
             if (/^desks\/(programme|curator)\/.+\.json$|^desks\/correspondent\/beats\/[^/]+\/found\//.test(f)) keep.push(f)
     }
+    // a raw file under desks/, data/, board/ or design/ that cites a websummit.com attendee or session page is not deployed (cl-6.rights D23, 1 Dec 2026: the quick stop): the rule is the file's own text,
+    // so a file that gains such a citation later leaves the deploy too
+    for (const f of execFileSync('git', ['ls-files', ...DIRS.map(d => d + '/')], { cwd: ctx.ROOT, maxBuffer: 1 << 28 }).toString().split('\n').filter(Boolean)) {
+        if (EXT.includes(f.split('.').pop().toLowerCase()) || BINARY.test(f)) continue
+        try { if (new RegExp(CITE.source, 'i').test(fs.readFileSync(ctx.R(f), 'utf8'))) keep.push(f) } catch { } }
     return [{ path: DROP, data: [...all.filter(f => !used.has(f)), ...board, ...sigsOf(), ...keep].sort().map(f => '/' + f).join('\n') + '\n' }]
 }
 

@@ -10,6 +10,7 @@
 // The researcher's own summaries stay in its vault (41j3e9s9): only what the curator copied into its runs is here.
 import fs from 'node:fs'
 import { day10 } from '../lib/present.mjs'
+import { isWsAddr } from '../lib/wsonly.mjs'
 export const order = 72
 const REL = 'newsroom/desks/index.html', API = 'api/v1/newsroom/desks.json', SVG = '@@DESKS:MAP@@'
 
@@ -28,7 +29,7 @@ function model(ctx) {
         const at = String(d.run || '').slice(0, 17), kind = d.kind || (/\(([^)]*)\)/.exec(d.run || '') || [])[1] || 'map'
         const newCaps = []
         for (const c of d.captures || []) {
-            if (!captures.has(c.id)) { captures.set(c.id, { id: c.id, beat: c.beat || 'other', group: c.group || null, source: host(c.source_url), url: c.source_url, names: (c.names || []).length, story: c.is_story !== false, first: at, used_by: [] }); newCaps.push(c.id) }
+            if (!captures.has(c.id)) { captures.set(c.id, { id: c.id, beat: c.beat || 'other', group: c.group || null, source: host(c.source_url), url: isWsAddr(c.source_url) ? null : c.source_url, names: (c.names || []).length, story: c.is_story !== false, first: at, used_by: [] }); newCaps.push(c.id) }
         }
         const cands = []
         for (const s of d.story_candidates || []) {

@@ -9,6 +9,36 @@ import fs from 'node:fs'
 import { R } from './config.mjs'
 
 export const isWs = u => { try { return /(^|\.)websummit\.(com|net)$/i.test(new URL(String(u)).hostname) } catch { return false } }
+
+// A websummit.com address as the notes write it: a full URL, or bare ("websummit.com/attendees/x", "www.websummit.com/..."), which does not parse as a URL. Host-anchored: websummit.com.evil.io is not Web Summit.
+export const isWsAddr = u => isWs(u) || /^(?:www\.)?websummit\.(?:com|net)(?:[/?#]|$)/i.test(String(u || '').trim())
+
+// The host rule on a company's sources (cl-6.rights D16, D17; Dinis's 11 Nov rule; 1 Dec 2026): a source on websummit.com is never served, whatever the inventory holds. The sources go, a fact, edge, flow or
+// product that cited only them goes, one that cited others keeps the others, an alias that cited one goes, and a field left with no source is emptied (the name, id, type, website and category stay).
+const KEEP = new Set(['id', 'type', 'name', 'website', 'category'])
+
+// the host rule on an entity list: a source on websummit.com is dropped from each entity; one left with no source comes off (its id goes into `gone`)
+export function wsEntities(list, gone) {
+    return list.flatMap(x => {
+        if (!Array.isArray(x.sources) || !x.sources.some(u => isWsAddr(u && u.url))) return [x]
+        const left = x.sources.filter(u => !isWsAddr(u && u.url)); if (!left.length) { gone.add(x.id); return [] }
+        return [{ ...x, sources: left }] })
+}
+
+export function wsSources(c, out) {
+    // the re-check log's summit_page is a websummit.com page that was read: it goes, the entry (a dated check of the company's own site) stays
+    out = { ...out, recheck: (out.recheck || []).map(e => e && e.summit_page && isWsAddr(e.summit_page.url) ? Object.fromEntries(Object.entries(e).filter(([k]) => k !== 'summit_page')) : e) }
+    const ids = new Set((c.sources || []).filter(s => isWsAddr(s.url)).map(s => s.id)); if (!ids.size) return out
+    const list = v => Array.isArray(v) ? v : v == null || v === '' ? [] : [v], rest = v => list(v).filter(x => !ids.has(x))
+    const part = a => (a || []).flatMap(x => { if (!x || typeof x !== 'object' || !('source' in x)) return [x]; const r = rest(x.source); return !r.length && list(x.source).length ? [] : [{ ...x, source: Array.isArray(x.source) ? r : r[0] }] })
+    const fs = Object.fromEntries(Object.entries(out.field_sources || {}).map(([k, v]) => [k, rest(v)]))
+    const res = { ...out, sources: out.sources.filter(x => !ids.has(x.id)), facts: part(out.facts), edges: (out.edges || []).flatMap(x => x && x.verb === 'filed_under' ? [{ ...x, source: rest(x.source)[0] ?? (out.sources.find(u => !ids.has(u.id)) || {}).id }] : part([x])), flows: part(out.flows), products: part(out.products),   // the category is ours, not a fact: its edge stays (its nominal source, a websummit.com page, does not)
+       
+        aliases: (out.aliases || []).filter(a => !a.source || !ids.has(a.source)), field_sources: Object.fromEntries(Object.entries(fs).filter(([, v]) => v.length)) }
+    for (const [f, v] of Object.entries(fs)) if (!v.length && !KEEP.has(f)) res[f] = ''
+    res.ws_taken = (out.ws_taken || 0) + out.facts.length - res.facts.length
+    return res
+}
 // every source given is websummit.com (no source at all counts as resting on nothing else)
 const only = urls => urls.filter(Boolean).every(isWs)
 
@@ -64,12 +94,14 @@ export function wsApply(store) {
         // the fields whose sources are all on websummit.com (the inventory's company_fields, ontologist@ 12 November 06:25);
         // the name stays (it is how we refer to it) and so does the category (ours, not a fact)
         for (const f of fields.get(c.id) || (bare.has(c.id) ? ['what', 'country', 'attending', 'attending_as'] : [])) if (f !== 'name' && f !== 'category') out[f] = ''
-        return out
+        return wsSources(c, out)
     })
     // evidence captures are not in the inventory: one whose source is websummit.com is a copy of its page (the speakers,
     // the featured startups, the updates), so it comes off by the host rule
     gone.evidence = new Set([...(store.evidence || []).filter(e => isWs(e.source_url)).map(e => e.id), ...(i.evidence || []).map(x => id(x.evidence))])   // the inventory's list too (ontologist@, 12 November 02:33)
     for (const k of ['people', 'events', 'organisations', 'places', 'evidence']) store[k] = store[k].filter(x => !gone[k].has(x.id))
+    // the host rule on the other entities' sources (cl-6.rights D16, D17, 1 Dec 2026): a source on websummit.com is not served; an entity whose every source was one comes off with it
+    for (const k of ['people', 'events', 'organisations']) store[k] = wsEntities(store[k], gone[k])
     // what stays may not point at what came off: a ref to it is dropped from a list (or the list's object that carries it),
     // and a field that is only that ref is emptied
     const P = { companies: 'company', people: 'person', events: 'event', organisations: 'organisation', places: 'place', evidence: 'evidence' }
@@ -81,6 +113,9 @@ export function wsApply(store) {
         else if (v && typeof v === 'object') o[k] = scrub({ ...v }) }
         return o }
     for (const k of ['companies', 'events', 'people', 'organisations', 'places', 'topics', 'stories', 'evidence']) store[k] = (store[k] || []).map(x => scrub({ ...x }))
+    // the sessions a company's sources name that are not in our programme (data/matching.json) are websummit.com addresses: the page would print them
+    const cs = store.matching && store.matching.company_sessions
+    if (cs && Array.isArray(cs.unresolved)) store.matching = { ...store.matching, company_sessions: { ...cs, unresolved: cs.unresolved.filter(u => !isWsAddr(u && u.url)) } }
     store.wsGone = gone
     return gone
 }

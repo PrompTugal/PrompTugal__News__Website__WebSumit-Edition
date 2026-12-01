@@ -22,6 +22,13 @@ t('a lowered one passes', raised({ '/a.html': 1 }, { '/a.html': 2, '/b.json': 1 
 t('a raised count fails', raised({ '/a.html': 3 }, { '/a.html': 2 }).length, 1)
 t('an added path fails', raised({ '/a.html': 2, '/c.md': 1 }, { '/a.html': 2 }).length, 1)
 t('websummit.net counts, so does .com, and a longer host does not', [/x/.test('x'), servedNet()], [true, true])
+// the whole host, not only /attendees/ and /sessions/ (cl-6.rights D24): any path on websummit.com, its subdomains and .net, except the bare programme page
+const hit = s => { const r = fs.mkdtempSync(path.join(os.tmpdir(), 'wsh-')); fs.writeFileSync(path.join(r, 'a.txt'), s); const m = servedCitations(r); fs.rmSync(r, { recursive: true, force: true }); return m.has('/a.txt') }
+t('a speakers, blog or essentials page counts', [hit('websummit.com/speakers/x'), hit('https://websummit.com/blog/post'), hit('websummit.com/essentials/y')], [true, true, true])
+t('a subdomain and .net count', [hit('support.websummit.com/hc/x'), hit('app.websummit.net/z')], [true, true])
+t('the five bare pointers may stay: the programme page, tickets, terms, privacy policy, the home page (a trailing slash or a query is fine)', [hit('see websummit.com/schedule'), hit('websummit.com/schedule/'), hit('websummit.com/schedule?day=2'), hit('websummit.com/tickets'), hit('https://websummit.com/terms-and-conditions/'), hit('websummit.com/privacy-policy'), hit('websummit.com'), hit('websummit.com/')], [false, false, false, false, false, false, false, false])
+t('a path below a pointer counts: the session listings under /schedule, and below the others', [hit('websummit.com/schedule/search/brazil/page/2/'), hit('websummit.com/schedule/date/2026-11-10/'), hit('websummit.com/tickets/buy'), hit('websummit.com/privacy-policy/x'), hit('websummit.com/terms-and-conditions-old')], [true, true, true, true, true])
+t('a look-alike host does not', [hit('notwebsummit.com/x'), hit('websummit.com.evil.io/x'), hit('websummit.community/x')], [false, false, false])
 // the scan, on a small tree built the way the deploy sees it
 const root = fs.mkdtempSync(path.join(os.tmpdir(), 'wsc-')), w = (p, s) => { fs.mkdirSync(path.dirname(path.join(root, p)), { recursive: true }); fs.writeFileSync(path.join(root, p), s) }
 const C = 'see websummit.com/attendees/lis26/x'

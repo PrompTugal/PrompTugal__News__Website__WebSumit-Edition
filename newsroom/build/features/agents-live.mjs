@@ -11,6 +11,7 @@
 // Two files: api/v1/newsroom/live.json (who, to whom, when: small, read again by the page) and api/v1/newsroom/live-details.json
 // (each commit's subject, body, trailers and files, read when someone taps an exchange). Commit text is public already; lines that hold
 // an address or a long token-like string are blanked all the same.
+import { WS_ADDR } from '../lib/ws-cite.mjs'
 import { execFileSync } from 'node:child_process'
 export const order = 93
 const REL = 'newsroom/live/index.html', API = 'api/v1/newsroom/live.json', DET = 'api/v1/newsroom/live-details.json'
@@ -22,8 +23,10 @@ const ADDR_OK = /@(promptugal|web-summit)\.(dinis|vicky|angelo|silvio|jose|indi)
 const SECRET = /\b(?:[A-Za-z0-9+/_-]{40,}|[a-f0-9]{32,}|sg[kt]_[A-Za-z0-9]{8,})\b/g
 const EMAIL = /[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}/g
 
-const clean = s => String(s || '').split('\n').filter(l => !/^(Co-Authored-By|Claude-Session|Signed-off-by):/i.test(l))
-    .map(l => l.replace(EMAIL, m => (ADDR_OK.test(m) ? m : '[address removed]')).replace(SECRET, '[removed]')).join('\n')
+// an address on Web Summit's host named in a commit keeps the host and loses the path (cl-6.rights D24: a mention, not a citation); a bare pointer (its programme page, tickets, terms, privacy policy) is left
+const WS_ID = WS_ADDR
+export const clean = s => String(s || '').split('\n').filter(l => !/^(Co-Authored-By|Claude-Session|Signed-off-by):/i.test(l))
+    .map(l => l.replace(EMAIL, m => (ADDR_OK.test(m) ? m : '[address removed]')).replace(SECRET, '[removed]').replace(WS_ID, 'websummit.com/ (path removed)')).join('\n')
 
 const person = id => {
     if (PEOPLE.includes(id)) return id

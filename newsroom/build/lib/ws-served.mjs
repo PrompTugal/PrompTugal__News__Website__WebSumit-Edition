@@ -5,9 +5,8 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { DIRS, EXT, DROP } from '../features/served.mjs'
+import { CITE, BINARY } from './ws-cite.mjs'
 
-const CITE = /websummit\.(?:com|net)\/(?:attendees|sessions)\//gi
-const BINARY = /\.(png|jpg|jpeg|gif|webp|ico|woff2?|zip|pdf|mp4|webm|mov|mp3|m4a|wasm)$/i
 const FALLBACK = ['.git', '.github', '.sg_vault', 'content', 'newsroom/build', 'newsroom/tools', '.generated.txt']
 
 // the artifact step's plain --exclude names (no wildcard), read from the workflow so the two cannot drift; the fallback is the list as it stood on 1 Dec 2026
