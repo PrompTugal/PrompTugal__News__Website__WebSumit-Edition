@@ -287,3 +287,4 @@
 }
 
 .fe-fresh { margin: 6px 0 10px; font: 13px/1.4 var(--mono, monospace); color: var(--ink-2, var(--ink)); } .fe-fresh b { font-weight: 700; } .fe-fresh .fe-ago { opacity: .8; }
+.fe-sig { list-style: none; margin: 0 0 12px; padding: 0; display: flex; gap: 8px; overflow-x: auto; white-space: nowrap; } .fe-chip a { display: inline-block; border: 1px solid var(--hair); border-radius: 999px; padding: 6px 12px; font: 600 13px var(--sans); color: var(--ink); background: var(--panel); text-decoration: none; } .fe-chip small { font-weight: 400; color: var(--ink-3, #555); } .fe-chip.is-old a { opacity: .6; }

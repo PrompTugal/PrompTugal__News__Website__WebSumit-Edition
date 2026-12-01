@@ -245,6 +245,17 @@ function fillE(page, ctx) {
         '#nav': many('nav', ctx.NAV.nav.map(n => ({ href: n.href, label: esc(n.label), cur: n.id === 'now' ? ' aria-current="page"' : '' }))),
         lead: lead(ctx, theLead),
         // the freshness line (cl-6.designer's homepage review, item 2): when the page was set, and by dates, never "today", which goes stale in a built page
+        // the Signals strip (homepage review item 3): chips that carry no IPMA value, only that the weather page exists and when it was read (IPMA's values stay on the free /weather/ page, cl-6.rights R1), and the calendar's own count
+        signals: (() => {
+            const chips = []
+            try {
+                const at = JSON.parse(fs.readFileSync(path.join(ctx.ROOT, 'assets/weather/snapshot.json'), 'utf8')).warnings?.read_at, ms = Date.parse(at), age = Date.parse(ctx.NOW || new Date().toISOString()) - ms
+                if (ms && age < 48 * 36e5) chips.push(put(item('sigweather'), { old: age > 24 * 36e5 ? ' is-old' : '', when: `${new Date(ms).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' })} ${at.slice(11, 16)} UTC` }))
+            } catch { }
+            const up = ctx.store.events.filter(e => String(e.date || '').slice(0, 10) >= ctx.TODAY && !cancelledDays()[String(e.date).slice(0, 10)]), m = up.filter(e => String(e.date).slice(0, 10) === ctx.TODAY).length   // upcoming only; none means no chip
+            if (up.length) chips.push(put(item('sigevents'), { n: String(up.length), m: String(m), day: nice(ctx, ctx.TODAY).replace(/<[^>]+>/g, '') }))
+            return chips.length ? many('signals', [{ chips: chips.join('') }]) : ''
+        })(),
         fresh: (() => {
             const U = FP && /^\d{4}-\d\d-\d\dT\d\d:\d\dZ$/.test(FP.updated || '') ? FP.updated : '', dd = a => dayOf(dateOf(ctx, a) || a.meta.date)
             const newest = fo.map(dd).filter(Boolean).sort().pop(), ld = theLead ? dd(theLead) : ''

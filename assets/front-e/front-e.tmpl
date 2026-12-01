@@ -7,7 +7,7 @@
 <div class="fe-w"><div class="fe-dl"><time datetime="{{today}}">{{date}}</time><span class="fe-where">Portugal · town by town · Independent</span></div>
 <header class="fe-mast"><a href="index.html" aria-label="{{name}}, the home page">{{wordmark}}</a></header>
 <nav class="fe-nav" aria-label="Sections">{{#nav}}</nav></div>
-<div class="fe-w fe-fw">{{fresh}}</div>
+<div class="fe-w fe-fw">{{fresh}}{{signals}}</div>
 {{lead}}
 <div class="fe-w">{{nowline}}{{explainer}}</div>
 <section class="fe-w fe-ptb" aria-label="Portugal, town by town"><div class="fe-ptb-map"><h2 class="fe-h">Portugal, town by town</h2>{{ptmap}}{{ptmap_alg}}<p class="fe-ptk">{{ptk}} <small class="fe-ptn">The number by a place is its stories.</small></p></div><div class="fe-pl">{{regions}}<section class="fe-reading" data-reading data-title="Your reading" data-note="Made in this browser from the pages you read. It is not sent anywhere." data-empty="Your map fills as you read." data-count="{p} pages, {t} topics, {l} places" data-open="Open the full graph" data-clear="Clear my reading" aria-label="Your reading"></section><h2 class="fe-h">The Algarve</h2><p class="fe-pli">{{places_intro}}</p><p class="fe-ord">Newest local news first · {{places_shown}} of {{places_total}} towns</p><ul>{{#places}}</ul><p class="fe-more fe-pall"><a href="algarve/index.html">{{places_all}} <span aria-hidden="true">→</span></a></p><p class="fe-more"><a href="algarve/index.html">The Algarve</a> · <a href="portugal/index.html">Portugal</a> · <a href="api/swagger/index.html">The API</a></p></div></section>
@@ -58,6 +58,9 @@
 <!-- item:mnext --><g class="next"><title>{{title}}: coming next</title><circle cx="{{x}}" cy="{{y}}" r="3.2"/><text x="{{lx}}" y="{{ly}}">{{title}}</text></g>
 <!-- item:fresh --><p class="fe-fresh"><b>Front page updated</b> {{upd}}{{notes}}</p>
 <!-- item:freshnote --> · {{text}} {{date}}
+<!-- item:signals --><ul class="fe-sig" aria-label="Signals">{{chips}}</ul>
+<!-- item:sigweather --><li class="fe-chip{{old}}"><a href="weather/index.html">Weather and warnings <small>read {{when}}</small></a></li>
+<!-- item:sigevents --><li class="fe-chip"><a href="events/index.html">{{n}} events coming up <small>{{m}} on {{day}}</small></a></li>
 <!-- item:now --><p class="fe-now"><b>Now in the Algarve</b> {{bits}} <small>{{read}}<a href="algarve/index.html">by town</a></small></p>
 <!-- item:nowread -->read {{at}} · 
 <!-- item:nowlink --><a href="{{href}}" target="_blank" rel="noopener">{{text}}</a>
