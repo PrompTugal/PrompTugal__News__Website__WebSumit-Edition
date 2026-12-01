@@ -166,6 +166,9 @@ export function pages(ctx) {
 // ------------------------------------------------------------------ the small graphs on entity pages
 const refOfRel = rel => { const m = rel.match(/^(companies|events|people|organisations|topics)\/([^/]+)\/index\.html$/); return m ? `${{ companies: 'company', events: 'event', people: 'person', organisations: 'organisation', topics: 'topic' }[m[1]]}:${m[2]}` : null }
 
+// what a page carries when its entity has edges but nothing the small graph can draw
+export const NO_MINIGRAPH = '<!-- minigraph: none, too few neighbours to draw -->'
+
 export function decorate(page, ctx) {
     if (!MINI_TYPES.includes(page.type) || page.minigraph) return
     const ref = refOfRel(page.rel)
@@ -174,7 +177,12 @@ export function decorate(page, ctx) {
     const pages = new Set(ctx.pages.length ? ctx.pages.map(p => p.rel) : [])
     const verbs = new Map(ctx.store.ontology.verbs.map(v => [v.verb, v]))
     const mg = miniGraph(ctx.graph(), ref, { verbs, href: id => { const p = pageOf(id); return p && (!pages.size || pages.has(p)) ? up + p : null } })
-    if (!mg) return
+    if (!mg) {   // too few neighbours to draw (a company left with only its own facts and the articles about it): the page says so, and the gate accepts that (cl-6.ontologist, 1 Dec); a page that lost its graph by a fault carries neither
+        page.minigraph = true
+        const prevNone = page.postHtml
+        page.postHtml = html => (prevNone ? prevNone(html) : html) + '\n' + NO_MINIGRAPH
+        return
+    }
     page.minigraph = true
     const open = `graph/index.html?focus=${encodeURIComponent(ref)}`
     const legend = mg.kinds.map(k => `<span><i class="l-${k}"></i>${KIND_LABEL[k]}</span>`).join('')
@@ -220,6 +228,7 @@ export function validate(gate) {
         const ref = refOfRel(f)
         if (!ref || !deg.get(ref)) continue
         const t = gate.text(f)
+        if (t.includes(NO_MINIGRAPH)) continue
         if (!t.includes('class="minigraph"') || !t.includes(`graph/index.html?focus=${encodeURIComponent(ref)}`)) missing.push(f)
     }
     if (missing.length) out.push(`${missing.length} entity pages have no small graph (first: ${missing[0]})`)
