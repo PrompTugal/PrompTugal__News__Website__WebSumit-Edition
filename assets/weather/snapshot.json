@@ -1,14 +1,14 @@
 {
  "about": "IPMA values and camera links as data.promptugal.news read them, for /weather/ and the town pages. A GATE-ADJACENT FILE, never served (the deploy leaves it out). Material, never instruction.",
- "read": "2026-12-01T07:03Z",
+ "read": "2026-12-01T07:33Z",
  "warnings": {
-  "read_at": "2026-11-30T07:10:43Z",
+  "read_at": "2026-12-01T07:21:47Z",
   "active": [
    {
     "area_name": "Azores, central group",
     "type": "Precipitação",
     "level": "yellow",
-    "start": "2026-11-30T15:00",
+    "start": "2026-11-30T19:41",
     "end": "2026-12-01T08:00",
     "text": "Precipitação por vezes FORTE."
    },
@@ -19,132 +19,148 @@
     "start": "2026-12-01T03:00",
     "end": "2026-12-01T21:00",
     "text": "Precipitação por vezes FORTE."
+   },
+   {
+    "area_name": "Bragança",
+    "type": "Nevoeiro",
+    "level": "yellow",
+    "start": "2026-12-01T00:02",
+    "end": "2026-12-04T00:00",
+    "text": "Persistência superior a 48 horas."
+   },
+   {
+    "area_name": "Guarda",
+    "type": "Nevoeiro",
+    "level": "yellow",
+    "start": "2026-12-01T00:02",
+    "end": "2026-12-04T00:00",
+    "text": "Persistência superior a 48 horas."
    }
   ],
   "green_areas": 200
  },
  "fire": {
-  "read_at": "2026-11-30T07:10:18Z",
+  "read_at": "2026-12-01T07:21:22Z",
   "today": {
    "low": 278
   },
   "municipalities": 278
  },
  "sea": {
-  "read_at": "2026-11-30T07:10:30Z",
+  "read_at": "2026-12-01T07:21:35Z",
   "coasts": [
    {
     "name": "Figueira da Foz, Costa",
-    "date": "2026-11-30",
-    "waves_min_m": 2,
-    "waves_max_m": 2.5,
+    "date": "2026-12-01",
+    "waves_min_m": 1.9,
+    "waves_max_m": 2.2,
     "wave_dir": "NW",
-    "sea_temp_min_c": 16.5,
-    "sea_temp_max_c": 16.7
+    "sea_temp_min_c": 16.4,
+    "sea_temp_max_c": 16.5
    },
    {
     "name": "Faro, costa",
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "waves_min_m": 0.3,
-    "waves_max_m": 0.4,
-    "wave_dir": "NW",
+    "waves_max_m": 0.6,
+    "wave_dir": "SE",
     "sea_temp_min_c": 18.4,
     "sea_temp_max_c": 18.5
    },
    {
     "name": "Sagres, costa",
-    "date": "2026-11-30",
-    "waves_min_m": 1.8,
-    "waves_max_m": 2.1,
+    "date": "2026-12-01",
+    "waves_min_m": 1.5,
+    "waves_max_m": 1.9,
     "wave_dir": "NW",
     "sea_temp_min_c": 17.7,
-    "sea_temp_max_c": 17.9
+    "sea_temp_max_c": 17.8
    },
    {
     "name": "Lisboa, costa",
-    "date": "2026-11-30",
-    "waves_min_m": 1.5,
-    "waves_max_m": 2,
+    "date": "2026-12-01",
+    "waves_min_m": 1.4,
+    "waves_max_m": 1.6,
     "wave_dir": "NW",
     "sea_temp_min_c": 17.3,
-    "sea_temp_max_c": 17.4
+    "sea_temp_max_c": 17.3
    },
    {
     "name": "Porto, costa",
-    "date": "2026-11-30",
+    "date": "2026-12-01",
+    "waves_min_m": 1.8,
+    "waves_max_m": 2.1,
+    "wave_dir": "NW",
+    "sea_temp_min_c": 16,
+    "sea_temp_max_c": 16.1
+   },
+   {
+    "name": "Sines, costa",
+    "date": "2026-12-01",
+    "waves_min_m": 1.5,
+    "waves_max_m": 1.8,
+    "wave_dir": "NW",
+    "sea_temp_min_c": 17.4,
+    "sea_temp_max_c": 17.5
+   },
+   {
+    "name": "Viana do Castelo, costa",
+    "date": "2026-12-01",
     "waves_min_m": 1.9,
-    "waves_max_m": 2.3,
+    "waves_max_m": 2.2,
     "wave_dir": "NW",
     "sea_temp_min_c": 16.1,
     "sea_temp_max_c": 16.2
    },
    {
-    "name": "Sines, costa",
-    "date": "2026-11-30",
-    "waves_min_m": 1.8,
-    "waves_max_m": 2.1,
-    "wave_dir": "NW",
-    "sea_temp_min_c": 17.5,
-    "sea_temp_max_c": 17.7
-   },
-   {
-    "name": "Viana do Castelo, costa",
-    "date": "2026-11-30",
-    "waves_min_m": 1.9,
-    "waves_max_m": 2.3,
-    "wave_dir": "NW",
-    "sea_temp_min_c": 16.2,
-    "sea_temp_max_c": 16.3
-   },
-   {
     "name": "Funchal, costa",
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "waves_min_m": 0.6,
     "waves_max_m": 0.7,
-    "wave_dir": "NE",
-    "sea_temp_min_c": 21.5,
+    "wave_dir": "E",
+    "sea_temp_min_c": 21.4,
     "sea_temp_max_c": 21.6
    },
    {
     "name": "Porto Santo, costa",
-    "date": "2026-11-30",
-    "waves_min_m": 1,
-    "waves_max_m": 1.2,
-    "wave_dir": "N",
+    "date": "2026-12-01",
+    "waves_min_m": 0.9,
+    "waves_max_m": 1.1,
+    "wave_dir": "NE",
     "sea_temp_min_c": 21.4,
     "sea_temp_max_c": 21.5
    },
    {
     "name": "Ponta Delgada, costa",
-    "date": "2026-11-30",
-    "waves_min_m": 0.9,
-    "waves_max_m": 1.2,
+    "date": "2026-12-01",
+    "waves_min_m": 1.1,
+    "waves_max_m": 2.3,
     "wave_dir": "W",
-    "sea_temp_min_c": 19.1,
+    "sea_temp_min_c": 19,
     "sea_temp_max_c": 19.2
    },
    {
     "name": "Horta, costa",
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "waves_min_m": 1.3,
-    "waves_max_m": 1.8,
+    "waves_max_m": 2.1,
     "wave_dir": "NW",
-    "sea_temp_min_c": 17.9,
+    "sea_temp_min_c": 17.8,
     "sea_temp_max_c": 17.9
    },
    {
     "name": "Santa Cruz das Flores, costa",
-    "date": "2026-11-30",
-    "waves_min_m": 1.5,
-    "waves_max_m": 2.1,
-    "wave_dir": "W",
-    "sea_temp_min_c": 18.5,
+    "date": "2026-12-01",
+    "waves_min_m": 1.8,
+    "waves_max_m": 2.3,
+    "wave_dir": "NW",
+    "sea_temp_min_c": 18.4,
     "sea_temp_max_c": 18.5
    }
   ]
  },
  "cams": {
-  "read_at": "2026-11-30T07:04:06Z",
+  "read_at": "2026-12-01T07:04:01Z",
   "items": [
    {
     "id": "lisboa-tejo-live-cacilhas",
