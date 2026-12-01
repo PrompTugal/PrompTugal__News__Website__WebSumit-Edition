@@ -7,6 +7,7 @@ import { execFileSync } from 'node:child_process'
 import fs from 'node:fs'
 import path from 'node:path'
 import { cast } from './viz-cast.mjs'
+import { WS_ADDR } from '../lib/ws-cite.mjs'
 
 const SINCE = '2026-11-01'
 const AGENT_RE = /^([a-z][a-z0-9.\-]*@[A-Za-z][A-Za-z0-9.\-]*?\.(?:dinis|vicky|angelo|silvio|jose|indi))\s*[:,]/
@@ -34,7 +35,7 @@ export function record(ctx) {
         if (rel) { releases.set(rel[1], { version: rel[1], when: r.when, subject: rel[2] }); for (const c of pending) c.release = rel[1]; pending = []; continue }
         const m = r.subject.match(AGENT_RE)
         if (!m) continue
-        const c = { sha: r.sha.slice(0, 9), when: r.when, t: Date.parse(r.when), subject: r.subject, agent: m[1].toLowerCase(), name: m[1], files: r.files }
+        const c = { sha: r.sha.slice(0, 9), when: r.when, t: Date.parse(r.when), subject: r.subject.replace(WS_ADDR, 'websummit.com/ (path removed)'), agent: m[1].toLowerCase(), name: m[1], files: r.files }
         commits.push(c); pending.push(c)
     }
     const now = commits.reduce((mx, c) => Math.max(mx, c.t), 0) || Date.now()
