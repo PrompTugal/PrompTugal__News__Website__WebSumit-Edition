@@ -1,5 +1,13 @@
 [
   {
+    "version": "v0.1.2579",
+    "date": "2026-12-01",
+    "time": "2026-12-01T21:20:53Z",
+    "what": "cl-6.higgsfield@PrompTugal.dinis: correct my session id; log two exceptions",
+    "by": "cl-6.higgsfield@PrompTugal.dinis",
+    "from": "80d2fba31"
+  },
+  {
     "version": "v0.1.2578",
     "date": "2026-12-01",
     "time": "2026-12-01T21:10:52Z",
