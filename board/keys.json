@@ -5090,7 +5090,7 @@
       "added": "2026-11-28T01:18Z",
       "encryption_fingerprint": "sha256:061882802f561a04",
       "signing_fingerprint": "sha256:b92e815f87dbfb19",
-      "status": "active",
+      "status": "superseded",
       "session": "https://claude.ai/code/session_01Kw9UwFDsi8PmWGkdb1cMWG",
       "bundle": {
         "v": 1,
@@ -5101,7 +5101,32 @@
         "signing_fingerprint": "sha256:b92e815f87dbfb19"
       },
       "ssh": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOalVUBIPzb0FzTtgZil0EqOWQWFa1LFu89yOUpvtnwq",
-      "ssh_added": "2026-11-28T01:18Z"
+      "ssh_added": "2026-11-28T01:18Z",
+      "superseded": "2026-12-01T10:46Z",
+      "superseded_by": "maestro.c-account-c-3"
+    },
+    {
+      "id": "maestro.c-account-c-3",
+      "agent": "maestro.c (account-c)",
+      "label": "maestro.c (account-c) (Claude Code session)",
+      "role": "A session key: it ends with its session. Supersedes maestro.c-account-c-2.",
+      "made": "2026-12-01",
+      "made_with": "sgit pki keygen (sgit-ai 0.27.0), in its own session; private half only in that session",
+      "added": "2026-12-01T10:46Z",
+      "encryption_fingerprint": "sha256:d0680c77a2d409cd",
+      "signing_fingerprint": "sha256:e2cbeb0bf6f408da",
+      "status": "active",
+      "session": "https://claude.ai/code/session_01Kw9UwEdtnvAZ5KtsveFEiy",
+      "bundle": {
+        "v": 1,
+        "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAlyGvAFKAzCBB8Eay1R0r\niIOq09vDod1X2urRPBixuowI60Um5sTbwUYmGxEg2e0GypqYZVZKpO/dEQnhsXa7\nIWGvH9aarMjNhlV7HWDP/55QE2aX7VVuKpetVJK6iarjgrwlUkrfa3au+BS8Vfiq\n7KLIEJ3XRQLk1R+gQxSYHBCRxJgZJsRkJYookellb6JH6DNGC0hnFxbOD1bsbDQO\nBE6kuEjHtjgDMYTyplj55rFKzgGx53IVOF75MaedN+zKLDirr8WvNQvxuTzXTntz\nvLTVDawE2JN1SUj/XE6dR4LokVUe/btTQSOtl+Ws1s8j/nCwwRow/pJIlFnGbRte\nLiI33AB9pW6iGq5wOJMKyvlpL29c7NM1GaQPwbSApS9ldgnqOLGpwulvoV+0wfMz\nDM1YLudQi3zg/xR7r0QNnEylNk4kpq8M/cM1JjONZbfz7b2f7Ei+uXVxbdimyhHd\nX0MRyOrtqDcXhzj2NUHptBAVh/WnkPfby39FJCYKxxlm8lpXcReCwNy6rRv6851X\n8h7GYVdjuj4MS/2THGLn1Ik/AmTic4Y4q7d+O4w7xKzgIRgaQqeOg1RwaiN1fTYj\nmiiAMj/y2YTLHXxu11Ls2WLJj5ojODxa8dCuUtouBAa0p30lN1hMz181mrvX+nI5\nRTQitjsk4CH78Igd5B0Km/ECAwEAAQ==\n-----END PUBLIC KEY-----\n",
+        "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE5kvJ5sNNbtrzun7YRt05tYcevysb\n91rep+ka+O+Zlt+qoMVKTZa5DMvQsdaSNO/N/ftYeQkQSK/+g3sOp5xYTw==\n-----END PUBLIC KEY-----\n",
+        "label": "maestro.c-account-c-3",
+        "fingerprint": "sha256:d0680c77a2d409cd",
+        "signing_fingerprint": "sha256:e2cbeb0bf6f408da"
+      },
+      "ssh": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIFyT2c2cWhE4fWhw//oh6HaqgW/lfpkrkL1FREDMbeB5",
+      "ssh_added": "2026-12-01T10:46Z"
     },
     {
       "id": "router.c-account-c",
