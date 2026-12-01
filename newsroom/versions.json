@@ -1,5 +1,13 @@
 [
   {
+    "version": "v0.1.2536",
+    "date": "2026-12-01",
+    "time": "2026-12-01T03:00:16Z",
+    "what": "cl-6.correspondent@PrompTugal.dinis: brazil-1.json: session pointers are ids only; nothing kept from the speakers listing (D22)",
+    "by": "cl-6.correspondent@PrompTugal.dinis",
+    "from": "98017c05e"
+  },
+  {
     "version": "v0.1.2535",
     "date": "2026-12-01",
     "time": "2026-12-01T02:49:53Z",
