@@ -9,6 +9,7 @@
 //              content/newsroom/desks.md: this file only fills its <!-- desks:* --> markers.
 // The researcher's own summaries stay in its vault (41j3e9s9): only what the curator copied into its runs is here.
 import fs from 'node:fs'
+import { scrubDeep } from '../lib/ws-scrub.mjs'
 import { day10 } from '../lib/present.mjs'
 import { isWsAddr } from '../lib/wsonly.mjs'
 export const order = 72
@@ -19,7 +20,7 @@ function model(ctx) {
     if (cached) return cached
     // Load
     const runs = fs.readdirSync(ctx.R('desks/curator')).filter(f => /^\d{4}-\d{2}-\d{2}-\d{4}\.json$/.test(f)).sort().map(f => `desks/curator/${f}`)
-        .map(f => ({ file: f, d: ctx.readJSON(f) }))
+        .map(f => ({ file: f, d: scrubDeep(ctx.readJSON(f)) }))
     const articles = ctx.content.filter(p => p.rel.startsWith('articles/') && p.meta.story)
         .map(p => ({ story: String(p.meta.story), title: p.meta.title, rel: p.rel, date: day10(p.meta.date) }))
     // Extract and transform

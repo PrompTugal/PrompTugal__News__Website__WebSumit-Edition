@@ -3,6 +3,7 @@
 // by newsroom/tools/desks-snapshot.mjs), joined into runs, agents, releases and the pipeline. Read once per build. No
 // git, no network: everything comes from committed files. Not a feature by itself (no hook); features/newsroom.mjs uses it.
 import fs from 'node:fs'
+import { scrubDeep } from '../lib/ws-scrub.mjs'
 import path from 'node:path'
 import { ms } from './newsroom-draw.mjs'
 
@@ -16,13 +17,13 @@ export function readLedger(ctx) {
     const dir = ctx.R('data/newsroom/runs')
     if (!fs.existsSync(dir)) return []
     return fs.readdirSync(dir).filter(f => f.endsWith('.jsonl')).sort()
-        .flatMap(f => fs.readFileSync(path.join(dir, f), 'utf8').split('\n').filter(Boolean).map((l, i) => ({ ...JSON.parse(l), _file: `data/newsroom/runs/${f}`, _line: i + 1 })))
+        .flatMap(f => fs.readFileSync(path.join(dir, f), 'utf8').split('\n').filter(Boolean).map((l, i) => ({ ...scrubDeep(JSON.parse(l)), _file: `data/newsroom/runs/${f}`, _line: i + 1 })))
 }
 
 let cache
 export function model(ctx) {
     if (cache) return cache
-    const roster = ctx.readJSON('data/newsroom/agents.json'), plan = ctx.readJSON('data/newsroom/plan.json'), team = ctx.readJSON('data/newsroom/team-site.json')
+    const roster = ctx.readJSON('data/newsroom/agents.json'), plan = ctx.readJSON('data/newsroom/plan.json'), team = scrubDeep(ctx.readJSON('data/newsroom/team-site.json'))
     const ledger = readLedger(ctx).sort((a, b) => a.when.localeCompare(b.when) || a.landed.localeCompare(b.landed))
     const agents = roster.agents.map(a => ({ ...a, runs: [] }))
     const byName = new Map(agents.filter(a => a.name).map(a => [a.name, a]))
