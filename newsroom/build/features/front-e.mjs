@@ -272,6 +272,27 @@ function fillE(page, ctx) {
             }
             return chips.length ? many('running', [{ chips: chips.join('') }]) : ''
         })(),
+        // the Latest stream (homepage review item 3, v4 form; cl-6.conductor, 1 Dec 2026): our own signed stories of the last week with their headlines, and the outside news the place files hold
+        // as one row per outlet: its name as the link text and the time of its newest item, never the outside headline (cl-6.rights' default, 8107690) unless newsroom/build/home-flags.json
+        // switches outlet_headlines on AND names the outlet. Only items that mention their place, over https, from the last 72 hours; one row per outlet, newest first, ten rows at most.
+        latest: (() => {
+            let F = {}; try { F = JSON.parse(fs.readFileSync(new URL('../home-flags.json', import.meta.url), 'utf8')) } catch { }
+            const day = d => new Date(d).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' }), now = Date.now(), rows = []
+            for (const a of fo) { const d = dayOf(dateOf(ctx, a) || a.meta.date); if (/^\d{4}-\d\d-\d\d$/.test(d) && ageDays(ctx, d) <= 7) rows.push({ t: Date.parse(d + 'T12:00:00Z'), k: 'lours', v: { iso: d, when: day(d), href: esc(a.rel), title: esc(String(a.meta.title || '')) } }) }
+            const by = new Map()
+            for (const r of PR) for (const x of (r.d && r.d.latest_news && Array.isArray(r.d.latest_news.items) ? r.d.latest_news.items : [])) {
+                const t = Date.parse(x && x.published), o = String((x && x.source) || '').trim().slice(0, 40)
+                if (!x || x.mentions_place !== true || !o || /^PrompTugal\.news/.test(o) || !/^https:\/\/[^\s"'<>]+$/.test(x.url || '') || !(t > now - 72 * 36e5 && t < now + 36e5)) continue
+                const g = by.get(o) || { urls: new Set(), t: 0 }; g.urls.add(x.url); if (t > g.t) { g.t = t; g.url = x.url; g.title = String(x.title || ''); g.iso = new Date(t).toISOString().slice(0, 16) + 'Z' } by.set(o, g)
+            }
+            for (const [o, g] of by) {
+                const when = `${day(g.t)} ${g.iso.slice(11, 16)} UTC`, base = { iso: g.iso, when, href: esc(g.url), outlet: esc(o) }
+                rows.push({ t: g.t, k: F.outlet_headlines && (F.headline_outlets || []).includes(o) ? 'louth' : 'lout', v: F.outlet_headlines && (F.headline_outlets || []).includes(o) ? { ...base, title: esc(g.title.slice(0, 140)) } : { ...base, more: g.urls.size > 1 ? many('lmore', [{ n: String(g.urls.size) }]) : '' } })
+            }
+            const byTime = (x, y) => y.t - x.t, mine = rows.filter(r => r.k === 'lours').sort(byTime).slice(0, 3), others = rows.filter(r => r.k !== 'lours').sort(byTime).slice(0, 10 - mine.length)   // our newest three always, so outside news cannot push them out
+            const out = [...mine, ...others].sort(byTime).map(r => put(item(r.k), r.v)).join('')
+            return out ? many('latest', [{ rows: out }]) : ''
+        })(),
         fresh: (() => {
             const U = FP && /^\d{4}-\d\d-\d\dT\d\d:\d\dZ$/.test(FP.updated || '') ? FP.updated : '', dd = a => dayOf(dateOf(ctx, a) || a.meta.date)
             const newest = fo.map(dd).filter(Boolean).sort().pop(), ld = theLead ? dd(theLead) : ''
@@ -312,3 +333,22 @@ export function decorate(p, ctx) {
     p.assets = { ...(p.assets || {}), css: [...(p.assets?.css || []), 'assets/front-e/front-e.css'], js: [...(p.assets?.js || []), 'assets/front-e/front-e.js', ...(fs.existsSync(path.join(ctx.ROOT, 'assets/satellite/loop.json')) ? ['assets/satellite/loop.js'] : [])] }
 }
 export const fill = { 'front:e': fillE }
+
+// the Latest stream's rights rule (cl-6.rights' register, 8107690; cl-6.conductor, 1 Dec 2026): no outside headline is printed on the home unless home-flags.json switches
+// outlet_headlines on and names that outlet. Every title in the place files' latest_news must be absent from the built home page.
+export function validate(gate) {
+    let F = {}; try { F = JSON.parse(fs.readFileSync(new URL('../home-flags.json', import.meta.url), 'utf8')) } catch { }
+    if (!gate.generated.has('index.html')) return []
+    const home = gate.text('index.html'), out = [], seen = new Set()
+    const root = new URL('../../../data/by-place/', import.meta.url)
+    for (const f of fs.readdirSync(root).filter(n => n.endsWith('.json'))) {
+        let d; try { d = JSON.parse(fs.readFileSync(new URL(f, root), 'utf8')) } catch { continue }
+        for (const x of (d.latest_news && Array.isArray(d.latest_news.items) ? d.latest_news.items : [])) {
+            const t = String((x && x.title) || '').trim().slice(0, 30)
+            if (t.length < 20 || seen.has(t) || /^PrompTugal\.news/.test(String((x && x.source) || '')) || (F.outlet_headlines && (F.headline_outlets || []).includes(x.source))) continue
+            seen.add(t)
+            if (home.includes(t) || home.includes(t.replace(/&/g, '&amp;'))) out.push(`front-e: the home page prints an outside headline (${x.source}: "${t}...") while outlet_headlines is not switched on for that outlet`)
+        }
+    }
+    return out
+}

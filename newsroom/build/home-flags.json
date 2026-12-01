@@ -1,0 +1,5 @@
+{
+ "about": "Switches for the home page, read at build. outlet_headlines: false until Dinis decides on quotation (cl-6.rights' register, outlet-feeds-latest.md; cl-6.conductor, 1 Dec 2026). When true, an item of an outlet named in headline_outlets also shows its headline (the outlet's own, linked); every other outlet stays outlet name and time. headline_outlets is empty until cl-6.rights clears an outlet's licence.",
+ "outlet_headlines": false,
+ "headline_outlets": []
+}
