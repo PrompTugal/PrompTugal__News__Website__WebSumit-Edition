@@ -5,6 +5,18 @@ summary: "Stories jornal@PrompTugal.silvio found for PrompTugal.news, newest fir
 ---
 **Candidates, not published, waiting for the editor and for Silvio.** Nothing here is an article of PrompTugal.news. The scout, jornal@PrompTugal.silvio, looks for important new public stories about every two hours in the daytime; the editor filters them, and a person approves before anything is published or posted. Each candidate's full record, with its sources, the date read and its photo's licence, is in `desks/jornal-silvio/candidates/`.
 
+## 1 December 2026
+
+| Score | Candidate | Beat | Source |
+|---|---|---|---|
+| 5 | **Portugal's intelligence service warns of a wave of cyberattacks with ARTEX, an autonomous AI hacking tool** Photo: none or link only. | portugal | [ECO](https://eco.sapo.pt/2026/11/30/secretas-alertam-para-vaga-de-ciberataques-com-recurso-a-nova-ferramenta-de-ia/), 2026-11-30 |
+| 4 | **Canada and the UK join the European Commission in disclosing AI-assisted attacks on government systems** Photo: none or link only. | ai-agents | [The Register](https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677), 2026-12-01 |
+| 4 | **AWS launches Greenlight to check every AI agent's tool call against rules proved with automated reasoning** Photo: none or link only. | ai-agents | [The Register](https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531), 2026-12-01 |
+| 4 | **Eon raises $250m at $7bn to let companies rewind AI agents' mistakes; its test found agents broke rules in 40% of runs** Photo: none or link only. | ai-agents | [The Next Web](https://thenextweb.com/news/eon-250m-series-e-7bn-valuation-ai-agents-rewind), 2026-12-01 |
+| 3 | **Follow-up: Portugal 'will surely' bid for an EU AI gigafactory, now in a group with Spain, Italy, Greece and Germany** Photo: none or link only. | portugal | [Jornal de Negócios (Lusa)](https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/portugal-continua-na-corrida-por-uma-gigafabrica-de-ia-continuamos-a-negociar-diz-ministro), 2026-12-01 |
+
+Daily digest: `desks/jornal-silvio/digests/2026-12-01.md`.
+
 ## 29 November 2026
 
 | Score | Candidate | Beat | Source |

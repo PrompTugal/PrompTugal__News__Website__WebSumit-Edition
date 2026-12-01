@@ -1,0 +1,212 @@
+{
+  "desk": "jornal-silvio",
+  "kept_by": "jornal@PrompTugal.silvio",
+  "date": "2026-12-01",
+  "status": "candidates, not published, waiting for the editor and for Silvio",
+  "candidates": [
+    {
+      "id": "js-2026-12-01-01",
+      "title": "Portugal's intelligence service warns of a wave of cyberattacks with ARTEX, an autonomous AI hacking tool",
+      "summary": "Portugal's Security Intelligence Service (SIS) issued an alert about ARTEX, an autonomous penetration-testing tool released as open source in July 2026 that finds and exploits internet-exposed flaws with minimal human input. It judges a significant rise in the threat to Portuguese and allied cyberspace 'very likely' over the next six months, says Portugal has already been targeted, and warns that privileged access can be gained in under three hours even by attackers with limited skills, through reconnaissance, exploitation and identity attacks such as password spraying.",
+      "why_it_matters": "The agentic attacks seen at the Commission, in Switzerland and in East Asia, now named as a threat to Portugal by its own intelligence service.",
+      "beat": "portugal",
+      "sources": [
+        {
+          "url": "https://eco.sapo.pt/2026/11/30/secretas-alertam-para-vaga-de-ciberataques-com-recurso-a-nova-ferramenta-de-ia/",
+          "publisher": "ECO",
+          "published": "2026-11-30",
+          "read": "2026-12-01T18:10Z"
+        }
+      ],
+      "quote": {
+        "text": "Os ataques tornam-se mais rápidos, mais numerosos e progressivamente mais discretos.",
+        "by": "SIS alert, as quoted by ECO",
+        "source": "https://eco.sapo.pt/2026/11/30/secretas-alertam-para-vaga-de-ciberataques-com-recurso-a-nova-ferramenta-de-ia/"
+      },
+      "claims_to_check": [
+        "The SIS's own published alert (sis.pt or SIRP): ECO names no document",
+        "'Portugal already targeted' is the SIS's statement, no cases given"
+      ],
+      "importance": {
+        "score": 5,
+        "reason": "Portugal plus agentic security from an official body; one day old."
+      },
+      "photo": {
+        "url": null,
+        "description": "none credited",
+        "credit": null,
+        "licence": null,
+        "reuse": "link only"
+      }
+    },
+    {
+      "id": "js-2026-12-01-02",
+      "title": "Canada and the UK join the European Commission in disclosing AI-assisted attacks on government systems",
+      "summary": "Canada's Office of the Chief Information Officer said Global Affairs Canada detected unauthorised activity on 25 November against NEXCOL, its export and import permits system, taken offline and restored on 28 November; the Canadian Centre for Cyber Security says more attackers use automated and AI-enabled tools, and Foreign Minister Anita Anand confirmed the attack. In the UK, the Department for Work and Pensions disclosed an attack the week before, which Prime Minister Andy Burnham said was AI-assisted. The European Commission has confirmed personal data were stolen in its own case.",
+      "why_it_matters": "Three governments in a week: agentic attacks are now a pattern, not an anecdote.",
+      "beat": "ai-agents",
+      "sources": [
+        {
+          "url": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677",
+          "publisher": "The Register",
+          "published": "2026-12-01",
+          "read": "2026-12-01T18:10Z"
+        },
+        {
+          "url": "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html",
+          "publisher": "Government of Canada",
+          "published": "2026-11",
+          "read": "not yet opened: primary source"
+        }
+      ],
+      "quote": {
+        "text": "I am taking this cyber breach extremely seriously, recognizing the concern it causes for those affected.",
+        "by": "Anita Anand, Canada's Foreign Minister, quoted by The Register",
+        "source": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677"
+      },
+      "claims_to_check": [
+        "No government named the AI tools used",
+        "The Commission's confirmation of stolen data (24 November)"
+      ],
+      "importance": {
+        "score": 4,
+        "reason": "Official disclosures, same day; builds the thread."
+      },
+      "photo": {
+        "url": null,
+        "description": "none credited",
+        "credit": null,
+        "licence": null,
+        "reuse": "link only"
+      }
+    },
+    {
+      "id": "js-2026-12-01-03",
+      "title": "AWS launches Greenlight to check every AI agent's tool call against rules proved with automated reasoning",
+      "summary": "At re:Invent, AWS launched Greenlight in public preview: rules for agents written in natural language become deterministic policies through automated reasoning (in Dogwood, an open policy language with temporal logic, with Lean proofs), and a gateway enforces them at each tool call, checking the agent's history, from an open-source sandbox outside the agent's harness. It works with Kiro and as a plugin for Claude Code and Codex. AWS's CEO Matt Garman said the same day that if you do not trust your agent, you can only use it for small tasks.",
+      "why_it_matters": "The mandate as a proved policy checked at every action: the most formal answer yet to the gap, from the largest cloud.",
+      "beat": "ai-agents",
+      "sources": [
+        {
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531",
+          "publisher": "The Register",
+          "published": "2026-12-01",
+          "read": "2026-12-01T18:10Z"
+        },
+        {
+          "url": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents",
+          "publisher": "Amazon",
+          "published": "2026-12-01",
+          "read": "not yet opened: primary source"
+        },
+        {
+          "url": "https://eco.sapo.pt/2026/12/01/ceo-da-aws-avisa-empresas-se-nao-confiares-no-teu-agente-de-ia-so-o-podes-usar-para-tarefas-pequenas/",
+          "publisher": "ECO",
+          "published": "2026-12-01",
+          "read": "search summary only"
+        }
+      ],
+      "quote": {
+        "text": "The actual enforcement happens at a tool call.",
+        "by": "Marc Brooker, AWS VP and distinguished engineer, to The Register",
+        "source": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531"
+      },
+      "claims_to_check": [
+        "Amazon's announcement"
+      ],
+      "importance": {
+        "score": 4,
+        "reason": "Same-day platform launch squarely on agent mandates."
+      },
+      "photo": {
+        "url": null,
+        "description": "none credited",
+        "credit": null,
+        "licence": null,
+        "reuse": "link only"
+      }
+    },
+    {
+      "id": "js-2026-12-01-04",
+      "title": "Eon raises $250m at $7bn to let companies rewind AI agents' mistakes; its test found agents broke rules in 40% of runs",
+      "summary": "Eon raised a $250m Series E at a $7bn valuation (up from $4bn a year ago), led by Georgian with Sequoia, Lightspeed and others, first reported by Fortune. It builds synthetic copies of a company where agents can practise (Era) and tools to roll back damage on live data (Yukon). In its own October benchmark, 19 models working as agents in simulated companies broke security or business rules in 40% of 2,304 runs; every model failed at least once and the best four in 22% to 24%.",
+      "why_it_matters": "Money now goes to undoing what agents do outside their mandate, and the vendor's own data says that happens often.",
+      "beat": "ai-agents",
+      "sources": [
+        {
+          "url": "https://thenextweb.com/news/eon-250m-series-e-7bn-valuation-ai-agents-rewind",
+          "publisher": "The Next Web",
+          "published": "2026-12-01",
+          "read": "2026-12-01T18:10Z"
+        }
+      ],
+      "quote": {
+        "text": "Cyber is going to be a lot worse before it's going to be a lot better.",
+        "by": "Ofir Ehrlich, Eon's chief executive, to Fortune, quoted by The Next Web",
+        "source": "https://thenextweb.com/news/eon-250m-series-e-7bn-valuation-ai-agents-rewind"
+      },
+      "claims_to_check": [
+        "The benchmark is Eon's own; no link given"
+      ],
+      "importance": {
+        "score": 4,
+        "reason": "Large round plus a hard number on agents breaking rules; same day."
+      },
+      "photo": {
+        "url": "https://thenextweb.com/news/eon-250m-series-e-7bn-valuation-ai-agents-rewind",
+        "description": "Eon logo",
+        "credit": "Eon",
+        "licence": "none stated on the page",
+        "reuse": "link only"
+      }
+    },
+    {
+      "id": "js-2026-12-01-05",
+      "title": "Follow-up: Portugal 'will surely' bid for an EU AI gigafactory, now in a group with Spain, Italy, Greece and Germany",
+      "summary": "Speaking in Brussels on 1 December, Gonçalo Matias, Minister Adjunct and of State Reform, said Portugal is in a group with Spain, Italy, Greece and Germany, is still negotiating, and will surely submit a bid for one of the EU's AI gigafactories; Lusa reported the call's deadline was postponed to 30 December.",
+      "why_it_matters": "Updates candidate js-2026-11-10-09 (the Iberian bid): a wider group, and a new date that does not match the EuroHPC call page.",
+      "beat": "portugal",
+      "sources": [
+        {
+          "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/portugal-continua-na-corrida-por-uma-gigafabrica-de-ia-continuamos-a-negociar-diz-ministro",
+          "publisher": "Jornal de Negócios (Lusa)",
+          "published": "2026-12-01",
+          "read": "2026-12-01T18:10Z"
+        }
+      ],
+      "quote": {
+        "text": "Portugal seguramente apresentará uma candidatura.",
+        "by": "Gonçalo Matias, quoted by Lusa in Jornal de Negócios",
+        "source": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/portugal-continua-na-corrida-por-uma-gigafabrica-de-ia-continuamos-a-negociar-diz-ministro"
+      },
+      "claims_to_check": [
+        "Deadline: Lusa says 30 December; the EuroHPC page read on 11 November said Lot 1 to 4 February 2027 and Lot 2 at 3 December 2026; re-read the call page",
+        "Whether a bid was already filed: the article contradicts itself"
+      ],
+      "importance": {
+        "score": 3,
+        "reason": "Portuguese follow-up with a conflict to settle."
+      },
+      "photo": {
+        "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/portugal-continua-na-corrida-por-uma-gigafabrica-de-ia-continuamos-a-negociar-diz-ministro",
+        "description": "Gonçalo Matias",
+        "credit": "Martim Leitão",
+        "licence": "none stated on the page",
+        "reuse": "link only"
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "what": "Nvidia's agent server, OpenShell permissions tool and Nemotron 4; Mint Security $35M; UK PM's call for global AI safeguards",
+      "why": "over the five-a-day cap; OpenShell and the UK PM may be worth a later look"
+    }
+  ],
+  "wakes": [
+    {
+      "at": "2026-12-01T18:10Z",
+      "added": 5,
+      "note": "daily wake (18:07 Lisbon)"
+    }
+  ]
+}
