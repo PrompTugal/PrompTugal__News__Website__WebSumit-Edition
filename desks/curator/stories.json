@@ -1296,9 +1296,7 @@
   "S49",
   "S54"
  ],
- "READY": [
-  "S91"
- ],
+ "READY": [],
  "DRAFTED": {
   "S44": "drafted, awaiting review",
   "S47": "published as an update",
@@ -1486,13 +1484,7 @@
    "2026-11-07 11:55"
   ]
  },
- "ASSIGN": [
-  [
-   "S91",
-   "journalist-europe",
-   "an update note on S90 from two official pages (Spanish government 6 March 2026; European Commission 30 June 2025); neither says whether a bid went in; follow the note in the story's section"
-  ]
- ],
+ "ASSIGN": [],
  "LINK_OVERRIDES": {
   "https://transparencia.gov.pt/en/fundos-europeus/prr/beneficiarios-projetos/projeto/02/C05-i01.01/2022.PC645008882-00000055/": "https://transparencia.gov.pt/en/fundos-europeus/prr/beneficiarios-projetos/projeto/02/C05-i01.01/2022.PC6450%308882-00000055/"
  }

@@ -1,0 +1,105 @@
+{
+ "desk": "curator",
+ "agent": "curator@PrompTugal.vicky",
+ "run": "2026-12-01T07:50Z",
+ "for": "the researcher for the gaps; no assignment this run",
+ "covers": {
+  "vault": "41j3e9s9, pulled 1 Dec 2026 at 07:38 UTC: the researcher's 07:16 captures of The Stack (23 February 2026) and Fortune (18 March 2026) on reported outages at Amazon and the company's account of them.",
+  "inputs": "Five themes; PrompTugal test; standing answers 29, 95, 100, 101, 104 and 105. No hold on either site. decisions.md has nothing for the curator.",
+  "overlap_checked": "1 Dec 07:50: no published article or draft covers these reports; S91 (update note on S90) is with the reviewer."
+ },
+ "rules": "RULES-11NOV applies. The curator added no fact.",
+ "captures": [
+  {
+   "id": "v-thestack-aws-denies-ai-agent-outage",
+   "file": "vault 41j3e9s9, captures/2026-12-01-thestack-aws-denies-ai-agent-outage.md",
+   "source_url": "https://www.thestack.technology/aws-adds-safeguards-denies-ai-agent-caused-outage/",
+   "beat": "AI agents in real work",
+   "names": [
+    "AWS",
+    "Amazon",
+    "The Stack",
+    "Financial Times"
+   ],
+   "what_is_new": "The Stack (23 February 2026) relays an FT report, citing four Amazon employees, that an AI coding tool pushed code to production in a December incident, and AWS's denial (a user access control issue, not an AI autonomy issue; mandatory peer review for production access). The two accounts conflict.",
+   "is_story": false,
+   "group": "Held"
+  },
+  {
+   "id": "v-fortune-amazon-ai-coding-outages",
+   "file": "vault 41j3e9s9, captures/2026-12-01-fortune-amazon-ai-coding-outages.md",
+   "source_url": "https://fortune.com/2026/03/18/ai-coding-risks-amazon-agents-enterprise/",
+   "beat": "AI agents in real work",
+   "names": [
+    "Amazon",
+    "Fortune",
+    "CNBC",
+    "Financial Times"
+   ],
+   "what_is_new": "Fortune (18 March 2026): Amazon says only one incident involved AI and the cause was unrelated to AI; Fortune relays CNBC and FT reports of an internal document that first cited Gen-AI assisted changes (later deleted) and an anonymous engineer's remark. All second-hand; no post-mortem.",
+   "is_story": false,
+   "group": "Held"
+  }
+ ],
+ "groups": {
+  "Held": [
+   "v-thestack-aws-denies-ai-agent-outage",
+   "v-fortune-amazon-ai-coding-outages"
+  ]
+ },
+ "duplicates_and_noise": [
+  {
+   "item": "Reported Amazon outages and the dispute over the role of AI",
+   "verdict": "held",
+   "why": "Both captures are second-hand relays of FT and CNBC reporting built on anonymous employees and a deleted internal document; the company denies the AI link; neither the original reports nor the company's own statement is captured. Standing answer 29 asks for primary sources and for evidence that supports the story, and a story about a dispute needs the original claims and the denial at source to attribute correctly and avoid amplifying unverified allegations about a named company. It is also nine months old with no post-mortem. Revisit when the company's own statement and the original reports are captured."
+  }
+ ],
+ "published_check": {
+  "S91": "with the reviewer"
+ },
+ "desk_review": {
+  "summit": {
+   "no_assignment": true,
+   "reason": "Nothing new for this desk."
+  },
+  "europe": {
+   "no_assignment": true,
+   "reason": "Nothing new for this desk."
+  },
+  "portugal": {
+   "no_assignment": true,
+   "reason": "Nothing new for this desk."
+  },
+  "ai": {
+   "no_assignment": true,
+   "reason": "The Amazon incident reports are second-hand and contested; held for the original reports and the company's own statement."
+  },
+  "connections": {
+   "no_assignment": true,
+   "reason": "Nothing new for this desk."
+  }
+ },
+ "story_candidates": [],
+ "connections_priority": [],
+ "for_the_fact_checker": [],
+ "revisions": [],
+ "gaps_for_the_researcher": [
+  {
+   "desk": "ai",
+   "priority": 1,
+   "gap": "For the reported Amazon/AWS December 2025 incident: Amazon's or AWS's own public statement (its newsroom or blog), and the original FT and CNBC reports (public text only, no paywall bypass), so each claim can be attributed at source; any AWS post-incident summary.",
+   "reader_angle": "What is established about an incident where the company and the press disagree on the role of AI.",
+   "sources_wanted": "AWS or Amazon's own statements; the FT and CNBC articles where openly readable.",
+   "why_not_a_duplicate": "Only two second-hand relays exist."
+  },
+  {
+   "desk": "portugal",
+   "priority": 2,
+   "gap": "Whether a Portuguese or Iberian bid went to the 2026 EuroHPC call by 12 November; the Amalia resolution's (number 178/2026) official text; telerehabilitation numbers; a dated report of the Rows closing; other providers in the convention; UST's Lisbon activity; Cova da Beira's own account.",
+   "reader_angle": "What happened next to Portugal's AI plans and health stories.",
+   "sources_wanted": "EuroHPC; the governments; the gazette; the health service; press.",
+   "why_not_a_duplicate": "Only plans, a call and notes of intent exist."
+  }
+ ],
+ "urgent": "None"
+}
