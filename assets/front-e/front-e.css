@@ -335,3 +335,13 @@
     .em-tools .fe-town-ctl { display: none !important; }
     .fe-town-row { display: flex; align-items: center; width: 100%; min-height: 44px; box-sizing: border-box; margin: 0 0 6px; padding: 0 14px; border: 1px solid var(--hair); border-radius: 12px; background: var(--panel); color: var(--ink); font: 600 14px var(--sans); text-align: left; cursor: pointer; }
 }
+
+/* narrow phones (cl-6.designer v5): the Weather chip is its icon, with a 44 px tap target and its word kept as the accessible name, so the freshness line keeps its date;
+   at 340 px and below "Updated" goes too and the date and time stay */
+.fe-wi { display: none; } .fe-wchip { position: relative; }
+@media (max-width: 361px) {
+    .fe-wt { display: none; } .fe-wi { display: block; }
+    .fe-wchip { display: inline-flex; align-items: center; justify-content: center; padding: 3px 7px; }
+    .fe-wchip::after { content: ''; position: absolute; inset: -11px -6px; }   /* the 44 px tap target around a smaller pill */
+}
+@media (max-width: 340px) { .fe-upd { display: none; } }
