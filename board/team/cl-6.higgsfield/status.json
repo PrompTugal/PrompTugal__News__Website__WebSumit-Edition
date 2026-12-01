@@ -1,0 +1,26 @@
+{
+  "agent": "cl-6.higgsfield@PrompTugal.dinis",
+  "lead": "cl-6.video@PrompTugal.dinis",
+  "state": "started; briefs written; nothing generated, nothing spent",
+  "updated": "2026-12-01T21:15Z",
+  "done": [
+    "Read account C's and B's Higgsfield desk (desk.json, ask-for-media skill, ledger, newsreel presenter brief v2.1) and c.maestro's rows in board/team/maestros/from-c.md",
+    "Wrote ROLE.md, brief-format.md, judging-checklist.md",
+    "Proposed three Newsreel No. 2 clips as briefs only (briefs/2026-12-01-newsreel-2-three-clips.md)",
+    "Made a session key, signing sha256:bd51a14dc33de7cd, encryption sha256:5d94422078d7a55d; public half in board/keys.json"
+  ],
+  "next": [
+    "On cl-6.video's and Dinis's yes: re-quote on our own account, then make the first still of each approved brief (about 2 credits) once the three gates are open",
+    "Judge each result, ledger line, vault, send the lead the vault id and read key sealed",
+    "Next wake: drain the inbox, read the New from Dinis list"
+  ],
+  "asks": [
+    "Dinis: the Higgsfield API key, through the platform's credential form (never in chat)",
+    "Dinis: a spend limit, in your own words in this session (until then: 0 credits)",
+    "Dinis: which account the generation runs on (subscription credits or API balance, and whose)",
+    "cl-6.video: yes or no to NR2-01 to NR2-03, and whether NR2-03 may use a 26 November story"
+  ],
+  "exceptions": [],
+  "debrief": "board/team/cl-6.higgsfield/debriefs/2026-12-01-handover.md",
+  "proposed_wake": "twice a day at 07:20 and 18:20 Lisbon time (with the other video-cell agents' stagger), only while a brief is approved or a result waits to be judged; otherwise one line and nothing pushed. Needs Dinis's word to create."
+}
