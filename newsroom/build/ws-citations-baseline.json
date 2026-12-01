@@ -1,6 +1,6 @@
 {
  "about": "The ratchet of newsroom/build/features/ws-citations.mjs: each served file that cites a websummit.com attendee or session page, with how many times. The gate fails a file that is not here or that cites more. It only goes down: newsroom/tools/ws-baseline.mjs lowers it as the clean-up of cl-6.rights D16, D17 and D23 lands.",
- "measured_at": "2026-12-01T02:46Z",
+ "measured_at": "2026-12-01T03:04Z",
  "rule": "whole-host-1",
  "files": {
   "/api/v1/articles/ai-act-first-harmonised-standard.json": 1,
@@ -106,8 +106,6 @@
   "/places/lisbon/index.md": 2,
   "/places/meo-arena-and-fil/index.html": 2,
   "/places/meo-arena-and-fil/index.md": 2,
-  "/storm/charles/index.html": 5,
-  "/storm/charles/index.md": 5,
   "/summit/index.html": 2,
   "/summit/index.md": 2
  }

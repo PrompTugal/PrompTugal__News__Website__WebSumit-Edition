@@ -5,6 +5,7 @@
 // Published only after reviewer@PrompTugal.vicky has verified every line and Vicky has approved.
 import fs from 'node:fs'
 import path from 'node:path'
+import { WS_ADDR } from '../lib/ws-cite.mjs'
 export const order = 74
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
@@ -17,13 +18,19 @@ const SHOWN = 5   // designer@'s S2: the timeline shows its newest five, the res
 export function pages(ctx) {
     let D
     try { D = JSON.parse(fs.readFileSync(path.join(ctx.ROOT, 'desks/dev-vicky/storm/charles.json'), 'utf8')) } catch { return [] }
+    // D25 (Dinis's 11 Nov rule): a line whose only source is a Web Summit page is not served. The desk's data is left as it is; it is dropped here.
+    const ws = x => !!x && typeof x.src === 'string' && new RegExp(WS_ADDR.source, 'i').test(x.src)
+    if (ws(D.lead)) D.lead = null
+    const summitDropped = ws(D.summit)
+    D.attendees.from_authorities = D.attendees.from_authorities.filter(a => !ws(a))
+    D.timeline = D.timeline.filter(e => !ws(e))
     const out = []
     if (D.lead) out.push('::: storm-lead', `**${D.lead.headline}**`, '', D.lead.text, '', `*${D.lead.source_label} ${D.lead.source_note}* ${src(D.lead.src, 'Web Summit\'s statement')}`, ':::', '')
     out.push('::: storm-checked', `${D.ipma_read ? `IPMA's warnings were re-read at ${stamp(D.ipma_read)}; every other line carries the time it was read (the weather desk's last full check was ${stamp(D.desk_last_check)}).` : `Last checked by the weather desk at ${stamp(D.desk_last_check)}.`} Lisbon time is UTC in November. Everything below is what the official sources say, with the time we read each one; we make no forecast of our own and give no advice beyond the authorities'. Where we cite the press, it is labelled.`, ':::', '')
     out.push('## The official alerts', '')
     for (const a of D.alerts) out.push(`::: storm-alert ${a.level}`, `**${a.who}** · read ${stamp(a.read)} ·${src(a.src)}`, '', a.what, ':::', '')
     out.push("## Web Summit's Wednesday", '')
-    out.push('::: storm-alert summit', `**Web Summit** · read ${stamp(D.summit.read)} ·${src(D.summit.src)}`, '', D.summit.status, ':::', '')
+    if (!summitDropped) out.push('::: storm-alert summit', `**Web Summit** · read ${stamp(D.summit.read)} ·${src(D.summit.src)}`, '', D.summit.status, ':::', '')
     out.push('**Not announced, and not inferred:**', '', ...D.summit.open.map(t => `- ${t}`), '')
     out.push('## What attendees need to know', '', '**From the authorities:**', '')
     for (const a of D.attendees.from_authorities) out.push(`- ${a.text} (read ${stamp(a.read)};${src(a.src)})`)
