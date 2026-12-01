@@ -268,7 +268,7 @@ function fillE(page, ctx) {
             const R = FP && Array.isArray(FP.running) ? FP.running : [], chips = []
             for (const r of R.slice(0, 5)) {
                 const arts = (Array.isArray(r && r.articles) ? r.articles : []).map(sl => bySlug.get(sl)).filter(Boolean), nm = String((r && r.name) || '').trim().slice(0, 40)
-                if (nm && arts.length) chips.push(put(item('runchip'), { href: esc(arts[0].rel), name: esc(nm), cnt: arts.length > 1 ? many('runcnt', [{ n: String(arts.length) }]) : '' }))
+                if (nm && arts.length) chips.push(put(item('runchip'), { href: esc(arts[0].rel), name: esc(nm), ttl: arts.length > 1 ? many('runttl', [{ n: String(arts.length) }]) : '' }))
             }
             return chips.length ? many('running', [{ chips: chips.join('') }]) : ''
         })(),
@@ -289,8 +289,8 @@ function fillE(page, ctx) {
                 const when = `${day(g.t)} ${g.iso.slice(11, 16)} UTC`, base = { iso: g.iso, when, href: esc(g.url), outlet: esc(o) }
                 rows.push({ t: g.t, k: F.outlet_headlines && (F.headline_outlets || []).includes(o) ? 'louth' : 'lout', v: F.outlet_headlines && (F.headline_outlets || []).includes(o) ? { ...base, title: esc(g.title.slice(0, 140)) } : { ...base, more: g.urls.size > 1 ? many('lmore', [{ n: String(g.urls.size) }]) : '' } })
             }
-            const byTime = (x, y) => y.t - x.t, mine = rows.filter(r => r.k === 'lours').sort(byTime).slice(0, 3), others = rows.filter(r => r.k !== 'lours').sort(byTime).slice(0, 10 - mine.length)   // our newest three always, so outside news cannot push them out
-            const out = [...mine, ...others].sort(byTime).map(r => put(item(r.k), r.v)).join('')
+            const byTime = (x, y) => y.t - x.t, mine = rows.filter(r => r.k === 'lours').sort(byTime).slice(0, 3), others = rows.filter(r => r.k !== 'lours').sort(byTime).slice(0, 10 - mine.length)   // our newest three always, and first (cl-6.designer's v4: our own stories lead the stream)
+            const out = [...mine, ...others].map(r => put(item(r.k), r.v)).join('')
             return out ? many('latest', [{ rows: out }]) : ''
         })(),
         // "Events on <today> and <tomorrow>" (homepage review item 6; cl-6.rights' register home-events-row.md, 1 Dec 2026): pointers only (the title as the source has it, the date, the place, the

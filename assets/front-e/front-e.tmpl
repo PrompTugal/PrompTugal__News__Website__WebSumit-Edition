@@ -63,10 +63,10 @@
 <!-- item:signals --><ul class="fe-sig" aria-label="Signals">{{chips}}</ul>
 <!-- item:sigweather --><li class="fe-chip{{old}}"><a href="weather/index.html">Weather and warnings <small>read {{when}}</small></a></li>
 <!-- item:sigevents --><li class="fe-chip"><a href="https://events.promptugal.news/" target="_blank" rel="noopener">{{n}} events coming up <small>{{m}} on {{day}}</small></a></li>
-<!-- item:mytown --><section class="fe-town" hidden data-choose="Your town: choose" data-label="Your town" data-change="Change" data-clear="Forget my town" data-search="Search a town" data-none="No story of ours for this town yet." data-newest="Newest story" data-open="Open {name}" data-count="{n} local stories, {m} on the AI map" data-note="Kept only in this browser. It is not sent anywhere." aria-label="Your town"><script type="application/json" class="fe-town-data">{{json}}</script><div class="fe-town-body"></div></section>
+<!-- item:mytown --><section class="fe-town" hidden data-choose="Your town: choose" data-label="Your town" data-change="Change" data-clear="Forget my town" data-search="Search a town" data-none="No signed story of ours for this town yet." data-newest="Newest story" data-open="Open {name}" data-count="{n} local AI stories, sourced; {m} on the AI map" data-note="Kept only in this browser. It is not sent anywhere." aria-label="Your town"><script type="application/json" class="fe-town-data">{{json}}</script><div class="fe-town-body"></div></section>
 <!-- item:running --><ul class="fe-sig fe-run" aria-label="Running stories">{{chips}}</ul>
-<!-- item:runcnt --> <small>{{n}}</small>
-<!-- item:runchip --><li class="fe-chip"><a href="{{href}}">{{name}}{{cnt}}</a></li>
+<!-- item:runttl --> title="Opens the newest of {{n}} pieces"
+<!-- item:runchip --><li class="fe-chip"><a href="{{href}}"{{ttl}}>{{name}}</a></li>
 <!-- item:latest --><section class="fe-w fe-lt" aria-label="Latest"><h2 class="fe-h">Latest</h2><ol class="fe-lts">{{rows}}</ol></section>
 <!-- item:lours --><li class="fe-lr"><time class="fe-dt" datetime="{{iso}}">{{when}}</time> <a href="{{href}}">{{title}}</a> <b class="fe-ours">ours</b></li>
 <!-- item:lout --><li class="fe-lr fe-lo">News from <a href="{{href}}" target="_blank" rel="noopener">{{outlet}}</a> <time class="fe-dt" datetime="{{iso}}">{{when}}</time>{{more}}</li>
