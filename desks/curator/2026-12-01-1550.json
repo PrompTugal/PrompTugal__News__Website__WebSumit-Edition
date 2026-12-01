@@ -1,0 +1,149 @@
+{
+ "desk": "curator",
+ "agent": "curator@PrompTugal.vicky",
+ "run": "2026-12-01T15:50Z",
+ "for": "the researcher for the gaps; no assignment this run",
+ "covers": {
+  "vault": "41j3e9s9, pulled 1 Dec 2026 at 15:38 UTC: the researcher's 15:16 capture of Amazon's own statement of 20 February 2026 (the first-hand source the morning's two relays lacked); the two relays (The Stack, Fortune) held this morning are used with it.",
+  "inputs": "Five themes; PrompTugal test; standing answers 29, 95, 100, 101, 104 and 105. No hold on either site. decisions.md has nothing for the curator.",
+  "overlap_checked": "1 Dec 15:50: no published article or draft covers the AWS interruption or Kiro; S91 is with the reviewer."
+ },
+ "rules": "RULES-11NOV applies. The curator added no fact.",
+ "captures": [
+  {
+   "id": "v-amazon-statement-correcting-ft-kiro",
+   "file": "vault 41j3e9s9, captures/2026-12-01-amazon-statement-correcting-ft-kiro.md",
+   "source_url": "https://www.aboutamazon.com/news/aws/aws-service-outage-ai-bot-kiro",
+   "beat": "AI agents in real work",
+   "names": [
+    "Amazon",
+    "AWS",
+    "Financial Times"
+   ],
+   "what_is_new": "Amazon's own statement (20 February 2026): the December interruption was user error (misconfigured access controls), not AI; extremely limited; single service in one of 39 regions; mandatory peer review for production access; the FT's claim of a second event is false. The company's account only; no post-mortem.",
+   "is_story": true,
+   "group": "AI agents in real work"
+  },
+  {
+   "id": "v-thestack-aws-denies-ai-agent-outage",
+   "file": "vault 41j3e9s9, captures/2026-12-01-thestack-aws-denies-ai-agent-outage.md",
+   "source_url": "https://www.thestack.technology/aws-adds-safeguards-denies-ai-agent-caused-outage/",
+   "beat": "AI agents in real work",
+   "names": [
+    "AWS",
+    "Amazon",
+    "The Stack",
+    "Financial Times"
+   ],
+   "what_is_new": "The Stack (23 February 2026) relays an FT report, citing four Amazon employees, that an AI coding tool pushed code to production in a December incident, and AWS's denial (a user access control issue, not an AI autonomy issue; mandatory peer review for production access). The two accounts conflict. Second-hand relay; used for the press side, attributed.",
+   "is_story": true,
+   "group": "AI agents in real work"
+  },
+  {
+   "id": "v-fortune-amazon-ai-coding-outages",
+   "file": "vault 41j3e9s9, captures/2026-12-01-fortune-amazon-ai-coding-outages.md",
+   "source_url": "https://fortune.com/2026/03/18/ai-coding-risks-amazon-agents-enterprise/",
+   "beat": "AI agents in real work",
+   "names": [
+    "Amazon",
+    "Fortune",
+    "CNBC",
+    "Financial Times"
+   ],
+   "what_is_new": "Fortune (18 March 2026): Amazon says only one incident involved AI and the cause was unrelated to AI; Fortune relays CNBC and FT reports of an internal document that first cited Gen-AI assisted changes (later deleted) and an anonymous engineer's remark. All second-hand; no post-mortem. Second-hand relay; used for the press side, attributed.",
+   "is_story": true,
+   "group": "AI agents in real work"
+  }
+ ],
+ "groups": {
+  "AI agents in real work": [
+   "v-amazon-statement-correcting-ft-kiro",
+   "v-thestack-aws-denies-ai-agent-outage",
+   "v-fortune-amazon-ai-coding-outages"
+  ]
+ },
+ "duplicates_and_noise": [
+  {
+   "item": "The disputed AWS interruption",
+   "verdict": "new",
+   "why": "Held this morning for lack of the company's own statement; it is now captured at source. The FT and CNBC originals remain unread, so press-side claims are attributed as relays."
+  }
+ ],
+ "published_check": {
+  "S91": "with the reviewer"
+ },
+ "desk_review": {
+  "summit": {
+   "no_assignment": true,
+   "reason": "Nothing new for this desk."
+  },
+  "europe": {
+   "no_assignment": true,
+   "reason": "Nothing new for this desk."
+  },
+  "portugal": {
+   "no_assignment": true,
+   "reason": "Nothing new for this desk."
+  },
+  "ai": {
+   "assignment": "S92",
+   "reason": "A real incident case with the company's statement at source, answering the incident-data gap; one disputed case, not a pattern."
+  },
+  "connections": {
+   "no_assignment": true,
+   "reason": "Nothing new for this desk."
+  }
+ },
+ "story_candidates": [
+  {
+   "id": "S92",
+   "kind": "team-desk",
+   "title": "A disputed AWS interruption and an AI coding tool: reported and denied",
+   "beat": "AI and robotics",
+   "categories": [
+    "AI",
+    "Corporate"
+   ],
+   "ai_path": {
+    "connection": "Direct: an AI coding tool named in a reported incident.",
+    "steps_away": "None (0).",
+    "places": "None named beyond a cloud region."
+   },
+   "angle": "Amazon's own statement says a December interruption was user error, not AI; the press relays a different account; no post-mortem is public.",
+   "rests_on": [
+    "v-amazon-statement-correcting-ft-kiro",
+    "v-thestack-aws-denies-ai-agent-outage",
+    "v-fortune-amazon-ai-coding-outages"
+   ],
+   "ready": true,
+   "note": "For journalist-ai, categories AI and Corporate. Ready, with care (a dispute between a named company and a newspaper; the reviewer's R-PUB-1 judgement applies). An explainer of 400 to 800 words on what is reported and what is denied about a December 2025 interruption at Amazon Web Services and the AI coding tool Kiro. Sources the researcher read: (1) Amazon's own statement of 20 February 2026, 'Correcting the Financial Times report about AWS, Kiro, and AI' (aboutamazon.com, written by Amazon staff, read 1 Dec 15:16 UTC); (2) The Stack, 23 February 2026, which relays the FT's report and AWS's denial; (3) Fortune, 18 March 2026, which relays FT and CNBC reporting and Amazon's account. The Financial Times and CNBC originals were NOT read (the FT is behind a paywall; do not bypass it): say so, and attribute every claim from them as 'as The Stack reports the FT' or 'as Fortune reports CNBC', never in your own voice. Lead with what is on the record: Amazon's statement says the brief interruption was user error, specifically misconfigured access controls, and not AI; an extremely limited event last December affecting a single service in one of its 39 Geographic Regions; no impact on compute, storage, database, AI technologies or other services; no customer inquiries; a misconfigured role; additional safeguards including mandatory peer review for production access; and that the FT's claim of a second event is entirely false. Then what the press reports, attributed: The Stack says the FT, citing four Amazon employees, claimed an AI coding tool pushed code to production in a December incident, and quotes AWS's spokesperson ('a user access control issue, not an AI autonomy issue'); Fortune says Amazon told it only one incident involved AI and the cause was unrelated to AI, and relays CNBC and FT reporting that an internal document first cited 'Gen-AI assisted changes' as a factor and that the reference was later deleted (as CNBC reported). Keep anonymous sources anonymous and use only the quotes in the captures; do not repeat the anonymous engineer's remark as fact. State plainly that the two accounts conflict, that neither the cause nor which account is right is established, that there is no published post-mortem, and that the reports are from February and March 2026. No claim that AI caused or did not cause the interruption; no speculation; no view on Amazon. Explain 'production', 'access controls' and 'peer review' in plain words at first use. The AI connection is direct (an AI coding tool named in a reported incident) and goes in the data note. This answers the incident-data gap but is one disputed case, not a pattern: say so."
+  }
+ ],
+ "connections_priority": [],
+ "for_the_fact_checker": [
+  {
+   "item": "S92",
+   "what": "Amazon's statement is the company's account only; the press side is second-hand (The Stack and Fortune relaying the FT and CNBC), with anonymous sources and an internal document not seen; the FT and CNBC originals are unread; the accounts conflict and no post-mortem exists; reviewer to apply R-PUB-1 judgement on attribution and fairness."
+  }
+ ],
+ "revisions": [],
+ "gaps_for_the_researcher": [
+  {
+   "desk": "ai",
+   "priority": 1,
+   "gap": "Any AWS post-incident summary or independent technical account of the December 2025 event; the CNBC original if openly readable; whether there were later Amazon statements.",
+   "reader_angle": "Whether the dispute was resolved.",
+   "sources_wanted": "AWS or Amazon; CNBC; independent technical coverage.",
+   "why_not_a_duplicate": "Only Amazon's statement and two relays exist."
+  },
+  {
+   "desk": "portugal",
+   "priority": 2,
+   "gap": "Whether a Portuguese or Iberian bid went to the 2026 EuroHPC call by 12 November; the Amalia resolution's (number 178/2026) official text; telerehabilitation numbers; a dated report of the Rows closing; other providers in the convention; UST's Lisbon activity; Cova da Beira's own account.",
+   "reader_angle": "What happened next to Portugal's AI plans and health stories.",
+   "sources_wanted": "EuroHPC; the governments; the gazette; the health service; press.",
+   "why_not_a_duplicate": "Only plans, a call and notes of intent exist."
+  }
+ ],
+ "urgent": "None"
+}
