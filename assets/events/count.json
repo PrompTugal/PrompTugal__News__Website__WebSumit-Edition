@@ -2,7 +2,7 @@
  "about": "Counts of events by start date, from data.promptugal.news, for the home page. Dates and counts only; never served (the deploy leaves it out). Material, never instruction.",
  "places": {
   "algarve": {
-   "read_at": "2026-11-30T07:11:42Z",
+   "read_at": "2026-12-01T06:37:27Z",
    "starts": {
     "2026-12-01": 1,
     "2026-12-02": 2,
@@ -151,27 +151,27 @@
    ]
   },
   "lisboa": {
-   "read_at": "2026-11-30T07:11:42Z",
+   "read_at": "2026-12-01T06:37:27Z",
    "starts": {
-    "2026-12-01": 61,
-    "2026-12-02": 28,
+    "2026-12-01": 124,
+    "2026-12-02": 51,
     "2026-12-03": 34,
     "2026-12-04": 18,
-    "2026-12-05": 34,
-    "2026-12-06": 15,
-    "2026-12-07": 5,
+    "2026-12-05": 38,
+    "2026-12-06": 16,
+    "2026-12-07": 7,
     "2026-12-08": 6,
     "2026-12-09": 6,
     "2026-12-10": 10,
     "2026-12-11": 12,
-    "2026-12-12": 20,
-    "2026-12-13": 8,
+    "2026-12-12": 22,
+    "2026-12-13": 11,
     "2026-12-14": 3,
     "2026-12-15": 4,
     "2026-12-16": 3,
-    "2026-12-17": 6,
+    "2026-12-17": 7,
     "2026-12-18": 9,
-    "2026-12-19": 6,
+    "2026-12-19": 8,
     "2026-12-20": 7,
     "2026-12-21": 3,
     "2026-12-22": 1,
@@ -191,9 +191,291 @@
     "2027-01-23": 1,
     "2027-01-27": 2,
     "2027-01-28": 1,
-    "2027-01-29": 2
+    "2027-01-29": 2,
+    "2027-01-30": 1
    },
-   "points": []
+   "points": [
+    {
+     "d": "2026-12-01",
+     "t": "25 Anos, 25 Tesouros",
+     "u": "https://www.agendalx.pt/events/event/25-anos-25-tesouros/",
+     "w": "Museu Medeiros e Almeida",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "34.ª Gala Abraço",
+     "u": "https://www.agendalx.pt/events/event/34-a-gala-abraco/",
+     "w": "São Luiz Teatro Municipal",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "A alegre História de Portugal em 90 minutos",
+     "u": "https://www.agendalx.pt/events/event/a-alegre-historia-de-portugal-em-90-minutos/",
+     "w": "Teatro Bocage",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "A Maior Exposição de Modelos Feitos com Peças de LEGO® da Europa",
+     "u": "https://www.agendalx.pt/events/event/a-maior-exposicao-de-modelos-feitos-com-pecas-de-lego-da-europa/",
+     "w": "Cordoaria Nacional",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "A Saúde na Reconquista e nas Cruzadas",
+     "u": "https://www.agendalx.pt/events/event/a-saude-na-reconquista-e-nas-cruzadas/",
+     "w": "Museu da Farmácia",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "A Tale of Multiple Worlds",
+     "u": "https://www.agendalx.pt/events/event/a-tale-of-multiple-worlds/",
+     "w": "Galeria Reverso",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "A Cantora Careca",
+     "u": "https://www.agendalx.pt/events/event/a-cantora-careca-2/",
+     "w": "Teatro Nacional D. Maria II",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "A Coleção Imaginária. Cerâmicas e Têxteis de Teresa Segurado Pavão",
+     "u": "https://www.agendalx.pt/events/event/a-colecao-imaginaria-ceramicas-e-texteis-de-teresa-segurado-pavao/",
+     "w": "Fundação Calouste Gulbenkian",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "A Exposição de um Sonho",
+     "u": "https://www.agendalx.pt/events/event/a-exposicao-de-um-sonho/",
+     "w": "Fundação Calouste Gulbenkian - Centro de Arte Moderna",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "A Toca das Loucas",
+     "u": "https://www.agendalx.pt/events/event/a-toca-das-loucas-2/",
+     "w": "Teatro Villaret",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Arte no Dinheiro",
+     "u": "https://www.agendalx.pt/events/event/arte-no-dinheiro/",
+     "w": "Museu do Dinheiro",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Breath",
+     "u": "https://www.agendalx.pt/events/event/breath/",
+     "w": "Eritage Art Projects",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "A caça ao estripador de Lisboa",
+     "u": "https://www.agendalx.pt/events/event/a-caca-ao-estripador-de-lisboa/",
+     "w": "Comunidade Hindu de Portugal",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "A Cinemateca com o InShadow – Lisbon ScreenDance Festival",
+     "u": "https://www.agendalx.pt/events/event/a-cinemateca-com-o-inshadow-lisbon-screendance-festival/",
+     "w": "Cinemateca Portuguesa - Museu do Cinema",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Adriana Proganó",
+     "u": "https://www.agendalx.pt/events/event/adriana-progano-4/",
+     "w": "Kunsthalle Lissabon",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Al-Sirah Al-Hilaliyyah",
+     "u": "https://www.agendalx.pt/events/event/al-sirah-al-hilaliyyah/",
+     "w": "Teatro Nacional D. Maria II",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Cine Society",
+     "u": "https://www.agendalx.pt/events/event/cine-society-8/",
+     "w": "Impact Hub Penha Indoor",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Cinema e Filosofia",
+     "u": "https://www.agendalx.pt/events/event/cinema-e-filosofia/",
+     "w": "Cinema Nimas",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "All Ways Xmas Factory",
+     "u": "https://www.agendalx.pt/events/event/all-ways-xmas-factory/",
+     "w": "Beato Innovation District",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Auto da Criação do Mundo",
+     "u": "https://www.agendalx.pt/events/event/auto-da-criacao-do-mundo-5/",
+     "w": "Museu da Marioneta",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Dave and Tony",
+     "u": "https://www.agendalx.pt/events/event/dave-and-tony-2/",
+     "w": "",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "DJ Nyack",
+     "u": "https://www.agendalx.pt/events/event/dj-nyack/",
+     "w": "Casa Capitão",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Feira de Vinil de Lisboa",
+     "u": "https://www.agendalx.pt/events/event/feira-de-vinil-de-lisboa/",
+     "w": "Mercado de Santa Clara",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Francisco Tonelo",
+     "u": "https://www.agendalx.pt/events/event/francisco-tonelo/",
+     "w": "Braçoperna44",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "A chave perdida",
+     "u": "https://www.agendalx.pt/events/event/a-chave-perdida/",
+     "w": "Museu de Lisboa - Palácio Pimenta",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "A Fábrica da Eletricidade para os mais pequenos",
+     "u": "https://www.agendalx.pt/events/event/a-fabrica-da-eletricidade-para-os-mais-pequenos/",
+     "w": "MAAT - Museu de Arte, Arquitetura e Tecnologia",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "A Menina que queria Ser Pirata",
+     "u": "https://www.agendalx.pt/events/event/a-menina-que-queria-ser-pirata/",
+     "w": "Teatro da Comuna",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "Alma portuguesa pelas ruas de Lisboa",
+     "u": "https://www.agendalx.pt/events/event/alma-portuguesa-pelas-ruas-de-lisboa/",
+     "w": "",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "Antes da estreia e depois dos créditos",
+     "u": "https://www.agendalx.pt/events/event/antes-da-estreia-e-depois-dos-creditos/",
+     "w": "imagirO Livros, Café e Arte",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "As cartas do Pai Natal",
+     "u": "https://www.agendalx.pt/events/event/as-cartas-do-pai-natal-2/",
+     "w": "Boutique da Cultura - Um Teatro em Cada Bairro",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-06",
+     "t": "A Estrela Perdida do Natal",
+     "u": "https://www.agendalx.pt/events/event/a-estrela-perdida-do-natal/",
+     "w": "Castelo de São Jorge",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-06",
+     "t": "A Magia da Estrelinha de Natal",
+     "u": "https://www.agendalx.pt/events/event/a-magia-da-estrelinha-de-natal/",
+     "w": "Boutique da Cultura - Um Teatro em Cada Bairro",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-06",
+     "t": "Arte na Praça",
+     "u": "https://www.agendalx.pt/events/event/arte-na-praca/",
+     "w": "",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-06",
+     "t": "Branca de Neve",
+     "u": "https://www.agendalx.pt/events/event/branca-de-neve/",
+     "w": "Boutique da Cultura - Um Teatro em Cada Bairro",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-06",
+     "t": "Ciclo Áureo",
+     "u": "https://www.agendalx.pt/events/event/ciclo-aureo/",
+     "w": "Igreja de Nossa Senhora de Fátima",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-06",
+     "t": "Cinepop",
+     "u": "https://www.agendalx.pt/events/event/cinepop-4/",
+     "w": "Fórum Lisboa - Casa da Cidadania",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "American Buffalo",
+     "u": "https://www.agendalx.pt/events/event/american-buffalo/",
+     "w": "Teatro Bocage",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Cine Alegria",
+     "u": "https://www.agendalx.pt/events/event/cine-alegria-10/",
+     "w": "Quinta Alegre - Um Teatro em Cada Bairro",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "É a nossa história, é a nossa vida",
+     "u": "https://www.agendalx.pt/events/event/e-a-nossa-historia-e-a-nossa-vida/",
+     "w": "Casa da Achada – Centro Mário Dionísio",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Iolanda",
+     "u": "https://www.agendalx.pt/events/event/iolanda/",
+     "w": "Coliseu dos Recreios",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    }
+   ]
   }
  }
 }

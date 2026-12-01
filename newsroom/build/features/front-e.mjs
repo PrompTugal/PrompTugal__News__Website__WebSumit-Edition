@@ -298,7 +298,8 @@ function fillE(page, ctx) {
         events: (() => {
             try {
                 const E = JSON.parse(fs.readFileSync(path.join(ctx.ROOT, 'assets/events/count.json'), 'utf8')), P = Object.values(E.places || {}).filter(p => p.read_at && Date.now() - Date.parse(p.read_at) < 48 * 36e5)
-                const d0 = dayOf(ctx.TODAY), d1 = plusDays(ctx.TODAY, 1), shown = P.flatMap(p => p.points || []).filter(x => (x.d === d0 || x.d === d1) && /^https:\/\//.test(x.u || '')).sort((a, b) => a.d.localeCompare(b.d) || a.t.localeCompare(b.t)).slice(0, 2)
+                const d0 = dayOf(ctx.TODAY), d1 = plusDays(ctx.TODAY, 1), per = P.map(p => (p.points || []).filter(x => (x.d === d0 || x.d === d1) && /^https:\/\//.test(x.u || '')).sort((a, b) => a.d.localeCompare(b.d) || a.t.localeCompare(b.t)))
+                const shown = []; for (let i = 0; shown.length < 2 && per.some(l => i < l.length); i++) for (const l of per) if (l[i] && shown.length < 2) shown.push(l[i])   // one from each place in turn, so a big city does not crowd out the rest
                 if (!shown.length) return ''
                 const total = P.flatMap(p => Object.entries(p.starts || {})).filter(([d]) => d >= d0).reduce((a, [, c]) => a + c, 0), dd = d => new Date(d + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' })
                 const rows = shown.map(x => put(item('evrow'), { iso: x.d, when: dd(x.d), href: esc(x.u), title: esc(x.t), place: esc(x.w || ''), org: x.o ? many('evorg', [{ name: esc(x.o) }]) : '' })).join('')
