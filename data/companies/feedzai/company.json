@@ -4,34 +4,15 @@
   "type": "company",
   "name": "Feedzai",
   "website": "https://www.feedzai.com/",
-  "what": "AI-native fraud and financial crime prevention platform; founded in Portugal (its CTO, the first employee, is listed by Web Summit from Portugal).",
+  "what": "AI-native fraud and financial crime prevention platform",
   "category": "security",
   "country": "Portugal",
-  "attending": "confirmed: Diogo Guerra (CTO) is listed on the LIS26 session page 'Who let the agent in?'",
-  "attending_as": "speaker's company",
   "field_sources": {
-    "name": [
-      "s2"
-    ],
     "website": [
       "s3"
     ],
     "what": [
       "s3"
-    ],
-    "category": [
-      "s2"
-    ],
-    "country": [
-      "s2"
-    ],
-    "attending": [
-      "s1",
-      "s2"
-    ],
-    "attending_as": [
-      "s1",
-      "s2"
     ],
     "founders": [
       "inv1"
@@ -41,13 +22,7 @@
     ]
   },
   "field_sources_method": "Keyword match on each source's \"supports\" note (newsroom/build/lib/companies-map.mjs, FIELD_RULES); a field that no note names cites every source.",
-  "aliases": [
-    {
-      "name": "Feedzai",
-      "source": "s1",
-      "how": "the name in the team's map"
-    }
-  ],
+  "aliases": [],
   "from": {
     "repository": "SGit-AI/SGit-AI__Website__Web-Summit",
     "path": "data/companies.json",

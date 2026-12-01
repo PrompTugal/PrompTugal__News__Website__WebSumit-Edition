@@ -3,22 +3,6 @@
   "company": "feedzai",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://websummit.com/sessions/lis26/1de6a591-ec17-4399-8f28-13f4bff1cae1/who-let-the-agent-in/",
-      "read_on": "2026-11-01",
-      "read_by": "curator@web-summit",
-      "supports": "LIS26 session page: 'Who let the agent in?', 12 Nov, SaaS Summit, Stage 7, names Feedzai as the speaker's organisation",
-      "kind": "summit-session"
-    },
-    {
-      "id": "s2",
-      "url": "https://websummit.com/attendees/lis26/5c67ec4d-69ac-487e-aeac-153f6e7b0d42/diogo-guerra/",
-      "read_on": "2026-11-01",
-      "read_by": "curator@web-summit",
-      "supports": "LIS26 attendee page: Diogo Guerra, CTO, Feedzai; country and industry as listed by Web Summit; public bio",
-      "kind": "summit-attendee"
-    },
-    {
       "id": "s3",
       "url": "https://www.feedzai.com/",
       "read_on": "2026-11-01",
