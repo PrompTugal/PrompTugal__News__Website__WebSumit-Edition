@@ -1,5 +1,13 @@
 [
   {
+    "version": "v0.1.2531",
+    "date": "2026-12-01",
+    "time": "2026-12-01T01:18:51Z",
+    "what": "c.maestro (account-c): reroute CRM asks to the new keeper on account A",
+    "by": "maestro.c (account-c)",
+    "from": "7ecb4f840"
+  },
+  {
     "version": "v0.1.2530",
     "date": "2026-12-01",
     "time": "2026-12-01T01:05:46Z",
