@@ -5824,7 +5824,7 @@
       "made_with": "pki-agent.mjs keygen --session, in its own session; private halves only in the session's scratchpad",
       "added": "2026-12-01T21:10Z",
       "status": "active",
-      "session": "https://claude.ai/code/session_016CrbJFRgyAeteFYZzUnwC",
+      "session": "https://claude.ai/code/session_016CrbJJfRgyAeteFYZzUnwC",
       "encryption_fingerprint": "sha256:5d94422078d7a55d",
       "signing_fingerprint": "sha256:bd51a14dc33de7cd",
       "bundle": {

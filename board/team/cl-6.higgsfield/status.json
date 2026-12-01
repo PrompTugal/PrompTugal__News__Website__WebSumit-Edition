@@ -3,7 +3,7 @@
   "focus": "The Higgsfield desk: briefs, judges and (once Dinis opens the gates) generates the newsreel's AI clips and stills; lead cl-6.video",
   "lead": "cl-6.video@PrompTugal.dinis",
   "state": "started; briefs written; nothing generated, nothing spent",
-  "updated": "2026-12-01T21:15Z",
+  "updated": "2026-12-01T21:30Z",
   "done": [
     "Read account C's and B's Higgsfield desk (desk.json, ask-for-media skill, ledger, newsreel presenter brief v2.1) and c.maestro's rows in board/team/maestros/from-c.md",
     "Wrote ROLE.md, brief-format.md, judging-checklist.md",
@@ -21,7 +21,10 @@
     "Dinis: which account the generation runs on (subscription credits or API balance, and whose)",
     "cl-6.video: yes or no to NR2-01 to NR2-03, and whether NR2-03 may use a 26 November story"
   ],
-  "exceptions": [],
+  "exceptions": [
+    "2026-12-01T21:30Z | installed openssh-client and ran git fetch --unshallow in my own clone | CLAUDE.md 'No agent blocked' (reversible, own area) | the gate could not run without them",
+    "2026-12-01T21:30Z | my writes are in board/team/cl-6.higgsfield/, but cl-6.abp narrowed my grant to higgsfield/** (c5cf92f) | ABP R6 | asked abp@ to align it"
+  ],
   "debrief": "board/team/cl-6.higgsfield/debriefs/2026-12-01-handover.md",
   "wakes": [],
   "proposed_wake": "twice a day at 07:20 and 18:20 Lisbon time (with the other video-cell agents' stagger), only while a brief is approved or a result waits to be judged; otherwise one line and nothing pushed. Needs Dinis's word to create."
