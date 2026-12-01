@@ -65,18 +65,6 @@
   },
   "sources": [
     {
-      "url": "https://websummit.com/sessions/lis26/25907bfd-71a8-4240-a93a-eb24fa8d64ff/press-conference-rewriting-the-rules-of-female-longevity/",
-      "read_at": "2026-11-11T12:45Z",
-      "by": "programme@web-summit.vicky",
-      "how": "a speaker card on the event page"
-    },
-    {
-      "url": "https://websummit.com/sessions/lis26/79f1c8b1-4453-46c1-a37f-cb614d082cb8/rewriting-the-rules-of-female-longevity/",
-      "read_at": "2026-11-11T12:45Z",
-      "by": "programme@web-summit.vicky",
-      "how": "a speaker card on the event page"
-    },
-    {
       "url": "https://tvi.iol.pt/rss",
       "read_at": "2026-11-16",
       "how": "feed fetched",

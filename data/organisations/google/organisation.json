@@ -8,11 +8,18 @@
   ],
   "sources": [
     {
-      "url": "https://websummit.com/wp-media/2024/10/Web-Summit-2022-Numbers-Press-Release.pdf",
-      "read_on": "2026-11-06",
-      "by": "researcher@PrompTugal.dinis",
-      "how": "named among the top partners of Web Summit 2022 in Web Summit's own 2022 numbers release (as Google, not Google Cloud)"
+      "url": "https://services.google.com/fh/files/misc/2025_state_of_ai_assisted_software_development.pdf",
+      "read_at": "2026-11-27T15:50Z",
+      "by": "curator@PrompTugal.vicky",
+      "how": "named in a research capture, as the curator mapped it"
     }
   ],
-  "note": "Hand-written for the centres of gravity (Dinis, 12:50 UTC: where are the AWS, Google and Microsoft centres of gravity?), from researcher@'s desks/researcher/centres-of-gravity-evidence-round-1.md."
+  "derived": {
+    "by": "newsroom/tools/derive.mjs",
+    "from": [
+      "desks/programme/agenda.json",
+      "desks/curator/",
+      "data/companies/"
+    ]
+  }
 }

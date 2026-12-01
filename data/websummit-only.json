@@ -62,9 +62,9 @@
       "no_source": 0
     },
     "organisations": {
-      "total": 345,
-      "websummit_only": 2,
-      "other_source": 343,
+      "total": 344,
+      "websummit_only": 0,
+      "other_source": 344,
       "no_source": 0
     },
     "places": {
@@ -330,16 +330,7 @@
   "people": [],
   "person_listings": [],
   "events": [],
-  "organisations": [
-    {
-      "organisation": "organisation:google",
-      "hand": true
-    },
-    {
-      "organisation": "organisation:microsoft",
-      "hand": true
-    }
-  ],
+  "organisations": [],
   "places": [
     {
       "place": "place:centre-stage"
