@@ -7,10 +7,14 @@
     "by": "cl-6.correspondent@PrompTugal.dinis",
     "why": "Dinis's rule of 11 Nov 2026 as applied by cl-6.rights (D19, the addendum in register/websummit-citations-ruling.md in PrompTugal__Agent__Rights): facts that rest only on websummit.com come off, and this file must not feed any served page, JSON, twin, graph or search entry.",
     "removed": "the session table, the speakers, the programme and the founders (the 'items', 'brazil_sessions_without_named_speakers' and 'unconfirmed_note' content); the counts that described them",
-    "kept": "the source URLs and their read dates, as pointers only ('pointers', 'not_reached'); the method text",
-    "rebuild": "from other public sources (Serpro, Invest Rio, Sebrae, Startups.com.br, the speakers' own pages), to be done under a new file; the old text stays in git history"
+    "kept": "the session ids and their read dates, as pointers only ('pointers', 'not_reached'); the method text. D22 (Addendum 4, cl-6.rights, 30 Nov 2026): ids only, no title, slug or organisation",
+    "rebuild": "from other public sources (Serpro, Invest Rio, Sebrae, Startups.com.br, the speakers' own pages), to be done under a new file; the old text stays in git history",
+    "d22": {
+      "at": "2026-12-01T02:50Z",
+      "what": "the 37 session pointers reduced to ids with read dates (no URL slug, title or organisation); the method text no longer states anything read from the speakers listing page 2"
+    }
   },
-  "method": "33 fetches. (1) The speaker listing https://websummit.com/speakers/ (and /page/2/, opened before its gating was noticed) shows 20 speakers a page, none Brazilian; its page data marks the list 'authRequired': true with 'authFreeItems': 20 (47 pages in all), so the rest of the speaker listing is treated as behind login and was not crawled; its country filter works only in the browser (?country=Brazil returns the same unfiltered 20). (2) The public schedule's own server-rendered search route https://websummit.com/schedule/search/<term>/page/N/ was read for: brazil (4 pages), brasil (4), brazilian (2), sao paulo (1), rio de janeiro (1), nubank (1 of 32; fuzzy matches, no Nubank), itau (1 of 2), ifood (1 of 4; fuzzy, no iFood), sebrae (1), apexbrasil (1). (3) Every Startup Showcase session, via the schedule's public track filter (3 pages, 20 sessions, 487 speakers). In all 45 distinct sessions were read. Each speaker's company was matched against the 236 Brazil-country startups of brazil-2 (Web Summit's featured-startups listing), exactly and by containment, then checked by hand (false matches like 'ESG Data Core' vs 'Data²' dropped). Two web searches found no press list of Brazilian speakers. The local data/events and desks/programme/agenda.json held only the Serpro, São Paulo and German-Brazilian items already known. Speaker cards on the schedule give name, job title and company only, never a country, so 'why_brazilian' is what the page or the startup listing says. A full pass over the schedule (about 52 pages of 7 a day, four days) was not possible in budget: Brazilian speakers whose session or company text names neither Brazil nor a Brazil-listed startup (for example a Brazilian executive at a global firm) can be missed.",
+  "method": "33 fetches. (1) The speaker listing https://websummit.com/speakers/ is marked by its own page data as needing a login beyond its first free items, so it was treated as behind login: nothing taken from it is kept in this file, and its pages 3 onward were not read. (2) The public schedule's own server-rendered search route https://websummit.com/schedule/search/<term>/page/N/ was read for: brazil (4 pages), brasil (4), brazilian (2), sao paulo (1), rio de janeiro (1), nubank (1 of 32; fuzzy matches, no Nubank), itau (1 of 2), ifood (1 of 4; fuzzy, no iFood), sebrae (1), apexbrasil (1). (3) Every Startup Showcase session, via the schedule's public track filter (3 pages, 20 sessions, 487 speakers). In all 45 distinct sessions were read. Each speaker's company was matched against the 236 Brazil-country startups of brazil-2 (Web Summit's featured-startups listing), exactly and by containment, then checked by hand (false matches like 'ESG Data Core' vs 'Data²' dropped). Two web searches found no press list of Brazilian speakers. The local data/events and desks/programme/agenda.json held only the Serpro, São Paulo and German-Brazilian items already known. Speaker cards on the schedule give name, job title and company only, never a country, so 'why_brazilian' is what the page or the startup listing says. A full pass over the schedule (about 52 pages of 7 a day, four days) was not possible in budget: Brazilian speakers whose session or company text names neither Brazil nor a Brazil-listed startup (for example a Brazilian executive at a global firm) can be missed.",
   "not_reached": [
     {
       "url": "https://websummit.com/speakers/page/3/ to /page/47/",
@@ -40,151 +44,151 @@
   ],
   "pointers": [
     {
-      "url": "https://websummit.com/sessions/lis26/dea217b2-6cf6-4b44-b508-d04754c0b367/brazil-s-blueprint-for-cyber-resilience/",
+      "id": "dea217b2-6cf6-4b44-b508-d04754c0b367",
       "read_on": "2026-11-06"
     },
     {
-      "url": "https://websummit.com/sessions/lis26/708864cd-0e9b-4a98-8d65-b1351b70f07b/digital-sovereignty-in-action-brazil-s-infrastructure-hosted-by-serpro/",
+      "id": "708864cd-0e9b-4a98-8d65-b1351b70f07b",
       "read_on": "2026-11-06"
     },
     {
-      "url": "https://websummit.com/sessions/lis26/2b66ba08-e60a-43a0-9f78-8f81c380af59/the-next-digital-frontier/",
+      "id": "2b66ba08-e60a-43a0-9f78-8f81c380af59",
       "read_on": "2026-11-06"
     },
     {
-      "url": "https://websummit.com/sessions/lis26/f1f099a8-c3b3-4a55-bba4-8498113c5d46/rethinking-innovation-ecosystems-for-global-impact-hosted-by-invest-sao-paulo/",
+      "id": "f1f099a8-c3b3-4a55-bba4-8498113c5d46",
       "read_on": "2026-11-06"
     },
     {
-      "url": "https://websummit.com/sessions/lis26/710b2b00-acd9-4c2c-b115-77e3290d29cb/from-automation-to-augmentation-robotics-and-the-future-of-work/",
+      "id": "710b2b00-acd9-4c2c-b115-77e3290d29cb",
       "read_on": "2026-11-06"
     },
     {
-      "url": "https://websummit.com/sessions/lis26/d27be17e-1081-4f76-9f65-bcf17de45e2d/the-new-geography-of-growth/",
+      "id": "d27be17e-1081-4f76-9f65-bcf17de45e2d",
       "read_on": "2026-11-06"
     },
     {
-      "url": "https://websummit.com/sessions/lis26/c73ae164-94c2-41c9-b9fd-eb8093fba74c/digital-transformation-and-dynamism-in-service-delivery/",
+      "id": "c73ae164-94c2-41c9-b9fd-eb8093fba74c",
       "read_on": "2026-11-06"
     },
     {
-      "url": "https://websummit.com/sessions/lis26/ca8a61c1-eb8e-4195-8459-b2b948ae82d3/making-tech-fashionable/",
+      "id": "ca8a61c1-eb8e-4195-8459-b2b948ae82d3",
       "read_on": "2026-11-06"
     },
     {
-      "url": "https://websummit.com/sessions/lis26/c7c5988b-fb7e-497b-b529-02a2c2bcb9a6/the-human-bandwidth-redefining-customer-experience/",
+      "id": "c7c5988b-fb7e-497b-b529-02a2c2bcb9a6",
       "read_on": "2026-11-06"
     },
     {
-      "url": "https://websummit.com/sessions/lis26/a95f9a6f-8226-4111-894c-b4a25b4df959/the-fast-and-the-curious/",
+      "id": "a95f9a6f-8226-4111-894c-b4a25b4df959",
       "read_on": "2026-11-06"
     },
     {
-      "url": "https://websummit.com/sessions/lis26/f75c81b0-7680-47ce-b7c2-bd7b4a5dde93/the-new-wave-of-industry-disruption/",
+      "id": "f75c81b0-7680-47ce-b7c2-bd7b4a5dde93",
       "read_on": "2026-11-06"
     },
     {
-      "url": "https://websummit.com/sessions/lis26/1ffd4fe2-adf3-47a4-93c0-4c84a7863d0c/the-future-of-ai-and-machine-learning/",
+      "id": "1ffd4fe2-adf3-47a4-93c0-4c84a7863d0c",
       "read_on": "2026-11-06"
     },
     {
-      "url": "https://websummit.com/sessions/lis26/d8b61c29-858e-404d-8d27-2845a8f5d736/edtech-and-the-future-of-learning/",
+      "id": "d8b61c29-858e-404d-8d27-2845a8f5d736",
       "read_on": "2026-11-06"
     },
     {
-      "url": "https://websummit.com/sessions/lis26/bcbfc8b9-d2cd-463b-97a1-ee76f7964353/impact-showcase-tech-for-a-better-world/",
+      "id": "bcbfc8b9-d2cd-463b-97a1-ee76f7964353",
       "read_on": "2026-11-06"
     },
     {
-      "url": "https://websummit.com/sessions/lis26/c914c293-ca9e-4477-8153-3e53a3bc16b7/medtech-revolution/",
+      "id": "c914c293-ca9e-4477-8153-3e53a3bc16b7",
       "read_on": "2026-11-06"
     },
     {
-      "url": "https://websummit.com/sessions/lis26/89870ae0-095a-4ef6-84be-515b58c1f942/the-new-wave-of-industry-disruption/",
+      "id": "89870ae0-095a-4ef6-84be-515b58c1f942",
       "read_on": "2026-11-06"
     },
     {
-      "url": "https://websummit.com/sessions/lis26/45dad09b-2e56-4e39-9d35-7ce3d45ad9c0/a-glimpse-into-the-future-of-innovation/",
+      "id": "45dad09b-2e56-4e39-9d35-7ce3d45ad9c0",
       "read_on": "2026-11-06"
     },
     {
-      "url": "https://websummit.com/sessions/lis26/8ae05cbc-6332-45ae-a14f-8383dccc0e34/growth-expo-tomorrow-s-big-players/",
+      "id": "8ae05cbc-6332-45ae-a14f-8383dccc0e34",
       "read_on": "2026-11-06"
     },
     {
-      "url": "https://websummit.com/sessions/lis26/12a8a5fc-b9ab-4719-824c-7218520c4fad/building-a-sustainable-future/",
+      "id": "12a8a5fc-b9ab-4719-824c-7218520c4fad",
       "read_on": "2026-11-06"
     },
     {
-      "url": "https://websummit.com/sessions/lis26/c8e00053-cf25-4c0a-9147-cb61936c3b64/medtech-revolution/",
+      "id": "c8e00053-cf25-4c0a-9147-cb61936c3b64",
       "read_on": "2026-11-06"
     },
     {
-      "url": "https://websummit.com/sessions/lis26/0c8b27a1-ab51-4bfb-bd44-bc6f9d8f0ab7/revolutionising-retail/",
+      "id": "0c8b27a1-ab51-4bfb-bd44-bc6f9d8f0ab7",
       "read_on": "2026-11-06"
     },
     {
-      "url": "https://websummit.com/sessions/lis26/3fc47828-c86a-4675-8b2e-1978ff30aac3/the-power-of-saas/",
+      "id": "3fc47828-c86a-4675-8b2e-1978ff30aac3",
       "read_on": "2026-11-06"
     },
     {
-      "url": "https://websummit.com/sessions/lis26/373f91ce-f8c5-4051-98be-853651521f4a/official-opening-ceremony-of-the-brazilian-pavilion/",
+      "id": "373f91ce-f8c5-4051-98be-853651521f4a",
       "read_on": "2026-11-06"
     },
     {
-      "url": "https://websummit.com/sessions/lis26/f0d6d53c-2880-43c0-901d-47e708752d3d/pitch-session/",
+      "id": "f0d6d53c-2880-43c0-901d-47e708752d3d",
       "read_on": "2026-11-06"
     },
     {
-      "url": "https://websummit.com/sessions/lis26/8da97ebb-f397-4464-ada8-22b41afd8879/brazil-innovation-happy-hour/",
+      "id": "8da97ebb-f397-4464-ada8-22b41afd8879",
       "read_on": "2026-11-06"
     },
     {
-      "url": "https://websummit.com/sessions/lis26/8614a78e-c6b7-4c95-8f7b-a52a4cc38885/german-brazilian-startup-night/",
+      "id": "8614a78e-c6b7-4c95-8f7b-a52a4cc38885",
       "read_on": "2026-11-06"
     },
     {
-      "url": "https://websummit.com/sessions/lis26/9f33d78e-df98-4db1-a02c-e1bb97e4cc67/pitch-session/",
+      "id": "9f33d78e-df98-4db1-a02c-e1bb97e4cc67",
       "read_on": "2026-11-06"
     },
     {
-      "url": "https://websummit.com/sessions/lis26/205b92d4-ab79-42a5-82fb-7d45a83eb18c/panel-startup-internationalization/",
+      "id": "205b92d4-ab79-42a5-82fb-7d45a83eb18c",
       "read_on": "2026-11-06"
     },
     {
-      "url": "https://websummit.com/sessions/lis26/98255d7a-7b69-45b5-8feb-4c4dab46dee3/technological-platform-for-tax-reform-in-brazil-cbs/",
+      "id": "98255d7a-7b69-45b5-8feb-4c4dab46dee3",
       "read_on": "2026-11-06"
     },
     {
-      "url": "https://websummit.com/sessions/lis26/0116c7d7-8cb7-430e-b3f2-5fbf0409dbd8/sao-paulo-meets-the-world/",
+      "id": "0116c7d7-8cb7-430e-b3f2-5fbf0409dbd8",
       "read_on": "2026-11-06"
     },
     {
-      "url": "https://websummit.com/sessions/lis26/df39f8fe-08ea-4132-90cb-1549c62f4129/brazil-tourism-happy-hour/",
+      "id": "df39f8fe-08ea-4132-90cb-1549c62f4129",
       "read_on": "2026-11-06"
     },
     {
-      "url": "https://websummit.com/sessions/lis26/b83b6dd5-40c8-450c-a9df-f556b61c82b2/giant-foosball-game-portugal-vs-brazil/",
+      "id": "b83b6dd5-40c8-450c-a9df-f556b61c82b2",
       "read_on": "2026-11-06"
     },
     {
-      "url": "https://websummit.com/sessions/lis26/2389913a-8463-444c-96d6-ac40463bdce8/pitch-session/",
+      "id": "2389913a-8463-444c-96d6-ac40463bdce8",
       "read_on": "2026-11-06"
     },
     {
-      "url": "https://websummit.com/sessions/lis26/9ddc9dae-e1cc-41d2-8bb8-a9b6a8293c0e/brazil-meetup/",
+      "id": "9ddc9dae-e1cc-41d2-8bb8-a9b6a8293c0e",
       "read_on": "2026-11-06"
     },
     {
-      "url": "https://websummit.com/sessions/lis26/958222d1-b1fc-477b-b936-21589d5bd718/technology-connections-a-serpro-happy-hour/",
+      "id": "958222d1-b1fc-477b-b936-21589d5bd718",
       "read_on": "2026-11-06"
     },
     {
-      "url": "https://websummit.com/sessions/lis26/e93c6ee9-0a93-4ac8-a26a-5726b9c4e44c/brazilian-startups-going-global-innovation-scale-and-competitiveness/",
+      "id": "e93c6ee9-0a93-4ac8-a26a-5726b9c4e44c",
       "read_on": "2026-11-06"
     },
     {
-      "url": "https://websummit.com/sessions/lis26/093ca161-42c0-47ae-8f01-ccdcdc569bbf/sebrae-startups-talk-bio-health-brazilian-innovation-for-health-and-well-being/",
+      "id": "093ca161-42c0-47ae-8f01-ccdcdc569bbf",
       "read_on": "2026-11-06"
     }
   ]
