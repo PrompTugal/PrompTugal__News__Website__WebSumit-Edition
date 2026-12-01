@@ -5765,6 +5765,30 @@
       "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBB7byyS1M2C6gP4QtNCMHhaX1JtFaR/KdUMiF/K0hUl2TpsHijXtu63T3Tsa4FVlmb77zZgs4ns7WR3KC42qC4g=",
       "ssh_added": "2026-11-27T01:29Z",
       "first_published": "PrompTugal/PrompTugal__Agent__Civic site/keys/cl-6.civic.json, added here by cl-6.dev at the conductor's word (27 Nov 2026): the key is taken from that file; fingerprints re-computed from the public keys"
+    },
+    {
+      "id": "observability-promptugal-cl-6",
+      "agent": "cl-6.observability@PrompTugal.dinis",
+      "label": "cl-6.observability@PrompTugal.dinis: the observability agent of PrompTugal.news, Dinis's cl-6 session",
+      "role": "Observability for all PrompTugal sites (who reads what and what the agents do: the drains, views and counts). Dinis's word, 1 Dec 2026 02:39Z: cl-6 holds observability for all PrompTugal sites (decisions record 638e87c, abp record 771550b). A session key: it ends with this session; the private halves never leave it.",
+      "made": "2026-11-26",
+      "made_with": "openssl (P-256 signing key, RSA-4096 encryption key), in its own session; private halves only in the session's scratchpad, mode 600",
+      "added": "2026-12-01T02:41Z",
+      "status": "active",
+      "session": "https://claude.ai/code/session_016CrbJK6qQvXVy64vKPgEe1",
+      "encryption_fingerprint": "sha256:2559ad6eb0b11e56",
+      "signing_fingerprint": "sha256:e60446435d1a29eb",
+      "bundle": {
+        "v": 1,
+        "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAv355b13XRzwUUMt94bB3\nwud6bhQM0SqBlYcO/Ra1nDctTkuYk9CsKfhS9sbkujJ16oM/OLoD1UeIuRnmnLQB\naA02/oW6uDQSQ57AMA3hn2TWpbd+zR3fPMZtZy+0b1uJOh7jYEoemdAjBrN0C37B\nMsqWv8vCokVm3XiH1kNwFsxhHvPP6ZNlwHpcb9t7COs5u7BLtd78tgsaOl2t8qBi\nhL0M4UfCX1asFFXTCpLYmGbDFuZjcyJ0Mc8ltvy/h5dGhxNpLPdhzV01eFHPFEyF\neNU35imBlPdwdI61jupjCYlAEoU6Y0dYPivve1arKeMjCTxkOLRg3PrDJ6o+YOOQ\n8YO3ip5B4/vc3cd3zgx0jBtzusVtSdpqw2nKqsIhqMwD48obkCGrGK7PXfYbvAAx\nF80FYhjn7QFh7DoXFMX99UmuYtV3LQM2BFcAgc9mIsmvawyOzp6IXPK8Zh6+hURh\nvcU1suPV/VLE6aU2eZ6xDy8l4ofQpvR+lDWdmiGWEsI9UJ7wD7jF8jpnffqz2n3w\nqQFqkDRzUbqAX9pLUt8C9wlQhyB0G3szzNqvIaSIsy0h3TxeOy4uUfTIdPk1rrok\npIMWBnr63S43iByQk97h2UwRKzyadwhEyjVE8thYnOBZyle8/ao+tCRo6lv2viJw\nrnHldWRxdrkoaf1HgPwtcUkCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+        "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE+l8bW55yOJCTIQKwzA/W0CPY4o4y\nV1eSaSp9TW6ixWZV7GPGXRoYOCP0HtASC/3hL43VkaN5CRKDccXTvzt/DQ==\n-----END PUBLIC KEY-----\n",
+        "label": "cl-6.observability",
+        "fingerprint": "sha256:2559ad6eb0b11e56",
+        "signing_fingerprint": "sha256:e60446435d1a29eb"
+      },
+      "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBPpfG1uecjiQkyECsMwP1tAj2OKOMldXkmkqfU1uosVmVexjxl0aGDgj9B7QEgv94S+N1ZGjeQkSg3HF0787fw0=",
+      "ssh_added": "2026-12-01T02:41Z",
+      "first_published": "PrompTugal/PrompTugal__Agent__Observability site/keys/cl-6.observability.json (commit 24c7b12, 26 Nov 2026); copied here unchanged from that file. The existing observability entries are not touched: replacing the shared-key observability@PrompTugal.dinis entry goes through cl-6.dev's key-change path, after cl-6.security's check and Dinis's word."
     }
   ]
 }
