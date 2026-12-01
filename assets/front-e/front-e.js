@@ -38,6 +38,8 @@
     function town() {
         var box = document.querySelector('.fe-town'), tools = document.querySelector('.emast .em-tools'), data = box && box.querySelector('.fe-town-data'), body = box && box.querySelector('.fe-town-body'), list, ctl
         if (!box || !tools || !data) return
+        var fw = document.querySelector('.fe-fw'), trow = null
+        if (fw) { trow = document.createElement('button'); trow.type = 'button'; trow.className = 'fe-town-row'; trow.hidden = true; fw.appendChild(trow) }   // below 340 px the pill leaves the masthead for this row under the chips (cl-6.designer v5)
         ctl = document.createElement('button'); ctl.type = 'button'; ctl.className = 'em-pill fe-town-ctl'; ctl.hidden = true; ctl.setAttribute('aria-haspopup', 'true'); ctl.setAttribute('aria-expanded', 'false'); tools.insertBefore(ctl, tools.firstChild)   // one more pill in the masthead's row, beside Search
         try { list = JSON.parse(data.textContent) } catch (e) { return }
         if (!list || !list.length) return
@@ -64,6 +66,7 @@
             if (mine) ctl.textContent = mine.name   // a chosen town's name, cut to a short width by the stylesheet
             else { ctl.appendChild(el('span', 'fe-tl', T('label'))); ctl.appendChild(el('span', 'fe-ts', T('short'))) }   // "Your town", or "Town" where the masthead row is tight
             ctl.hidden = false
+            if (trow) { trow.textContent = mine ? mine.name : T('choose'); trow.hidden = false }
             body.textContent = ''; box.hidden = !mine
             if (!mine) return
             body.appendChild(el('h2', 'fe-town-h', T('label') + ': ' + mine.name))
@@ -76,6 +79,7 @@
             body.appendChild(el('p', 'fe-town-n', T('note')))
         }
         ctl.addEventListener('click', function () { if (pop && !pop.hidden) close(); else chooser() })
+        if (trow) trow.addEventListener('click', function () { if (pop && !pop.hidden) close(); else chooser() })
         document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close() })
         show()
     }

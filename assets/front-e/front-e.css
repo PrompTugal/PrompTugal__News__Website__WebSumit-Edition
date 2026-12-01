@@ -328,3 +328,10 @@
 /* the town pill must not push the masthead's button row past the date on a phone (the live row also holds the app and credit buttons): a short label under 440 px, and a chosen town's name cut short */
 .fe-ts { display: none; } .em-tools .fe-town-ctl.is-set { max-width: 110px; }
 @media (max-width: 440px) { .fe-tl { display: none; } .fe-ts { display: inline; } .em-tools .fe-town-ctl.is-set { max-width: 66px; padding: 0 9px; } }
+
+/* at 361 px and below the masthead's button row (Search, the app and credit buttons) has no room for the town pill beside the date: it moves to its own 44 px row under the running chips (cl-6.designer v5; the 361 px limit is measured with the live buttons) */
+.fe-town-row { display: none; }
+@media (max-width: 361px) {
+    .em-tools .fe-town-ctl { display: none !important; }
+    .fe-town-row { display: flex; align-items: center; width: 100%; min-height: 44px; box-sizing: border-box; margin: 0 0 6px; padding: 0 14px; border: 1px solid var(--hair); border-radius: 12px; background: var(--panel); color: var(--ink); font: 600 14px var(--sans); text-align: left; cursor: pointer; }
+}
