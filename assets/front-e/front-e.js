@@ -27,6 +27,12 @@
         var m = Math.round(d / 6e4), s = m < 60 ? (m < 2 ? 'just now' : m + ' min ago') : Math.floor(m / 60) + ' h ago'
         t.insertAdjacentHTML('afterend', ' <small class="fe-ago">(' + s + ')</small>')
     }
+    // the briefing as a band at the top of the morning (homepage review item 7): before 12:00 in Lisbon the 30-second briefing moves up under the lead on a phone; the page is built once and served all day, so the hour is read here
+    function morning() {
+        var brf = document.querySelector('.fe-brf'), h
+        try { h = +new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Lisbon', hour: 'numeric', hourCycle: 'h23' }).format(new Date()) } catch (e) { return }
+        if (brf && h >= 0 && h < 12) brf.classList.add('is-morning')
+    }
     // "Your town": the list is in the page as JSON; the choice is kept in this browser only (localStorage, nothing sent) and shows our newest story for that town
     function town() {
         var box = document.querySelector('.fe-town'), data = box && box.querySelector('.fe-town-data'), body = box && box.querySelector('.fe-town-body'), list
@@ -68,5 +74,5 @@
         if (!band || !lead || lead.parentNode.querySelector(':scope > .fe-iv')) return
         var box = document.createElement('section'); box.className = 'fe-iv fe-w'; box.appendChild(band); lead.parentNode.insertBefore(box, lead.nextSibling)
     }
-    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { ready(); interviews(); fresh(); town() }); else { ready(); interviews(); fresh(); town() }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { ready(); interviews(); fresh(); town(); morning() }); else { ready(); interviews(); fresh(); town(); morning() }
 })()
