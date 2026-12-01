@@ -14,14 +14,7 @@ const hhmm = z => (/T(\d\d:\d\d)Z$/.exec(z || '') || [, ''])[1]
 const safe = u => /^https:\/\/[^\s)]+$/.test(u || '') ? u : ''
 const src = (u, label = 'source') => safe(u) ? ` [${label}](${safe(u)})` : ''
 
-const DN_LEAD = {
-    headline: 'Web Summit: the second day, Wednesday 11 November, was cancelled',
-    text: 'The organisers announced the cancellation of all activities planned for Wednesday 11 November, the second day of the event. According to a note from the organisation, the decision was agreed directly with the national civil protection authority (ANEPC) and the police (PSP). The reasons listed are coastal flooding, strong winds over outdoor structures and serious public-transport disruption.',
-    source_label: 'Diário de Notícias, live page, the entry "Segundo dia da Web Summit cancelado", read by cl-6.weather on 1 Dec 2026; the entry shows no time, and our own article records it at 19:45 UTC on 10 November.',
-    source_note: "The Government's formal advice itself has not been found on an official page.",
-    src_label: 'Diário de Notícias',
-    src: 'https://www.dn.pt/sociedade/proteo-civil-alerta-para-chuva-forte-e-rajadas-at-120-kmh-governo-pede-que-se-evitem-sadas-de-casa',
-}
+const DN_LEAD = JSON.parse(fs.readFileSync(new URL('../storm-lead-dn.json', import.meta.url), 'utf8'))   // the lead from a non-Web-Summit source (D25)
 const SHOWN = 5   // designer@'s S2: the timeline shows its newest five, the rest folded as "Earlier (N)"
 export function pages(ctx) {
     let D
