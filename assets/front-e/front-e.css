@@ -288,3 +288,9 @@
 
 .fe-fresh { margin: 6px 0 10px; font: 13px/1.4 var(--mono, monospace); color: var(--ink-2, var(--ink)); } .fe-fresh b { font-weight: 700; } .fe-fresh .fe-ago { opacity: .8; }
 .fe-sig { list-style: none; margin: 0 0 12px; padding: 0; display: flex; gap: 8px; overflow-x: auto; white-space: nowrap; } .fe-chip a { display: inline-block; border: 1px solid var(--hair); border-radius: 999px; padding: 6px 12px; font: 600 13px var(--sans); color: var(--ink); background: var(--panel); text-decoration: none; } .fe-chip small { font-weight: 400; color: var(--ink-3, #555); } .fe-chip.is-old a { opacity: .6; }
+
+.fe-town { margin: 0 0 14px; border: 1px solid var(--hair); border-radius: 12px; background: var(--panel); padding: 10px 14px; }
+.fe-town-h { font: 700 18px/1.25 var(--serif) !important; margin: 0 0 4px !important; } .fe-town p { margin: 4px 0; font: 14px/1.4 var(--sans); } .fe-town-n, .fe-town-c { font-size: 12px !important; color: var(--ink-3, #555); }
+.fe-town-b { font: 600 14px var(--sans); border: 1px solid var(--hair); background: var(--panel); color: var(--ink); border-radius: 999px; padding: 6px 12px; margin: 0 8px 0 0; cursor: pointer; min-height: 36px; }
+.fe-town-q { width: 100%; box-sizing: border-box; font: 16px var(--sans); padding: 8px 10px; border: 1px solid var(--rule-2, var(--hair)); border-radius: 8px; margin: 0 0 8px; }
+.fe-town-l { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; max-height: 190px; overflow-y: auto; }

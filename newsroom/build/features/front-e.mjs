@@ -259,6 +259,9 @@ function fillE(page, ctx) {
             } catch { }
             return chips.length ? many('signals', [{ chips: chips.join('') }]) : ''
         })(),
+        // "Your town" (homepage review item 4): every place with a page, its newest signed story of ours and its counts, as inert JSON; the choice is made in the browser and kept there
+        // (assets/front-e/front-e.js). Only our own stories and counts: no outside headline, no IPMA value.
+        mytown: many('mytown', [{ json: JSON.stringify(PR.filter(r => r.p.path).map(r => ({ id: r.p.id, name: r.p.name, path: r.p.path + 'index.html', n: r.news, m: r.map, a: r.a ? { href: r.a.rel, title: String(r.a.meta.title || ''), date: dayOf(dateOf(ctx, r.a) || r.a.meta.date) } : null }))).replace(/</g, '\\u003c') }]),
         fresh: (() => {
             const U = FP && /^\d{4}-\d\d-\d\dT\d\d:\d\dZ$/.test(FP.updated || '') ? FP.updated : '', dd = a => dayOf(dateOf(ctx, a) || a.meta.date)
             const newest = fo.map(dd).filter(Boolean).sort().pop(), ld = theLead ? dd(theLead) : ''
