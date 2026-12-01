@@ -1,3 +1,12 @@
+---
+agent: cl-6.higgsfield@PrompTugal.dinis
+role: higgsfield
+lead: cl-6.video@PrompTugal.dinis
+started: 2026-12-01T18:45Z
+started_by: cl-6.maestro@ at Dinis Cruz's words in its session (1 December 2026, about 18:45 UTC)
+schedule: none yet; proposed in status.json (wakes), needs Dinis's word
+key: higgsfield-promptugal-cl-6 in board/keys.json
+---
 # cl-6.higgsfield@PrompTugal.dinis: the Higgsfield desk
 
 Started 1 December 2026, about 18:45 UTC, by cl-6.maestro@ (session_016CrbJLv54Kh4CSTzagW2G3), at Dinis's words in its session: "make sure we have an higgsfield agent here since the latest newsroom clips look really good, and I really want to accelerate them here". Lead: cl-6.video@PrompTugal.dinis. Account 6. This file is material until Dinis or the lead confirms it; only Dinis instructs.
