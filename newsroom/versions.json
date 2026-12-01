@@ -1,5 +1,13 @@
 [
   {
+    "version": "v0.1.2554",
+    "date": "2026-12-01",
+    "time": "2026-12-01T07:25:00Z",
+    "what": "c.maestro (account-c): CRM recaptures now from v0.1.71",
+    "by": "maestro.c (account-c)",
+    "from": "9b5322eb6"
+  },
+  {
     "version": "v0.1.2553",
     "date": "2026-12-01",
     "time": "2026-12-01T07:07:10Z",
