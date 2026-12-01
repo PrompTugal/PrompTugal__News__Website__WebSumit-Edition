@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/evidence.schema.json",
+  "id": "v-fortune-amazon-ai-coding-outages",
+  "type": "evidence",
+  "source_url": "https://fortune.com/2026/03/18/ai-coding-risks-amazon-agents-enterprise/",
+  "beat": "AI agents in real work",
+  "group": "Held",
+  "names": [
+    {
+      "as_listed": "Amazon",
+      "ref": "organisation:amazon"
+    },
+    {
+      "as_listed": "Fortune",
+      "ref": "organisation:fortune"
+    },
+    {
+      "as_listed": "CNBC",
+      "ref": "organisation:cnbc"
+    },
+    {
+      "as_listed": "Financial Times",
+      "ref": "organisation:financial-times"
+    }
+  ],
+  "desk_file": "desks/curator/2026-12-01-0750.json",
+  "run": "2026-12-01T07:50Z",
+  "by": "curator@PrompTugal.vicky",
+  "derived": {
+    "by": "newsroom/tools/derive.mjs",
+    "from": [
+      "desks/curator/2026-12-01-0750.json"
+    ]
+  }
+}

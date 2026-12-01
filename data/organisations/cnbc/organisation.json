@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/organisation.schema.json",
+  "id": "cnbc",
+  "type": "organisation",
+  "name": "CNBC",
+  "names_as_listed": [
+    "CNBC"
+  ],
+  "sources": [
+    {
+      "url": "https://fortune.com/2026/03/18/ai-coding-risks-amazon-agents-enterprise/",
+      "read_at": "2026-12-01T07:50Z",
+      "by": "curator@PrompTugal.vicky",
+      "how": "named in a research capture, as the curator mapped it"
+    }
+  ],
+  "derived": {
+    "by": "newsroom/tools/derive.mjs",
+    "from": [
+      "desks/programme/agenda.json",
+      "desks/curator/",
+      "data/companies/"
+    ]
+  }
+}

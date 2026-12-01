@@ -95,6 +95,11 @@
         "count": 3
       },
       {
+        "as_listed": "AWS",
+        "ref": "organisation:aws",
+        "count": 1
+      },
+      {
         "as_listed": "Acubic",
         "ref": "organisation:acubic",
         "count": 1
@@ -122,6 +127,11 @@
       {
         "as_listed": "Amalia",
         "ref": "organisation:amalia",
+        "count": 2
+      },
+      {
+        "as_listed": "Amazon",
+        "ref": "organisation:amazon",
         "count": 2
       },
       {
@@ -172,6 +182,11 @@
       {
         "as_listed": "Blue Bioeconomy Pact",
         "ref": "organisation:blue-bioeconomy-pact",
+        "count": 1
+      },
+      {
+        "as_listed": "CNBC",
+        "ref": "organisation:cnbc",
         "count": 1
       },
       {
@@ -330,8 +345,18 @@
         "count": 1
       },
       {
+        "as_listed": "Financial Times",
+        "ref": "organisation:financial-times",
+        "count": 2
+      },
+      {
         "as_listed": "Forbes Portugal",
         "ref": "organisation:forbes-portugal",
+        "count": 1
+      },
+      {
+        "as_listed": "Fortune",
+        "ref": "organisation:fortune",
         "count": 1
       },
       {
@@ -707,6 +732,11 @@
       {
         "as_listed": "Testwaves",
         "ref": "organisation:testwaves",
+        "count": 1
+      },
+      {
+        "as_listed": "The Stack",
+        "ref": "organisation:stack",
         "count": 1
       },
       {

@@ -8,9 +8,9 @@
   "rule": "board/guidance/2026-11-11-only-websummit-sourced-comes-off.md",
   "counts": {
     "evidence": {
-      "total": 127,
+      "total": 129,
       "websummit_only": 0,
-      "other_source": 127,
+      "other_source": 129,
       "no_source": 0
     },
     "companies": {
@@ -62,9 +62,9 @@
       "no_source": 0
     },
     "organisations": {
-      "total": 344,
+      "total": 349,
       "websummit_only": 0,
-      "other_source": 344,
+      "other_source": 349,
       "no_source": 0
     },
     "places": {
