@@ -39,7 +39,7 @@
         var box = document.querySelector('.fe-town'), tools = document.querySelector('.emast .em-tools'), data = box && box.querySelector('.fe-town-data'), body = box && box.querySelector('.fe-town-body'), list, ctl
         if (!box || !tools || !data) return
         var fw = document.querySelector('.fe-fw'), trow = null
-        if (fw) { trow = document.createElement('button'); trow.type = 'button'; trow.className = 'fe-town-row'; trow.hidden = true; fw.appendChild(trow) }   // below 340 px the pill leaves the masthead for this row under the chips (cl-6.designer v5)
+        if (fw) { trow = document.createElement('button'); trow.type = 'button'; trow.className = 'fe-town-row'; trow.hidden = true; fw.appendChild(trow) }   // at 361 px and below the pill leaves the masthead for this row under the chips (cl-6.designer v5)
         ctl = document.createElement('button'); ctl.type = 'button'; ctl.className = 'em-pill fe-town-ctl'; ctl.hidden = true; ctl.setAttribute('aria-haspopup', 'true'); ctl.setAttribute('aria-expanded', 'false'); tools.insertBefore(ctl, tools.firstChild)   // one more pill in the masthead's row, beside Search
         try { list = JSON.parse(data.textContent) } catch (e) { return }
         if (!list || !list.length) return
