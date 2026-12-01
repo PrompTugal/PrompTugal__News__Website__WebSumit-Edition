@@ -262,6 +262,16 @@ function fillE(page, ctx) {
         // "Your town" (homepage review item 4): every place with a page, its newest signed story of ours and its counts, as inert JSON; the choice is made in the browser and kept there
         // (assets/front-e/front-e.js). Only our own stories and counts: no outside headline, no IPMA value.
         mytown: many('mytown', [{ json: JSON.stringify(PR.filter(r => r.p.path).map(r => ({ id: r.p.id, name: r.p.name, path: r.p.path + 'index.html', n: r.news, m: r.map, a: r.a ? { href: r.a.rel, title: String(r.a.meta.title || ''), date: dayOf(dateOf(ctx, r.a) || r.a.meta.date) } : null }))).replace(/</g, '\\u003c') }]),
+        // the Running stories strip (homepage review item 11): the correspondent's front-page.json "running" (a name and the slugs on it, set by them, never inferred);
+        // a slug that is not a published article is skipped (frontOrder leaves out withdrawn articles and "Withdrawn" stubs), a set with none is dropped, at most five
+        running: (() => {
+            const R = FP && Array.isArray(FP.running) ? FP.running : [], chips = []
+            for (const r of R.slice(0, 5)) {
+                const arts = (Array.isArray(r && r.articles) ? r.articles : []).map(sl => bySlug.get(sl)).filter(Boolean), nm = String((r && r.name) || '').trim().slice(0, 40)
+                if (nm && arts.length) chips.push(put(item('runchip'), { href: esc(arts[0].rel), name: esc(nm), cnt: arts.length > 1 ? many('runcnt', [{ n: String(arts.length) }]) : '' }))
+            }
+            return chips.length ? many('running', [{ chips: chips.join('') }]) : ''
+        })(),
         fresh: (() => {
             const U = FP && /^\d{4}-\d\d-\d\dT\d\d:\d\dZ$/.test(FP.updated || '') ? FP.updated : '', dd = a => dayOf(dateOf(ctx, a) || a.meta.date)
             const newest = fo.map(dd).filter(Boolean).sort().pop(), ld = theLead ? dd(theLead) : ''

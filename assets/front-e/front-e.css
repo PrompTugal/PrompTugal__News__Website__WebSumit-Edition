@@ -294,3 +294,4 @@
 .fe-town-b { font: 600 14px var(--sans); border: 1px solid var(--hair); background: var(--panel); color: var(--ink); border-radius: 999px; padding: 6px 12px; margin: 0 8px 0 0; cursor: pointer; min-height: 36px; }
 .fe-town-q { width: 100%; box-sizing: border-box; font: 16px var(--sans); padding: 8px 10px; border: 1px solid var(--rule-2, var(--hair)); border-radius: 8px; margin: 0 0 8px; }
 .fe-town-l { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; max-height: 190px; overflow-y: auto; }
+.fe-chip { flex: none; } .fe-chip a { white-space: nowrap; } .fe-run { margin-bottom: 8px; }
