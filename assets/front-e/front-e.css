@@ -226,7 +226,7 @@
     html[data-design="e"] .fe.pt-design[data-design-of="e"] { display: flex; flex-direction: column; }
     html[data-design="e"] .fe.pt-design[data-design-of="e"] > * { width: 100%; min-width: 0; box-sizing: border-box; }   /* auto side margins in a column flex shrink an item to its content: the Ask band was 352 px at 320 (cl-6.designer, N3) */
     .fe-colsw, .fe-cols, .fe-ptb { display: contents; }
-    .fe > .fe-w:first-child { order: 0; } .fe > .fe-band { order: 10; } .fe > .fe-iv { order: 15; } .fe > .fe-w:not(.fe-colsw):not(.fe-ptb):not(.fe-ask):not(:first-child):not(.fe-iv) { order: 20; }
+    .fe > .fe-w:first-child { order: 0; } .fe > .fe-band { order: 10; } .fe > .fe-iv { order: 15; } .fe > .fe-fw { order: 5; } .fe > .fe-w:not(.fe-colsw):not(.fe-ptb):not(.fe-ask):not(:first-child):not(.fe-iv):not(.fe-fw) { order: 20; }
     .fe-brf { order: 30; } .fe-stories { order: 40; } .fe-pl { order: 50; } .fe-ptb-map { order: 60; } .fe-colsw .fe-cols > .fe-nx { order: 70; } .fe > .fe-nums { order: 80; } .fe > .fe-ask { order: 90; }
     .fe-brf, .fe-stories, .fe-pl, .fe-ptb-map, .fe-nx { padding-left: var(--gutter) !important; padding-right: var(--gutter) !important; box-sizing: border-box; width: 100%; max-width: var(--page); margin-left: auto; margin-right: auto; }
     .fe-colsw .fe-cols > section.fe-brf, .fe-colsw .fe-cols > section.fe-stories { padding-left: var(--gutter) !important; padding-right: var(--gutter) !important; }   /* beats '.fe-cols > section { padding: 0 !important }' (cl-6.synthetic: both sat at x 0) */
@@ -285,3 +285,5 @@
     .fe-st.big { grid-template-columns: minmax(0, 1fr) 96px; }
     .fe-st.big .fe-pthumb { max-width: none; margin-top: 0; }
 }
+
+.fe-fresh { margin: 6px 0 10px; font: 13px/1.4 var(--mono, monospace); color: var(--ink-2, var(--ink)); } .fe-fresh b { font-weight: 700; } .fe-fresh .fe-ago { opacity: .8; }

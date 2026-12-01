@@ -244,6 +244,16 @@ function fillE(page, ctx) {
         today: ctx.TODAY, date: `${ctx.DAY(ctx.TODAY)} ${y}`, opening_at: openingAt, opening_in: days > 0 ? `${days}d` : '', name: esc(ctx.SITE.name), wordmark: WORDMARK(''),
         '#nav': many('nav', ctx.NAV.nav.map(n => ({ href: n.href, label: esc(n.label), cur: n.id === 'now' ? ' aria-current="page"' : '' }))),
         lead: lead(ctx, theLead),
+        // the freshness line (cl-6.designer's homepage review, item 2): when the page was set, and by dates, never "today", which goes stale in a built page
+        fresh: (() => {
+            const U = FP && /^\d{4}-\d\d-\d\dT\d\d:\d\dZ$/.test(FP.updated || '') ? FP.updated : '', dd = a => dayOf(dateOf(ctx, a) || a.meta.date)
+            const newest = fo.map(dd).filter(Boolean).sort().pop(), ld = theLead ? dd(theLead) : ''
+            const notes = []
+            if (newest) notes.push(ageDays(ctx, newest) >= 1 ? { text: 'Nothing new since', date: nice(ctx, newest) } : { text: 'Newest story', date: nice(ctx, newest) })
+            if (ld && ageDays(ctx, ld) > 2) notes.push({ text: 'Lead from', date: nice(ctx, ld) })
+            const upd = U ? `<time class="fe-up" datetime="${U}">${dayOf(U).slice(8).replace(/^0/, '')} ${new Date(dayOf(U) + 'T00:00:00Z').toLocaleDateString('en-GB', { month: 'short', timeZone: 'UTC' })} ${U.slice(11, 16)} UTC</time>` : ''
+            return upd || notes.length ? many('fresh', [{ upd, notes: many('freshnote', notes) }]) : ''
+        })(),
         explainer: (() => { const x = FP && FP.explainer, rel = x && typeof x.path === 'string' ? x.path : ''   // the correspondent's link to the pay-for-what-you-read page: shown only for a page that exists
             return /^[a-z0-9-]+(\/[a-z0-9-]+)*\/index\.html$/.test(rel) && typeof x.label === 'string' && x.label.trim() && fs.existsSync(path.join(ctx.ROOT, 'content', rel.replace(/index\.html$/, 'index.md'))) ? many('explainer', [{ href: esc(rel), label: esc(cut(x.label.trim(), 80)) }]) : '' })(),
         spectrum: stripHtml(ctx, ''),   // GAMMA-Ray's cards under the lead (THE RESTART: the agentic edition), left out with no data

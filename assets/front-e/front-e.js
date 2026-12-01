@@ -20,6 +20,13 @@
             if (end && end < now) li.remove(); else if (++shown > 6) li.remove()
         })
     }
+    // the freshness line: within a day of the update the browser adds how long ago ("2 h ago"); older, the built date stays (a built page is served later, so no relative word is baked in)
+    function fresh() {
+        var t = document.querySelector('.fe-up'), at = t && Date.parse(t.getAttribute('datetime')), d = Date.now() - at
+        if (!at || !(d >= 0 && d < 864e5)) return
+        var m = Math.round(d / 6e4), s = m < 60 ? (m < 2 ? 'just now' : m + ' min ago') : Math.floor(m / 60) + ' h ago'
+        t.insertAdjacentHTML('afterend', ' <small class="fe-ago">(' + s + ')</small>')
+    }
     // the interviews band (features/interviews.mjs) is in the page's body, which E's design hides: bring it into E,
     // right after the lead (sherpa@'s R5, 10 November: on a phone no reader saw either interview)
     function interviews() {
@@ -27,5 +34,5 @@
         if (!band || !lead || lead.parentNode.querySelector(':scope > .fe-iv')) return
         var box = document.createElement('section'); box.className = 'fe-iv fe-w'; box.appendChild(band); lead.parentNode.insertBefore(box, lead.nextSibling)
     }
-    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { ready(); interviews() }); else { ready(); interviews() }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { ready(); interviews(); fresh() }); else { ready(); interviews(); fresh() }
 })()
