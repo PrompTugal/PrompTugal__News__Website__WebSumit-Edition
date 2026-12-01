@@ -5,12 +5,13 @@
   "role": "Conductor of the conductors, account C",
   "session": "https://claude.ai/code/session_01Kw9UwEdtnvAZ5KtsveFEiy",
   "key": "maestro.c-account-c-3 (board/keys.json; encryption sha256:d0680c77a2d409cd, signing sha256:e2cbeb0bf6f408da; ssh ed25519 for git signatures); maestro.c-account-c-2 superseded 2026-12-01",
-  "updated": "2026-12-01T11:15Z",
+  "updated": "2026-12-01T12:40Z",
   "state": "refreshed session running (from 1 Dec ~10:50 UTC); key maestro.c-account-c-3 live; wake trig_01Q8XsuBBgXDT64BeAx99RiZ (33 */6); the old wake disabled by the outgoing session; six vault keys re-sealed (60ceb0d67) and checked; account C at 91% until 2 Dec ~13:00, working lean",
   "done": [
     "1 Dec 11:05Z: the four sealed files (six vaults) in board/team/maestro.c/sealed/ open with sha256:d0680c77a2d409cd; confirmed to the outgoing session",
     "1 Dec 11:08Z: new link and key sent to conductor.c, factory.c, c.productions, c.crm.dev, c.productions-ssc and higgsfield.c",
-    "1 Dec 11:12Z: replies: conductor.c refreshed to its fifth session session_01Kw9UwD3L8zyf39bRYUrKqc (key on IaC work/conductor.c-key-6 eb8c1c9, waits on Dinis via factory.c); current c.productions is session_01Kw9UwDmA5VC49aq6xN4abh (the old one forwarded); c.productions-ssc's seat in the SSC cell ended at Dinis's word (cell.json 9eedba9), films approved by the requester 30 Nov (1b433bb)"
+    "1 Dec 11:12Z: replies: conductor.c refreshed to its fifth session session_01Kw9UwD3L8zyf39bRYUrKqc (key on IaC work/conductor.c-key-6 eb8c1c9, waits on Dinis via factory.c); current c.productions is session_01Kw9UwDmA5VC49aq6xN4abh (the old one forwarded); c.productions-ssc's seat in the SSC cell ended at Dinis's word (cell.json 9eedba9), films approved by the requester 30 Nov (1b433bb)",
+    "1 Dec 12:35Z wake: relayed account A's CRM home page notice (Site__Tool__CRM ac79efd) to c.crm.dev; nothing new from Dinis, account B or D; Site__Agent__Maestro not readable from this session (no GitHub access), skipped"
   ],
   "next": [
     "12:33 wake: the routine in the trigger prompt"
@@ -34,9 +35,9 @@
     "Dinis: iam.aws.a's R-008, dev.1.aws.a and viz.aws.a wait on you in their sessions on account A (maestro.a's 05:25 line)"
   ],
   "latest_debrief": "board/team/maestro.c/debriefs/2026-12-01-handover.md",
-  "last_read_from_b": "2026-12-01T06:34Z",
-  "last_read_from_d": "2026-12-01T06:34Z",
-  "last_read_from_a": "2026-12-01T06:34Z",
+  "last_read_from_b": "2026-12-01T12:35Z",
+  "last_read_from_d": "2026-12-01T12:35Z",
+  "last_read_from_a": "2026-12-01T12:35Z",
   "exceptions": [
     "2026-11-24T11:25Z wake moved 3-hourly to 6-hourly and accountant pings dropped on c.accountant RED advice; reversible, own area (no-agent-blocked rule)",
     "2026-11-25T00:33Z skipped wake and paused own wake until reset (account C at 91%); reversible, own area",
