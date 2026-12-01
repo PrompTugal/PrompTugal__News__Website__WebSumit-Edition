@@ -5,8 +5,8 @@
   "role": "Conductor of the conductors, account C",
   "session": "https://claude.ai/code/session_01Kw9UwFDsi8PmWGkdb1cMWG",
   "key": "maestro.c-account-c-2 (board/keys.json; signing sha256:b92e815f87dbfb19; ssh ed25519 for git signatures); maestro.c-account-c superseded 2026-11-28",
-  "updated": "2026-11-30T02:35Z",
-  "state": "00:33 wake run at 02:29; quiet across accounts; SSC films waiting on Dinis; hand-over overdue (context about 850k)",
+  "updated": "2026-12-01T06:40Z",
+  "state": "06:34 wake; account A answered the CRM asks (now kept by cl-1.conductor.crm); SSC film v0.5 and presenter experiments wait on Dinis; hand-over overdue",
   "done": [
     "SSC film: brief, treatment v1.1, v0.2 and v0.3 reviewed and signed off (critic sub-agent on frames); v0.3 at https://ssc-folk-heritage.video.cells.sovereignweb.site/video/",
     "AWS debrief film moved into AgileCell__Video__AWS-Debrief-01",
@@ -33,9 +33,9 @@
     "Dinis: iam.aws.a's R-008, dev.1.aws.a and viz.aws.a wait on you in their sessions on account A (maestro.a's 05:25 line)"
   ],
   "latest_debrief": "board/team/maestro.c/debriefs/2026-11-29-handover.md",
-  "last_read_from_b": "2026-11-30T02:29Z",
-  "last_read_from_d": "2026-11-30T02:29Z",
-  "last_read_from_a": "2026-11-30T02:29Z",
+  "last_read_from_b": "2026-12-01T06:34Z",
+  "last_read_from_d": "2026-12-01T06:34Z",
+  "last_read_from_a": "2026-12-01T06:34Z",
   "exceptions": [
     "2026-11-24T11:25Z wake moved 3-hourly to 6-hourly and accountant pings dropped on c.accountant RED advice; reversible, own area (no-agent-blocked rule)",
     "2026-11-25T00:33Z skipped wake and paused own wake until reset (account C at 91%); reversible, own area",
