@@ -137,6 +137,12 @@ Claude-Session: ${SESSION}}"; then
       git commit -q -m "$AGENT: the weather snapshot brought up to date (newsroom/tools/sync-weather.mjs, run by release.sh)" -m "Agent: $AGENT"
       echo "release.sh: the weather snapshot changed; committed it separately"
     fi
+    # the upcoming-events counts for the home's Signals strip (assets/events/count.json, dates and counts only, never served), in a commit of its own the same way (cl-6.conductor, 1 Dec 2026)
+    if [ "${NO_EVENTS_SYNC:-0}" != 1 ] && node newsroom/tools/sync-events-count.mjs >/dev/null 2>&1 && [ -n "$(git status --porcelain -- assets/events/count.json)" ]; then
+      git add assets/events/count.json
+      git commit -q -m "$AGENT: the upcoming-events counts brought up to date (newsroom/tools/sync-events-count.mjs, run by release.sh)" -m "Agent: $AGENT"
+      echo "release.sh: the events counts changed; committed them separately"
+    fi
     # the team's days (assets/newsroom/team-days.json: commit minutes per agent per UTC day, for /newsroom/timeline/'s today, week and month), in a commit of its own the same way
     # (cl-6.dev, 28 Nov 2026; Dinis's home-page review, item 8). NO_TEAM_DAYS=1 skips it.
     if [ "${NO_TEAM_DAYS:-0}" != 1 ] && node newsroom/tools/team-days.mjs >/dev/null 2>&1 && [ -n "$(git status --porcelain -- assets/newsroom/team-days.json)" ]; then

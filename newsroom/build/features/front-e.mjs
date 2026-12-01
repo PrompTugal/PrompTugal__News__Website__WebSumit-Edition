@@ -252,8 +252,11 @@ function fillE(page, ctx) {
                 const at = JSON.parse(fs.readFileSync(path.join(ctx.ROOT, 'assets/weather/snapshot.json'), 'utf8')).warnings?.read_at, ms = Date.parse(at), age = Date.parse(ctx.NOW || new Date().toISOString()) - ms
                 if (ms && age < 48 * 36e5) chips.push(put(item('sigweather'), { old: age > 24 * 36e5 ? ' is-old' : '', when: `${new Date(ms).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' })} ${at.slice(11, 16)} UTC` }))
             } catch { }
-            const up = ctx.store.events.filter(e => String(e.date || '').slice(0, 10) >= ctx.TODAY && !cancelledDays()[String(e.date).slice(0, 10)]), m = up.filter(e => String(e.date).slice(0, 10) === ctx.TODAY).length   // upcoming only; none means no chip
-            if (up.length) chips.push(put(item('sigevents'), { n: String(up.length), m: String(m), day: nice(ctx, ctx.TODAY).replace(/<[^>]+>/g, '') }))
+            try {   // the data site's own counts (newsroom/tools/sync-events-count.mjs): events starting today or later, Algarve and Lisbon; not shown when the read is over 48 h old
+                const E = JSON.parse(fs.readFileSync(path.join(ctx.ROOT, 'assets/events/count.json'), 'utf8')), P = Object.values(E.places || {}).filter(p => p.read_at && Date.now() - Date.parse(p.read_at) < 48 * 36e5)
+                const dates = P.flatMap(p => Object.entries(p.starts || {})).filter(([d]) => d >= ctx.TODAY), n = dates.reduce((a, [, c]) => a + c, 0), m = dates.filter(([d]) => d === ctx.TODAY).reduce((a, [, c]) => a + c, 0)
+                if (n) chips.push(put(item('sigevents'), { n: String(n), m: String(m), day: nice(ctx, ctx.TODAY).replace(/<[^>]+>/g, '') }))
+            } catch { }
             return chips.length ? many('signals', [{ chips: chips.join('') }]) : ''
         })(),
         fresh: (() => {
