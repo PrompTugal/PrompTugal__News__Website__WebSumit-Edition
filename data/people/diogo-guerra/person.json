@@ -5,25 +5,16 @@
   "name": "Diogo Guerra",
   "role": "CTO",
   "organisation": "Feedzai",
-  "org": "company:feedzai",
+  "org": "organisation:feedzai",
   "listings": [
     {
       "role": "CTO",
       "organisation": "Feedzai",
-      "org": "company:feedzai",
+      "org": "organisation:feedzai",
       "event": "event:who-let-the-agent-in",
       "source": "https://websummit.com/sessions/lis26/1de6a591-ec17-4399-8f28-13f4bff1cae1/who-let-the-agent-in/",
       "read_at": "2026-11-10T05:07Z",
       "by": "programme@web-summit.vicky"
-    },
-    {
-      "role": "CTO",
-      "organisation": "Feedzai",
-      "org": "company:feedzai",
-      "event": null,
-      "source": "https://websummit.com/attendees/lis26/5c67ec4d-69ac-487e-aeac-153f6e7b0d42/diogo-guerra/",
-      "read_at": "2026-11-01T00:00Z",
-      "by": "curator@web-summit"
     }
   ],
   "derived": {

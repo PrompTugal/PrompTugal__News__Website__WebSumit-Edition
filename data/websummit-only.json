@@ -20,14 +20,14 @@
       "no_source": 0
     },
     "company_facts": {
-      "total": 343,
-      "websummit_only": 239,
+      "total": 341,
+      "websummit_only": 237,
       "other_source": 104,
       "no_source": 0
     },
     "company_edges": {
-      "total": 307,
-      "websummit_only": 282,
+      "total": 304,
+      "websummit_only": 279,
       "other_source": 25,
       "no_source": 0
     },
@@ -50,8 +50,8 @@
       "no_source": 0
     },
     "person_listings": {
-      "total": 390,
-      "websummit_only": 390,
+      "total": 389,
+      "websummit_only": 389,
       "other_source": 0,
       "no_source": 0
     },
@@ -62,8 +62,8 @@
       "no_source": 0
     },
     "organisations": {
-      "total": 517,
-      "websummit_only": 177,
+      "total": 518,
+      "websummit_only": 178,
       "other_source": 340,
       "no_source": 0
     },
@@ -809,16 +809,6 @@
     },
     {
       "company": "company:factorial",
-      "fields": [
-        "attending",
-        "attending_as",
-        "category",
-        "country",
-        "name"
-      ]
-    },
-    {
-      "company": "company:feedzai",
       "fields": [
         "attending",
         "attending_as",
@@ -2661,36 +2651,6 @@
     },
     {
       "company": "company:factorial",
-      "kind": "edge",
-      "id": "appears_in>undefined",
-      "source": "s1"
-    },
-    {
-      "company": "company:feedzai",
-      "kind": "fact",
-      "id": "f-s1",
-      "source": "s1"
-    },
-    {
-      "company": "company:feedzai",
-      "kind": "fact",
-      "id": "f-s2",
-      "source": "s2"
-    },
-    {
-      "company": "company:feedzai",
-      "kind": "edge",
-      "id": "filed_under>topic:security",
-      "source": "s2"
-    },
-    {
-      "company": "company:feedzai",
-      "kind": "edge",
-      "id": "based_in>place:portugal",
-      "source": "s2"
-    },
-    {
-      "company": "company:feedzai",
       "kind": "edge",
       "id": "appears_in>undefined",
       "source": "s1"
@@ -5955,10 +5915,6 @@
       "event": "event:who-let-the-agent-in"
     },
     {
-      "person": "person:diogo-guerra",
-      "event": null
-    },
-    {
       "person": "person:domininkas-virbickas",
       "event": "event:press-conference-with-nordvpn-cpso-domininkas-virbickas"
     },
@@ -8136,6 +8092,9 @@
     },
     {
       "organisation": "organisation:fast-company"
+    },
+    {
+      "organisation": "organisation:feedzai"
     },
     {
       "organisation": "organisation:financial-times"

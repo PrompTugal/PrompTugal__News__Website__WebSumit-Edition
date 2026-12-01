@@ -2,13 +2,13 @@
   "$schema": "schemas/matching.schema.json",
   "about": "The derivation's report (newsroom/tools/derive.mjs): which organisation names as listed matched one of our companies and how, which did not (each is an organisation of its own), the near misses left unlinked for a person to decide, the \"where\" strings no place matches, the summit tracks bridged to a topic or not, and the company session links that resolve to no event. Derived, never hand-edited.",
   "counts": {
-    "speaker_organisations_matched": 69,
-    "speaker_organisations_unmatched": 184,
+    "speaker_organisations_matched": 68,
+    "speaker_organisations_unmatched": 185,
     "near_misses": 0,
     "places_unmatched": 0,
     "tracks_mapped": 6,
     "tracks_unmapped": 9,
-    "company_sessions_resolved": 49,
+    "company_sessions_resolved": 48,
     "company_sessions_unresolved": 2
   },
   "speaker_organisations": {
@@ -180,12 +180,6 @@
         "ref": "company:factorial",
         "count": 1,
         "how": "alias \"Factorial\" (the name in the team's map, source s1)"
-      },
-      {
-        "as_listed": "Feedzai",
-        "ref": "company:feedzai",
-        "count": 1,
-        "how": "alias \"Feedzai\" (the name in the team's map, source s1)"
       },
       {
         "as_listed": "IBM",
@@ -673,6 +667,11 @@
         "as_listed": "Fast Company",
         "ref": "organisation:fast-company",
         "count": 3
+      },
+      {
+        "as_listed": "Feedzai",
+        "ref": "organisation:feedzai",
+        "count": 1
       },
       {
         "as_listed": "Financial Times",
@@ -1503,12 +1502,6 @@
         "verb": "appears_in",
         "url": "https://websummit.com/sessions/lis26/106fd2e8-f41f-4e52-85d7-ed6d0e5ecd9f/double-agents-are-your-employees-ai-agents-working-for-or-against-your-business/",
         "event": "event:double-agents-are-your-employees-ai-agents-working-for-or"
-      },
-      {
-        "company": "company:feedzai",
-        "verb": "appears_in",
-        "url": "https://websummit.com/sessions/lis26/1de6a591-ec17-4399-8f28-13f4bff1cae1/who-let-the-agent-in/",
-        "event": "event:who-let-the-agent-in"
       },
       {
         "company": "company:jetbrains",
