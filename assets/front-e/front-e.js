@@ -60,7 +60,10 @@
         }
         function show() {
             var id = get(); mine = null; list.forEach(function (r) { if (r.id === id) mine = r })
-            ctl.textContent = mine ? mine.name : T('label'); ctl.hidden = false
+            ctl.textContent = ''; ctl.className = 'em-pill fe-town-ctl' + (mine ? ' is-set' : '')
+            if (mine) ctl.textContent = mine.name   // a chosen town's name, cut to a short width by the stylesheet
+            else { ctl.appendChild(el('span', 'fe-tl', T('label'))); ctl.appendChild(el('span', 'fe-ts', T('short'))) }   // "Your town", or "Town" where the masthead row is tight
+            ctl.hidden = false
             body.textContent = ''; box.hidden = !mine
             if (!mine) return
             body.appendChild(el('h2', 'fe-town-h', T('label') + ': ' + mine.name))
