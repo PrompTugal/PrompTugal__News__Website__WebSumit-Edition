@@ -1,5 +1,13 @@
 [
   {
+    "version": "v0.1.2572",
+    "date": "2026-12-01",
+    "time": "2026-12-01T15:53:36Z",
+    "what": "journalist-ai@PrompTugal.vicky: derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh)",
+    "by": "journalist-ai@PrompTugal.vicky",
+    "from": "7571403c2"
+  },
+  {
     "version": "v0.1.2571",
     "date": "2026-12-01",
     "time": "2026-12-01T15:43:26Z",
