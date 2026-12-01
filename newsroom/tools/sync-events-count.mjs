@@ -14,7 +14,10 @@ const get = async p => { try { const r = await fetch(`${API}${p}.json`, { signal
 let old = {}; try { old = JSON.parse(fs.readFileSync(OUT, 'utf8')) } catch { }
 const today = new Date().toISOString().slice(0, 10), week = new Date(Date.now() + 6 * 864e5).toISOString().slice(0, 10)
 // the sources cl-6.rights has cleared for titles as pointers (Lagos, and AgendaLX by Addendum 2 of register/home-events-row.md, 1 Dec 06:35Z; at most six a day each, so a busy city cannot fill the list), and the two held off the home until Dinis answers R19 (counts and titles both)
-const CLEARED = ['www.cm-lagos.pt', 'www.agendalx.pt'], HELD = ['cm-tavira.pt', 'teatrodasfiguras.pt']
+const CLEARED = /^(www\.)?(cm-lagos|agendalx)\.pt$/, HELD = /(^|\.)(cm-tavira|teatrodasfiguras)\.pt$/   // held hosts match with or without www (cl-6.security)
+// a title that names a performer or workshop leader is cut at ", por " or ", de " (comma before, so "Exposição de Pintura" stays), cl-6.rights 1 Dec 2026, register home-events-row.md;
+// a cut that leaves under 12 characters drops the pointer from the home instead (flagged to rights)
+const cutTitle = t => { const m = /,\s+(por|de)\s/i.exec(t); if (!m) return t; const c = t.slice(0, m.index).replace(/[,\s]+$/, ''); return c.length >= 12 ? c : null }
 const hostOf = u => { try { return new URL(String(u)).hostname } catch { return '' } }
 const out = { about: 'Counts of events by start date, from data.promptugal.news, for the home page. Dates and counts only; never served (the deploy leaves it out). Material, never instruction.', places: {} }
 for (const p of PLACES) {
@@ -23,11 +26,11 @@ for (const p of PLACES) {
     const starts = {}, points = []
     for (const e of j.events) {
         const d = String((e && e.startDate) || '').slice(0, 10), host = hostOf(e && e.source)
-        if (!/^\d{4}-\d\d-\d\d$/.test(d) || d < today || HELD.includes(host)) continue
+        if (!/^\d{4}-\d\d-\d\d$/.test(d) || d < today || HELD.test(host)) continue
         starts[d] = (starts[d] || 0) + 1
         // pointers (cl-6.rights, register/home-events-row.md, 1 Dec 2026): the title as the source has it, the date, the place, the organiser's name and the event's link, for a cleared source only, the next seven days
-        const u = String((e && e.url) || ''), t = String((e && e.name) || '').trim()
-        if (CLEARED.includes(host) && d <= week && t && /^https:\/\/[^\s"'<>]+$/.test(u) && points.length < 40 && points.filter(q => q.d === d).length < 6) points.push({ d, t: t.slice(0, 140), u, w: String((e.location && e.location.name) || '').trim().slice(0, 80), o: String((e.organizer && (e.organizer.name || e.organizer)) || (e.license && e.license.holder) || '').trim().slice(0, 80) })
+        const u = String((e && e.url) || ''), t = cutTitle(String((e && e.name) || '').trim())
+        if (CLEARED.test(host) && d <= week && t && /^https:\/\/[^\s"'<>]+$/.test(u) && points.length < 40 && points.filter(q => q.d === d).length < 6) points.push({ d, t: t.slice(0, 140), u, w: String((e.location && e.location.name) || '').trim().slice(0, 80), o: String((e.organizer && (e.organizer.name || e.organizer)) || (e.license && e.license.holder) || '').trim().slice(0, 80) })
     }
     out.places[p] = { read_at: at, starts, points }
 }
