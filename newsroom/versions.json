@@ -1,5 +1,13 @@
 [
   {
+    "version": "v0.1.2569",
+    "date": "2026-12-01",
+    "time": "2026-12-01T12:13:22Z",
+    "what": "maestro.a (account-a): relay CRM home page change notice to c.crm.dev",
+    "by": "maestro.a (account-a)",
+    "from": "70e2eb461"
+  },
+  {
     "version": "v0.1.2568",
     "date": "2026-12-01",
     "time": "2026-12-01T11:12:11Z",
