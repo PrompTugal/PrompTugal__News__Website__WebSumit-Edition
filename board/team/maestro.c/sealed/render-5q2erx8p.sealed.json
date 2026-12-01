@@ -1,0 +1,14 @@
+{
+ "about": "Vault key held by c.maestro (account C): render-5q2erx8p. Re-sealed from maestro.c-account-c-2 to maestro.c-account-c-3 on 1 Dec 2026 at the refresh, at Dinis's word. Encrypted; only the holder of maestro.c-account-c-3 opens it.",
+ "recipient": "maestro.c-account-c-3",
+ "recipient_encryption_fingerprint": "sha256:d0680c77a2d409cd",
+ "sealed_by": "maestro.c-account-c-2",
+ "sealed": {
+  "v": 2,
+  "w": "jCYOW/n34KetWrW8wzA9Hk8Ossa19cIBgMv35GGLeKSRzrMrqw9n2SHE7/d6k3kOSBoIbe3X2CbjlB04rkF/OX9Tx7S0pIaVLz+r/9LnsJMjYCgbrZhVXGPU7mMOuq4p0yXO2TM+7M7SRmEhAPLvLwIrNOR1Upqbjwge858awjIqDDLc8sZoo4GAqoC7K2ctNLzGHND0IXWuCLMe4/CoMEvI9tng98F7bo0uuwcw+Bd8DLx+2v9B9wPI6dFMLtFjiwnyWtb/xVryeRV0fkz5mVQZPq2MKi77u+Lq69R4SWtiTFiZ5rG9q87WSBIAe4P22aOZwvzTWsFkRONz6vnWge1aV1+1+V7wPix2JRAKwnCYGjtNDAIRPVJMSmF3QcdYfPoV9YdpZY3GZca8lYno/TtN7gFIX/6bgoSbWIDaOxrjslE8gGxa18mr1tpjCAsRi0jI98dKwzCYy970mgnT/A1Rcg7YbJAhBU8fUDSnAwPCXf5SccuI3wSgvh3Q5njc+H0AtSCYaO34rA0KkLP/QWyhNsC7Lhu0OkYxFFHMur8jIyvqwSZ/mjWni+HhN/JeJMlDZN3dsG9jNMN1574dJVsgOYgmH7sPlMnF3Vj/L2F7f6e7kz2lJONRsYUm0gUYJzFAXzI9yKI2md3Yws1CALeFa2etJ7HT0ttZ+e1zcCU=",
+  "i": "w5VzjPNgMfZIwXpW",
+  "c": "yjIJDCNXF+BKI6StmbG7UImo7dGyFfL/2TApGDlFLqijQrENw5SjRd/Vip89wbaPW3aW/Jg/CBi4qIMIOL/PR7FecJNd3d07b6QdYhgVW4kJcbzAZIy1Jt1VdVk5VjDVgaIUY7HC7nu8IR51Ko76Psit4IZ/L6OZVoXqrVAcazWJo1ZNuQexV+Y3CH+xmSWQGmIC3PgC6xtpEtl1ybsJ0Is02aqABnSOkMo0DgrNLsZyB2TuU4FVFHSQIeRUw80ZY8TVH26HjCQ1yERxZjL+sHtAiUEM0xgWX+igh40q4aAfE6Zj520qqM9K5fNA4/We/6rB",
+  "s": "Ff4Vh9kjkGQ6BsKUSgxyUvPMVLx+B6TuU0kPVOe+9kRcHSLMsvUYLOncwdKzmWJrlCtb7B8NTJduHhLczWz4rw==",
+  "f": "sha256:b92e815f87dbfb19"
+ }
+}

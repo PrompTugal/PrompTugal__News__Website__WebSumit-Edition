@@ -1,0 +1,14 @@
+{
+ "about": "Vault key held by c.maestro (account C): instagram-c0kmaggy-2026-11-28. Re-sealed from maestro.c-account-c-2 to maestro.c-account-c-3 on 1 Dec 2026 at the refresh, at Dinis's word. Encrypted; only the holder of maestro.c-account-c-3 opens it.",
+ "recipient": "maestro.c-account-c-3",
+ "recipient_encryption_fingerprint": "sha256:d0680c77a2d409cd",
+ "sealed_by": "maestro.c-account-c-2",
+ "sealed": {
+  "v": 2,
+  "w": "UaH0J68aW/y1J5wJNTtD1e4W0jPPKc8AATODyKF1HcohQYVAESSaMxBxP0T5919pTr1SUnCoVndk5FdSora+MxeFSaDnYNfiYDqFUO41HETPCNIUDg6hqPyOZZFs/DSXu6TNN0i9KDRXYy2jFrgLH/FoEx/LVMrHRlv/gshyZtWCMcAc9U3/eZzZySEmQgMkpW8jwpl4Q0aSTKk1/EnZ3YHq0AWnIOL6Lqlmbbj5UerdrQ4UH6O7QRw/70YPk+oIHJtKVFc982CMgpmqI4b1Gq6G+glhrSsI2zgmA9gHgxrFC5pLol+yY0qwHyrNTmytPouGAlMeKwRoEHmwFMPul475jK+J2leBYBC/EZCh5gfHafLlbzICx/LX8Zvq8ALSctNKZ43Obocdhsovia7FxK7Tj7N4WApDiIv20XdlXH17Dunb+U/w6QnJo1D17l8IO63fNE0YPJdUbAML/nHO4ZW5P3N1jdgYXwVeLcpSCDXPbMfPiO/kopNcA/bqR5V1seTQKtNWRuPq2thkCcNarX41onX7hIwc2piqZe5SPZjdqDSJBDtQS5jhIuCkMTfgPZlwnB/TkXcCp/DzH7qOsLlSt6YJz7xq+kR6B7SYmYa/S1DE+7E+L7wPO2xbqWrASidtpQxSUReHvIoL0wxL0cVhLwFj6jIUDdQ+lJTX+Ac=",
+  "i": "bTYGz25cXRu7Ot8q",
+  "c": "1fQ4VfYvcAtdTPTbg5FiKjiZHKGOVuFGe0VX4ZriPNck6j6WRy1nHXbcf7tfjL9srA==",
+  "s": "8ejHqsa8AEAzGeBH5h9U+aI2L8WkrPf1TUaK2e9H6LymQ+x684jenuHRTr4XWrRh0818nP5n+nsUuPw4OoyMKQ==",
+  "f": "sha256:b92e815f87dbfb19"
+ }
+}
