@@ -302,3 +302,12 @@
 .fe-lr .fe-dt { font-size: 11px; } .fe-lo > a { flex: 0 1 auto; }
 .fe-evm { margin: 6px 0 0; font: 13px var(--sans); } .fe-ev .fe-lr a { flex: 0 1 auto; }
 .fe-ev .fe-lr { white-space: normal; flex-wrap: wrap; row-gap: 0; } .fe-ev .fe-lr small { flex: 1 1 100%; color: var(--ink-3, #555); }
+
+/* trimming the home on a phone (cl-6.designer, 1 Dec: over the 12.1-screen budget): six Algarve towns, not nine (My town and "All towns" reach the rest), and an event is one line */
+.fe-np { display: none; }
+@media (max-width: 760px) {
+    .fe-nd { display: none; } .fe-np { display: inline; }
+    .fe-pl > ul > li:nth-child(n+7) { display: none; }
+    .fe-ev .fe-lr { white-space: nowrap; flex-wrap: nowrap; } .fe-ev .fe-lr small { display: none; }
+    .fe-brf li:nth-child(n+7) { display: none; }   /* a 30-second briefing: six lines on a phone */
+}
