@@ -293,6 +293,18 @@ function fillE(page, ctx) {
             const out = [...mine, ...others].sort(byTime).map(r => put(item(r.k), r.v)).join('')
             return out ? many('latest', [{ rows: out }]) : ''
         })(),
+        // "Events on <today> and <tomorrow>" (homepage review item 6; cl-6.rights' register home-events-row.md, 1 Dec 2026): pointers only (the title as the source has it, the date, the place, the
+        // organiser's name, a link), from the sources rights has cleared, as newsroom/tools/sync-events-count.mjs keeps them; dated, never "today", which goes stale; not shown when the read is over 48 h old
+        events: (() => {
+            try {
+                const E = JSON.parse(fs.readFileSync(path.join(ctx.ROOT, 'assets/events/count.json'), 'utf8')), P = Object.values(E.places || {}).filter(p => p.read_at && Date.now() - Date.parse(p.read_at) < 48 * 36e5)
+                const d0 = dayOf(ctx.TODAY), d1 = plusDays(ctx.TODAY, 1), shown = P.flatMap(p => p.points || []).filter(x => (x.d === d0 || x.d === d1) && /^https:\/\//.test(x.u || '')).sort((a, b) => a.d.localeCompare(b.d) || a.t.localeCompare(b.t)).slice(0, 2)
+                if (!shown.length) return ''
+                const total = P.flatMap(p => Object.entries(p.starts || {})).filter(([d]) => d >= d0).reduce((a, [, c]) => a + c, 0), dd = d => new Date(d + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' })
+                const rows = shown.map(x => put(item('evrow'), { iso: x.d, when: dd(x.d), href: esc(x.u), title: esc(x.t), place: esc(x.w || ''), org: x.o ? many('evorg', [{ name: esc(x.o) }]) : '' })).join('')
+                return many('events', [{ days: `${dd(d0)} and ${dd(d1)}`, rows, more: total > shown.length ? many('evmore', [{ n: String(total - shown.length) }]) : '' }])
+            } catch { return '' }
+        })(),
         fresh: (() => {
             const U = FP && /^\d{4}-\d\d-\d\dT\d\d:\d\dZ$/.test(FP.updated || '') ? FP.updated : '', dd = a => dayOf(dateOf(ctx, a) || a.meta.date)
             const newest = fo.map(dd).filter(Boolean).sort().pop(), ld = theLead ? dd(theLead) : ''
