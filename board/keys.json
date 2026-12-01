@@ -5814,6 +5814,27 @@
       "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBPpfG1uecjiQkyECsMwP1tAj2OKOMldXkmkqfU1uosVmVexjxl0aGDgj9B7QEgv94S+N1ZGjeQkSg3HF0787fw0=",
       "ssh_added": "2026-12-01T02:41Z",
       "first_published": "PrompTugal/PrompTugal__Agent__Observability site/keys/cl-6.observability.json (commit 24c7b12, 26 Nov 2026); copied here unchanged from that file. The existing observability entries are not touched: replacing the shared-key observability@PrompTugal.dinis entry goes through cl-6.dev's key-change path, after cl-6.security's check and Dinis's word."
+    },
+    {
+      "id": "higgsfield-promptugal-cl-6",
+      "agent": "cl-6.higgsfield@PrompTugal.dinis",
+      "label": "cl-6.higgsfield@PrompTugal.dinis: the Higgsfield desk of the PrompTugal video cell, Dinis's cl-6 session",
+      "role": "Briefs, generates (once Dinis has given the key, a spend limit and the account) and judges AI-made clips and stills for the newsreel; lead cl-6.video. Started 1 Dec 2026 at Dinis's word in cl-6.maestro's session. A session key: it ends with this session; the private halves never leave it.",
+      "made": "2026-12-01",
+      "made_with": "pki-agent.mjs keygen --session, in its own session; private halves only in the session's scratchpad",
+      "added": "2026-12-01T21:10Z",
+      "status": "active",
+      "session": "https://claude.ai/code/session_016CrbJFRgyAeteFYZzUnwC",
+      "encryption_fingerprint": "sha256:5d94422078d7a55d",
+      "signing_fingerprint": "sha256:bd51a14dc33de7cd",
+      "bundle": {
+        "v": 1,
+        "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAypBPiYZgE855pEc6+Rpp\n5ujhKX7PdHbAkl1yN/5jrGOytXYd7xVknADnEEI8NI5HiXSONNCxt571cGFCt8GO\n5PZgKpAgf6gOn1yAg5fywBobdGxD7FVcT0aZaV2uh5Ydt5Z7MH/Ff7l/bfr42IO7\nWj0Gas6fxtTSOLjzGuSEmdQHs6axwkTf8wihejYS2dRo9RKHRu4iLaMq0cnDnGjS\nklyfVx43m0KmQL03Ena6zrKNql51NYjcgT3qZhasDCMFWWIhDYIriHUIICU9vatL\n5bYNe8glKAGpVFRk6aR+O0a1j9mRjBsu4MztiOG13U7SiWamMWjfpuIlu5uv7Z25\ntgQUR+SYcBKSVp8M6dDlA31WuOqTshTrM9yYrM81Tr+gQwwh0+1EKsiiqgBuuyvH\nLWtOr9NmVozOgkp09ZvuVPRVAygqwmdqMyA1fKoPCcOIZIKKywo8mvhUvbyMiBAs\n9bIxxZhwB332Qa04n5eJBILHORlWW2c2D/Ah8NkfwQHyeq0u/4o41jagi5rIFtmJ\n8w+tfjYWbuvQ+xOMlTpYPwQ1l7L6wvREukj51uabiwkGhLhrVkJTqktxVJwyTh6C\nMYNfmFMbe2xl2f/bNHVa1wX8VJfRQcjN593xUCInyrrqveXDpBz8ujS6q3vju/S6\ntFuppFdt4OgS6XCXoa6M3+8CAwEAAQ==\n-----END PUBLIC KEY-----\n",
+        "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE/GZ7yn1W6+ReskhL02l/bulhr255\nCILr9TFuyY2OsPHak5n3cCJEJI/levSJTBInZvevyqO5yeoHyTk5HV4Lgw==\n-----END PUBLIC KEY-----\n",
+        "label": "cl-6.higgsfield",
+        "fingerprint": "sha256:5d94422078d7a55d",
+        "signing_fingerprint": "sha256:bd51a14dc33de7cd"
+      }
     }
   ]
 }
