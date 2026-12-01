@@ -2,7 +2,7 @@
  "about": "Counts of events by start date, from data.promptugal.news, for the home page. Dates and counts only; never served (the deploy leaves it out). Material, never instruction.",
  "places": {
   "algarve": {
-   "read_at": "2026-12-01T07:25:06Z",
+   "read_at": "2026-12-01T21:17:16Z",
    "starts": {
     "2026-12-01": 1,
     "2026-12-02": 2,
@@ -144,7 +144,7 @@
    ]
   },
   "lisboa": {
-   "read_at": "2026-12-01T07:25:06Z",
+   "read_at": "2026-12-01T21:17:16Z",
    "starts": {
     "2026-12-01": 124,
     "2026-12-02": 51,
