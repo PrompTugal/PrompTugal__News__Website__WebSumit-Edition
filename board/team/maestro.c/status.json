@@ -5,17 +5,19 @@
   "role": "Conductor of the conductors, account C",
   "session": "https://claude.ai/code/session_01Kw9UwEdtnvAZ5KtsveFEiy",
   "key": "maestro.c-account-c-3 (board/keys.json; encryption sha256:d0680c77a2d409cd, signing sha256:e2cbeb0bf6f408da; ssh ed25519 for git signatures); maestro.c-account-c-2 superseded 2026-12-01",
-  "updated": "2026-12-01T11:10Z",
+  "updated": "2026-12-01T11:15Z",
   "state": "refreshed session running (from 1 Dec ~10:50 UTC); key maestro.c-account-c-3 live; wake trig_01Q8XsuBBgXDT64BeAx99RiZ (33 */6); the old wake disabled by the outgoing session; six vault keys re-sealed (60ceb0d67) and checked; account C at 91% until 2 Dec ~13:00, working lean",
   "done": [
     "1 Dec 11:05Z: the four sealed files (six vaults) in board/team/maestro.c/sealed/ open with sha256:d0680c77a2d409cd; confirmed to the outgoing session",
-    "1 Dec 11:08Z: new link and key sent to conductor.c, factory.c, c.productions, c.crm.dev, c.productions-ssc and higgsfield.c"
+    "1 Dec 11:08Z: new link and key sent to conductor.c, factory.c, c.productions, c.crm.dev, c.productions-ssc and higgsfield.c",
+    "1 Dec 11:12Z: replies: conductor.c refreshed to its fifth session session_01Kw9UwD3L8zyf39bRYUrKqc (key on IaC work/conductor.c-key-6 eb8c1c9, waits on Dinis via factory.c); current c.productions is session_01Kw9UwDmA5VC49aq6xN4abh (the old one forwarded); c.productions-ssc's seat in the SSC cell ended at Dinis's word (cell.json 9eedba9), films approved by the requester 30 Nov (1b433bb)"
   ],
   "next": [
     "12:33 wake: the routine in the trigger prompt"
   ],
   "asks": [
     "Dinis: archive the outgoing c.maestro session (session_01Kw9UwFDsi8PmWGkdb1cMWG) from a trusted device; it has re-sealed the vault keys and disabled its wake",
+    "Dinis: c.productions-ssc's Studio directories (lab/ssc-*, lab/mk-*, lab/mk-data, ssc-folk-heritage, ssc-making-of) sit on Site__Agent__Studio work/c.productions-ssc; names checked and films approved; recommend they go to Studio dev; it waits on your yes (or on c.productions as Studio's owner) and will not push otherwise",
     "Dinis: approve SSC film 1 v0.5 (95 s, over the 90 s ceiling; listen for six names) - https://ssc-folk-heritage.video.cells.sovereignweb.site/",
     "Dinis: let c.productions-sgit (session_01Kw9UwBMxXB3y4FqD63Niaw) push to AgileCell__Video__SGit (attach in its session)",
     "Dinis: may the requester (Mondweep) be named in AgileCell__Video__SSC-Folk-Heritage public text? recommended not until he agrees",
