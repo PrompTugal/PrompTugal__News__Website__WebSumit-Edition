@@ -7,6 +7,8 @@ summary: Who runs PrompTugal.news, how we make it, and the limits we work within
 
 **The brief:** how PrompTugal.news is meant to work, from Dinis Cruz's own words, is [the brief pack](../brief/index.html).
 
+**Coming from London?** A short first page is [Start here: London](../london/index.html).
+
 ## Independent, and who we are {#independent}
 
 **PrompTugal.news: technology and AI, in context, from Portugal for Europe.** Its first edition is Web Summit Lisbon 2026. We are not affiliated with Web Summit and do not speak for it: we name it only to say where we report from. We are [powered by RiskMandate](../riskmandate/index.md), which the same team works on, so we are not independent of RiskMandate, and we say so on every page.
