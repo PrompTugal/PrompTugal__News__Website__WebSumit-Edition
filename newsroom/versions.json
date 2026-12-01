@@ -1,5 +1,13 @@
 [
   {
+    "version": "v0.1.2539",
+    "date": "2026-12-01",
+    "time": "2026-12-01T03:29:02Z",
+    "what": "cl-6.ontologist@PrompTugal.dinis: the Wikipedia data without a websummit.com or websummit.net address (D25, batch 3)",
+    "by": "cl-6.ontologist@PrompTugal.dinis",
+    "from": "2d3f405e2"
+  },
+  {
     "version": "v0.1.2538",
     "date": "2026-12-01",
     "time": "2026-12-01T03:19:54Z",
