@@ -58,7 +58,7 @@
             if (!mine) { body.appendChild(btn(T('choose'), chooser)); return }
             body.appendChild(el('h2', 'fe-town-h', T('label') + ': ' + mine.name))
             var p = el('p', 'fe-town-s')
-            if (mine.a) { p.appendChild(document.createTextNode(T('newest') + ': ')); var a = el('a', null, mine.a.title); a.href = mine.a.href; p.appendChild(a); p.appendChild(document.createTextNode(' · ' + fmt(mine.a.date))) } else p.textContent = T('none')
+            if (mine.a) { p.appendChild(document.createTextNode(T('newest') + ': ')); var a = el('a', null, mine.a.title); a.href = mine.a.href; p.appendChild(a); p.appendChild(document.createTextNode(' · ' + fmt(mine.a.date))) } else p.textContent = T('none').replace('{name}', mine.name)
             body.appendChild(p)
             body.appendChild(el('p', 'fe-town-c', T('count').replace('{n}', mine.n).replace('{m}', mine.m)))
             var row = el('p', 'fe-town-r'), o = el('a', null, T('open').replace('{name}', mine.name)); o.href = mine.path; row.appendChild(o)

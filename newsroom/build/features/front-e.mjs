@@ -5,6 +5,7 @@
 // assets/front-e/ (front-e.tmpl); this file only computes. The marker <!-- front:e --> in content/index.md places it
 // before the page's frame (page.before, in the shell), as one of the home page's designs (features/designs.mjs).
 import fs from 'node:fs'
+import { runningSets } from './running.mjs'
 import path from 'node:path'
 import { frontOrder, byline, minutes, imageFile, figureOf } from './front.mjs'
 import { load, rank, cancelledDays } from './agenda.mjs'
@@ -265,11 +266,7 @@ function fillE(page, ctx) {
         // the Running stories strip (homepage review item 11): the correspondent's front-page.json "running" (a name and the slugs on it, set by them, never inferred);
         // a slug that is not a published article is skipped (frontOrder leaves out withdrawn articles and "Withdrawn" stubs), a set with none is dropped, at most five
         running: (() => {
-            const R = FP && Array.isArray(FP.running) ? FP.running : [], chips = []
-            for (const r of R.slice(0, 5)) {
-                const arts = (Array.isArray(r && r.articles) ? r.articles : []).map(sl => bySlug.get(sl)).filter(Boolean), nm = String((r && r.name) || '').trim().slice(0, 40)
-                if (nm && arts.length) chips.push(put(item('runchip'), { href: esc(arts[0].rel), name: esc(nm), ttl: arts.length > 1 ? many('runttl', [{ n: String(arts.length) }]) : '' }))
-            }
+            const chips = runningSets(ctx).map(r => put(item('runchip'), r.arts.length > 1 ? { href: esc(`running/${r.slug}/index.html`), name: esc(r.name), cnt: many('runcnt', [{ n: String(r.arts.length) }]) } : { href: esc(r.arts[0].rel), name: esc(r.name), cnt: '' }))   // a count only where the chip opens a list of that many
             return chips.length ? many('running', [{ chips: chips.join('') }]) : ''
         })(),
         // the Latest stream (homepage review item 3, v4 form; cl-6.conductor, 1 Dec 2026): our own signed stories of the last week with their headlines, and the outside news the place files hold
@@ -287,7 +284,7 @@ function fillE(page, ctx) {
             }
             for (const [o, g] of by) {
                 const when = `${day(g.t)} ${g.iso.slice(11, 16)} UTC`, base = { iso: g.iso, when, href: esc(g.url), outlet: esc(o) }
-                rows.push({ t: g.t, k: F.outlet_headlines && (F.headline_outlets || []).includes(o) ? 'louth' : 'lout', v: F.outlet_headlines && (F.headline_outlets || []).includes(o) ? { ...base, title: esc(g.title.slice(0, 140)) } : { ...base, more: g.urls.size > 1 ? many('lmore', [{ n: String(g.urls.size) }]) : '' } })
+                rows.push({ t: g.t, k: F.outlet_headlines && (F.headline_outlets || []).includes(o) ? 'louth' : 'lout', v: F.outlet_headlines && (F.headline_outlets || []).includes(o) ? { ...base, title: esc(g.title.slice(0, 140)) } : { ...base, items: many(g.urls.size > 1 ? 'litems' : 'litem', [{ n: String(g.urls.size) }]) } })
             }
             const byTime = (x, y) => y.t - x.t, mine = rows.filter(r => r.k === 'lours').sort(byTime).slice(0, 3), others = rows.filter(r => r.k !== 'lours').sort(byTime).slice(0, 10 - mine.length)   // our newest three always, and first (cl-6.designer's v4: our own stories lead the stream)
             const out = [...mine, ...others].map(r => put(item(r.k), r.v)).join('')

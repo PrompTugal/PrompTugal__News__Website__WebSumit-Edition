@@ -63,15 +63,16 @@
 <!-- item:signals --><ul class="fe-sig" aria-label="Signals">{{chips}}</ul>
 <!-- item:sigweather --><li class="fe-chip{{old}}"><a href="weather/index.html">Weather and warnings <small>read {{when}}</small></a></li>
 <!-- item:sigevents --><li class="fe-chip"><a href="https://events.promptugal.news/" target="_blank" rel="noopener">{{n}} events coming up <small>{{m}} on {{day}}</small></a></li>
-<!-- item:mytown --><section class="fe-town" hidden data-choose="Your town: choose" data-label="Your town" data-change="Change" data-clear="Forget my town" data-search="Search a town" data-none="No signed story of ours for this town yet." data-newest="Newest story" data-open="Open {name}" data-count="{n} local AI stories, sourced; {m} on the AI map" data-note="Kept only in this browser. It is not sent anywhere." aria-label="Your town"><script type="application/json" class="fe-town-data">{{json}}</script><div class="fe-town-body"></div></section>
+<!-- item:mytown --><section class="fe-town" hidden data-choose="Your town: choose" data-label="Your town" data-change="Change" data-clear="Forget my town" data-search="Search a town" data-none="Nothing from us yet for {name}." data-newest="Newest story" data-open="Open {name}" data-count="{n} local items from other outlets and {m} on the AI map." data-note="Kept only in this browser. It is not sent anywhere." aria-label="Your town"><script type="application/json" class="fe-town-data">{{json}}</script><div class="fe-town-body"></div></section>
 <!-- item:running --><ul class="fe-sig fe-run" aria-label="Running stories">{{chips}}</ul>
-<!-- item:runttl --> title="Opens the newest of {{n}} pieces"
-<!-- item:runchip --><li class="fe-chip"><a href="{{href}}"{{ttl}}>{{name}}</a></li>
+<!-- item:runcnt --> <small>{{n}}</small>
+<!-- item:runchip --><li class="fe-chip"><a href="{{href}}">{{name}}{{cnt}}</a></li>
 <!-- item:latest --><section class="fe-w fe-lt" aria-label="Latest"><h2 class="fe-h">Latest</h2><ol class="fe-lts">{{rows}}</ol></section>
 <!-- item:lours --><li class="fe-lr"><time class="fe-dt" datetime="{{iso}}">{{when}}</time> <a href="{{href}}">{{title}}</a> <b class="fe-ours">ours</b></li>
-<!-- item:lout --><li class="fe-lr fe-lo">News from <a href="{{href}}" target="_blank" rel="noopener">{{outlet}}</a> <time class="fe-dt" datetime="{{iso}}">{{when}}</time>{{more}}</li>
+<!-- item:lout --><li class="fe-lr fe-lo"><a href="{{href}}" target="_blank" rel="noopener">{{outlet}}{{items}}</a> <time class="fe-dt" datetime="{{iso}}">{{when}}</time></li>
 <!-- item:louth --><li class="fe-lr fe-lo"><a href="{{href}}" target="_blank" rel="noopener">{{title}}</a> <small>{{outlet}} · <time datetime="{{iso}}">{{when}}</time></small></li>
-<!-- item:lmore --> <small>{{n}} items</small>
+<!-- item:litem -->, 1 new item
+<!-- item:litems -->, {{n}} new items
 <!-- item:events --><section class="fe-w fe-lt fe-ev" aria-label="Events"><h2 class="fe-h">Events on {{days}}</h2><ul class="fe-lts">{{rows}}</ul>{{more}}</section>
 <!-- item:evrow --><li class="fe-lr"><time class="fe-dt" datetime="{{iso}}">{{when}}</time> <a href="{{href}}" target="_blank" rel="noopener">{{title}}</a> <small>{{place}}{{org}}</small></li>
 <!-- item:evorg --> · {{name}}
