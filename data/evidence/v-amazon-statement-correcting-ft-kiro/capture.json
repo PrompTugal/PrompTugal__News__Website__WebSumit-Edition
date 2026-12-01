@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/evidence.schema.json",
+  "id": "v-amazon-statement-correcting-ft-kiro",
+  "type": "evidence",
+  "source_url": "https://www.aboutamazon.com/news/aws/aws-service-outage-ai-bot-kiro",
+  "beat": "AI agents in real work",
+  "group": "AI agents in real work",
+  "names": [
+    {
+      "as_listed": "Amazon",
+      "ref": "organisation:amazon"
+    },
+    {
+      "as_listed": "AWS",
+      "ref": "organisation:aws"
+    },
+    {
+      "as_listed": "Financial Times",
+      "ref": "organisation:financial-times"
+    }
+  ],
+  "desk_file": "desks/curator/2026-12-01-1550.json",
+  "run": "2026-12-01T15:50Z",
+  "by": "curator@PrompTugal.vicky",
+  "derived": {
+    "by": "newsroom/tools/derive.mjs",
+    "from": [
+      "desks/curator/2026-12-01-1550.json"
+    ]
+  }
+}

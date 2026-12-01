@@ -97,7 +97,7 @@
       {
         "as_listed": "AWS",
         "ref": "organisation:aws",
-        "count": 1
+        "count": 3
       },
       {
         "as_listed": "Acubic",
@@ -132,7 +132,7 @@
       {
         "as_listed": "Amazon",
         "ref": "organisation:amazon",
-        "count": 2
+        "count": 5
       },
       {
         "as_listed": "Amazon Web Services",
@@ -187,7 +187,7 @@
       {
         "as_listed": "CNBC",
         "ref": "organisation:cnbc",
-        "count": 1
+        "count": 2
       },
       {
         "as_listed": "CP",
@@ -347,7 +347,7 @@
       {
         "as_listed": "Financial Times",
         "ref": "organisation:financial-times",
-        "count": 2
+        "count": 5
       },
       {
         "as_listed": "Forbes Portugal",
@@ -357,7 +357,7 @@
       {
         "as_listed": "Fortune",
         "ref": "organisation:fortune",
-        "count": 1
+        "count": 2
       },
       {
         "as_listed": "FounderLink",
@@ -737,7 +737,7 @@
       {
         "as_listed": "The Stack",
         "ref": "organisation:stack",
-        "count": 1
+        "count": 2
       },
       {
         "as_listed": "TikTok",

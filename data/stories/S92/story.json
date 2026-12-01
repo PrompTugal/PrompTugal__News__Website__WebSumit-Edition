@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schemas/story.schema.json",
+  "id": "S92",
+  "type": "story",
+  "title": "A disputed AWS interruption and an AI coding tool: reported and denied",
+  "beat": "AI and robotics",
+  "topic": null,
+  "status": "idea",
+  "rests_on": [
+    "evidence:v-amazon-statement-correcting-ft-kiro",
+    "evidence:v-thestack-aws-denies-ai-agent-outage",
+    "evidence:v-fortune-amazon-ai-coding-outages"
+  ],
+  "desk_files": [
+    "desks/curator/2026-12-01-1550.json"
+  ],
+  "derived": {
+    "by": "newsroom/tools/derive.mjs",
+    "from": [
+      "desks/curator/2026-12-01-1550.json"
+    ]
+  },
+  "assignee": null,
+  "needs": null,
+  "held": null,
+  "draft": null,
+  "check": null,
+  "reviews": [],
+  "article": null,
+  "next": "someone takes it (assignee)",
+  "history": [
+    {
+      "column": "idea",
+      "at": "2026-12-01T15:50Z",
+      "by": "curator@PrompTugal.vicky",
+      "file": "desks/curator/2026-12-01-1550.json"
+    }
+  ]
+}
