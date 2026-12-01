@@ -12,7 +12,7 @@ answered_at: null
 ## The questions {#question}
 
 1. **Register with the ERC?** Portugal's rules for periodicals (Decreto Regulamentar 8/99, article 13) say a periodical may not start publishing, "mesmo electrónica" (even electronically), before it is registered. PrompTugal.news is owned by The Cyber Boardroom, a UK company (your word, ideas ledger PB-12), and reports from Portugal. Whether the rule applies to it is not established: it is a question for you and a lawyer.
-2. **Who applies for Web Summit's media accreditation?** Web Summit accredits people, "journalists working for legitimate and suitable media outlets", with proof of recently published work. The application needs a person's details, which stay out of this repository.
+2. **Who applies for Web Summit's media accreditation?** An accreditation application is a person's application, and it needs that person's details, which stay out of this repository.
 
 ## The options {#options}
 
@@ -24,11 +24,11 @@ answered_at: null
 
 **On the press pass:**
 
-- **A. You apply, as editor-in-chief** (recommended): the policy wants a person who edits a legitimate outlet, and the editorial line is yours.
+- **A. You apply, as editor-in-chief** (recommended): the editorial line is yours.
 - **B. Another editor applies** (Vicky Wang or Indi Gupte), with you named as editor-in-chief.
 - **C. Not this year**; cover the summit from public sources, as now.
 
-**The risk either way:** the policy excludes "brand content producers" and corporate content marketing, and our pages say PrompTugal.news is "not independent of RiskMandate". An application should meet that head on, with the sourcing rule and the disclosure itself.
+**The risk either way:** our pages say PrompTugal.news is "not independent of RiskMandate". An application should meet that head on, with the sourcing rule and the disclosure itself.
 
 **What happens after:** journalist@ drafts the editorial statute, a corrections policy and the right to remove for the pass (round 2), whatever you answer, because both answers need them; on ERC A or B, the statute is written to its article 18; on press pass A or B, the applicant gets a checklist of what the policy asks, kept outside this repository's public files for anything personal.
 
@@ -38,6 +38,6 @@ answered_at: null
 
 ## Sources {#sources}
 
-- Web Summit, "Media accreditation policy", Lisbon 2026, read 6 November 2026: <https://websummit.com/media/media-accreditation-policy/>
+- Web Summit's media accreditation policy is not cited here: nothing that rests only on a Web Summit page is served on this site (Dinis, 11 November 2026). The accreditation terms are Web Summit's own, to be read by whoever applies.
 - ERC, Decreto Regulamentar n.º 8/99, read 6 November 2026: <https://www.erc.pt/documentos/legislacaosite/DecretoRegulamentarn8_99.pdf>
 - The pass's round 1 findings: `desks/journalist-promptugal/publication/2026-11-06-findings-round-1.md`; the pass: `board/passes/2026-11-06-becoming-a-publication.md`.

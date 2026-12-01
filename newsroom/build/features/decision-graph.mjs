@@ -6,6 +6,8 @@
 // (desks/weather-vicky/proposal-storm-page.md) and waits at Vicky's or Dinis's word.
 // By dev.graphs@PrompTugal.dinis, 10 November 2026 (WS-177), at the storm guidance (board/guidance/2026-11-10-the-storm-as-our-case-study.md).
 import fs from 'node:fs'
+import { WS_ADDR } from '../lib/ws-cite.mjs'
+import { scrubDeep } from '../lib/ws-scrub.mjs'
 import path from 'node:path'
 export const order = 95
 const SRC = 'desks/weather-vicky/decision-graph.json', API = 'api/v1/newsroom/decision-graph.json', PAGE = 'newsroom/decision-graph/index.html'
@@ -13,7 +15,10 @@ const SRC = 'desks/weather-vicky/decision-graph.json', API = 'api/v1/newsroom/de
 export function api(ctx) {
     const f = path.join(ctx.ROOT || process.cwd(), SRC)
     if (!fs.existsSync(f)) return []
-    return [{ path: API, schema: null, data: JSON.parse(fs.readFileSync(f, 'utf8')) }]
+    // a node whose source is a Web Summit page keeps no link (the desk's file is left as it is): its note says why, and any address in its text keeps the host and loses the path (D25)
+    const D = JSON.parse(fs.readFileSync(f, 'utf8')), ws = u => typeof u === 'string' && new RegExp(WS_ADDR.source, 'i').test(u)
+    D.nodes = (D.nodes || []).map(n => ws(n.source) ? { ...n, source: null, note: [n.note, 'Source: a Web Summit page, not linked here.'].filter(Boolean).join(' ') } : n)
+    return [{ path: API, schema: null, data: scrubDeep(D) }]
 }
 
 export function decorate(page) {

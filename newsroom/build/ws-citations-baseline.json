@@ -1,6 +1,6 @@
 {
  "about": "The ratchet of newsroom/build/features/ws-citations.mjs: each served file that cites a websummit.com attendee or session page, with how many times. The gate fails a file that is not here or that cites more. It only goes down: newsroom/tools/ws-baseline.mjs lowers it as the clean-up of cl-6.rights D16, D17 and D23 lands.",
- "measured_at": "2026-12-01T07:27Z",
+ "measured_at": "2026-12-01T07:38Z",
  "rule": "whole-host-1",
  "files": {
   "/api/v1/articles/ai-act-first-harmonised-standard.json": 1,
@@ -16,7 +16,6 @@
   "/api/v1/articles/what-lovable-deleted.json": 1,
   "/api/v1/articles/wpp-call-transcripts-to-jira.json": 1,
   "/api/v1/i18n/articles/segments.json": 37,
-  "/api/v1/newsroom/decision-graph.json": 1,
   "/api/v1/search-docs.json": 6,
   "/articles/ai-act-first-harmonised-standard.html": 1,
   "/articles/ai-act-first-harmonised-standard.md": 1,
@@ -48,10 +47,6 @@
   "/articles/wpp-call-transcripts-to-jira.md": 1,
   "/articles/your-first-day-at-web-summit.html": 8,
   "/articles/your-first-day-at-web-summit.md": 4,
-  "/newsroom/decisions/promptugal-for-investors/index.html": 1,
-  "/newsroom/decisions/promptugal-for-investors/index.md": 1,
-  "/newsroom/decisions/registering-and-the-press-pass/index.html": 2,
-  "/newsroom/decisions/registering-and-the-press-pass/index.md": 1,
   "/summit/index.html": 2,
   "/summit/index.md": 2
  }
