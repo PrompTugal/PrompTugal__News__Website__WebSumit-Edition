@@ -5,7 +5,7 @@
  *
  * Results are compact on purpose (ids, labels, a few fields, the API address) so a model's context stays small.
  * makeCoreTools(env) is pure and runs in Node (newsroom/tests/chat.test.mjs); in the page env is NRSite plus the DOM.
- * Lisbon is on UTC in November, so the summit's times are UTC times.
+ * Times are UTC; Lisbon is UTC in winter and UTC+1 in summer (the timezone field of now says so).
  */
 (function (root, factory) {
     const api = factory()
@@ -111,7 +111,7 @@
             },
             now: {
                 level: 'read',
-                description: 'The date and time in Lisbon (UTC in November), where the summit stands (before, during, after; Web Summit runs 9 to 12 November 2026), what is on now and what is next. Use it for "today", "now" and "next".',
+                description: 'The date and time (UTC; Lisbon is UTC in winter and UTC+1 in summer), what is on now and what is next. Use it for "today", "now" and "next".',
                 params: { type: 'object', properties: {} },
                 async run() {
                     const t = env.now(), today = ymd(t), at = hm(t)
@@ -123,7 +123,7 @@
                     const start = '2026-11-09', end = '2026-11-12'
                     const status = today < start ? 'before the summit' : today > end ? 'after the summit' : `day ${Math.round((Date.parse(today) - Date.parse(start)) / 864e5) + 1} of 4 of the summit`
                     return {
-                        now: t.toISOString(), lisbon_time: at, date: today, day: dayLabel(today), timezone: 'Lisbon is on UTC (WET) in November',
+                        now: t.toISOString(), lisbon_time: at, date: today, day: dayLabel(today), timezone: 'times are UTC; Lisbon is UTC in winter and UTC+1 in summer',
                         summit: { status, starts: start, ends: end, ...(today < start ? { days_to_go: Math.round((Date.parse(start) - Date.parse(today)) / 864e5) } : {}) },
                         today_items: todayCount, on_now: on.slice(0, 8).map(item), next: next.map(e => ({ ...item(e), date: e.facets.d[0] })),
                     }
@@ -131,7 +131,7 @@
             },
             agenda: {
                 level: 'read',
-                description: 'The agenda of one day, in time order: Web Summit\'s programme and what happens around it. date is YYYY-MM-DD, today (the default), tomorrow or a weekday. Optional filters: organiser (web-summit or other), kind (session, pitch, side-event, night-summit, announcement, registration), topic, our_picks.',
+                description: 'The agenda of one day, in time order: the programme and what happens around it. date is YYYY-MM-DD, today (the default), tomorrow or a weekday. Optional filters: organiser (web-summit or other), kind (session, pitch, side-event, night-summit, announcement, registration), topic, our_picks.',
                 params: { type: 'object', properties: { date: { type: 'string' }, organiser: { type: 'string', enum: ['web-summit', 'other'] }, kind: { type: 'string' }, topic: { type: 'string' }, our_picks: { type: 'boolean' }, limit: { type: 'integer', description: 'default 60' } } },
                 example: { date: 'today' },
                 async run(a) {
