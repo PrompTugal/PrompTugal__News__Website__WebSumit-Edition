@@ -237,7 +237,7 @@
       ]
     },
     "events": {
-      "about": "Events on the places' pages (the place files' events) and the summit's agenda in the graph, one table.",
+      "about": "Events on the places' pages (the place files' events) and the agenda in the graph, one table.",
       "columns": [
         {
           "name": "place",
@@ -382,7 +382,7 @@
         {
           "name": "attending",
           "type": "integer",
-          "about": "1 if it is listed at Web Summit 2026"
+          "about": "1 if it is listed as attending the event in the data"
         },
         {
           "name": "what",

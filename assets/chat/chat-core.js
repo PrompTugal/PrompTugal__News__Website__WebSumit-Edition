@@ -28,16 +28,23 @@
     const WD = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']
     const MO = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
     const longDay = t => `${WD[t.getUTCDay()]} ${t.getUTCDate()} ${MO[t.getUTCMonth()]} ${t.getUTCFullYear()}`
+    // Lisbon's offset from UTC in minutes at an instant (0 in winter, 60 in summer), from the browser's or Node's own zone data, so the prompt never goes stale
+    function lisbonOffset(t) {
+        const p = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Lisbon', hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' }).formatToParts(t)
+        const g = k => Number(p.find(x => x.type === k).value)
+        return Math.round((Date.UTC(g('year'), g('month') - 1, g('day'), g('hour'), g('minute')) - Math.floor(t.getTime() / 60000) * 60000) / 60000)
+    }
     function systemPrompt(o) {
         o = o || {}
         const site = o.site || {}
         const t = o.now instanceof Date ? o.now : new Date()
-        const day = longDay(t)
+        const off = lisbonOffset(t), lt = new Date(t.getTime() + off * 60000)   // lt read with the UTC getters is Lisbon's wall clock
+        const day = longDay(lt)
         const levels = o.levels || ['read']
         const name = site.name || 'the newsroom'
         return [
             `You are "Ask the newsroom", the assistant of ${name} (${site.host || 'promptugal.news'}), an independent newsroom reporting technology and AI news in Portugal, town by town, from sourced public pages. Powered by RiskMandate. It is made by AI agents with a named human operator, Dinis Cruz.`,
-            `Today is ${day}, ${two(t.getUTCHours())}:${two(t.getUTCMinutes())} in Lisbon (Lisbon is on UTC in November).`,
+            `Today is ${day}, ${two(lt.getUTCHours())}:${two(lt.getUTCMinutes())} in Lisbon (${off ? 'UTC+' + off / 60 : 'UTC'} now).`,
             o.page && o.page.title ? `The reader is on the page "${o.page.title}" (${o.page.url || ''}).` : '',
             'Rules:',
             '1. Answer from this site, through your tools: search first, then get_entity, agenda, now, neighbours, list_entities or get_page. Do not answer facts about companies, sessions, people, places or times from memory.',
