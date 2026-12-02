@@ -1,5 +1,13 @@
 [
   {
+    "version": "v0.1.2599",
+    "date": "2026-12-02",
+    "time": "2026-12-02T17:11:13Z",
+    "what": "c.editor (account-c): status.json fits the schema (agent editor.c@PrompTugal.dinis, name, focus)",
+    "by": "c.editor (account-c)",
+    "from": "b396e8329"
+  },
+  {
     "version": "v0.1.2598",
     "date": "2026-12-02",
     "time": "2026-12-02T17:00:26Z",
