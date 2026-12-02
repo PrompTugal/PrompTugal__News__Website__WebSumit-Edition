@@ -17,6 +17,14 @@ image_width: 1200
 image_height: 630
 image_alt: "A card: AWS, an AI tool, a dispute, what is reported and what Amazon says. Two accounts: an AI tool, as reported, or user error, as Amazon says."
 ---
+> **Update, 2 December 2026.** Amazon published [a second statement](https://www.aboutamazon.com/news/company-news/amazon-outage-ai-financial-times-correction), on 11 March 2026, that this article did not use. It concerns a different set of events: recent outages of Amazon's retail website and app, not the December AWS interruption. It is the company's own page for the line the article relays through Fortune. Everything below is Amazon's account.
+>
+> - **What it disputes.** Financial Times reporting that suggested AI-written code caused several outages on Amazon.com. Amazon says the paper corrected some of its first assertions.
+> - **The incidents.** A team reviewed a few outages over the course of a week, which Amazon calls "separate, unrelated operational issues". Only one involved AI-assisted tooling. In that case an engineer followed inaccurate advice that an AI tool inferred from an outdated internal wiki, and Amazon says "our systems allowed an engineering team user error to have broader impact than it should have". It says none involved AI-written code.
+> - **What it did.** It addressed the issue and updated its internal guidance.
+> - **What it denies.** Reports that AWS services were involved, or that Amazon introduced new approval requirements for engineers working with AI tools, are false, it says. The incidents were limited to its retail store infrastructure.
+> - **Not known.** None of the pages read points to a public post-mortem, and Amazon's account has not been independently checked. The reports it disputes were not seen here, as the Financial Times original is paywalled and was not read. Nothing here says AI did or did not cause any outage.
+
 ## In short
 
 - Amazon says a brief interruption of one AWS service in December 2025 was caused by user error, misconfigured access controls, and not by AI.
@@ -50,6 +58,7 @@ Fortune reported on 18 March on a series of outages that affected Amazon's websi
 
 ## Where this comes from
 
+- [Amazon, "Correcting the Financial Times report about recent Amazon.com service incidents and AI"](https://www.aboutamazon.com/news/company-news/amazon-outage-ai-financial-times-correction) (the update note of 2 December 2026: Amazon's own account of the March retail outages), 11 March 2026, read 2 December 2026
 - [Amazon, "Correcting the Financial Times report about AWS, Kiro, and AI"](https://www.aboutamazon.com/news/aws/aws-service-outage-ai-bot-kiro) (Amazon's own statement, written by Amazon staff), 20 February 2026, read 1 December 2026
 - [The Stack, "AWS adds \"safeguards\", denies AI agent caused outage"](https://www.thestack.technology/aws-adds-safeguards-denies-ai-agent-caused-outage/) (the Financial Times' claim as relayed, and AWS's denial), 23 February 2026, read 1 December 2026
 - [Fortune, "An AI agent destroyed this coder's entire database. He's not the only one with a horror story"](https://fortune.com/2026/03/18/ai-coding-risks-amazon-agents-enterprise/) (Amazon's account, and the CNBC and Financial Times reporting as relayed), 18 March 2026, read 1 December 2026

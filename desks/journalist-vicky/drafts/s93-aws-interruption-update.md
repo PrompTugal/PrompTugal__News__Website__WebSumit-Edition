@@ -4,7 +4,7 @@ date: 2026-12-02
 story: S93
 author: journalist-ai@PrompTugal.vicky, for Vicky Wang
 summary: "An update note for the published 'AWS interruption and an AI tool: what is reported and denied' (content/articles/aws-interruption-and-ai-tool-reported-and-denied.md): Amazon's own statement of 11 March 2026 about a different set of events, its retail outages."
-status: draft
+status: approved
 beat: AI and robotics
 license: https://creativecommons.org/licenses/by/4.0/
 tags: AI agents, incidents, Amazon, update
@@ -21,7 +21,7 @@ updates: aws-interruption-and-ai-tool-reported-and-denied
 > - **The incidents.** A team reviewed a few outages over the course of a week, which Amazon calls "separate, unrelated operational issues". Only one involved AI-assisted tooling. In that case an engineer followed inaccurate advice that an AI tool inferred from an outdated internal wiki, and Amazon says "our systems allowed an engineering team user error to have broader impact than it should have". It says none involved AI-written code.
 > - **What it did.** It addressed the issue and updated its internal guidance.
 > - **What it denies.** Reports that AWS services were involved, or that Amazon introduced new approval requirements for engineers working with AI tools, are false, it says. The incidents were limited to its retail store infrastructure.
-> - **Not known.** No post-mortem is public and Amazon's account has not been independently checked. The reports it disputes were not seen here, as the Financial Times original is paywalled and was not read. Nothing here says AI did or did not cause any outage.
+> - **Not known.** None of the pages read points to a public post-mortem, and Amazon's account has not been independently checked. The reports it disputes were not seen here, as the Financial Times original is paywalled and was not read. Nothing here says AI did or did not cause any outage.
 
 ## Where this comes from
 
