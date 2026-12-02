@@ -24,7 +24,7 @@ let HTML = null
 export function decorate(p) {
     if (p.bare || p.raw || p.sitesBar || !p.md) return
     p.sitesBar = true
-    if (HTML === null) HTML = render(phoneFirst(registry()), { here: 'promptugal.news' })   // the sister sites open in the same tab (Dinis, 19 Nov 03:18)
+    if (HTML === null) HTML = render(barVisible(phoneFirst(registry())), { here: 'promptugal.news' })   // the sister sites open in the same tab (Dinis, 19 Nov 03:18)
     if (!HTML) return
     p.top = HTML
     p.assets = { ...(p.assets || {}), css: [...((p.assets && p.assets.css) || []), CSS], js: [...((p.assets && p.assets.js) || []), JS] }
@@ -32,6 +32,8 @@ export function decorate(p) {
 // this site's own bar puts Videos next to Weather so both are on screen on a phone, where Videos was off the edge at 375 px (cl-6.designer's homepage review, item 10);
 // the registry served to the sister sites keeps its own order
 const phoneFirst = r => { const v = r.sites.find(s => s.id === 'videos'); return v && r.sites.some(s => s.id === 'weather') ? { ...r, sites: r.sites.filter(s => s !== v).flatMap(s => s.id === 'weather' ? [s, v] : [s]) } : r }
+// this site's own bar leaves out a site flagged bar_hidden in the registry (Dinis, 2 Dec 2026); the registry served to the sister sites keeps every entry
+const barVisible = r => ({ ...r, sites: r.sites.filter(s => !s.bar_hidden) })
 const reg = () => JSON.parse(R('assets/sites/sites.json'))
 // every version's pin, append-only (assets/sites/pins.json; security@, 19 Nov): a site checks its own version's pin
 const PINS = () => JSON.parse(R('assets/sites/pins.json'))

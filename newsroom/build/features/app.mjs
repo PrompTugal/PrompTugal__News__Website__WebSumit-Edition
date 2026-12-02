@@ -14,7 +14,8 @@ const T = fs.readFileSync(new URL('../../../assets/app/app.tmpl', import.meta.ur
 const part = n => (T.split(`<!-- part:${n} -->\n`)[1] || '').split('\n<!-- ')[0]
 const SUMMARY = 'Archive of the Web Summit 2026 programme app, in your browser: pick sessions, see clashes and free time, add them to your calendar. No store, no account; your picks stay on your device.'
 
-export const assets = { css: ['assets/app/pane.css'], js: ['assets/app/pane.js'] }
+// the "App" button in the top bar is gone (Dinis, 2 Dec 2026: the app will be on the App Store); the pane's files stay for when its link returns
+export const assets = { css: [], js: [] }
 
 export function pages() {
     // the app's words in 21 cultures (assets/app/i18n.json; Dinis 19:25, the cultures of send.sgraph.ai), in the page, so nothing is fetched for them

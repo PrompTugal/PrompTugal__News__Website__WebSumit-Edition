@@ -36,35 +36,40 @@
       "name": "Startups",
       "url": "https://startups.promptugal.news/",
       "line": "startups and their funding, by place",
-      "accent": "#d4761a"
+      "accent": "#d4761a",
+      "bar_hidden": "hidden from promptugal.news's own bar on 2 Dec 2026 (Dinis: only pages built on real data) until the site is rebuilt on current data; the registry the other sites read is unchanged"
     },
     {
       "id": "travel",
       "name": "Travel",
       "url": "https://travel.promptugal.news/",
       "line": "flights, transport, strikes, events",
-      "accent": "#2e8b57"
+      "accent": "#2e8b57",
+      "bar_hidden": "hidden from promptugal.news's own bar on 2 Dec 2026 (Dinis: only pages built on real data) until the site is rebuilt on current data; the registry the other sites read is unchanged"
     },
     {
       "id": "events",
       "name": "Events",
       "url": "https://events.promptugal.news/",
       "line": "what is on, and where we found it",
-      "accent": "#b5179e"
+      "accent": "#b5179e",
+      "bar_hidden": "hidden from promptugal.news's own bar on 2 Dec 2026 (Dinis: only pages built on real data) until the site is rebuilt on current data; the registry the other sites read is unchanged"
     },
     {
       "id": "signals",
       "name": "Signals",
       "url": "https://signals.promptugal.news/",
       "line": "weak signals from public sources",
-      "accent": "#8a6d00"
+      "accent": "#8a6d00",
+      "bar_hidden": "hidden from promptugal.news's own bar on 2 Dec 2026 (Dinis: only pages built on real data) until the site is rebuilt on current data; the registry the other sites read is unchanged"
     },
     {
       "id": "library",
       "name": "Library",
       "url": "https://library.promptugal.news/",
       "line": "the catalogue at the heart of everything",
-      "accent": "#5a5a5a"
+      "accent": "#5a5a5a",
+      "bar_hidden": "hidden from promptugal.news's own bar on 2 Dec 2026 (Dinis: only pages built on real data) until the site is rebuilt on current data; the registry the other sites read is unchanged"
     },
     {
       "id": "videos",
@@ -78,21 +83,24 @@
       "name": "Live",
       "url": "https://live.promptugal.news/",
       "line": "what is happening now",
-      "accent": "#0a7d4f"
+      "accent": "#0a7d4f",
+      "bar_hidden": "hidden from promptugal.news's own bar on 2 Dec 2026 (Dinis: only pages built on real data) until the site is rebuilt on current data; the registry the other sites read is unchanged"
     },
     {
       "id": "cyber",
       "name": "Cyber",
       "url": "https://cyber.promptugal.news/",
       "line": "security news and advisories",
-      "accent": "#3d3d9e"
+      "accent": "#3d3d9e",
+      "bar_hidden": "hidden from promptugal.news's own bar on 2 Dec 2026 (Dinis: only pages built on real data) until the site is rebuilt on current data; the registry the other sites read is unchanged"
     },
     {
       "id": "bulletins",
       "name": "Bulletins",
       "url": "https://bulletins.promptugal.news/",
       "line": "the daily bulletins",
-      "accent": "#a0522d"
+      "accent": "#a0522d",
+      "bar_hidden": "hidden from promptugal.news's own bar on 2 Dec 2026 (Dinis: only pages built on real data) until the site is rebuilt on current data; the registry the other sites read is unchanged"
     }
   ],
   "preview_spec": [
