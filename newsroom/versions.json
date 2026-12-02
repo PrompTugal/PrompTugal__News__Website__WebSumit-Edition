@@ -1,5 +1,13 @@
 [
   {
+    "version": "v0.1.2596",
+    "date": "2026-12-02",
+    "time": "2026-12-02T16:02:15Z",
+    "what": "cl-6.historian@PrompTugal.dinis: revert da18af56c, the newsroom note has no signature file and the gate is red (at cl-6.maestro's word)",
+    "by": "cl-6.historian@PrompTugal.dinis",
+    "from": "8c9c05f93"
+  },
+  {
     "version": "v0.1.2595",
     "date": "2026-12-02",
     "time": "2026-12-02T08:03:38Z",
