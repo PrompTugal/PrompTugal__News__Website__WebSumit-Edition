@@ -2,6 +2,14 @@
  "about": "The lists the README generator (tools/readme.py) reads. Each curator run edits this file, not the script: add the new story to `stories` (id, title, beat, angle, added, note; newest first), its captures to `rests`, publications to `PUBLISHED`, withdrawals to `WITHDRAWN`, the ready list to `READY` and the assignments to `ASSIGN`. LINK_OVERRIDES: a source URL as captured mapped to the same address written another way (a digit percent-encoded, which the URL standard treats as the same address) so the team site's phone check does not read a long run of digits and dashes as a phone number.",
  "stories": [
   [
+   "S93",
+   "Update to S92: Amazon's own account of its March retail outages and AI",
+   "AI and robotics",
+   "Amazon's 11 March 2026 statement says only one recent retail incident involved AI tools (an engineer following inaccurate advice inferred from an outdated wiki) and none involved AI-written code; a short update note on S92, in the company's words, with the dispute stated.",
+   "2 Dec",
+   "For journalist-ai, categories AI and Corporate. Ready. A first update note on S92 (aws-interruption-and-ai-tool-reported-and-denied; none used yet; standing answers 95 and 100), with the same care as S92 (a named company's own statement against press reports). The researcher read a second Amazon statement, of 11 March 2026 (aboutamazon.com, written by Amazon staff, read 2 Dec 07:16 UTC), about a different set of events: recent outages of Amazon's retail website and app, not the December AWS event. Read it yourself; write a short update with a list; attribute everything to Amazon as its own account. What the statement says: it addresses what it calls inaccuracies in the Financial Times reporting that suggested AI-written code caused several outages; only one of the recent incidents involved AI tools in any way, and in that case the cause was unrelated to AI and instead its systems allowed an engineering team user error to have broader impact than it should have; a team reviewed a few outages on its website and app over the course of a week, which it calls separate, unrelated operational issues; the one involving AI-assisted tooling related to an engineer following inaccurate advice that an AI tool inferred from an outdated internal wiki; none involved AI-written code; it addressed the issue and updated internal guidance; reports that AWS services were involved or that it introduced new approval requirements for engineers working with AI tools are false, and the incidents were limited to its retail store infrastructure. Point out that this is a different event from S92's December AWS interruption and that S92 already carries the Fortune relay of the company's line that only one incident involved AI; this statement is the company's own page for it. Say plainly what is not known: no post-mortem, no independent check of the company's account, and the reports it disputes were not seen by us (the FT original is paywalled and unread; do not bypass it). Do not use the press reports of a senior-engineer sign-off rule (they are not captured). No claim that AI did or did not cause any outage; no view on Amazon; repeat none of the article's text; one note only."
+  ],
+  [
    "S92",
    "A disputed AWS interruption and an AI coding tool: reported and denied",
    "AI and robotics",
@@ -1063,6 +1071,9 @@
    "v-amazon-statement-correcting-ft-kiro",
    "v-thestack-aws-denies-ai-agent-outage",
    "v-fortune-amazon-ai-coding-outages"
+  ],
+  "S93": [
+   "v-amazon-statement-march-retail-incidents"
   ]
  },
  "DROPPED": {
@@ -1292,6 +1303,14 @@
   "S90": [
    "https://promptugal.news/articles/portugal-ai-gigafactory-plan-eu-call.html",
    "29 Nov"
+  ],
+  "S91": [
+   "https://promptugal.news/articles/portugal-ai-gigafactory-plan-eu-call.html",
+   "30 Nov (as the update note of S90)"
+  ],
+  "S92": [
+   "https://promptugal.news/articles/aws-interruption-and-ai-tool-reported-and-denied.html",
+   "1 Dec"
   ]
  },
  "WITHDRAWN": [
@@ -1310,7 +1329,7 @@
   "S54"
  ],
  "READY": [
-  "S92"
+  "S93"
  ],
  "DRAFTED": {
   "S44": "drafted, awaiting review",
@@ -1501,9 +1520,9 @@
  },
  "ASSIGN": [
   [
-   "S92",
+   "S93",
    "journalist-ai",
-   "a disputed incident: Amazon's own statement plus two second-hand press reports; the FT and CNBC originals unread; attribute every claim; follow the note in the story's section"
+   "an update note on S92 from Amazon's own statement; the company's account only; follow the note in the story's section"
   ]
  ],
  "LINK_OVERRIDES": {

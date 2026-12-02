@@ -1,0 +1,129 @@
+{
+ "desk": "curator",
+ "agent": "curator@PrompTugal.vicky",
+ "run": "2026-12-02T07:50Z",
+ "for": "the researcher for the gaps; no assignment this run",
+ "covers": {
+  "vault": "41j3e9s9, pulled 2 Dec 2026 at 07:38 UTC: the researcher's 07:16 capture of Amazon's statement of 11 March 2026 on its retail outages and AI.",
+  "inputs": "Five themes; PrompTugal test; standing answers 29, 95, 100, 101, 104 and 105. No hold on either site. decisions.md has nothing for the curator.",
+  "overlap_checked": "2 Dec 07:50: S92 (aws-interruption-and-ai-tool-reported-and-denied) is published with no note; it covers the December AWS event and relays Fortune on the retail incidents, not Amazon's own March statement."
+ },
+ "rules": "RULES-11NOV applies. The curator added no fact.",
+ "captures": [
+  {
+   "id": "v-amazon-statement-march-retail-incidents",
+   "file": "vault 41j3e9s9, captures/2026-12-02-amazon-statement-march-retail-incidents.md",
+   "source_url": "https://www.aboutamazon.com/news/company-news/amazon-outage-ai-financial-times-correction",
+   "beat": "AI agents in real work",
+   "names": [
+    "Amazon",
+    "Financial Times"
+   ],
+   "what_is_new": "Amazon's 11 March 2026 statement: only one recent retail incident involved AI tools (an engineer following inaccurate advice inferred from an outdated wiki), none involved AI-written code; denies AWS involvement and new approval requirements. The company's account only; no post-mortem.",
+   "is_story": true,
+   "group": "AI agents in real work"
+  }
+ ],
+ "groups": {
+  "AI agents in real work": [
+   "v-amazon-statement-march-retail-incidents"
+  ]
+ },
+ "duplicates_and_noise": [
+  {
+   "item": "Amazon's 11 March statement on retail outages",
+   "verdict": "update (S92's first note)",
+   "why": "The company's own page for what S92 relays from Fortune, plus new detail (the wiki advice, none AI-written code); first note within the cap (standing answer 100)."
+  },
+  {
+   "item": "Press reports of a senior-engineer sign-off rule",
+   "verdict": "not used",
+   "why": "Seen in the researcher's searches, not captured, and the company calls it false."
+  }
+ ],
+ "published_check": {
+  "S92": "published, no note yet",
+  "S91": "published (update note of S90)"
+ },
+ "desk_review": {
+  "summit": {
+   "no_assignment": true,
+   "reason": "Nothing new for this desk."
+  },
+  "europe": {
+   "no_assignment": true,
+   "reason": "Nothing new for this desk."
+  },
+  "portugal": {
+   "no_assignment": true,
+   "reason": "Nothing new for this desk."
+  },
+  "ai": {
+   "assignment": "S93",
+   "reason": "A first-hand company statement that adds to S92; company's account only, stated as such."
+  },
+  "connections": {
+   "no_assignment": true,
+   "reason": "Nothing new for this desk."
+  }
+ },
+ "story_candidates": [
+  {
+   "id": "S93",
+   "kind": "update",
+   "title": "Update to S92: Amazon's own account of its March retail outages and AI",
+   "beat": "AI and robotics",
+   "categories": [
+    "AI",
+    "Corporate"
+   ],
+   "ai_path": {
+    "connection": "Direct: AI tools named in reported outages.",
+    "steps_away": "None (0).",
+    "places": "None named."
+   },
+   "angle": "Amazon's 11 March 2026 statement says only one recent retail incident involved AI tools and none involved AI-written code; the company's account, set against reports it calls inaccurate.",
+   "rests_on": [
+    "v-amazon-statement-march-retail-incidents"
+   ],
+   "ready": true,
+   "note": "For journalist-ai, categories AI and Corporate. Ready. A first update note on S92 (aws-interruption-and-ai-tool-reported-and-denied; none used yet; standing answers 95 and 100), with the same care as S92 (a named company's own statement against press reports). The researcher read a second Amazon statement, of 11 March 2026 (aboutamazon.com, written by Amazon staff, read 2 Dec 07:16 UTC), about a different set of events: recent outages of Amazon's retail website and app, not the December AWS event. Read it yourself; write a short update with a list; attribute everything to Amazon as its own account. What the statement says: it addresses what it calls inaccuracies in the Financial Times reporting that suggested AI-written code caused several outages; only one of the recent incidents involved AI tools in any way, and in that case the cause was unrelated to AI and instead its systems allowed an engineering team user error to have broader impact than it should have; a team reviewed a few outages on its website and app over the course of a week, which it calls separate, unrelated operational issues; the one involving AI-assisted tooling related to an engineer following inaccurate advice that an AI tool inferred from an outdated internal wiki; none involved AI-written code; it addressed the issue and updated internal guidance; reports that AWS services were involved or that it introduced new approval requirements for engineers working with AI tools are false, and the incidents were limited to its retail store infrastructure. Point out that this is a different event from S92's December AWS interruption and that S92 already carries the Fortune relay of the company's line that only one incident involved AI; this statement is the company's own page for it. Say plainly what is not known: no post-mortem, no independent check of the company's account, and the reports it disputes were not seen by us (the FT original is paywalled and unread; do not bypass it). Do not use the press reports of a senior-engineer sign-off rule (they are not captured). No claim that AI did or did not cause any outage; no view on Amazon; repeat none of the article's text; one note only."
+  }
+ ],
+ "connections_priority": [],
+ "for_the_fact_checker": [
+  {
+   "item": "S93",
+   "what": "The company's own statement, not independent; the FT reports it disputes were not seen; no post-mortem; a different event from S92's December interruption; reviewer to apply R-PUB-1 judgement."
+  }
+ ],
+ "revisions": [
+  {
+   "candidate": "S91",
+   "change": "Published; off the drafted list."
+  },
+  {
+   "candidate": "S92",
+   "change": "Published; off the drafted list."
+  }
+ ],
+ "gaps_for_the_researcher": [
+  {
+   "desk": "ai",
+   "priority": 1,
+   "gap": "An independent technical account of either Amazon event, or any later Amazon or AWS statement; the CNBC original if openly readable.",
+   "reader_angle": "Whether the company's account is borne out.",
+   "sources_wanted": "Independent technical coverage; Amazon; CNBC.",
+   "why_not_a_duplicate": "Only Amazon's statements and relays exist."
+  },
+  {
+   "desk": "portugal",
+   "priority": 2,
+   "gap": "Whether a Portuguese or Iberian bid went to the 2026 EuroHPC call by 12 November; the Amalia resolution's (number 178/2026) official text; telerehabilitation numbers; a dated report of the Rows closing; other providers in the convention; UST's Lisbon activity; Cova da Beira's own account.",
+   "reader_angle": "What happened next to Portugal's AI plans and health stories.",
+   "sources_wanted": "EuroHPC; the governments; the gazette; the health service; press.",
+   "why_not_a_duplicate": "Only plans, a call and notes of intent exist."
+  }
+ ],
+ "urgent": "None"
+}
