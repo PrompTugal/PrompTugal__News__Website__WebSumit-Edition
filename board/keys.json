@@ -5890,6 +5890,20 @@
       },
       "ssh": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIMJnJ3I7ZfNCLWXI/EgIIk857Q30L0UlpVJhvHET77jK",
       "ssh_added": "2026-12-02T16:56Z"
+    },
+    {
+      "id": "place-loule-promptugal-cl-6",
+      "agent": "cl-6.place.loule@PrompTugal.dinis",
+      "label": "cl-6.place.loule@PrompTugal.dinis: a session key (session_016CrbJNNAEQnxX3Gn3NRzwA)",
+      "role": "Place agent for Loulé (with Quarteira and Vilamoura) on PrompTugal.news, Dinis Cruz's Claude account 6",
+      "made": "2026-12-02",
+      "added": "2026-12-02T18:45Z",
+      "status": "active",
+      "session": "https://claude.ai/code/session_016CrbJNNAEQnxX3Gn3NRzwA",
+      "signing_fingerprint": "sha256:433d185c0c81455d",
+      "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBMjgkKVgqQYC11/3+1N1U5RJiIG7/2YALc80oiZa/f86kwvHRVeg3uPvGZ1V1EMs9I81Q/CRyLWNMijYvP+D+Xk=",
+      "ssh_added": "2026-12-02T18:45Z",
+      "first_published": "PrompTugal/PrompTugal__Agent__Place__Loule site/keys/cl-6.place.loule.json at 39f9191 (dev), added here by cl-6.dev (2 Dec 2026, cl-6.security's S15 route at cl-6.maestro's word): the entry is taken from that file; the fingerprint re-computed from the public key (SHA256:TU/NB8r4VaDatb3Ir2GGVrFDE1aGVAiJN0yWE9leq0s). The outgoing key (SHA256:2EWgw8NMiHEXdccdat54WxIG3f0zmHIhZVSPT4NIG0E) was never in this file, so there is nothing here to supersede."
     }
   ]
 }
