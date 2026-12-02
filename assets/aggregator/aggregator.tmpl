@@ -12,14 +12,14 @@
 <p id="agg-read" aria-live="polite"></p>
 <div class="agg-near" id="agg-near"></div>
 <noscript><ul class="agg-nojs">{{nojs}}</ul></noscript>
-<h2>Coming up <span class="agg-sub">rest of this week and next</span></h2>
-<p class="agg-note">Items dated after today: date, town and topic only. They are not on the map until their day comes.</p><ul class="agg-cu">{{coming}}</ul>
-<h2>Places we still need to get data from</h2>
-<div class="agg-near"><b>Aveiro</b> is on the map as "still to source". Planned, not yet tried, so not on the map: <b>{{planned}}</b>. Of the official sources we tried, <b>{{refused}}</b> refused automated readers and <b>{{noroute}}</b> offer no feed or route; we record each as "tried, blocked" and never work round a refusal. Thin so far: {{thin}}. <span class="agg-mono">That is where we could not read the institutions, not where nothing happens.</span> <a href="https://github.com/PrompTugal/AgileCell__Sites__PrompTugal-Homepage/blob/a55ff54/notes/2026-12-02-places-to-source.md" target="_blank" rel="noopener noreferrer">The fuller list</a>.</div>
+<details class="agg-fold"><summary>Coming up <span class="agg-sub">rest of this week and next</span></summary>
+<p class="agg-note">Items dated after today: date, town and topic only. They are not on the map until their day comes.</p><ul class="agg-cu">{{coming}}</ul></details>
+<details class="agg-fold"><summary>Places we still need to get data from <span class="agg-sub">{{refused}} refused us, {{noroute}} no route</span></summary>
+<div class="agg-near"><b>Aveiro</b> is on the map as "still to source". Planned, not yet tried, so not on the map: <b>{{planned}}</b>. Of the official sources we tried, <b>{{refused}}</b> refused automated readers and <b>{{noroute}}</b> offer no feed or route; we record each as "tried, blocked" and never work round a refusal. Thin so far: {{thin}}. <span class="agg-mono">That is where we could not read the institutions, not where nothing happens.</span> <a href="https://github.com/PrompTugal/AgileCell__Sites__PrompTugal-Homepage/blob/a55ff54/notes/2026-12-02-places-to-source.md" target="_blank" rel="noopener noreferrer">The fuller list</a>.</div></details>
 </div></div>
-<h2>The same items day by day <span class="agg-sub">beeswarm</span></h2>
+<details class="agg-fold"><summary>The same items day by day <span class="agg-sub">beeswarm, ten weeks</span></summary>
 <p class="agg-note">One dot per item on the day it is dated; a row per town (most items first), a column per ISO week, the week in progress starred. <b>Hatched</b> = before our sources reach that town, or no usable source yet: not a quiet week. <b>Hollow</b> = the date is a sitemap modified date, not surely the publication day. Tap a column to choose that week on the map.</p>
-<canvas id="agg-sw" class="agg-sw" role="img" aria-label="Beeswarm: one dot per item on its day, a row per town, the last ten weeks"></canvas>
+<canvas id="agg-sw" class="agg-sw" role="img" aria-label="Beeswarm: one dot per item on its day, a row per town, the last ten weeks"></canvas></details>
 <h2>Video <span class="agg-sub">Portugal, town by town</span></h2>
 <div class="agg-video"><a class="agg-poster" href="https://www.youtube.com/watch?v={{video}}" target="_blank" rel="noopener noreferrer"><img src="assets/aggregator/poster.jpg" width="1280" height="720" loading="lazy" alt="A frame from the showreel: a map of Portugal with glowing dots. Opens the video on YouTube."><span class="agg-playmark" aria-hidden="true">&#9654;</span></a>
 <div class="agg-vt"><a class="agg-vbtn" href="https://www.youtube.com/watch?v={{video}}" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
@@ -29,9 +29,9 @@
 <script type="application/json" id="agg-data">{{json}}</script>
 </section>
 <!-- part:picks -->
-<h2 id="agg-picks">What local institutions published, picked <span class="agg-sub">{{count}} items, newest first</span></h2><p class="agg-note">Each line is the institution's own headline, linked to the source, with the date we read it. We add one line of our own; the text stays theirs.</p><ol class="agg-picks">{{rows}}</ol>
+<details class="agg-fold" id="agg-picks"><summary>What local institutions published, picked <span class="agg-sub">{{count}} items, newest first</span></summary><p class="agg-note">Each line is the institution's own headline, linked to the source, with the date we read it. We add one line of our own; the text stays theirs.</p><ol class="agg-picks">{{rows}}</ol></details>
 <!-- part:findings -->
-<h2 id="agg-found">What our research found</h2><ul class="agg-found">{{rows}}</ul>
+<details class="agg-fold" id="agg-found"><summary>What our research found <span class="agg-sub">six findings</span></summary><ul class="agg-found">{{rows}}</ul></details>
 <!-- item:bar --><button type="button" aria-label="Week {{w}}"><i></i><span></span></button>
 <!-- item:nojs --><li>{{name}}: {{what}}</li>
 <!-- item:cu --><li><b><time datetime="{{d}}">{{ds}}</time></b> · {{town}} · {{topics}}</li>

@@ -2,6 +2,7 @@
 title: PrompTugal.news, Portugal town by town
 summary: PrompTugal.news, independent local news about technology and AI in Portugal, town by town, starting with the Algarve's 17 places. Each place has its own AI agent; every fact sourced and dated.
 layout: wide
+free: true
 ---
 <!-- front:e -->
 <!-- front:designs -->

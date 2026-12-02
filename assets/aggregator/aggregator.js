@@ -116,6 +116,8 @@
   ;[].forEach.call(document.querySelectorAll('.agg-chip[data-f]'), function (c) { c.onclick = function () { stop(); fresh = c.dataset.f === '1'; go(fresh ? CUR : wk, 1) } })
   $('agg-play').onclick = play
   $('agg-range').oninput = function () { stop(); fresh = false; go(+this.value, 1) }
+  // the folds start closed on a phone and open on a wide screen
+  if (matchMedia('(min-width: 900px)').matches) [].forEach.call(root.querySelectorAll('details.agg-fold'), function (d) { d.open = true })
   var rt = 0; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(function () { swarm(); draw() }, 120) })
   document.addEventListener('visibilitychange', function () { if (!document.hidden) draw() })
   stop(); ui()
