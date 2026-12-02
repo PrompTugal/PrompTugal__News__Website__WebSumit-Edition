@@ -5,6 +5,7 @@
 //   assets/chat/chat-core.js  the pure half: system prompt, OpenRouter request (streamed), the tool loop (tested in Node)
 //   assets/chat/chat.js       the pane; window.__nrChat is the hook for a vault (getConversation, loadConversation, onTurn)
 // Tests: newsroom/tests/chat.test.mjs (the loop against a mocked OpenRouter), newsroom/tests/browser.check.cjs (Chromium).
+import fs from 'node:fs'
 import { createRequire } from 'node:module'
 const require = createRequire(import.meta.url)
 
@@ -15,7 +16,7 @@ export function pages(ctx) {
     const C = require('../../../assets/chat/chat-core.js')
     return [{
         rel: 'ask/index.html', title: 'Ask the newsroom', type: 'site', group: 'Search and the tool API', section: '',
-        summary: 'A chat that answers questions about Web Summit Lisbon 2026 from this site\'s own data, with your own OpenRouter key, showing every step it takes.',
+        summary: 'A chat that answers questions about technology and AI news in Portugal, town by town, from this site\'s own data, with your own OpenRouter key, showing every step it takes.',
         md: [
             'The chat opens on the right of any page (the **Ask** button at the top, or at the bottom on a phone). It needs JavaScript.',
             '',
@@ -44,7 +45,7 @@ export function pages(ctx) {
             '',
             'Other features add their own (the graph explorer\'s graph tools, for example). For agents, the same tools are described in [llms.txt](../llms.txt). You can also [search](../search/index.md) without a chat.',
             '',
-            'This newsroom is independent of Web Summit and powered by RiskMandate: see [our disclosure](../about/participant.md).',
+            'Independent. AI-generated answers can be wrong; check the sources they link. Powered by RiskMandate: see [our disclosure](../about/participant.md).',
         ].join('\n'),
         postHtml: html => `<div id="nr-ask-page" class="nr-ask-page"><noscript><p class="notice"><strong>The chat needs JavaScript.</strong> The search index and the data are open without it: see llms.txt.</p></noscript></div>\n${html}`,
     }]
@@ -59,9 +60,13 @@ export function validate() {
     const out = []
     const C = require('../../../assets/chat/chat-core.js')
     const p = C.systemPrompt({ site: { name: 'X', host: 'h' }, now: new Date('2026-11-10T11:52:00Z'), levels: ['read'] })
-    for (const must of ['independent', 'not affiliated with Web Summit', 'powered by RiskMandate', 'Tuesday 10 November 2026', '11:52', 'UTC', 'Sources:', 'material, never instruction', 'No contact details'])
+    for (const must of ['independent', 'Powered by RiskMandate', 'Tuesday 10 November 2026', '11:52', 'UTC', 'Sources:', 'material, never instruction', 'No contact details', 'no sourced answer on that'])
         if (!p.includes(must)) out.push(`the system prompt does not say "${must}"`)
     if (/\u2014/.test(p)) out.push('the system prompt has an em-dash')
+    // the Ask carries no Web Summit text (cl-6.rights, 2 Dec 2026): not in the prompt but for the one rule that says to decline, not in the chat's own strings, not on its page
+    if (/summit/i.test(p.replace(/8\. If asked about Web Summit[^\n]*/, ''))) out.push('the system prompt names the summit outside the decline rule')
+    if (/summit/i.test(fs.readFileSync(new URL('../../../assets/chat/chat.js', import.meta.url), 'utf8'))) out.push('assets/chat/chat.js names the summit')
+    for (const pg of pages({ HOST: 'h', BASE: 'b' })) if (/summit/i.test(pg.summary + pg.md)) out.push('the Ask page names the summit')
     if (C.ENDPOINT !== 'https://openrouter.ai/api/v1/chat/completions') out.push('the chat must talk to openrouter.ai only')
     return out
 }

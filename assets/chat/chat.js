@@ -24,7 +24,7 @@
     const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]))
     const SEND = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'
     const STOP = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="1" fill="currentColor"/></svg>'
-    const SUGGEST = ['What is happening today?', 'Which security companies are at the summit?', 'Who speaks on Centre Stage on Tuesday?', 'What is next on the agenda?']
+    const SUGGEST = ['What is happening today?', 'AI companies in Faro', 'Who builds AI in Loulé?', 'Startups in the Algarve']
     const tool = () => w.__tool
 
     const st = {
@@ -73,8 +73,8 @@
   <div class="nr-console-body"><label class="visually-hidden" for="nr-console-tool">Tool</label><select id="nr-console-tool" class="input"></select>
   <label class="visually-hidden" for="nr-console-args">Arguments (JSON)</label><textarea id="nr-console-args" class="input" rows="2" spellcheck="false"></textarea>
   <button type="button" class="btn quiet" data-act="run">Run</button><p class="nr-console-desc"></p></div></details>
-<form class="chat-input"><label class="visually-hidden" for="nr-chat-q">Your question</label><textarea id="nr-chat-q" rows="1" placeholder="Ask about the summit"></textarea><button type="submit" aria-label="Send">${SEND}</button></form>
-<p class="chat-foot">You bring the key and pay your provider for each answer; it stays in this browser and goes only to openrouter.ai. Every tool call shows above as it happens. Independent of Web Summit; powered by RiskMandate.</p>`
+<form class="chat-input"><label class="visually-hidden" for="nr-chat-q">Your question</label><textarea id="nr-chat-q" rows="1" placeholder="Ask about technology and AI news in Portugal"></textarea><button type="submit" aria-label="Send">${SEND}</button></form>
+<p class="chat-foot">You bring the key and pay your provider for each answer; it stays in this browser and goes only to openrouter.ai. Every tool call shows above as it happens. Independent. AI-generated answers can be wrong; check the sources they link. Powered by RiskMandate.</p>`
         root.appendChild(pane)
         log = pane.querySelector('.chat-log')
         input = pane.querySelector('#nr-chat-q')
@@ -203,7 +203,7 @@
     }
     function introHtml() {
         const has = !!key()
-        return `<div class="msg bot nr-intro"><p>Ask about Web Summit Lisbon 2026 and the companies, sessions and people this newsroom follows. Answers come from this site's own data, through the tools you see run below each question, with their sources.</p>${has ? '' : '<p class="nr-need">To ask in words you need your own <a href="https://openrouter.ai/keys" rel="noopener" target="_blank">OpenRouter key</a> (Settings). Without one, you can still run the tools by hand: open <b>Run a tool by hand</b> below.</p>'}<p class="nr-suggest">${SUGGEST.map(s => `<button type="button" class="chip" data-act="suggest">${esc(s)}</button>`).join('')}</p></div>`
+        return `<div class="msg bot nr-intro"><p>Ask about technology and AI news in Portugal, town by town. Answers come from this site's own data, through the tools you see run below each question, with their sources.</p>${has ? '' : '<p class="nr-need">To ask in words you need your own <a href="https://openrouter.ai/keys" rel="noopener" target="_blank">OpenRouter key</a> (Settings). Without one, you can still run the tools by hand: open <b>Run a tool by hand</b> below.</p>'}<p class="nr-suggest">${SUGGEST.map(s => `<button type="button" class="chip" data-act="suggest">${esc(s)}</button>`).join('')}</p></div>`
     }
     function renderAll() {
         if (!st.conv.items.length) st.conv.items.push({ kind: 'intro' })
