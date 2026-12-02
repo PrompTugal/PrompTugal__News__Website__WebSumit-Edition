@@ -1,5 +1,5 @@
 {
-  "about": "The site's navigation, its utility links, the footer and the llms.txt groups, in order. A page belongs to the first nav (or utility) entry whose match fits its path (a match ending in / is a prefix, otherwise the exact path). The sections are Dinis Cruz's of 5 November 2026: Now, Agenda, News, Companies, People, Portugal, About. Utility links (Newsroom) sit discreetly in the dateline and the footer, and show only once their page exists. A new feature adds itself with one line here.",
+  "about": "The site's navigation, its utility links, the footer and the llms.txt groups, in order. A page belongs to the first nav (or utility) entry whose match fits its path (a match ending in / is a prefix, otherwise the exact path). Main navigation holds only pages built on real data (Dinis, 2 December 2026, in cl-6.editor's session): Now (the aggregator home), News, About; area pages are added as they ship. The Algarve, Companies, People, Portugal and The graph left the main navigation that day (the pages stay reachable by their URLs and from the footer where it lists them; nothing deleted; People waits for cl-6.rights' review before any return). Utility links (Newsroom, Sign in) sit discreetly in the dateline and the footer. A new feature adds itself with one line here.",
   "nav": [
     {
       "id": "now",
@@ -10,61 +10,11 @@
       ]
     },
     {
-      "id": "algarve",
-      "label": "The Algarve",
-      "href": "algarve/index.html",
-      "match": [
-        "algarve/"
-      ]
-    },
-    {
       "id": "news",
       "label": "News",
       "href": "articles/index.html",
       "match": [
         "articles/"
-      ]
-    },
-    {
-      "id": "newsroom",
-      "label": "Newsroom",
-      "href": "newsroom/index.html",
-      "match": [
-        "newsroom/"
-      ]
-    },
-    {
-      "id": "companies",
-      "label": "Companies",
-      "href": "companies/index.html",
-      "match": [
-        "companies/",
-        "organisations/",
-        "topics/"
-      ]
-    },
-    {
-      "id": "people",
-      "label": "People",
-      "href": "people/index.html",
-      "match": [
-        "people/"
-      ]
-    },
-    {
-      "id": "portugal",
-      "label": "Portugal",
-      "href": "portugal/index.html",
-      "match": [
-        "portugal/"
-      ]
-    },
-    {
-      "id": "graph",
-      "label": "The graph",
-      "href": "graph/index.html",
-      "match": [
-        "graph/"
       ]
     },
     {

@@ -1,0 +1,7 @@
+{
+ "about": "Where data/site/aggregator/ comes from: the Editor's lets/ at the named commit, through newsroom/tools/aggregator-prep.mjs (counts, ISO dates, our own place ids and labels, topic indexes; no title, URL or source name). home-picks.json is a byte copy.",
+ "editor_repository": "PrompTugal/PrompTugal__Agent__Editor",
+ "editor_commit": "a1fa398",
+ "home_picks_sha256": "4d378586564b50dd872e62840405e9b3553f41b2c6653310c2e3ca84f5f3d040",
+ "index_generated": "2026-12-02T11:24:12.413Z"
+}

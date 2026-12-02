@@ -13,6 +13,7 @@ import { WORDMARK } from '../lib/shell.mjs'
 import { model as homeModel } from '../lib/home.mjs'
 import { stripHtml } from './gamma.mjs'
 import { frontImages } from '../lib/front-photo.mjs'
+import { build as aggregatorHtml } from './aggregator.mjs'
 export const order = 23
 
 const T = fs.readFileSync(new URL('../../../assets/front-e/front-e.tmpl', import.meta.url), 'utf8')
@@ -264,6 +265,7 @@ function fillE(page, ctx) {
         today: ctx.TODAY, date: `${ctx.DAY(ctx.TODAY)} ${y}`, opening_at: openingAt, opening_in: days > 0 ? `${days}d` : '', name: esc(ctx.SITE.name), wordmark: WORDMARK(''),
         '#nav': many('nav', ctx.NAV.nav.map(n => ({ href: n.href, label: esc(n.label), cur: n.id === 'now' ? ' aria-current="page"' : '' }))),
         lead: lead(ctx, theLead),
+        aggregator: aggregatorHtml(),   // H4: the map, week bar, swarm, video and picks sit above the signed stories (features/aggregator.mjs)
         // the freshness line (cl-6.designer's homepage review, item 2): when the page was set, and by dates, never "today", which goes stale in a built page
         // "Your town" (homepage review item 4): every place with a page, its newest signed story of ours and its counts, as inert JSON; the choice is made in the browser and kept there
         // (assets/front-e/front-e.js). Only our own stories and counts: no outside headline, no IPMA value.

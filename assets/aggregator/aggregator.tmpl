@@ -1,0 +1,42 @@
+<!-- part:page -->
+<section class="agg" id="agg" data-video="{{video}}">
+<h2 id="agg-top">What local institutions published <span class="agg-sub" id="agg-wtot">{{weeklabel}} (in progress): {{weektotal}} items</span></h2>
+<p class="agg-note"><b>Real counts and dates.</b> Every dot is one item an official source dated on that day, counted, not read. Data: the Editor's index of {{generated}} UTC (commit {{commit}}), copied at build, never fetched while you read.</p>
+<div class="agg-cols"><div>
+<canvas id="agg-cv" class="agg-cv" role="img" aria-label="Map of Portugal: a glowing dot for each item round its town for the chosen week; towns with no data this week or no data yet are marked differently"></canvas>
+<div class="agg-key"><span><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="4" fill="#ffd678"/><circle cx="11" cy="11" r="9" fill="#ffbe5a" opacity=".35"/></svg>data this week: one glowing dot per item</span><span><svg width="22" height="22" aria-hidden="true"><circle cx="11" cy="11" r="3" fill="#8a9a8a"/></svg>no data this week: we read the source, nothing dated in the week</span><span><svg width="22" height="22" aria-hidden="true"><circle cx="11" cy="11" r="8" fill="none" stroke="#e0a04a" stroke-width="2" stroke-dasharray="3 3"/></svg>no data yet: no usable source yet, or before our sources reach that town</span><span><svg width="22" height="22" aria-hidden="true"><circle cx="11" cy="11" r="6" fill="none" stroke="#ffd678" stroke-opacity=".5" stroke-width="1.5"/></svg>last week's items, as hollow ghosts</span></div>
+</div><div>
+<div class="agg-chips" role="group" aria-label="View"><button class="agg-chip on" data-f="0" type="button">Pick a week</button><button class="agg-chip" data-f="1" type="button">Fresh this week</button><button class="agg-chip" id="agg-play" type="button" aria-label="Play: step week by week from week 1">&#9654; Play</button></div>
+<div class="agg-bar" id="agg-bar" role="group" aria-label="Choose a week">{{bars}}</div>
+<label class="agg-scrub">Scrub: <span id="agg-scrubl"></span><input id="agg-range" type="range" min="0" max="{{max}}" value="{{max}}" aria-label="Week of the year"></label>
+<p id="agg-read" aria-live="polite"></p>
+<div class="agg-near" id="agg-near"></div>
+<noscript><ul class="agg-nojs">{{nojs}}</ul></noscript>
+<h2>Coming up <span class="agg-sub">rest of this week and next</span></h2>
+<p class="agg-note">Items dated after today: date, town and topic only. They are not on the map until their day comes.</p><ul class="agg-cu">{{coming}}</ul>
+<h2>Places we still need to get data from</h2>
+<div class="agg-near"><b>Aveiro</b> is on the map as "still to source". Planned, not yet tried, so not on the map: <b>{{planned}}</b>. Of the official sources we tried, <b>{{refused}}</b> refused automated readers and <b>{{noroute}}</b> offer no feed or route; we record each as "tried, blocked" and never work round a refusal. Thin so far: {{thin}}. <span class="agg-mono">That is where we could not read the institutions, not where nothing happens.</span> <a href="https://github.com/PrompTugal/AgileCell__Sites__PrompTugal-Homepage/blob/a55ff54/notes/2026-12-02-places-to-source.md" target="_blank" rel="noopener noreferrer">The fuller list</a>.</div>
+</div></div>
+<h2>The same items day by day <span class="agg-sub">beeswarm</span></h2>
+<p class="agg-note">One dot per item on the day it is dated; a row per town (most items first), a column per ISO week, the week in progress starred. <b>Hatched</b> = before our sources reach that town, or no usable source yet: not a quiet week. <b>Hollow</b> = the date is a sitemap modified date, not surely the publication day. Tap a column to choose that week on the map.</p>
+<canvas id="agg-sw" class="agg-sw" role="img" aria-label="Beeswarm: one dot per item on its day, a row per town, the last ten weeks"></canvas>
+<h2>Video <span class="agg-sub">Portugal, town by town</span></h2>
+<div class="agg-video"><a class="agg-poster" href="https://www.youtube.com/watch?v={{video}}" target="_blank" rel="noopener noreferrer"><img src="assets/aggregator/poster.jpg" width="1280" height="720" loading="lazy" alt="A frame from the showreel: a map of Portugal with glowing dots. Opens the video on YouTube."><span class="agg-playmark" aria-hidden="true">&#9654;</span></a>
+<div class="agg-vt"><a class="agg-vbtn" href="https://www.youtube.com/watch?v={{video}}" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+<div class="agg-mono">Apresentadores e vozes feitos por IA / Presenters and voices made by AI. Nothing is requested from YouTube until you follow the link. Poster: a frame of the showreel, credit b.showreel.</div></div></div>
+{{picks}}
+{{findings}}
+<script type="application/json" id="agg-data">{{json}}</script>
+</section>
+<!-- part:picks -->
+<h2 id="agg-picks">What local institutions published, picked <span class="agg-sub">{{count}} items, newest first</span></h2><p class="agg-note">Each line is the institution's own headline, linked to the source, with the date we read it. We add one line of our own; the text stays theirs.</p><ol class="agg-picks">{{rows}}</ol>
+<!-- part:findings -->
+<h2 id="agg-found">What our research found</h2><ul class="agg-found">{{rows}}</ul>
+<!-- item:bar --><button type="button" aria-label="Week {{w}}"><i></i><span></span></button>
+<!-- item:nojs --><li>{{name}}: {{what}}</li>
+<!-- item:cu --><li><b><time datetime="{{d}}">{{ds}}</time></b> · {{town}} · {{topics}}</li>
+<!-- item:cunone --><li class="agg-mono">{{what}}</li>
+<!-- item:pick --><li><span class="agg-ptitle">{{title}}</span><span class="agg-pline">{{line}}</span><span class="agg-pmeta">{{source}} · <time datetime="{{d}}">{{ds}}</time> · {{town}}{{credit}}</span></li>
+<!-- item:link --><a href="{{href}}" target="_blank" rel="noopener noreferrer nofollow">{{text}}</a>
+<!-- item:credit --> <span class="agg-credit">Credit: {{c}}</span>
+<!-- item:found --><li>{{line}}</li>

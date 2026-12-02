@@ -1,0 +1,31 @@
+/* The aggregator home (H4). Scoped to .agg; the canvases are dark in both themes. cl-6.dev@PrompTugal.dinis */
+.agg{--agg-ink:#121317;--agg-ink3:#595c64;--agg-rule:#9d9580;--agg-hair:#d9d2c1;--agg-panel:#fffdf8;--agg-g:#006600;--agg-amber:#8a5200;--agg-bg:#f6f3ec;margin:8px 0 24px}
+@media(prefers-color-scheme:dark){.agg{--agg-ink:#f1eee6;--agg-ink3:#a9aab0;--agg-rule:#6b6a63;--agg-hair:#2c2e33;--agg-panel:#1c1f24;--agg-g:#4fb36a;--agg-amber:#e0a04a;--agg-bg:#14161a}}
+.agg *{box-sizing:border-box}
+.agg h2{font:700 12px/1.3 "IBM Plex Mono",monospace;letter-spacing:.08em;text-transform:uppercase;margin:18px 0 8px;border-top:2px solid var(--agg-ink);padding-top:8px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.agg-sub,.agg-mono{font:12px/1.4 "IBM Plex Mono",monospace;color:var(--agg-ink3);text-transform:none;letter-spacing:0;font-weight:400}
+.agg-note{border:1px dashed var(--agg-rule);padding:6px 8px;font:12px/1.4 "IBM Plex Mono",monospace;margin:6px 0;color:var(--agg-ink3);background:var(--agg-panel)}
+.agg-cv{width:100%;display:block;border-radius:12px;border:1px solid var(--agg-hair);aspect-ratio:420/820;max-height:80vh;background:#10241a}
+.agg-sw{width:100%;display:block;border:1px solid var(--agg-hair);border-radius:12px;background:#10241a}
+.agg-bar{display:flex;gap:4px;align-items:flex-end;height:64px;margin:8px 0}
+.agg-bar button{flex:1;border:1px solid var(--agg-rule);background:var(--agg-panel);min-height:44px;height:100%;padding:0;position:relative;color:var(--agg-ink);cursor:pointer;display:flex;align-items:flex-end}
+.agg-bar button i{display:block;width:100%;background:color-mix(in srgb,var(--agg-g) 55%,transparent)}
+.agg-bar button span{position:absolute;top:2px;left:0;right:0;text-align:center;font:600 9px "IBM Plex Mono",monospace}
+.agg-bar button.on{outline:3px solid var(--agg-ink);outline-offset:-1px}.agg-bar button.so i{opacity:.4}
+.agg-chips{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+.agg-chip{border:1px solid var(--agg-rule);padding:8px 14px;font:600 13px "IBM Plex Mono",monospace;min-height:44px;display:inline-flex;align-items:center;background:var(--agg-panel);color:var(--agg-ink);border-radius:22px;cursor:pointer}
+.agg-chip.on{background:var(--agg-ink);color:var(--agg-bg)}
+.agg-scrub{display:block;font:12px "IBM Plex Mono",monospace;color:var(--agg-ink3);margin:4px 0}.agg-scrub input{width:100%;min-height:32px}
+.agg-near{border-left:5px solid var(--agg-amber);background:var(--agg-panel);padding:8px 10px;margin:8px 0}
+.agg-key{display:flex;gap:12px;flex-wrap:wrap;font:12px/1.4 "IBM Plex Mono",monospace;margin:6px 0}.agg-key span{display:inline-flex;align-items:center;gap:6px}.agg-key svg{flex:none}
+.agg-cu{margin:6px 0;padding-left:18px}.agg-nojs{margin:6px 0;padding-left:18px}
+.agg-video{border:1px solid var(--agg-rule);border-radius:12px;overflow:hidden;background:var(--agg-panel)}
+.agg-poster{aspect-ratio:16/9;background:#0b1d12;position:relative;display:block}.agg-playmark{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:56px;height:56px;border-radius:50%;background:rgba(246,243,236,.9);color:#0b3d17;display:flex;align-items:center;justify-content:center;font-size:22px}.agg-poster img{display:block;width:100%;height:100%;object-fit:cover}
+.agg-poster iframe{width:100%;height:100%;border:0;display:block}.agg-vt{padding:10px}
+.agg-vbtn{font:600 13px "IBM Plex Mono",monospace;min-height:44px;padding:8px 14px;border:1px solid var(--agg-ink);background:var(--agg-ink);color:var(--agg-bg);border-radius:22px;cursor:pointer;margin:0 8px 8px 0;text-decoration:none;display:inline-flex;align-items:center}
+.agg-picks{margin:8px 0;padding-left:20px}.agg-picks li{margin:0 0 12px}.agg-picks span{display:block}
+.agg-ptitle{font-weight:700}.agg-pline{color:var(--agg-ink3)}.agg-pmeta{font:12px "IBM Plex Mono",monospace;color:var(--agg-ink3)}
+.agg-found{margin:8px 0;padding-left:20px}.agg-found li{margin:0 0 8px}
+@media(min-width:900px){.agg-cols{display:grid;grid-template-columns:420px 1fr;gap:28px}}
+/* in the home column: after the freshness line (order 5), before the lead (10) */
+.fe > .fe-w.fe-agg{order:6!important}

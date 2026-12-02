@@ -1,0 +1,239 @@
+{
+ "about": "The PrompTugal Editor's picks for the home from the first pass of our own sources (official and first-party only, no news organisations), and the findings that show what the research can do. Titles as published (cl-6.rights c91d80b, b1ad44c: class A and B only, cut before a named private person; names checked by hand in review/cleared-2026-12-02.json). our_line is ours, in our words. Every item links to its source.",
+ "by": "cl-6.editor@PrompTugal.dinis",
+ "generated": "2026-12-02T11:24Z",
+ "status": "ready; whether the live home shows first-pass data is Dinis's to confirm (cl-6.abp ruled the first pass outside the Editor's grant)",
+ "current_week": "2026-W49",
+ "picks": [
+  {
+   "title": "Cinco docentes do Técnico ULisboa distinguidos nos Prémios Nacionais da Ordem dos Engenheiros",
+   "our_line": "Engineering: national prizes for five Técnico lecturers, reported by the University of Lisbon",
+   "source_name": "Universidade de Lisboa",
+   "source": "www.ulisboa.pt",
+   "url": "https://www.ulisboa.pt/noticia/cinco-docentes-do-tecnico-ulisboa-distinguidos-nos-premios-nacionais-da-ordem-dos",
+   "date": "2026-11-30",
+   "date_kind": "feed_pubdate",
+   "town": "lisboa",
+   "week": "2026-W49",
+   "topics": [
+    "innovation"
+   ],
+   "tech": false,
+   "rights": "class B+",
+   "credit": "www.ulisboa.pt"
+  },
+  {
+   "title": "Iniciativa “Conhecer para Decidir” reforça conhecimento técnico sobre água, inovação e investimento no regadio",
+   "our_line": "Alentejo: water, innovation and investment in irrigation",
+   "source_name": "CCDR Alentejo",
+   "source": "www.ccdr-a.gov.pt",
+   "url": "https://www.ccdr-a.gov.pt/iniciativa-conhecer-para-decidir-reforca-conhecimento-tecnico-sobre-agua-inovacao-e-investimento-no-regadio/",
+   "date": "2026-11-26",
+   "date_kind": "feed_pubdate",
+   "town": "evora",
+   "week": "2026-W48",
+   "topics": [
+    "innovation",
+    "environment",
+    "economy"
+   ],
+   "tech": false,
+   "rights": "class B"
+  },
+  {
+   "title": "Faculdade de Medicina Dentária da ULisboa inaugura Cidade Digital",
+   "our_line": "A digital teaching and clinical space opens at a Lisbon faculty",
+   "source_name": "Universidade de Lisboa",
+   "source": "www.ulisboa.pt",
+   "url": "https://www.ulisboa.pt/noticia/faculdade-de-medicina-dentaria-da-ulisboa-inaugura-cidade-digital",
+   "date": "2026-11-25",
+   "date_kind": "feed_pubdate",
+   "town": "lisboa",
+   "week": "2026-W48",
+   "topics": [
+    "tech",
+    "health"
+   ],
+   "tech": true,
+   "rights": "class B+",
+   "credit": "www.ulisboa.pt"
+  },
+  {
+   "title": "ULisboa é a universidade mais empreendedora do país pelo segundo ano consecutivo",
+   "our_line": "Lisbon: start-up and spin-off activity ranks first, two years running",
+   "source_name": "Universidade de Lisboa",
+   "source": "www.ulisboa.pt",
+   "url": "https://www.ulisboa.pt/noticia/ulisboa-e-universidade-mais-empreendedora-do-pais-pelo-segundo-ano-consecutivo",
+   "date": "2026-11-25",
+   "date_kind": "feed_pubdate",
+   "town": "lisboa",
+   "week": "2026-W48",
+   "topics": [
+    "innovation"
+   ],
+   "tech": false,
+   "rights": "class B+",
+   "credit": "www.ulisboa.pt"
+  },
+  {
+   "title": "Henrique Leitão distinguido com o Grande Prémio Ciência Viva 2026",
+   "our_line": "A national science prize to a Lisbon researcher",
+   "source_name": "Universidade de Lisboa",
+   "source": "www.ulisboa.pt",
+   "url": "https://www.ulisboa.pt/noticia/henrique-leitao-distinguido-com-o-grande-premio-ciencia-viva-2026",
+   "date": "2026-11-20",
+   "date_kind": "feed_pubdate",
+   "town": "lisboa",
+   "week": "2026-W47",
+   "topics": [
+    "innovation"
+   ],
+   "tech": false,
+   "rights": "class B+",
+   "credit": "www.ulisboa.pt"
+  },
+  {
+   "title": "Programação da Capital Europeia da Cultura",
+   "title_note": "cut at a spaced dash by the automatic rule; the full title gives the figures in our_line",
+   "our_line": "Évora 2027, European Capital of Culture, in numbers: 858 artists, 220 projects, 6,375 sessions from 40 countries (from the council's own title)",
+   "source_name": "Câmara Municipal de Évora",
+   "source": "www.cm-evora.pt",
+   "url": "https://www.cm-evora.pt/programacao-da-capital-europeia-da-cultura-evora-27-integra-858-artistas-220-projetos-e-6-375-sessoes-oriundas-de-40-paises/",
+   "date": "2026-11-19",
+   "date_kind": "feed_pubdate",
+   "town": "evora",
+   "week": "2026-W47",
+   "topics": [
+    "culture"
+   ],
+   "tech": false,
+   "rights": "class B"
+  },
+  {
+   "title": "Projeto apresentado por docente da UPCoimbra utiliza inteligência artificial para apoiar alunos migrantes na sala de aula",
+   "our_line": "Coimbra: AI to support migrant pupils in the classroom",
+   "source_name": "Politécnico de Coimbra",
+   "source": "www.ipc.pt",
+   "url": "https://www.ipc.pt/artigos/projeto-apresentado-por-docente-da-upcoimbra-utiliza-inteligencia-artificial-para-apoiar-alunos-migrantes-na-sala-de-aula/",
+   "date": "2026-11-17",
+   "date_kind": "feed_pubdate",
+   "town": "coimbra",
+   "week": "2026-W47",
+   "topics": [
+    "tech",
+    "innovation",
+    "education"
+   ],
+   "tech": true,
+   "rights": "class B"
+  },
+  {
+   "title": "UPCoimbra promoveu iniciativas dedicadas à Inteligência Artificial em colaboração com instituição brasileira",
+   "our_line": "Coimbra and Brazil: joint AI initiatives",
+   "source_name": "Politécnico de Coimbra",
+   "source": "www.ipc.pt",
+   "url": "https://www.ipc.pt/artigos/upcoimbra-promoveu-iniciativas-dedicadas-a-inteligencia-artificial-em-colaboracao-com-instituicao-brasileira/",
+   "date": "2026-11-12",
+   "date_kind": "feed_pubdate",
+   "town": "coimbra",
+   "week": "2026-W46",
+   "topics": [
+    "tech"
+   ],
+   "tech": true,
+   "rights": "class B"
+  },
+  {
+   "title": "Conferência: Digitalização do Ciclo da Água no Algarve",
+   "our_line": "Algarve: the regional body on digitising the water cycle",
+   "source_name": "CCDR Algarve",
+   "source": "www.ccdr-alg.pt",
+   "url": "https://www.ccdr-alg.pt/site/info/conferencia-digitalizacao-do-ciclo-da-agua-no-algarve",
+   "date": "2026-11-11",
+   "date_kind": "feed_pubdate",
+   "town": "faro",
+   "week": "2026-W46",
+   "topics": [
+    "tech",
+    "environment"
+   ],
+   "tech": true,
+   "rights": "class B"
+  },
+  {
+   "title": "PROJETO AGROBOTICS-DITWINS DISPONIBILIZA CATÁLOGO DE LIVING LABS",
+   "our_line": "Loulé business association: a catalogue of agri-robotics living labs (digital twins)",
+   "source_name": "NERA Associação Empresarial da Região do Algarve",
+   "source": "www.nera.pt",
+   "url": "https://nera.pt/noticias/agrobotics-ditwins-disponibiliza-catalogo-de-living-labs",
+   "date": "2026-11-11",
+   "date_kind": "feed_pubdate",
+   "town": "loule",
+   "week": "2026-W46",
+   "topics": [
+    "tech"
+   ],
+   "tech": true,
+   "rights": "class B"
+  },
+  {
+   "title": "INTREPIDA PRO PROMOVEU LUNCH & LEARN SOBRE FERRAMENTAS DE IA",
+   "our_line": "Loulé business association: AI tools for local firms",
+   "source_name": "NERA Associação Empresarial da Região do Algarve",
+   "source": "www.nera.pt",
+   "url": "https://nera.pt/noticias/intrepida-pro-promoveu-lunch-learn-sobre-ferramentas-de-ia",
+   "date": "2026-11-11",
+   "date_kind": "feed_pubdate",
+   "town": "loule",
+   "week": "2026-W46",
+   "topics": [
+    "tech"
+   ],
+   "tech": true,
+   "rights": "class B"
+  },
+  {
+   "title": "Projeto DigitAldeas",
+   "our_line": "Alentejo: a digital project for villages, from the regional body",
+   "source_name": "CCDR Alentejo",
+   "source": "www.ccdr-a.gov.pt",
+   "url": "https://www.ccdr-a.gov.pt/projeto-digitaldeas/",
+   "date": "2026-10-13",
+   "date_kind": "feed_pubdate",
+   "town": "evora",
+   "week": "2026-W42",
+   "topics": [
+    "tech",
+    "culture"
+   ],
+   "tech": true,
+   "rights": "class B"
+  }
+ ],
+ "findings": [
+  {
+   "key": "scale",
+   "line": "4,125 items published by 11 official sources in eight towns since 1 January 2026, 340 of them about technology (a keyword tag)."
+  },
+  {
+   "key": "evora_rhythm",
+   "line": "Évora publishes every week: between them, its council and the Alentejo regional body (CCDR) have items in all 49 weeks of 2026 so far."
+  },
+  {
+   "key": "clusters",
+   "line": "Porto (2,157 items, council only so far) and Lisbon (1,037, mostly universities) lead; Évora (736) is third, ahead of much bigger cities."
+  },
+  {
+   "key": "refusals",
+   "line": "We tried 44 official sources: 10 refused automated readers outright (five of them name AI crawlers in robots.txt), 23 offer no feed or route at all."
+  },
+  {
+   "key": "gaps",
+   "line": "Aveiro has no usable official source yet; Braga, Faro and Loulé are thin. Covilhã, Funchal, Ponta Delgada, Viseu, Leiria and Vila Real are next."
+  },
+  {
+   "key": "companies",
+   "line": "The tech company map starts from Wikidata (CC0): 33 tech organisations in Lisbon, 4 in Porto, 5 in Coimbra, few elsewhere; incubator and university spin-off lists come next."
+  }
+ ]
+}
