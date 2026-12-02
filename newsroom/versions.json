@@ -1,5 +1,13 @@
 [
   {
+    "version": "v0.1.2601",
+    "date": "2026-12-02",
+    "time": "2026-12-02T17:35:36Z",
+    "what": "cl-6.dev@PrompTugal.dinis: the team's days brought up to date (newsroom/tools/team-days.mjs, run by release.sh)",
+    "by": "cl-6.dev@PrompTugal.dinis",
+    "from": "4eaef73b4"
+  },
+  {
     "version": "v0.1.2600",
     "date": "2026-12-02",
     "time": "2026-12-02T17:17:34Z",
