@@ -30,7 +30,7 @@ function compact() {
             n.push(t.st[i] === 'i' || past.length ? past.length : 0)
             if (past.length) d[i] = past.map(x => { const dd = new Date(x[0] + 'T00:00:00Z'); return ((dd.getUTCDay() + 6) % 7) * 2 + x[1] }).sort((a, b) => a - b)
         })
-        return { id: t.id, name: t.name, x: t.x, y: t.y, u: t.usable, s: t.sources, st: t.st, rf: t.refused, nr: t.noroute, cf: t.cf, n, d }
+        return { id: t.id, name: t.name, x: t.x, y: t.y, inset: t.inset ? 1 : 0, op: t.sources > 0 ? 1 : 0, o: t.open_orgs, ot: t.open_tech, u: t.usable, s: t.sources, st: t.st, rf: t.refused, nr: t.noroute, cf: t.cf, n, d }
     })
     return { weeks: W.map(w => w.slice(5)), cur: W.indexOf(cur), today: TODAY, towns }
 }
@@ -72,12 +72,12 @@ const findingsHtml = () => put(part('findings'), { rows: many('found', PICKS.fin
 export function build() {
     const c = compact(), up = comingUp(), cur = c.cur
     const wkTot = i => c.towns.reduce((a, t) => a + t.n[i], 0)
-    const what = t => t.st[cur] === 'i' ? t.n[cur] + ' items' : t.st[cur] === 'n' ? 'no data this week' : t.st[cur] === 'b' ? 'before our sources reach' : 'still to source'
+    const what = t => t.st[cur] === 'i' ? t.n[cur] + ' items' : t.st[cur] === 'n' ? 'no data this week' : t.st[cur] === 'b' ? 'before our sources reach' : t.op ? 'still to source' : 'official sources not tried yet'
     const thin = c.towns.filter(t => ['aveiro', 'braga', 'faro', 'loule'].includes(t.id)).map(t => `${esc(t.name)} (${t.u} of ${t.s} sources usable; ${t.rf} refused us, ${t.nr} no route)`).join('; ')
     return put(part('page'), { video: esc(VIDEO_ID), weeklabel: esc(M.current_week.replace('-', ' ')), weektotal: wkTot(cur), generated: esc(PROV.index_generated.slice(0, 16).replace('T', ' ')), commit: esc(PROV.editor_commit),
         bars: many('bar', c.weeks.slice(-10).map(w => ({ w: esc(w) }))), max: cur, nojs: many('nojs', c.towns.map(t => ({ name: esc(t.name), what: what(t) }))),
         coming: up.shown.length || up.later ? many('cu', up.shown.map(([d, t, tp]) => ({ d: esc(d), ds: esc(dshort(d)), town: esc(LABEL[t]), topics: esc(tp.join(', ') || 'no topic') }))) + (up.later ? many('cunone', [{ what: `and ${up.later} later` }]) : '') : many('cunone', [{ what: 'nothing dated ahead in the data we hold' }]),
-        planned: M.planned.map(esc).join(', '), refused: c.towns.reduce((a, t) => a + t.rf, 0), noroute: c.towns.reduce((a, t) => a + t.nr, 0), thin,
+        newtowns: c.towns.filter(t => !t.op).map(t => esc(t.name)).join(', '), plannedtail: M.planned.length ? ` Planned, not yet tried: ${M.planned.map(esc).join(', ')}.` : '', refused: c.towns.reduce((a, t) => a + t.rf, 0), noroute: c.towns.reduce((a, t) => a + t.nr, 0), thin,
         picks: PICKS.picks.length ? picksHtml() : '', findings: PICKS.findings.length ? findingsHtml() : '', json: JSON.stringify(c).replace(/</g, '\\u003c') })
 }
 

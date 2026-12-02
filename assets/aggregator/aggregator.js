@@ -17,14 +17,33 @@
   var nums = PT.match(/-?\d+\.?\d*/g).map(Number), poly = []; for (var i = 0; i < nums.length; i += 2) poly.push([nums[i], nums[i + 1]])
   function inside(x, y) { var c = false; for (var i = 0, j = poly.length - 1; i < poly.length; j = i++) { var a = poly[i][0], b = poly[i][1], p = poly[j][0], q = poly[j][1]; if ((b > y) !== (q > y) && x < (p - a) * (y - b) / (q - b) + a) c = !c } return c }
   var land = []; for (var y = -20; y < 830; y += 11) for (var x = 20; x < 400; x += 11) if (inside(x, y)) land.push([x, y])
+  // Madeira and the Azores: two framed insets east of the mainland, not to scale
+  var INSETS = [['Azores', 300, 520, 100, 80], ['Madeira', 300, 640, 100, 80]]
+  function insets(k) {
+    var f = Math.max(k, .9); cx.strokeStyle = 'rgba(150,175,150,.5)'; cx.lineWidth = 1; cx.font = 9 * f + 'px "IBM Plex Mono",monospace'; cx.fillStyle = '#8fa08f'
+    INSETS.forEach(function (b) { cx.strokeRect(b[1] * k, b[2] * k, b[3] * k, b[4] * k); cx.fillText(b[0], (b[1] + 4) * k, (b[2] + 11) * k) })
+  }
+  // open data: one node per ten organisations the town has in Wikidata (at most 40), the tech ones brighter; a ring outside the item dots
+  function nodes(k) {
+    T.forEach(function (t) {
+      var n = Math.min(40, Math.ceil((t.o || 0) / 10)), tn = Math.min(n, Math.ceil((t.ot || 0) / 10))
+      for (var i = 0; i < n; i++) {
+        var a = i * 2.39996 + 1, r = 25 + 2.6 * Math.sqrt(i), x = (t.x + r * Math.cos(a)) * k, y = (t.y + r * Math.sin(a)) * k, tech = i < tn
+        if (t.inset) { x = (t.x + (r - 12) * Math.cos(a)) * k; y = (t.y + (r - 12) * Math.sin(a)) * k }
+        cx.fillStyle = tech ? 'rgba(207,234,255,.95)' : 'rgba(127,196,255,.55)'; cx.beginPath(); cx.arc(x, y, (tech ? 2.1 : 1.6) * k, 0, 7); cx.fill()
+      }
+    })
+  }
   function size() { var r = window.devicePixelRatio || 1, w = cv.clientWidth, h = w * 820 / 420; cv.width = w * r; cv.height = h * r; return [r, w / 420] }
   function base(k) { cx.fillStyle = '#10241a'; cx.fillRect(0, 0, cv.width, cv.height); cx.fillStyle = 'rgba(150,175,150,.28)'; land.forEach(function (p) { cx.beginPath(); cx.arc(p[0] * k, p[1] * k, 1.3 * k, 0, 7); cx.fill() }) }
   function label(k) {
     T.forEach(function (t) {
-      var s = state(t, wk), tx = (t.x + 24) * k, f = Math.max(k, .9)
-      cx.fillStyle = s === 'data' ? '#f6f3ec' : '#aeb8ae'; cx.font = (s === 'data' ? 600 : 400) + ' ' + 11 * f + 'px "IBM Plex Mono",monospace'; cx.fillText(t.name, tx, (t.y + (s === 'data' ? 4 : -1)) * k)
-      if (s !== 'data') { cx.font = 10 * f + 'px "IBM Plex Mono",monospace'; cx.fillText(s === 'none-yet' ? (before(t, wk) ? 'before our sources reach' : 'still to source') : 'none this week', tx, (t.y + 11) * k) }
+      var s = state(t, wk), f = Math.max(k, .9), left = t.id === 'aveiro', tx = (t.inset ? t.x - 46 : left ? t.x - 12 : t.x + 24) * k, ty = t.inset ? t.y + 26 : t.y
+      cx.textAlign = left ? 'right' : 'left'
+      cx.fillStyle = s === 'data' ? '#f6f3ec' : '#aeb8ae'; cx.font = (s === 'data' ? 600 : 400) + ' ' + 11 * f + 'px "IBM Plex Mono",monospace'; cx.fillText(t.name, tx, (ty + (s === 'data' || t.inset ? 4 : -1)) * k)
+      if (s !== 'data') { cx.font = 10 * f + 'px "IBM Plex Mono",monospace'; cx.fillText(s === 'none-yet' ? (!t.op ? 'not tried yet' : before(t, wk) ? 'before our sources reach' : 'still to source') : 'none this week', tx, (ty + (t.inset ? 15 : 11)) * k) }
     })
+    cx.textAlign = 'left'
   }
   // how many of the week's dots are shown: all of them, or those whose day has come while Play runs
   function shown(t, i, p) { var d = t.d[i] || []; if (p >= 1) return d.length; var day = Math.floor(p * 7); return d.filter(function (v) { return (v >> 1) <= day }).length }
@@ -46,12 +65,12 @@
     })
   }
   var t0 = performance.now(), raf = 0
-  function frame(now) { var rk = size(), k = rk[1] * rk[0]; cx.setTransform(1, 0, 0, 1, 0, 0); base(k); dots(k, reduce ? 0 : (now - t0) / 1000); label(k); raf = 0; if (!reduce && !document.hidden) raf = requestAnimationFrame(frame) }
+  function frame(now) { var rk = size(), k = rk[1] * rk[0]; cx.setTransform(1, 0, 0, 1, 0, 0); base(k); insets(k); nodes(k); dots(k, reduce ? 0 : (now - t0) / 1000); label(k); raf = 0; if (!reduce && !document.hidden) raf = requestAnimationFrame(frame) }
   function draw() { if (!raf) raf = requestAnimationFrame(frame) }
   // the beeswarm: the last ten weeks, a row per town
   function swarm() {
     var g = sw.getContext('2d'), r = window.devicePixelRatio || 1, w = sw.clientWidth || 300, left = w < 500 ? 58 : 78, ndays = BARN * 7, dw = (w - left - 4) / ndays, ink = '#e8eadf'
-    var order = T.slice().sort(function (a, b) { var f = function (t) { var s = 0; for (var i = B0; i <= CUR; i++) s += n(t, i); return s }; return f(b) - f(a) })
+    var order = T.filter(function (t) { return t.op }).sort(function (a, b) { var f = function (t) { var s = 0; for (var i = B0; i <= CUR; i++) s += n(t, i); return s }; return f(b) - f(a) })
     var dr = Math.max(1.1, Math.min(1.9, dw * .38)), pitch = dr * 2 + .6
     var hs = order.map(function (t) { var m = 1, per = {}; for (var i = B0; i <= CUR; i++) (t.d[i] || []).forEach(function (v) { var key = i * 7 + (v >> 1); per[key] = (per[key] || 0) + 1; if (per[key] > m) m = per[key] }); return Math.max(22, Math.min(64, m * pitch + 10)) })
     var h = hs.reduce(function (a, b) { return a + b }, 0) + 26; sw.style.height = h + 'px'; sw.width = w * r; sw.height = h * r; g.setTransform(r, 0, 0, r, 0, 0); g.font = '11px "IBM Plex Mono",monospace'
@@ -88,7 +107,7 @@
     var ranked = T.slice().sort(function (a, b) { return n(b, wk) - n(a, wk) }), pos = ranked.filter(function (t) { return n(t, wk) > 0 })
     var thr = pos.length ? n(pos[Math.min(2, pos.length - 1)], wk) : 0, top = pos.filter(function (t) { return n(t, wk) >= thr }).map(function (t) { return t.name + ' ' + n(t, wk) }).join(', ')
     var nw = T.filter(function (t) { return state(t, wk) === 'none-week' }).map(function (t) { return t.name }).join(', ') || 'none'
-    var ny = T.filter(function (t) { return state(t, wk) === 'none-yet' }).map(function (t) { return t.name + (before(t, wk) ? ' (before our sources reach)' : '') }).join(', ') || 'none'
+    var ny = T.filter(function (t) { return state(t, wk) === 'none-yet' }).map(function (t) { return t.name + (!t.op ? ' (official sources not tried)' : before(t, wk) ? ' (before our sources reach)' : '') }).join(', ') || 'none'
     var rd = $('agg-read'); rd.textContent = ''
     var b = document.createElement('b'); b.textContent = lab(wk) + (top ? ', most: ' + top + '.' : ': no items.'); rd.appendChild(b)
     var s1 = document.createElement('span'); s1.className = 'agg-mono'; s1.textContent = ' Items are what the town’s institutions published, counted, not read.'; rd.appendChild(s1); rd.appendChild(document.createElement('br'))
