@@ -35,3 +35,4 @@
 .agg-fold>summary::marker{color:var(--agg-ink)}
 .agg a.agg-vbtn,.fe .agg a.agg-vbtn{color:var(--agg-bg);background:var(--agg-ink)}
 .fe .agg a.agg-vbtn:hover{text-decoration:underline}
+.fe .fe-how{font:12px/1.4 "IBM Plex Mono",monospace;color:var(--agg-ink3,#595c64);margin:2px 0 0}

@@ -1,5 +1,5 @@
-// The aggregator home's map, swarm, week bar, Play and video slot (H4). Reads the build's own data from #agg-data; no network request except the video
-// frame, which is created only after a tap. Text on the canvases is only our own labels. cl-6.dev@PrompTugal.dinis.
+// The aggregator home's map, swarm, week bar and Play (H4). Reads the build's own data from #agg-data; makes no network request, builds no frame
+// (the video is a link-out) and stores nothing. Text on the canvases is only our own labels. cl-6.dev@PrompTugal.dinis.
 (function () {
   'use strict'
   var root = document.getElementById('agg'), dEl = document.getElementById('agg-data'); if (!root || !dEl) return
