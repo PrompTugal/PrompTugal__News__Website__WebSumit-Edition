@@ -1,4 +1,4 @@
-# Reality: what exists (site v0.1.2596)
+# Reality: what exists (site v0.1.2597)
 
 A thing that is not in this file does not exist, whatever a brief says. Kept current by whoever ships; CI updates the version above on every release.
 
