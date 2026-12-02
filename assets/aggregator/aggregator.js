@@ -25,25 +25,40 @@
   }
   // open data: one node per ten organisations the town has in Wikidata (at most 40), the tech ones brighter; a ring outside the item dots
   function nodes(k) {
+    var R = labelRects(k)
     T.forEach(function (t) {
       var n = Math.min(40, Math.ceil((t.o || 0) / 10)), tn = Math.min(n, Math.ceil((t.ot || 0) / 10))
       for (var i = 0; i < n; i++) {
         var a = i * 2.39996 + 1, r = 25 + 2.6 * Math.sqrt(i), x = (t.x + r * Math.cos(a)) * k, y = (t.y + r * Math.sin(a)) * k, tech = i < tn
         if (t.inset) { x = (t.x + (r - 12) * Math.cos(a)) * k; y = (t.y + (r - 12) * Math.sin(a)) * k }
+        if (R.some(function (q) { return x > q[0] && x < q[2] && y > q[1] && y < q[3] })) continue   // never on a label's text
         cx.fillStyle = tech ? 'rgba(207,234,255,.95)' : 'rgba(127,196,255,.55)'; cx.beginPath(); cx.arc(x, y, (tech ? 2.1 : 1.6) * k, 0, 7); cx.fill()
       }
     })
   }
   function size() { var r = window.devicePixelRatio || 1, w = cv.clientWidth, h = w * 820 / 420; cv.width = w * r; cv.height = h * r; return [r, w / 420] }
   function base(k) { cx.fillStyle = '#10241a'; cx.fillRect(0, 0, cv.width, cv.height); cx.fillStyle = 'rgba(150,175,150,.28)'; land.forEach(function (p) { cx.beginPath(); cx.arc(p[0] * k, p[1] * k, 1.3 * k, 0, 7); cx.fill() }) }
+  // where a town's label sits and what it says: shared by the labels and by the open-data nodes, which keep clear of the text
+  function labelGeom(t, k) { var left = t.id === 'aveiro'; return { f: Math.max(k, .9), left: left, tx: (t.inset ? t.x - 46 : left ? t.x - 12 : t.x + 24) * k, ty: t.inset ? t.y + 12 : t.y } }
+  function labelSub(t, s) { return s === 'data' ? '' : s === 'none-yet' ? (!t.op ? 'not tried yet' : before(t, wk) ? 'before our sources reach' : 'still to source') : 'none this week' }
   function label(k) {
     T.forEach(function (t) {
-      var s = state(t, wk), f = Math.max(k, .9), left = t.id === 'aveiro', tx = (t.inset ? t.x - 46 : left ? t.x - 12 : t.x + 24) * k, ty = t.inset ? t.y + 26 : t.y
-      cx.textAlign = left ? 'right' : 'left'
-      cx.fillStyle = s === 'data' ? '#f6f3ec' : '#aeb8ae'; cx.font = (s === 'data' ? 600 : 400) + ' ' + 11 * f + 'px "IBM Plex Mono",monospace'; cx.fillText(t.name, tx, (ty + (s === 'data' || t.inset ? 4 : -1)) * k)
-      if (s !== 'data') { cx.font = 10 * f + 'px "IBM Plex Mono",monospace'; cx.fillText(s === 'none-yet' ? (!t.op ? 'not tried yet' : before(t, wk) ? 'before our sources reach' : 'still to source') : 'none this week', tx, (ty + (t.inset ? 15 : 11)) * k) }
+      var s = state(t, wk), g = labelGeom(t, k), f = g.f, sub = labelSub(t, s)
+      cx.textAlign = g.left ? 'right' : 'left'
+      cx.fillStyle = s === 'data' ? '#f6f3ec' : '#aeb8ae'; cx.font = (s === 'data' ? 600 : 400) + ' ' + 11 * f + 'px "IBM Plex Mono",monospace'; cx.fillText(t.name, g.tx, (g.ty + (s === 'data' || t.inset ? 4 : -1)) * k)
+      if (sub) { cx.font = 10 * f + 'px "IBM Plex Mono",monospace'; cx.fillText(sub, g.tx, (g.ty + (t.inset ? 15 : 11)) * k) }
     })
     cx.textAlign = 'left'
+  }
+  // the label rectangles, in canvas pixels, with a small margin
+  function labelRects(k) {
+    return T.map(function (t) {
+      var s = state(t, wk), g = labelGeom(t, k), f = g.f, sub = labelSub(t, s)
+      cx.font = (s === 'data' ? 600 : 400) + ' ' + 11 * f + 'px "IBM Plex Mono",monospace'; var w = cx.measureText(t.name).width
+      if (sub) { cx.font = 10 * f + 'px "IBM Plex Mono",monospace'; w = Math.max(w, cx.measureText(sub).width) }
+      var x0 = g.left ? g.tx - w : g.tx, y0 = (g.ty + (s === 'data' || t.inset ? 4 : -1)) * k - 12 * f, y1 = (g.ty + (sub ? (t.inset ? 15 : 11) : (s === 'data' || t.inset ? 4 : -1))) * k + 4 * f
+      return [x0 - 3, y0 - 2, x0 + w + 3, y1 + 2]
+    })
   }
   // how many of the week's dots are shown: all of them, or those whose day has come while Play runs
   function shown(t, i, p) { var d = t.d[i] || []; if (p >= 1) return d.length; var day = Math.floor(p * 7); return d.filter(function (v) { return (v >> 1) <= day }).length }
