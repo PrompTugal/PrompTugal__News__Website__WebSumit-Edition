@@ -20,7 +20,7 @@
 .agg-key{display:flex;gap:12px;flex-wrap:wrap;font:12px/1.4 "IBM Plex Mono",monospace;margin:6px 0}.agg-key span{display:inline-flex;align-items:center;gap:6px}.agg-key svg{flex:none}
 .agg-cu{margin:6px 0;padding-left:18px}.agg-nojs{margin:6px 0;padding-left:18px}
 .agg-video{border:1px solid var(--agg-rule);border-radius:12px;overflow:hidden;background:var(--agg-panel)}
-.agg-poster{aspect-ratio:16/9;background:#0b1d12;position:relative;display:block}.agg-playmark{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:56px;height:56px;border-radius:50%;background:rgba(246,243,236,.9);color:#0b3d17;display:flex;align-items:center;justify-content:center;font-size:22px}.agg-poster img{display:block;width:100%;height:100%;object-fit:cover}
+.agg-poster{aspect-ratio:16/9;background:#0b1d12;position:relative;display:block}.agg-playmark{position:absolute;right:12px;bottom:12px;width:44px;height:44px;border-radius:50%;background:rgba(246,243,236,.9);color:#0b3d17;display:flex;align-items:center;justify-content:center;font-size:22px}.agg-poster img{display:block;width:100%;height:100%;object-fit:cover}
 .agg-poster iframe{width:100%;height:100%;border:0;display:block}.agg-vt{padding:10px}
 .agg-vbtn{font:600 13px "IBM Plex Mono",monospace;min-height:44px;padding:8px 14px;border:1px solid var(--agg-ink);background:var(--agg-ink);color:var(--agg-bg);border-radius:22px;cursor:pointer;margin:0 8px 8px 0;text-decoration:none;display:inline-flex;align-items:center}
 .agg-picks{margin:8px 0;padding-left:20px}.agg-picks li{margin:0 0 12px}.agg-picks span{display:block}
@@ -33,3 +33,5 @@
 .agg-fold{border-top:2px solid var(--agg-ink);margin:14px 0 0;padding-top:4px}
 .agg-fold>summary{font:700 12px/1.3 "IBM Plex Mono",monospace;letter-spacing:.08em;text-transform:uppercase;padding:10px 0;min-height:44px;cursor:pointer;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center}
 .agg-fold>summary::marker{color:var(--agg-ink)}
+.agg a.agg-vbtn,.fe .agg a.agg-vbtn{color:var(--agg-bg);background:var(--agg-ink)}
+.fe .agg a.agg-vbtn:hover{text-decoration:underline}
