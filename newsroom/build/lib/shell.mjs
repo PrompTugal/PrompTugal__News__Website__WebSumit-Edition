@@ -63,7 +63,7 @@ export function htmlPage(page, site) {
     const nav = site.nav.map(n => `<a href="${href(n.href)}"${section === n.id ? ' aria-current="page"' : ''}>${esc(n.label)}</a>`).join('')
     const utility = (site.utility || []).map(u => `<a href="${href(u.href)}"${section === u.id ? ' aria-current="page"' : ''}>${esc(u.label)}</a>`).join(' · ')
     const crumb = crumbs.length ? `<nav class="crumbs" aria-label="Breadcrumb"><a href="${up}index.html">Home</a>${crumbs.map(([h, t]) => ` / ${h ? `<a href="${up}${h}">${esc(t)}</a>` : esc(t)}`).join('')}</nav>` : ''
-    const tocHtml = toc.length > 2 && !front ? `<details class="toc" open><summary>On this page</summary><ul>${toc.map(([id, t]) => `<li><a href="#${id}">${inline(t)}</a></li>`).join('')}</ul></details>` : ''
+    const tocHtml = toc.length > 2 && !front && String(page.meta?.toc) !== 'false' ? `<details class="toc" open><summary>On this page</summary><ul>${toc.map(([id, t]) => `<li><a href="#${id}">${inline(t)}</a></li>`).join('')}</ul></details>` : ''
     const css = [...(site.assets?.css || []).filter(c => !((page.free || page.meta?.free) && /^assets\/meter\//.test(c))), ...(page.assets?.css || [])].map(c => `\n<link rel="stylesheet" href="${href(c)}">`).join('')
     // a bare page (the pairing page: security@'s P4, board/passes/2026-11-17-pairing-step-1.md) carries none of the
     // site-wide scripts (obs.js and the rest), no inline script, and a meta CSP; its own scripts only, modules allowed
