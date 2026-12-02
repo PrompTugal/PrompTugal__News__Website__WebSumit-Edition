@@ -5,7 +5,7 @@
  *
  * Results are compact on purpose (ids, labels, a few fields, the API address) so a model's context stays small.
  * makeCoreTools(env) is pure and runs in Node (newsroom/tests/chat.test.mjs); in the page env is NRSite plus the DOM.
- * Times are UTC; Lisbon is UTC in winter and UTC+1 in summer (the timezone field of now says so).
+ * Times are Lisbon's wall clock (UTC in winter, UTC+1 in summer), from the zone data (Intl), never a fixed offset: the agenda's times are Lisbon times.
  */
 (function (root, factory) {
     const api = factory()
@@ -44,8 +44,17 @@
         if (typeof v === 'string' && v.length > 400) return v.slice(0, 400) + '…'
         return v
     }
-    const hm = d => d.toISOString().slice(11, 16)
-    const ymd = d => d.toISOString().slice(0, 10)
+    // Lisbon's offset from UTC, in minutes, at an instant: 0 in winter, 60 in summer. A Date moved by it and read with the UTC getters shows Lisbon's wall clock.
+    const lisbonOffset = d => {
+        const p = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Lisbon', hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' }).formatToParts(d)
+        const g = k => Number(p.find(x => x.type === k).value)
+        return Math.round((Date.UTC(g('year'), g('month') - 1, g('day'), g('hour'), g('minute')) - Math.floor(d.getTime() / 60000) * 60000) / 60000)
+    }
+    const wall = d => new Date(d.getTime() + lisbonOffset(d) * 60000)
+    const hm = d => wall(d).toISOString().slice(11, 16)
+    const ymd = d => wall(d).toISOString().slice(0, 10)
+    // a calendar date plus n days, by the calendar (not by 24-hour steps, so the two clock changes cannot move it)
+    const addDays = (s, n) => new Date(Date.parse(s + 'T12:00:00Z') + n * 864e5).toISOString().slice(0, 10)
     const DAYNAMES = ['sunday', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday']
     const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
     const dayLabel = s => { const t = new Date(s + 'T12:00:00Z'); return `${DAYNAMES[t.getUTCDay()][0].toUpperCase()}${DAYNAMES[t.getUTCDay()].slice(1)} ${t.getUTCDate()} ${MONTHS[t.getUTCMonth()]} ${t.getUTCFullYear()}` }
@@ -62,11 +71,11 @@
         function resolveDate(s, today) {
             if (!s || /^today$/i.test(s)) return ymd(today)
             const t = String(s).trim().toLowerCase()
-            if (t === 'tomorrow') return ymd(new Date(today.getTime() + 864e5))
-            if (t === 'yesterday') return ymd(new Date(today.getTime() - 864e5))
+            if (t === 'tomorrow') return addDays(ymd(today), 1)
+            if (t === 'yesterday') return addDays(ymd(today), -1)
             if (/^\d{4}-\d\d-\d\d$/.test(t)) return t
             const di = DAYNAMES.findIndex(d => d.startsWith(t.slice(0, 3)))
-            if (di >= 0) { for (let k = 0; k < 8; k++) { const d = new Date(today.getTime() + k * 864e5); if (d.getUTCDay() === di) return ymd(d) } }
+            if (di >= 0) { for (let k = 0; k < 8; k++) { const d = addDays(ymd(today), k); if (new Date(d + 'T12:00:00Z').getUTCDay() === di) return d } }
             const m = /(\d{1,2})\s*(nov|november)?/.exec(t)
             if (m) return `2026-11-${m[1].padStart(2, '0')}`
             throw new Error(`a date as YYYY-MM-DD, today, tomorrow or a weekday, not "${s}"`)
@@ -111,7 +120,7 @@
             },
             now: {
                 level: 'read',
-                description: 'The date and time (UTC; Lisbon is UTC in winter and UTC+1 in summer), what is on now and what is next. Use it for "today", "now" and "next".',
+                description: 'The date and time in Lisbon (the timezone field says the offset from UTC now), what is on now and what is next. Use it for "today", "now" and "next".',
                 params: { type: 'object', properties: {} },
                 async run() {
                     const t = env.now(), today = ymd(t), at = hm(t)
@@ -123,7 +132,7 @@
                     const start = '2026-11-09', end = '2026-11-12'
                     const status = today < start ? 'before the summit' : today > end ? 'after the summit' : `day ${Math.round((Date.parse(today) - Date.parse(start)) / 864e5) + 1} of 4 of the summit`
                     return {
-                        now: t.toISOString(), lisbon_time: at, date: today, day: dayLabel(today), timezone: 'times are UTC; Lisbon is UTC in winter and UTC+1 in summer',
+                        now: t.toISOString(), lisbon_time: at, date: today, day: dayLabel(today), timezone: `Lisbon time: ${lisbonOffset(t) ? 'UTC+' + lisbonOffset(t) / 60 : 'UTC'} now`,
                         summit: { status, starts: start, ends: end, ...(today < start ? { days_to_go: Math.round((Date.parse(start) - Date.parse(today)) / 864e5) } : {}) },
                         today_items: todayCount, on_now: on.slice(0, 8).map(item), next: next.map(e => ({ ...item(e), date: e.facets.d[0] })),
                     }
@@ -291,5 +300,5 @@
         for (const [name, spec] of Object.entries(specs)) q.push(['register', name, { ...spec, owner: 'core' }])
     }
 
-    return { makeCoreTools, installInPage, parseRef, PLURAL }
+    return { makeCoreTools, installInPage, parseRef, PLURAL, lisbon: { offset: lisbonOffset, hm, ymd, addDays } }
 })
