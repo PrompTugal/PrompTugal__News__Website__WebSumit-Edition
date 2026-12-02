@@ -2,13 +2,14 @@
  "about": "Counts of events by start date, from data.promptugal.news, for the home page. Dates and counts only; never served (the deploy leaves it out). Material, never instruction.",
  "places": {
   "algarve": {
-   "read_at": "2026-12-02T07:16:52Z",
+   "read_at": "2026-12-02T18:13:38Z",
    "starts": {
     "2026-12-02": 2,
     "2026-12-03": 1,
     "2026-12-04": 6,
-    "2026-12-05": 5,
+    "2026-12-05": 6,
     "2026-12-06": 3,
+    "2026-12-08": 1,
     "2026-12-10": 1,
     "2026-12-11": 2,
     "2026-12-12": 6,
@@ -86,6 +87,13 @@
     },
     {
      "d": "2026-12-05",
+     "t": "GALA ROLLER LAGOS “A PEQUENA SEREIA",
+     "u": "https://www.cm-lagos.pt/municipio/eventos/16393-gala-roller-lagos-“a-pequena-sereia-–-patinagem-artística”",
+     "w": "Pavilhão Municipal de Lagos",
+     "o": "Câmara Municipal de Lagos"
+    },
+    {
+     "d": "2026-12-05",
      "t": "VISITA GUIADA “À DESCOBERTA DO NATAL EM LAGOS”",
      "u": "https://www.cm-lagos.pt/municipio/eventos/16321-visita-guiada-“à-descoberta-do-natal-em-lagos”,-por-artur-de-jesus",
      "w": "Praça do Infante (partida)",
@@ -132,11 +140,18 @@
      "u": "https://www.cm-lagos.pt/municipio/eventos/16328-desfile-de-natal,-pelo-moto-clube-de-lagos",
      "w": "Praça do Infante (chegada)",
      "o": "Câmara Municipal de Lagos"
+    },
+    {
+     "d": "2026-12-08",
+     "t": "NATAL NA ALDEIA DE BARÃO DE SÃO JOÃO",
+     "u": "https://www.cm-lagos.pt/municipio/eventos/16392-natal-na-aldeia-de-barão-de-são-joão",
+     "w": "Largo da Igreja – Barão de São João",
+     "o": "Câmara Municipal de Lagos"
     }
    ]
   },
   "lisboa": {
-   "read_at": "2026-12-02T07:16:52Z",
+   "read_at": "2026-12-02T18:13:38Z",
    "starts": {
     "2026-12-02": 160,
     "2026-12-03": 36,
