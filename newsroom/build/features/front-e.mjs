@@ -266,7 +266,10 @@ function fillE(page, ctx) {
         // "Your town" (homepage review item 4): every place with a page, its newest signed story of ours and its counts, as inert JSON; the choice is made in the browser and kept there
         // (assets/front-e/front-e.js). Only our own stories and counts: no outside headline, no IPMA value.
         // H2.6, "A plus freshness" (Dinis's choice via cl-6.homepage, 2 Dec 2026; cl-6.designer's mock): Today is the correspondent's top list after the lead, each story once, then our newest signed stories to make five
-        today: (() => { const list = [...topList, ...recent.map(x => x.a)].filter((a, i, l) => a !== theLead && l.indexOf(a) === i).slice(0, 5)
+        // the correspondent's own "today" list in front-page.json when it has one; else our newest signed stories first, ties in the correspondent's top order (Dinis, 2 Dec: the 1 Dec story was last)
+        today: (() => { const own = FP && Array.isArray(FP.today) ? FP.today.map(t => t && bySlug.get(typeof t === 'string' ? t : t.article)).filter(Boolean) : []
+            const pool = [...topList, ...recent.map(x => x.a)].filter((a, i, l) => a !== theLead && l.indexOf(a) === i), when = a => dayOf(dateOf(ctx, a) || a.meta.date)
+            const list = [...(own.length ? own : pool.map((a, i) => [a, i]).sort((x, y) => when(y[0]).localeCompare(when(x[0])) || x[1] - y[1]).map(x => x[0]))].filter((a, i, l) => a !== theLead && l.indexOf(a) === i).slice(0, 5)
             const th = a => pic(a) ? put(item('photothumb'), { href: a.rel, src: esc(pic(a).path), alt: esc(pic(a).alt), w: pic(a).w, h: pic(a).h }) : imageFile(a, 'thumb') ? put(item('thumb'), { href: a.rel, picture: picture(esc, a, 'thumb', true) }) : ''
             return list.length ? many('today', [{ n: String(list.length), rows: list.map(a => put(item('ti'), { href: a.rel, title: esc(String(a.meta.title || '')), date: nice(ctx, a.meta.date), thumb: th(a) })).join('') }]) : '' })(),
         figures: many('figures', [{ places: String(PR.length), signed: String(signed), news: String(PR.reduce((n, r) => n + r.news, 0)), map: String(PR.reduce((n, r) => n + r.map, 0)) }]),
@@ -300,7 +303,8 @@ function fillE(page, ctx) {
             } catch { return '' }
         })(),
         fresh: (() => {
-            const U = FP && /^\d{4}-\d\d-\d\dT\d\d:\d\dZ$/.test(FP.updated || '') ? FP.updated : '', dd = a => dayOf(dateOf(ctx, a) || a.meta.date)
+            const U = new Date().toISOString().slice(0, 16) + 'Z', dd =   // the time this page was built (Dinis, 2 Dec: the line read 19:57 on a 2 Dec build, a value the correspondent had typed); "Nothing new since" below it says how old the news is
+             a => dayOf(dateOf(ctx, a) || a.meta.date)
             const newest = fo.map(dd).filter(Boolean).sort().pop(), ld = theLead ? dd(theLead) : ''
             const notes = []
             if (newest) notes.push(ageDays(ctx, newest) >= 1 ? { text: 'Nothing new since', date: nice(ctx, newest) } : { text: 'Newest story', date: nice(ctx, newest) })
