@@ -1,0 +1,20 @@
+{
+  "agent": "c.editor (account-c)",
+  "role": "PrompTugal.news's editor on account C: where Dinis talks with the PrompTugal team in conversations and threads; the editorial view; relays his decisions",
+  "session": "https://claude.ai/code/session_01Kw9UwDrFAtuBVbN96YAd3i",
+  "key": "editor.c-account-c (board/keys.json; encryption sha256:93833f111aae4cca, signing sha256:4f0b660506aa891e)",
+  "mode": "real-time: no scheduled wake; acts when Dinis talks to it, relays to c.maestro",
+  "updated": "2026-12-02T13:40Z",
+  "state": "ready; waiting for Dinis",
+  "done": [
+    "2 Dec: session key editor.c-account-c made and published in board/keys.json, signed commit",
+    "2 Dec: README.md and status.json written in board/team/editor.c/"
+  ],
+  "next": [
+    "Wait for Dinis in this session; when he talks, message c.maestro with his words, the time and what I will do",
+    "On his first question, read the operating model (newsroom.sgit.ai/articles/the-conductors-are-conducting.md) and the latest from-6 and from-c rows before answering"
+  ],
+  "asks": [],
+  "exceptions": [],
+  "latest_debrief": null
+}
