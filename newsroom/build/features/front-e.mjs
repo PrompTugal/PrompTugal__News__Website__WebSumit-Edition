@@ -215,11 +215,17 @@ function fillE(page, ctx) {
     const bySlug = new Map(fo.map(a => [slugOf(a), a])), topList = (FP && Array.isArray(FP.top) ? FP.top : []).map(t => t && bySlug.get(t.article)).filter(a => a && a !== theLead).slice(0, 8)
     // the correspondent's split (28 Nov): the first four of front-page.json's top are the cards of Top stories; the rest of top joins the National list, so no story is on the page twice
     const cards = topList.slice(0, 4), restOfTop = topList.slice(4)
+    // each story at most once on the home (cl-6.homepage's H2.2, 1 Dec 2026): the lead and the top list come first, then the Latest stream takes our newest signed stories of the week that are not
+    // already shown, and the regions' lists take what is still left; no outside rows in Latest (H2.3: our signed stories only)
+    const shown = new Set([theLead, ...topList])
+    const recent = fo.filter(a => !shown.has(a)).map(a => ({ a, d: dayOf(dateOf(ctx, a) || a.meta.date) })).filter(x => /^\d{4}-\d\d-\d\d$/.test(x.d) && ageDays(ctx, x.d) <= 7).sort((x, y) => y.d.localeCompare(x.d)).slice(0, 5)
+    recent.forEach(x => shown.add(x.a))
     const { L: PL, rows: PR } = placesOf(ctx, all)
     // the right-hand panel's top stories by region (Dinis, 28 Nov; the correspondent's front-page.json "regions", passed by cl-6.security): each region's signed stories, newest first, linked; the region's heading links its place page where one is built. Only slugs of published articles are used.
     const regionsHtml = (() => { const list = FP && FP.regions && Array.isArray(FP.regions.list) ? FP.regions.list : []
         const rows = list.map(r => { const place = PL.places.find(p => p.id === r.place), page = place && place.path && fs.existsSync(path.join(ctx.ROOT, place.path, 'index.html')) ? `${place.path}index.html` : '',
-            arts = (Array.isArray(r.stories) ? r.stories : []).map(x => x && bySlug.get(x.article)).filter(Boolean).slice(0, 4)
+            arts = (Array.isArray(r.stories) ? r.stories : []).map(x => x && bySlug.get(x.article)).filter(a => a && !shown.has(a)).slice(0, 4)
+            arts.forEach(a => shown.add(a))
             return arts.length ? put(item('region'), { head: page ? put(item('regionlink'), { href: esc(page), label: esc(String(r.label || '')) }) : esc(String(r.label || '')), stories: arts.map(a => put(item('rstory'), { href: a.rel, title: esc(cut(a.meta.title, 110)), date: nice(ctx, a.meta.date) })).join('') }) : '' }).join('')
         return rows ? put(item('regions'), { rows }) : '' })()
 
@@ -261,21 +267,8 @@ function fillE(page, ctx) {
         // as one row per outlet: its name as the link text and the time of its newest item, never the outside headline (cl-6.rights' default, 8107690) unless newsroom/build/home-flags.json
         // switches outlet_headlines on AND names the outlet. Only items that mention their place, over https, from the last 72 hours; one row per outlet, newest first, ten rows at most.
         latest: (() => {
-            let F = {}; try { F = JSON.parse(fs.readFileSync(new URL('../home-flags.json', import.meta.url), 'utf8')) } catch { }
-            const day = d => new Date(d).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' }), now = Date.now(), rows = []
-            for (const a of fo) { const d = dayOf(dateOf(ctx, a) || a.meta.date); if (/^\d{4}-\d\d-\d\d$/.test(d) && ageDays(ctx, d) <= 7) rows.push({ t: Date.parse(d + 'T12:00:00Z'), k: 'lours', v: { iso: d, when: day(d), href: esc(a.rel), title: esc(String(a.meta.title || '')) } }) }
-            const by = new Map()
-            for (const r of PR) for (const x of (r.d && r.d.latest_news && Array.isArray(r.d.latest_news.items) ? r.d.latest_news.items : [])) {
-                const t = Date.parse(x && x.published), o = String((x && x.source) || '').trim().slice(0, 40)
-                if (!x || x.mentions_place !== true || !o || /^PrompTugal\.news/.test(o) || !/^https:\/\/[^\s"'<>]+$/.test(x.url || '') || !(t > now - 72 * 36e5 && t < now + 36e5)) continue
-                const g = by.get(o) || { urls: new Set(), t: 0 }; g.urls.add(x.url); if (t > g.t) { g.t = t; g.url = x.url; g.title = String(x.title || ''); g.iso = new Date(t).toISOString().slice(0, 16) + 'Z' } by.set(o, g)
-            }
-            for (const [o, g] of by) {
-                const when = `${day(g.t)} ${g.iso.slice(11, 16)} UTC`, base = { iso: g.iso, when, href: esc(g.url), outlet: esc(o) }
-                rows.push({ t: g.t, k: F.outlet_headlines && (F.headline_outlets || []).includes(o) ? 'louth' : 'lout', v: F.outlet_headlines && (F.headline_outlets || []).includes(o) ? { ...base, title: esc(g.title.slice(0, 140)) } : { ...base, items: many(g.urls.size > 1 ? 'litems' : 'litem', [{ n: String(g.urls.size) }]) } })
-            }
-            const byTime = (x, y) => y.t - x.t, mine = rows.filter(r => r.k === 'lours').sort(byTime).slice(0, 3), others = rows.filter(r => r.k !== 'lours').sort(byTime).slice(0, 10 - mine.length)   // our newest three always, and first (cl-6.designer's v4: our own stories lead the stream)
-            const out = [...mine, ...others].map(r => put(item(r.k), r.v)).join('')
+            const day = d => new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' })
+            const out = recent.map(x => put(item('lours'), { iso: x.d, when: day(x.d), href: esc(x.a.rel), title: esc(String(x.a.meta.title || '')) })).join('')
             return out ? many('latest', [{ rows: out }]) : ''
         })(),
         // "Events on <today> and <tomorrow>" (homepage review item 6; cl-6.rights' register home-events-row.md, 1 Dec 2026): pointers only (the title as the source has it, the date, the place, the
