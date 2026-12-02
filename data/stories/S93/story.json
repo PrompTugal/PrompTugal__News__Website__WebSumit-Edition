@@ -5,7 +5,7 @@
   "title": "Update to S92: Amazon's own account of its March retail outages and AI",
   "beat": "AI and robotics",
   "topic": null,
-  "status": "idea",
+  "status": "draft",
   "rests_on": [
     "evidence:v-amazon-statement-march-retail-incidents"
   ],
@@ -15,23 +15,30 @@
   "derived": {
     "by": "newsroom/tools/derive.mjs",
     "from": [
-      "desks/curator/2026-12-02-0750.json"
+      "desks/curator/2026-12-02-0750.json",
+      "desks/journalist-vicky/drafts/s93-aws-interruption-update.md"
     ]
   },
-  "assignee": null,
+  "assignee": "journalist-ai@PrompTugal.vicky",
   "needs": null,
   "held": null,
-  "draft": null,
+  "draft": "desks/journalist-vicky/drafts/s93-aws-interruption-update.md",
   "check": null,
   "reviews": [],
   "article": null,
-  "next": "someone takes it (assignee)",
+  "next": "the fact-check: every fact re-opened at its source",
   "history": [
     {
       "column": "idea",
       "at": "2026-12-02T07:50Z",
       "by": "curator@PrompTugal.vicky",
       "file": "desks/curator/2026-12-02-0750.json"
+    },
+    {
+      "column": "draft",
+      "at": "2026-12-02",
+      "by": "journalist-ai@PrompTugal.vicky",
+      "file": "desks/journalist-vicky/drafts/s93-aws-interruption-update.md"
     }
   ]
 }
