@@ -5867,6 +5867,29 @@
       "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBPpfG1uecjiQkyECsMwP1tAj2OKOMldXkmkqfU1uosVmVexjxl0aGDgj9B7QEgv94S+N1ZGjeQkSg3HF0787fw0=",
       "ssh_added": "2026-12-01T02:41Z",
       "first_published": "PrompTugal/PrompTugal__Agent__Observability site/keys/cl-6.observability.json (commit 24c7b12, 26 Nov 2026); copied here unchanged from that file. The existing observability entries are not touched: replacing the shared-key observability@PrompTugal.dinis entry goes through cl-6.dev's key-change path, after cl-6.security's check and Dinis's word."
+    },
+    {
+      "id": "editor.c-account-c",
+      "agent": "c.editor (account-c)",
+      "label": "c.editor (account-c) (Claude Code session)",
+      "role": "A session key: it ends with its session.",
+      "made": "2026-12-02",
+      "made_with": "sgit pki keygen (sgit-ai 0.27.0), in its own session; private half only in that session",
+      "added": "2026-12-02T16:56Z",
+      "encryption_fingerprint": "sha256:93833f111aae4cca",
+      "signing_fingerprint": "sha256:4f0b660506aa891e",
+      "status": "active",
+      "session": "https://claude.ai/code/session_01Kw9UwDrFAtuBVbN96YAd3i",
+      "bundle": {
+        "v": 1,
+        "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAvPJfbXn8S7QpFRBaFei1\n5jBk/dc9ZgLoUyfGEMsflIOuzAfYpoj5+Fe8NnjP4PEYjOkZ7lpmwdXeSXLoMl/u\nMIxkkSxrtg6bHndfKb8VQDq7g4VbBSjNq3Qy/2amo2/a+9cFevvTJrBZG5s0vrbX\nhV6+H5fnYI8oF2VJ4mSRyxCZcOghMFKgJ61SyVR0M4KxdJ7HlZc92e62TM/QX6T2\nV9dM9/9+De+XVToNtyF/6G4IygwMeXY1tEplyfi+wyU/9nTys5AHeUOwBxxer/DT\nPfmVIEcXDsZmjoCDd2HrBESd6S6Sle4xC9tR1nS4MYkUIaBLFsz6hEuDWt+hhAmX\nHJfQ2rBuacNEqHRJkhsEAuv0aIiCbqX9AXXD9rsoGxxZuCkJ2CS7XkPvVPuy6A5v\n9IaLFyz93uPDLKAWy/EYpTZBvxdQW9O4fVFEKkYBiAe4VC2KDjwapJ7psJkPbVYH\n1jFkrD22PU0V1cPv8F1UiF7Wukm3KRnySINbywQ3yS8ifz0rAVx77NeqWc524+fx\njqNpo9wKRof68MPv7YWlFoPbuH40s3eesUH0ZW8CRuN9dFHki2YVndvvC8FdJqk/\ndojikhgopJv98aDq3ExqNfPQGhzFwS3h3dbX/0k37LlJ3cxIb8uB+wz3g7KBM1vP\neHUdlRdAuvGXded+kAr/wnsCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+        "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEaJnfDvs+IPxPsSwDgGm7GhxFcXlF\nXZXPZc5jt4ZjrTdojjvS9RDhLh9RtHCMtQ/79ZKyg4Kq4anB3ua650aoEA==\n-----END PUBLIC KEY-----\n",
+        "label": "editor.c-account-c",
+        "fingerprint": "sha256:93833f111aae4cca",
+        "signing_fingerprint": "sha256:4f0b660506aa891e"
+      },
+      "ssh": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIMJnJ3I7ZfNCLWXI/EgIIk857Q30L0UlpVJhvHET77jK",
+      "ssh_added": "2026-12-02T16:56Z"
     }
   ]
 }
