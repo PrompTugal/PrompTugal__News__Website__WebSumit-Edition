@@ -203,6 +203,15 @@ function statsOf(ctx, PR, all) {
 
 // a place's time zone when it is not Lisbon's (data/places/<id>/place.json), so the Your-town card can show its local time (cl-6.designer's London sprint design, 1 Dec 2026)
 const zoneOf = (ctx, id) => { try { const z = JSON.parse(fs.readFileSync(path.join(ctx.ROOT, 'data/places', id, 'place.json'), 'utf8')).timezone; return /^[A-Za-z_]+\/[A-Za-z_]+$/.test(z || '') && z !== 'Europe/Lisbon' ? z : undefined } catch { return undefined } }
+// an event title the source sets in capitals is shown in title case (cl-6.homepage's H2.7, 1 Dec 2026): only when the title has no lower-case letter; Portuguese joining words stay small
+// after the first word, and a word with a digit or a dot (1.º, 2026) is kept as it is; a title with any lower-case letter is left exactly as the source has it
+const SMALL = new Set(['de', 'da', 'do', 'das', 'dos', 'e', 'em', 'a', 'o', 'as', 'os', 'no', 'na', 'nos', 'nas', 'com', 'para', 'por', 'ao', 'à', 'às', 'ou', 'um', 'uma', 'of', 'the', 'and', 'in', 'at', 'to', 'for', 'on'])
+// kept as the source writes them (cl-6.rights, 2 Dec 2026): a Roman numeral of two letters or more (XIV) and the acronyms in this list; a word not in either is recased
+const ROMAN = /^(?=[IVXLCDM]{2,}$)M{0,3}(CM|CD|D?C{0,3})(XC|XL|L?X{0,3})(IX|IV|V?I{0,3})$/
+const ACRO = new Set(['DJ', 'EU', 'UE', 'UK', 'AI', 'IA', 'TV', 'RTP', 'CP', 'NATO', 'IPMA', 'ONU', 'OMS', 'USA', 'EUA', 'UNESCO', 'AICEP', 'IEFP', 'IPO', 'APA', 'UAlg'.toUpperCase()])
+const tidyCase = t => { const s = String(t || ''); if (!/\p{L}/u.test(s) || s !== s.toLocaleUpperCase('pt-PT')) return s
+    const lc = s.toLocaleLowerCase('pt-PT')
+    return lc.replace(/[\p{L}\p{N}.’'º]+/gu, (w, i) => /[\d.º]/.test(w) ? w : ROMAN.test(s.slice(i, i + w.length)) || ACRO.has(s.slice(i, i + w.length)) ? s.slice(i, i + w.length) : i > 0 && SMALL.has(w) && !/[“"(:]\s?$/.test(lc.slice(Math.max(0, i - 2), i)) ? w : w.replace(/^(['’]?)(\p{L})/u, (m, q, c) => q + c.toLocaleUpperCase('pt-PT'))) }
 function fillE(page, ctx) {
     const esc = ctx.md.esc, { AGENDA, itemsOn } = load(ctx)
     const fo = frontOrder(ctx), placed = fo.filter(a => a.meta.region || a.meta.town).sort((x, y) => (y.meta.front_lead ? 1 : 0) - (x.meta.front_lead ? 1 : 0) || String(y.meta.date).localeCompare(String(x.meta.date)))
@@ -280,7 +289,7 @@ function fillE(page, ctx) {
                 const shown = []; for (let i = 0; shown.length < 2 && per.some(l => i < l.length); i++) for (const l of per) if (l[i] && shown.length < 2) shown.push(l[i])   // one from each place in turn, so a big city does not crowd out the rest
                 if (!shown.length) return ''
                 const total = P.flatMap(p => Object.entries(p.starts || {})).filter(([d]) => d >= d0).reduce((a, [, c]) => a + c, 0), dd = d => new Date(d + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' })
-                const rows = shown.map(x => put(item('evrow'), { iso: x.d, when: dd(x.d), href: esc(x.u), title: esc(x.t), place: esc(x.w || ''), org: x.o ? many('evorg', [{ name: esc(x.o) }]) : '' })).join('')
+                const rows = shown.map(x => put(item('evrow'), { iso: x.d, when: dd(x.d), href: esc(x.u), title: esc(tidyCase(x.t)), place: esc(x.w || ''), org: x.o ? many('evorg', [{ name: esc(x.o) }]) : '' })).join('')
                 return many('events', [{ days: `${dd(d0)} and ${dd(d1)}`, rows, more: total > shown.length ? many('evmore', [{ n: String(total - shown.length) }]) : '' }])
             } catch { return '' }
         })(),
