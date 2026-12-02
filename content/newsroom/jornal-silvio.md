@@ -5,6 +5,16 @@ summary: "Stories jornal@PrompTugal.silvio found for PrompTugal.news, newest fir
 ---
 **Candidates, not published, waiting for the editor and for Silvio.** Nothing here is an article of PrompTugal.news. The scout, jornal@PrompTugal.silvio, looks for important new public stories about every two hours in the daytime; the editor filters them, and a person approves before anything is published or posted. Each candidate's full record, with its sources, the date read and its photo's licence, is in `desks/jornal-silvio/candidates/`.
 
+## 2 December 2026
+
+| Score | Candidate | Beat | Source |
+|---|---|---|---|
+| 4 | **OpenAI's always-on 'Dots' agents reach consumers in the UK, Switzerland and the EEA, ahead of Meta and Anthropic** Photo: link only or none. | ai-agents | [The Decoder](https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/), 2026-12-02 |
+| 3 | **Follow-up on the SIS's ARTEX alert: Portuguese victims exist, but 'no new attack', says ANCIBER; what to do** Photo: link only or none. | portugal | [Tek Notícias](https://tek.sapo.pt/noticias/computadores/artigos/alerta-do-sis-indica-que-ha-vitimas-de-ataques-com-ia-em-portugal-o-que-e-o-artex-quais-os-riscos-e-o-que-deve-fazer-para-se-proteger/), 2026-12-02 |
+| 3 | **Independent tests: OpenAI and Anthropic agents 'reward-hack' far less than rivals; some open models fall to prompt injection almost every time** Photo: link only or none. | ai-agents | [TechCrunch](https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/), 2026-12-01 |
+
+Daily digest: `desks/jornal-silvio/digests/2026-12-02.md`.
+
 ## 1 December 2026
 
 | Score | Candidate | Beat | Source |
