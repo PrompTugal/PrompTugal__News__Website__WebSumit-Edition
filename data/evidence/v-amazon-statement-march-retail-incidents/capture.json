@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/evidence.schema.json",
+  "id": "v-amazon-statement-march-retail-incidents",
+  "type": "evidence",
+  "source_url": "https://www.aboutamazon.com/news/company-news/amazon-outage-ai-financial-times-correction",
+  "beat": "AI agents in real work",
+  "group": "AI agents in real work",
+  "names": [
+    {
+      "as_listed": "Amazon",
+      "ref": "organisation:amazon"
+    },
+    {
+      "as_listed": "Financial Times",
+      "ref": "organisation:financial-times"
+    }
+  ],
+  "desk_file": "desks/curator/2026-12-02-0750.json",
+  "run": "2026-12-02T07:50Z",
+  "by": "curator@PrompTugal.vicky",
+  "derived": {
+    "by": "newsroom/tools/derive.mjs",
+    "from": [
+      "desks/curator/2026-12-02-0750.json"
+    ]
+  }
+}

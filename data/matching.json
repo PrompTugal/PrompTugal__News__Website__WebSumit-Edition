@@ -132,7 +132,7 @@
       {
         "as_listed": "Amazon",
         "ref": "organisation:amazon",
-        "count": 5
+        "count": 6
       },
       {
         "as_listed": "Amazon Web Services",
@@ -347,7 +347,7 @@
       {
         "as_listed": "Financial Times",
         "ref": "organisation:financial-times",
-        "count": 5
+        "count": 6
       },
       {
         "as_listed": "Forbes Portugal",

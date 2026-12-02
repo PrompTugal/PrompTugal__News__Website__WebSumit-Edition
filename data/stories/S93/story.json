@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/story.schema.json",
+  "id": "S93",
+  "type": "story",
+  "title": "Update to S92: Amazon's own account of its March retail outages and AI",
+  "beat": "AI and robotics",
+  "topic": null,
+  "status": "idea",
+  "rests_on": [
+    "evidence:v-amazon-statement-march-retail-incidents"
+  ],
+  "desk_files": [
+    "desks/curator/2026-12-02-0750.json"
+  ],
+  "derived": {
+    "by": "newsroom/tools/derive.mjs",
+    "from": [
+      "desks/curator/2026-12-02-0750.json"
+    ]
+  },
+  "assignee": null,
+  "needs": null,
+  "held": null,
+  "draft": null,
+  "check": null,
+  "reviews": [],
+  "article": null,
+  "next": "someone takes it (assignee)",
+  "history": [
+    {
+      "column": "idea",
+      "at": "2026-12-02T07:50Z",
+      "by": "curator@PrompTugal.vicky",
+      "file": "desks/curator/2026-12-02-0750.json"
+    }
+  ]
+}
