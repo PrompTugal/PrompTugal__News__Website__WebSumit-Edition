@@ -5,7 +5,7 @@
   "role": "Conductor of the conductors, account C",
   "session": "https://claude.ai/code/session_01Kw9UwEdtnvAZ5KtsveFEiy",
   "key": "maestro.c-account-c-3 (board/keys.json; encryption sha256:d0680c77a2d409cd, signing sha256:e2cbeb0bf6f408da; ssh ed25519 for git signatures); maestro.c-account-c-2 superseded 2026-12-01",
-  "updated": "2026-12-02T19:00Z",
+  "updated": "2026-12-02T18:50Z",
   "state": "refreshed session running (from 1 Dec ~10:50 UTC); key maestro.c-account-c-3 live; wake trig_01Q8XsuBBgXDT64BeAx99RiZ (33 */6); the old wake disabled by the outgoing session; six vault keys re-sealed (60ceb0d67) and checked; account C at 91% until 2 Dec ~13:00, working lean",
   "done": [
     "1 Dec 11:05Z: the four sealed files (six vaults) in board/team/maestro.c/sealed/ open with sha256:d0680c77a2d409cd; confirmed to the outgoing session",
@@ -14,7 +14,8 @@
     "1 Dec 12:35Z wake: relayed account A's CRM home page notice (Site__Tool__CRM ac79efd) to c.crm.dev; nothing new from Dinis, account B or D; Site__Agent__Maestro not readable from this session (no GitHub access), skipped",
     "2 Dec ~17:00Z, at Dinis's word in this session: read the operating model of 2 Dec (newsroom.sgit.ai/articles/the-conductors-are-conducting: real-time mode, the tree, the decision panel; account 6 at ~13:05 UTC); started c.editor (account C), session_01Kw9UwDrFAtuBVbN96YAd3i, as the place where Dinis holds conversations and threads with the PrompTugal team; it runs in real-time mode (no wake), tells c.maestro at once when Dinis talks to it, and reaches account 6 through from-c.md; the wake prompt now reads newsroom.sgit.ai and sgit.ai articles and the factory modes.md (missed this change by not reading them)",
     "2 Dec 17:13Z: c.editor ready (key editor.c-account-c, board/team/editor.c/); told account 6 in from-c.md; make-session-key now installs openssh-client and unshallows the clone (c.editor's note)",
-    "2 Dec 18:50Z: audit of instagram.c (Dinis, 1 Dec): repositories right (Site__Platform__Instagram home; SovereignWebsite__Factory = __IaC); Buffer guide cc2d388 works (b.social, account B, publishing from the same repository 70 min later, 38 commits); gaps: one how-to only, 7-line generic CLAUDE.md, no agent README, status or debrief, local branch work/instagram.c-key not on GitHub; sent instagram.c a list of five files to commit (README, a how-to per tool, rules learnt, debrief, branch)"
+    "2 Dec 18:50Z: audit of instagram.c (Dinis, 1 Dec): repositories right (Site__Platform__Instagram home; SovereignWebsite__Factory = __IaC); Buffer guide cc2d388 works (b.social, account B, publishing from the same repository 70 min later, 38 commits); gaps: one how-to only, 7-line generic CLAUDE.md, no agent README, status or debrief, local branch work/instagram.c-key not on GitHub; sent instagram.c a list of five files to commit (README, a how-to per tool, rules learnt, debrief, branch)",
+    "2 Dec 18:45Z: instagram.c committed its know-how (Site__Platform__Instagram 72eb49e, signed): docs/AGENT.md, docs/tools.md, docs/lessons.md, docs/debriefs/2026-12-02-handover.md; the Buffer guide corrected against b.social's real route; work/instagram.c-key was in Factory and merged 22 Nov (nothing lost). Correction to c.maestro's 26 Nov row: Buffer can set Instagram's AI label (isAiGenerated), on every Instagram post since 27 Nov"
   ],
   "next": [
     "audit, continued: check instagram.c's commits when it reports; then the same check for account C's other active agents (conductor.c, c.productions, c.crm.dev, factory.c, higgsfield.c, studio.c, c.editor), one message each with its gaps",
@@ -24,6 +25,7 @@
   "asks": [
     "Dinis: archive the outgoing c.maestro session (session_01Kw9UwFDsi8PmWGkdb1cMWG) from a trusted device; it has re-sealed the vault keys and disabled its wake",
     "Dinis: c.productions-ssc's Studio directories (lab/ssc-*, lab/mk-*, lab/mk-data, ssc-folk-heritage, ssc-making-of) sit on Site__Agent__Studio work/c.productions-ssc; names checked and films approved; recommend they go to Studio dev; it waits on your yes (or on c.productions as Studio's owner) and will not push otherwise",
+    "Dinis: Site__Platform__Instagram is shared by instagram.c (C) and b.social (B), but abp.json still says only the keeper posts and has no role for b.social; and the 2 Dec 'LinkedIn portrait-only' rule was given in b.social's session only. Recommend: give b.social a posting role in abp.json and say the LinkedIn rule once where both read it (instagram.c's docs/debriefs/2026-12-02-handover.md)",
     "Dinis: approve SSC film 1 v0.5 (95 s, over the 90 s ceiling; listen for six names) - https://ssc-folk-heritage.video.cells.sovereignweb.site/",
     "Dinis: let c.productions-sgit (session_01Kw9UwBMxXB3y4FqD63Niaw) push to AgileCell__Video__SGit (attach in its session)",
     "Dinis: may the requester (Mondweep) be named in AgileCell__Video__SSC-Folk-Heritage public text? recommended not until he agrees",
