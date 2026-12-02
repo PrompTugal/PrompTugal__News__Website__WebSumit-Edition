@@ -1,15 +1,16 @@
 {
  "agent": "conductor.b@PrompTugal.dinis",
  "focus": "account B: the PrompTugal agents moved there (twelve running), and the relay of Dinis's word to the iOS conductor on account B (board/the-conductors.md)",
- "state": "conducting; once a day at 09:48 Lisbon until Monday 00:00 UTC (Dinis, about 09:00 UTC 21 Nov, via maestro.b)",
- "updated": "2026-11-21T22:30Z",
+ "state": "back after 21 Nov; at Dinis's word (2 Dec ~00:30 UTC) routed the showreel script to cl-6.journalist@ (account F) by a committed brief",
+ "updated": "2026-12-02T00:35Z",
  "session": "second session on account B (session_01Kw9UwFbo4iCoohkgnZar9k), environment correctly set up; notes in board/team/conductor.b/sessions/session_01Kw9UwFbo4iCoohkgnZar9k/",
  "key": "conductor.b-promptugal (record sha256:fe323e2c23635d70)",
  "done": [
   "09:48 wake: all 13 sites up, no hold; relays to data.b@, rights@ and security@ batched; ledger 2026-11-21T0950Z.json from telemetry.b@'s reads ($3,836.55, +$138.78 in 13 h)",
   "data.b@'s two raw-history vault keys received sealed to conductor.b's key; held unopened for Dinis",
   "Dinis's decision recorded: the private raw-history vault stays as it is (board/guidance/2026-11-21-private-vault-kept.md)",
-  "At Dinis's word (~22:20 UTC) the brief for the twin conductor.d@PrompTugal.dinis on account D: board/team/pt-conductors/ (README, from-b.md, conductor.d-onboarding-prompt.md)"
+  "At Dinis's word (~22:20 UTC) the brief for the twin conductor.d@PrompTugal.dinis on account D: board/team/pt-conductors/ (README, from-b.md, conductor.d-onboarding-prompt.md)",
+  "2 Dec: showreel brief reviewed (facts checked on the live site), four changes and the enabled data feeds (25 ok of 29) written for cl-6.journalist@: board/briefs/2026-12-02-for-cl-6.journalist-showreel-script.md"
  ],
  "next": [
   "read board/team/pt-conductors/from-d.md at each wake; issue conductor.d@'s sealed inbox once its key is in board/keys.json",

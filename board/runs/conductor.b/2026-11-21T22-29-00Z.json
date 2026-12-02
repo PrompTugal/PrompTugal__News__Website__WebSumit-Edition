@@ -1,0 +1,138 @@
+{
+ "$schema": "../../abp/run-report.schema.json",
+ "agent": "conductor.b@PrompTugal.dinis",
+ "run": "2026-11-21T22-29-00Z",
+ "started": "2026-11-21T22:29:00.697Z",
+ "ended": "2026-12-02T00:26:00Z",
+ "line": "",
+ "policy": {
+  "version": "1.20.1",
+  "sha256": "26033e3e2a39b389"
+ },
+ "sessions": 1,
+ "requests": [
+  {
+   "t": "2026-11-21T22:31:36.785Z",
+   "chars": 1,
+   "sha256": "8a8de823d5ed3e12",
+   "head": "?"
+  },
+  {
+   "t": "2026-11-21T22:32:17.666Z",
+   "chars": 116,
+   "sha256": "e5f2ac4df44fa535",
+   "head": "sorry it was a misspell \n\nyou are conductor.b@PrompTugal.dinis and the other session is conductor.d@PrompTugal.dinis"
+  },
+  {
+   "t": "2026-11-21T22:43:39.220Z",
+   "chars": 410,
+   "sha256": "7ef6da2477799942",
+   "head": "<task-notification>\n<task-id>btso8f9v9</task-id>\n<tool-use-id>toolu_016DPBSe9W6TuqiuHoii9ruo</tool-use-id>\n<output-file>/tmp/claude-0/-home-user-PrompTugal--News--Website/515926cf-81d6-5749-b4f9-7f55f"
+  },
+  {
+   "t": "2026-11-21T22:43:41.510Z",
+   "chars": 384,
+   "sha256": "abb6075b7fd565de",
+   "head": "<task-notification>\n<task-id>b61bs1liu</task-id>\n<tool-use-id>toolu_01QppHkrMdVNFgzJ2uWMSVc7</tool-use-id>\n<output-file>/tmp/claude-0/-home-user-PrompTugal--News--Website/515926cf-81d6-5749-b4f9-7f55f"
+  },
+  {
+   "t": "2026-11-21T22:52:46.314Z",
+   "chars": 295,
+   "sha256": "7592d742938f997f",
+   "head": "<task-notification>\n<task-id>bvl78rcen</task-id>\n<summary>Monitor event: \"the twin-brief release finishing\"</summary>\n<event>[Monitor expired after 15m with no events delivered. Re-arm it if you still"
+  },
+  {
+   "t": "2026-11-21T22:52:46.405Z",
+   "chars": 421,
+   "sha256": "dff5e1378797dd74",
+   "head": "<task-notification>\n<task-id>bb1qtxpwn</task-id>\n<tool-use-id>toolu_01K87UVMfjHPYAgMMUmwCSQX</tool-use-id>\n<output-file>/tmp/claude-0/-home-user-PrompTugal--News--Website/515926cf-81d6-5749-b4f9-7f55f"
+  },
+  {
+   "t": "2026-11-23T00:31:40.930Z",
+   "chars": 469,
+   "sha256": "ba319759b157fac1",
+   "head": "<task-notification>\n<task-type>queued-remote-notifications</task-type>\n<status>pending</status>\n<summary>1 unread notification (message from another Claude session: 1)</summary>\nNotifications are queu"
+  },
+  {
+   "t": "2026-12-02T00:15:43.546Z",
+   "chars": 178,
+   "sha256": "c2ec35aaf68ca274",
+   "head": "@\"/root/.claude/uploads/515926cf-81d6-5749-b4f9-7f55fee0b5e6/dfd036cb-brief-promptugal-showreel.md\" hi can you sync up with the latest from PrompTugal and then look at this brief"
+  },
+  {
+   "t": "2026-12-02T00:23:23.546Z",
+   "chars": 102,
+   "sha256": "52384526efe9191b",
+   "head": "yes, send it to cl-6.journalist can you also take into account the other data feeds that we have done?"
+  },
+  {
+   "t": "2026-12-02T00:24:53.518Z",
+   "chars": 16,
+   "sha256": "79d91bc98a6e5b7f",
+   "head": "and have enabled"
+  }
+ ],
+ "session_events": [
+  {
+   "t": "2026-11-23T00:31:40.375Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-11-23T02:08:10.553Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-02T00:15:05.559Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-02T00:23:14.410Z",
+   "source": "resume"
+  }
+ ],
+ "compactions": {
+  "count": 0,
+  "re_anchored": 0
+ },
+ "tool_calls": {
+  "total": 33,
+  "by_kind": {
+   "shell": 14,
+   "release": 5,
+   "other": 3,
+   "git": 7,
+   "remote-read": 2,
+   "web": 2
+  }
+ },
+ "policies_executed": {},
+ "policies_instrumented": [
+  "R2",
+  "R3",
+  "R4",
+  "R5",
+  "R6",
+  "R7",
+  "R8",
+  "R9"
+ ],
+ "mandate": {
+  "actions": 33,
+  "commits": []
+ },
+ "reach": {
+  "attempts": 0,
+  "denied": [],
+  "blocked": 0,
+  "observed": 0
+ },
+ "breaches": [],
+ "counts": {
+  "requests": 10,
+  "tool_calls": 33,
+  "in_mandate": 33,
+  "out_of_mandate": 0,
+  "attempts": 0,
+  "breaches": 0
+ }
+}
