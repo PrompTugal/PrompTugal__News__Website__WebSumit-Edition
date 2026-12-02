@@ -4,7 +4,6 @@
   "algarve": {
    "read_at": "2026-12-01T22:11:05Z",
    "starts": {
-    "2026-12-01": 1,
     "2026-12-02": 2,
     "2026-12-03": 1,
     "2026-12-04": 6,
@@ -22,13 +21,6 @@
     "2026-12-31": 1
    },
    "points": [
-    {
-     "d": "2026-12-01",
-     "t": "JAZZING AROUND THE CHRISTMAS TREE",
-     "u": "https://www.cm-lagos.pt/municipio/eventos/16314-jazzing-around-the-christmas-tree-orquestra-ligeira-de-lagos-gabriel-fialho",
-     "w": "Centro Cultural de Lagos - Auditório Duval Pestana",
-     "o": "Câmara Municipal de Lagos"
-    },
     {
      "d": "2026-12-02",
      "t": "ANIMAÇÃO MUSICAL NO VIV’O MERCADO",
@@ -146,7 +138,6 @@
   "lisboa": {
    "read_at": "2026-12-01T22:11:05Z",
    "starts": {
-    "2026-12-01": 124,
     "2026-12-02": 51,
     "2026-12-03": 34,
     "2026-12-04": 18,
@@ -188,48 +179,6 @@
     "2027-01-30": 1
    },
    "points": [
-    {
-     "d": "2026-12-01",
-     "t": "25 Anos, 25 Tesouros",
-     "u": "https://www.agendalx.pt/events/event/25-anos-25-tesouros/",
-     "w": "Museu Medeiros e Almeida",
-     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "34.ª Gala Abraço",
-     "u": "https://www.agendalx.pt/events/event/34-a-gala-abraco/",
-     "w": "São Luiz Teatro Municipal",
-     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "A alegre História de Portugal em 90 minutos",
-     "u": "https://www.agendalx.pt/events/event/a-alegre-historia-de-portugal-em-90-minutos/",
-     "w": "Teatro Bocage",
-     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "A Maior Exposição de Modelos Feitos com Peças de LEGO® da Europa",
-     "u": "https://www.agendalx.pt/events/event/a-maior-exposicao-de-modelos-feitos-com-pecas-de-lego-da-europa/",
-     "w": "Cordoaria Nacional",
-     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "A Saúde na Reconquista e nas Cruzadas",
-     "u": "https://www.agendalx.pt/events/event/a-saude-na-reconquista-e-nas-cruzadas/",
-     "w": "Museu da Farmácia",
-     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "A Tale of Multiple Worlds",
-     "u": "https://www.agendalx.pt/events/event/a-tale-of-multiple-worlds/",
-     "w": "Galeria Reverso",
-     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
-    },
     {
      "d": "2026-12-02",
      "t": "A Cantora Careca",
@@ -466,6 +415,48 @@
      "t": "Iolanda",
      "u": "https://www.agendalx.pt/events/event/iolanda/",
      "w": "Coliseu dos Recreios",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Jane Monheit",
+     "u": "https://www.agendalx.pt/events/event/jane-monheit/",
+     "w": "Teatro Tivoli BBVA",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Lena d’Água, Marta Ren e Rita Redshoes",
+     "u": "https://www.agendalx.pt/events/event/lena-dagua-marta-ren-e-rita-redshoes/",
+     "w": "Capitólio",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-08",
+     "t": "'O Canto das Florestas' de Vincent Munier",
+     "u": "https://www.agendalx.pt/events/event/o-canto-da-floresta-de-vincent-munier/",
+     "w": "Cinema Fernando Lopes",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-08",
+     "t": "Bando de Surunyo",
+     "u": "https://www.agendalx.pt/events/event/bando-de-surunyo/",
+     "w": "Igreja do Santo Condestável",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-08",
+     "t": "Coro da NOVA",
+     "u": "https://www.agendalx.pt/events/event/coro-da-nova-5/",
+     "w": "Convento dos Cardaes",
+     "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
+    },
+    {
+     "d": "2026-12-08",
+     "t": "Grande entre os assassinos",
+     "u": "https://www.agendalx.pt/events/event/grande-entre-os-assassinos-2/",
+     "w": "Teatro Villaret",
      "o": "Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)"
     }
    ]
