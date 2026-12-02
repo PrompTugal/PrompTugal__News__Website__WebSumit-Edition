@@ -201,6 +201,8 @@ function statsOf(ctx, PR, all) {
     return rows.map(([n, label]) => ({ n, label: ctx.md.esc(label) }))
 }
 
+// a place's time zone when it is not Lisbon's (data/places/<id>/place.json), so the Your-town card can show its local time (cl-6.designer's London sprint design, 1 Dec 2026)
+const zoneOf = (ctx, id) => { try { const z = JSON.parse(fs.readFileSync(path.join(ctx.ROOT, 'data/places', id, 'place.json'), 'utf8')).timezone; return /^[A-Za-z_]+\/[A-Za-z_]+$/.test(z || '') && z !== 'Europe/Lisbon' ? z : undefined } catch { return undefined } }
 function fillE(page, ctx) {
     const esc = ctx.md.esc, { AGENDA, itemsOn } = load(ctx)
     const fo = frontOrder(ctx), placed = fo.filter(a => a.meta.region || a.meta.town).sort((x, y) => (y.meta.front_lead ? 1 : 0) - (x.meta.front_lead ? 1 : 0) || String(y.meta.date).localeCompare(String(x.meta.date)))
@@ -248,7 +250,7 @@ function fillE(page, ctx) {
         // the freshness line (cl-6.designer's homepage review, item 2): when the page was set, and by dates, never "today", which goes stale in a built page
         // "Your town" (homepage review item 4): every place with a page, its newest signed story of ours and its counts, as inert JSON; the choice is made in the browser and kept there
         // (assets/front-e/front-e.js). Only our own stories and counts: no outside headline, no IPMA value.
-        mytown: many('mytown', [{ json: JSON.stringify(PR.filter(r => r.p.path).map(r => ({ id: r.p.id, name: r.p.name, path: r.p.path + 'index.html', n: r.news, m: r.map, a: r.a ? { href: r.a.rel, title: String(r.a.meta.title || ''), date: dayOf(dateOf(ctx, r.a) || r.a.meta.date) } : null }))).replace(/</g, '\\u003c') }]),
+        mytown: many('mytown', [{ json: JSON.stringify(PR.filter(r => r.p.path).map(r => ({ id: r.p.id, name: r.p.name, path: r.p.path + 'index.html', n: r.news, m: r.map, tz: zoneOf(ctx, r.p.id), a: r.a ? { href: r.a.rel, title: String(r.a.meta.title || ''), date: dayOf(dateOf(ctx, r.a) || r.a.meta.date) } : null }))).replace(/</g, '\\u003c') }]),
         // the Running stories strip (homepage review item 11): the correspondent's front-page.json "running" (a name and the slugs on it, set by them, never inferred);
         // a slug that is not a published article is skipped (frontOrder leaves out withdrawn articles and "Withdrawn" stubs), a set with none is dropped, at most five
         running: (() => {

@@ -60,6 +60,12 @@
             q.addEventListener('input', fill); fill(); pop.appendChild(q); pop.appendChild(ul)
             pop.hidden = false; ctl.setAttribute('aria-expanded', 'true'); q.focus()
         }
+        var tick
+        function clock(r) {
+            var p = el('p', 'fe-town-t'); body.appendChild(p)
+            function set() { try { p.textContent = T('clock').replace('{name}', r.name).replace('{zone}', r.tz).replace('{time}', new Intl.DateTimeFormat('en-GB', { timeZone: r.tz, hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date())) } catch (e) { p.hidden = true } }
+            set(); if (tick) clearInterval(tick); tick = setInterval(set, 30000)
+        }
         function show() {
             var id = get(); mine = null; list.forEach(function (r) { if (r.id === id) mine = r })
             ctl.textContent = ''; ctl.className = 'em-pill fe-town-ctl' + (mine ? ' is-set' : '')
@@ -76,6 +82,7 @@
             body.appendChild(el('p', 'fe-town-c', T('count').replace('{n}', mine.n).replace('{m}', mine.m)))
             var row = el('p', 'fe-town-r'), o = el('a', null, T('open').replace('{name}', mine.name)); o.href = mine.path; row.appendChild(o)
             row.appendChild(btn(T('change'), chooser)); row.appendChild(btn(T('clear'), function () { put(null); show() })); body.appendChild(row)
+            if (mine.tz) clock(mine)   // a town in another time zone shows its local time (London sprint, 1 Dec 2026)
             body.appendChild(el('p', 'fe-town-n', T('note')))
         }
         ctl.addEventListener('click', function () { if (pop && !pop.hidden) close(); else chooser() })
