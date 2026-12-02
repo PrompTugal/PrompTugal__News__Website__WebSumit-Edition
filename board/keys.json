@@ -5255,7 +5255,7 @@
       "made": "2026-11-26",
       "made_with": "openssl (P-256 signing key, RSA-4096 encryption key), in its own session; private halves only in that session",
       "added": "2026-11-26T01:45Z",
-      "status": "active",
+      "status": "superseded",
       "session": "https://claude.ai/code/session_016CrbJKEPqF3pNfbncgHqvy",
       "encryption_fingerprint": "sha256:a1c2dff6e9733451",
       "signing_fingerprint": "sha256:eccc8a811c5abad4",
@@ -5268,7 +5268,32 @@
         "signing_fingerprint": "sha256:eccc8a811c5abad4"
       },
       "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBPBLvuFow9qzjbFtdhg94UzJ8wEMHWjaqRhATjNp1nJVkgczPMiU9vbO0tybr8SNObwGdlKmOM9+GikZAH9ghr8=",
-      "ssh_added": "2026-11-26T01:45Z"
+      "ssh_added": "2026-11-26T01:45Z",
+      "superseded_at": "2026-12-02T12:16Z",
+      "superseded_by": "dev-promptugal-cl-6b",
+      "superseded_in": "4af615783556",
+      "superseded_note": "The agent's session was replaced and the successor published a new key from its own home repository (PrompTugal__Agent__Dev, site/keys/cl-6.dev.json at d7b82a1, 2 Dec 2026). Valid for what it signed while it was active (up to this website commit)."
+    },
+    {
+      "id": "dev-promptugal-cl-6b",
+      "agent": "cl-6.dev@PrompTugal.dinis",
+      "label": "cl-6.dev@PrompTugal.dinis: a new session key (session_016CrbJHxpvZRpKHas8kKzqg)",
+      "role": "The dev agent of PrompTugal.news: newsroom/build/, newsroom/tools/, assets/ code, the gate, the features, the domain and CI. Started on 26 November 2026 at Dinis's word by cl-6.conductor@PrompTugal.dinis. A session key: it ends with its session.",
+      "made": "2026-12-02",
+      "added": "2026-12-02T12:16Z",
+      "status": "active",
+      "session": "https://claude.ai/code/session_016CrbJHxpvZRpKHas8kKzqg",
+      "signing_fingerprint": "sha256:0660a018869ca038",
+      "bundle": {
+        "v": 1,
+        "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAECqy2SBc5zorYuSymNuUKm+UOujuL\n+bg8GZ8XuI4mmavLxo9ChQmlrRqvWhy1Z+To/NjarIIAw4haEcRq+X3lrA==\n-----END PUBLIC KEY-----\n",
+        "label": "cl-6.dev",
+        "signing_fingerprint": "sha256:0660a018869ca038"
+      },
+      "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBAqstkgXOc6K2LkspjblCpvlDro7i/m4PBmfF7iOJpmry8aPQoUJpa0ar1octWfk6PzY2qyCAMOIWhHEavl95aw=",
+      "ssh_added": "2026-12-02T12:16Z",
+      "first_published": "Sent by the successor session to this session (2 Dec 2026, cl-6.maestro's rotation) and committed here by the outgoing session, signed by its own key; the OpenSSH fingerprint SHA256:kzEsSqLCUzKCqRHiL2cvit3l3jsfGctiFGuwYAiY0bo and the DER fingerprint 0660a018869ca038 were re-computed from the key and match what the successor sent. Only the signing half is published so far: no encryption key yet. Confirmed by the successor in a commit signed by its own key (2 Dec 2026, S15 route).",
+      "supersedes": "dev-promptugal-cl-6"
     },
     {
       "id": "journalist-promptugal-cl-6",
