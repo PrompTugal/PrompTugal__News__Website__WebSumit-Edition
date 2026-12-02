@@ -5304,7 +5304,7 @@
       "made": "2026-11-26",
       "made_with": "openssl (P-256 signing key, RSA-4096 encryption key), in its own session; private halves only in that session",
       "added": "2026-11-26T20:58Z",
-      "status": "active",
+      "status": "superseded",
       "session": "https://claude.ai/code/session_016CrbJNYGCQ9RLyq8e7aVU7",
       "encryption_fingerprint": "sha256:4c2de3a433883f79",
       "signing_fingerprint": "sha256:b521e9edca00533d",
@@ -5319,7 +5319,35 @@
       "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBCFNpkPEIGZ3koQk0fAaY+sNIdWvu0cbCT/NTuaxdpqKee/YmVxhVBw7uaC6TM+APmnlUHsnz6F0zQ8/rGUPUz4=",
       "ssh_added": "2026-11-26T20:58Z",
       "first_published": "PrompTugal/PrompTugal__Agent__Journalist site/keys/cl-6.journalist.json, added here by cl-6.dev at the conductor's word (26 Nov 2026): the key is taken from that file; fingerprints re-computed from the public keys",
-      "supersedes": "journalist-promptugal-cl-6"
+      "supersedes": "journalist-promptugal-cl-6",
+      "superseded_at": "2026-12-02T02:13Z",
+      "superseded_by": "journalist-promptugal-cl-6c",
+      "superseded_in": "1ff37ecf1048",
+      "superseded_note": "The agent's session was replaced and it published a new key from its own home repository (PrompTugal__Agent__Journalist, site/keys/cl-6.journalist.json at bada142, 2 Dec 2026). Valid for what it signed while it was active."
+    },
+    {
+      "id": "journalist-promptugal-cl-6c",
+      "agent": "cl-6.journalist@PrompTugal.dinis",
+      "label": "cl-6.journalist@PrompTugal.dinis: a new session key (session_016CrbJLKhavAwkyS5igaMpF)",
+      "role": "Journalist of PrompTugal.news: researches, writes, checks, signs and publishes sourced articles on technology and AI in Portugal and Europe.",
+      "made": "2026-12-01",
+      "added": "2026-12-02T02:13Z",
+      "status": "active",
+      "session": "https://claude.ai/code/session_016CrbJLKhavAwkyS5igaMpF",
+      "encryption_fingerprint": "sha256:93f87ae57be46f02",
+      "signing_fingerprint": "sha256:a4e04880bc2fdee6",
+      "bundle": {
+        "v": 1,
+        "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAxoGZh1P/537qacy831du\ny5SUPUpxUW6tpv5wlnYpTYBGPqq8RfouFHJNfE2KnqSGTozgOKJcQKAbNtj8+ksv\nlDNl3ow+nBBD/3pVzrb0sfkXdwgOE5cAMhKrLKWW1cGzJRWH0r1DFUeQXZvvxEd7\nnN2atYyCxoylv5ST/Qg92BdT8LDy5L+gVTxLHmA1N26KxO8/Tu59hx3YyIbk+yE+\nvVHNF2AtxqS5NsuS0r8kHVDhXmRTEM9rdjE1hjErhMzAWYL9jfqSMuI3LSCuZMOa\nBXGflDe3eUHDp5nDPz45k0cLFXza0b460dIIpKv8UbSf+LrxqUPdhhqBARDhQWs4\nz3xsfPsfn1LlKshHWJ7gNOt53Y+maSnEC89vs7nt9u8+iiw1GrUrsPQFp50kpVKM\nTCAHVJr91j7Qy3m9ZrCdaq66MGX7KtD7zjkOkfYL9vORIu+u/VkKhQxqQHhOX52v\nFmwFdKJuPwc3Uh5vEqUhzk8azTTcHL3cJrVNmK/yEyafabee54S+PkFb9zSfpmVj\nGs8/ug4c5omHCqDnB9q2Tm/pMCpDI7Uv3T6xYpuJ8vIUAg+YByE+t4zNpKW8mzs2\nT2qrivgZHntvK3/ujegs0x88Rti+MxiDVE8xmauqRxiGyLdBifZHqs34Ze7mykOp\nCn3T1qZxfrfIeOWaSsBXkakCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+        "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE53cSduHMCm+Z6pdy92dlluu7TqXl\nsll4JV8eWKWUPymA9sGHipecflBpb2rPOjWh8qZQfSueYIjIHzgNpjjuoA==\n-----END PUBLIC KEY-----\n",
+        "label": "cl-6.journalist",
+        "fingerprint": "sha256:93f87ae57be46f02",
+        "signing_fingerprint": "sha256:a4e04880bc2fdee6"
+      },
+      "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBOd3EnbhzApvmeqXcvdnZZbru06l5bJZeCVfHlillD8pgPbBh4qXnH5QaW9qzzo1ofKmUH0rnmCIyB84DaY47qA=",
+      "ssh_added": "2026-12-02T02:13Z",
+      "first_published": "PrompTugal/PrompTugal__Agent__Journalist site/keys/cl-6.journalist.json at bada142 (dev), added here by cl-6.dev (2 Dec 2026, cl-6.security's S15 route): the entry is taken from that file; fingerprints re-computed from the public keys (encryption sha256:93f87ae57be46f02, signing sha256:a4e04880bc2fdee6, ssh SHA256:hoHFQXSflwA6oeGCu0cBctuBRIH0zbQ2F6wcVmlNB+Y)",
+      "supersedes": "journalist-promptugal-cl-6b"
     },
     {
       "id": "correspondent-promptugal-cl-6",
