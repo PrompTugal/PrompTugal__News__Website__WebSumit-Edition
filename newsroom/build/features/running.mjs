@@ -27,8 +27,11 @@ export function runningSets(ctx) {
     return out
 }
 
+// the list pages are linked only from the home's running-story chips; with the chips off the home (H2.6, "A plus freshness", 2 Dec 2026) a page would be an orphan, so none is built; set this to true when the chips return
+export const CHIPS_ON_HOME = false
 const clean = t => String(t || '').replace(/[\[\]]/g, '')
 export function pages(ctx) {
+    if (!CHIPS_ON_HOME) return []
     return runningSets(ctx).filter(s => s.arts.length > 1).map(s => {
         const rel = `running/${s.slug}/index.html`
         return { rel, type: 'site', section: 'news', title: `${s.name}: ${s.arts.length} stories`, summary: `Our stories on ${s.name}, newest first.`, crumbs: [],

@@ -265,6 +265,12 @@ function fillE(page, ctx) {
         // the freshness line (cl-6.designer's homepage review, item 2): when the page was set, and by dates, never "today", which goes stale in a built page
         // "Your town" (homepage review item 4): every place with a page, its newest signed story of ours and its counts, as inert JSON; the choice is made in the browser and kept there
         // (assets/front-e/front-e.js). Only our own stories and counts: no outside headline, no IPMA value.
+        // H2.6, "A plus freshness" (Dinis's choice via cl-6.homepage, 2 Dec 2026; cl-6.designer's mock): Today is the correspondent's top list after the lead, each story once, then our newest signed stories to make five
+        today: (() => { const list = [...topList, ...recent.map(x => x.a)].filter((a, i, l) => a !== theLead && l.indexOf(a) === i).slice(0, 5)
+            const th = a => pic(a) ? put(item('photothumb'), { href: a.rel, src: esc(pic(a).path), alt: esc(pic(a).alt), w: pic(a).w, h: pic(a).h }) : imageFile(a, 'thumb') ? put(item('thumb'), { href: a.rel, picture: picture(esc, a, 'thumb', true) }) : ''
+            return list.length ? many('today', [{ n: String(list.length), rows: list.map(a => put(item('ti'), { href: a.rel, title: esc(String(a.meta.title || '')), date: nice(ctx, a.meta.date), thumb: th(a) })).join('') }]) : '' })(),
+        figures: many('figures', [{ places: String(PR.length), signed: String(signed), news: String(PR.reduce((n, r) => n + r.news, 0)), map: String(PR.reduce((n, r) => n + r.map, 0)) }]),
+        everything: put(item('everything'), {}),
         mytown: many('mytown', [{ json: JSON.stringify(PR.filter(r => r.p.path).map(r => ({ id: r.p.id, name: r.p.name, path: r.p.path + 'index.html', n: r.news, m: r.map, tz: zoneOf(ctx, r.p.id), a: r.a ? { href: r.a.rel, title: String(r.a.meta.title || ''), date: dayOf(dateOf(ctx, r.a) || r.a.meta.date) } : null }))).replace(/</g, '\\u003c') }]),
         // the Running stories strip (homepage review item 11): the correspondent's front-page.json "running" (a name and the slugs on it, set by them, never inferred);
         // a slug that is not a published article is skipped (frontOrder leaves out withdrawn articles and "Withdrawn" stubs), a set with none is dropped, at most five
@@ -286,7 +292,7 @@ function fillE(page, ctx) {
             try {
                 const E = JSON.parse(fs.readFileSync(path.join(ctx.ROOT, 'assets/events/count.json'), 'utf8')), P = Object.values(E.places || {}).filter(p => p.read_at && Date.now() - Date.parse(p.read_at) < 48 * 36e5)
                 const d0 = dayOf(ctx.TODAY), d1 = plusDays(ctx.TODAY, 1), per = P.map(p => (p.points || []).filter(x => (x.d === d0 || x.d === d1) && /^https:\/\//.test(x.u || '')).sort((a, b) => a.d.localeCompare(b.d) || a.t.localeCompare(b.t)))
-                const shown = []; for (let i = 0; shown.length < 2 && per.some(l => i < l.length); i++) for (const l of per) if (l[i] && shown.length < 2) shown.push(l[i])   // one from each place in turn, so a big city does not crowd out the rest
+                const shown = []; for (let i = 0; shown.length < 3 && per.some(l => i < l.length); i++) for (const l of per) if (l[i] && shown.length < 3) shown.push(l[i])   // one from each place in turn, so a big city does not crowd out the rest
                 if (!shown.length) return ''
                 const total = P.flatMap(p => Object.entries(p.starts || {})).filter(([d]) => d >= d0).reduce((a, [, c]) => a + c, 0), dd = d => new Date(d + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' })
                 const rows = shown.map(x => put(item('evrow'), { iso: x.d, when: dd(x.d), href: esc(x.u), title: esc(tidyCase(x.t)), place: esc(x.w || ''), org: x.o ? many('evorg', [{ name: esc(x.o) }]) : '' })).join('')

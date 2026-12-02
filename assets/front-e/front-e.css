@@ -345,3 +345,26 @@
     .fe-wchip::after { content: ''; position: absolute; inset: -11px -6px; }   /* the 44 px tap target around a smaller pill */
 }
 @media (max-width: 340px) { .fe-upd { display: none; } }
+
+/* H2.6, "A plus freshness" (cl-6.designer's mock of 2 Dec 2026): the one line under the masthead, Today, the figures and "Everything else" */
+.fe-what { margin: 8px 0 4px; font: 15px/1.4 var(--sans); color: var(--ink-3, #555); }
+.fe-today, .fe-figs, .fe-else { max-width: var(--page); margin-left: auto; margin-right: auto; padding: 4px var(--gutter) 6px; box-sizing: border-box; }
+.fe-today > .fe-h small { font-weight: 400; }
+.fe-tdl, .fe-figs ul, .fe-else ul { list-style: none; margin: 0; padding: 0; }
+.fe-ti { display: flex; gap: 12px; justify-content: space-between; align-items: flex-start; padding: 10px 0; border-bottom: 1px solid var(--hair); }
+.fe-ti a { display: block; font: 600 17px/1.3 var(--serif); color: var(--ink); text-decoration: none; }
+.fe-ti small { display: block; margin-top: 4px; font: 12px var(--mono); color: var(--ink-3, #555); }
+.fe-ti .fe-thumb { flex: 0 0 96px; width: 96px; }
+.fe-ti .fe-thumb img { width: 96px; height: 72px; object-fit: cover; }
+.fe-ti .fe-thumb span { display: none; }
+.fe-figs ul, .fe-else ul { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.fe-figs li { border: 1px solid var(--rule); background: var(--panel); padding: 10px; font: 12px/1.3 var(--sans); color: var(--ink-3, #555); }
+.fe-figs b { display: block; font: 600 22px var(--mono); color: var(--ink); }
+.fe-else a { display: block; box-sizing: border-box; min-height: 44px; padding: 12px 10px; border: 1px solid var(--rule); background: var(--panel); color: var(--ink); text-decoration: none; font: 600 13px var(--mono); }
+.fe-town .fe-town-b { min-height: 44px; }
+.fe-band figure img, .fe-band .fe-photo img { max-height: 210px; object-fit: cover; }   /* the lead's picture is at most 210 px high, so the first screen holds the lead (H2.6) */
+@media (min-width: 761px) { .fe-figs ul, .fe-else ul { grid-template-columns: repeat(4, 1fr); } }
+@media (max-width: 760px) {
+    html[data-design="e"] .fe > .fe-today { order: 11; } html[data-design="e"] .fe > .fe-town { order: 12; } html[data-design="e"] .fe > .fe-ev { order: 13; }
+    html[data-design="e"] .fe > .fe-figs { order: 14; } html[data-design="e"] .fe > .fe-ask { order: 15; } html[data-design="e"] .fe > .fe-else { order: 16; }
+}

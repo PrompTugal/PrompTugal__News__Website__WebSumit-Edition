@@ -73,8 +73,8 @@
             else { ctl.appendChild(el('span', 'fe-tl', T('label'))); ctl.appendChild(el('span', 'fe-ts', T('short'))) }   // "Your town", or "Town" where the masthead row is tight
             ctl.hidden = false
             if (trow) { trow.textContent = mine ? mine.name : T('choose'); trow.hidden = false }
-            body.textContent = ''; box.hidden = !mine
-            if (!mine) return
+            body.textContent = ''; box.hidden = false
+            if (!mine) { body.appendChild(el('h2', 'fe-town-h', T('label'))); body.appendChild(el('p', 'fe-town-s', T('hint'))); body.appendChild(btn(T('pick'), chooser)); return }   // no town chosen: the card says what it is for and offers the chooser, nothing else (H2.6)
             body.appendChild(el('h2', 'fe-town-h', T('label') + ': ' + mine.name))
             var p = el('p', 'fe-town-s')
             if (mine.a) { p.appendChild(document.createTextNode(T('newest') + ': ')); var a = el('a', null, mine.a.title); a.href = mine.a.href; p.appendChild(a); p.appendChild(document.createTextNode(' \u00b7 ' + fmt(mine.a.date))) } else p.textContent = T('none').replace('{name}', mine.name)
@@ -101,5 +101,5 @@
         if (!band || !lead || lead.parentNode.querySelector(':scope > .fe-iv')) return
         var box = document.createElement('section'); box.className = 'fe-iv fe-w'; box.appendChild(band); lead.parentNode.insertBefore(box, lead.nextSibling)
     }
-    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { ready(); interviews(); fresh(); town(); morning(); more() }); else { ready(); interviews(); fresh(); town(); morning(); more() }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { ready(); fresh(); town(); morning(); more() }); else { ready(); fresh(); town(); morning(); more() }
 })()
