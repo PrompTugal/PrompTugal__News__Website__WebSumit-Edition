@@ -370,3 +370,4 @@
 }
 
 @media (min-width: 761px) { .fe > .fe-town { box-sizing: border-box; max-width: calc(var(--page) - 2 * var(--gutter)); margin-left: auto; margin-right: auto; } }   /* the card ran from edge to edge on a wide screen while every other section was centred (1 Dec, measured at 1828 px) */
+.fe-ti p.fe-tsum { margin: 4px 0 0; font: 13px/1.4 var(--sans); color: var(--ink-3, #555); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }

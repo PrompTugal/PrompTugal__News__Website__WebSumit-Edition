@@ -212,6 +212,8 @@ const ACRO = new Set(['DJ', 'EU', 'UE', 'UK', 'AI', 'IA', 'TV', 'RTP', 'CP', 'NA
 const tidyCase = t => { const s = String(t || ''); if (!/\p{L}/u.test(s) || s !== s.toLocaleUpperCase('pt-PT')) return s
     const lc = s.toLocaleLowerCase('pt-PT')
     return lc.replace(/[\p{L}\p{N}.’'º]+/gu, (w, i) => /[\d.º]/.test(w) ? w : ROMAN.test(s.slice(i, i + w.length)) || ACRO.has(s.slice(i, i + w.length)) ? s.slice(i, i + w.length) : i > 0 && SMALL.has(w) && !/[“"(:]\s?$/.test(lc.slice(Math.max(0, i - 2), i)) ? w : w.replace(/^(['’]?)(\p{L})/u, (m, q, c) => q + c.toLocaleUpperCase('pt-PT'))) }
+// the first sentence of an article's own summary, cut to a length, for the line under a Today headline (cl-6.editor's call, 2 Dec 2026: the AWS card must say the interruption was in December 2025, in the article's own words)
+const oneSentence = (t, n) => { const x = String(t || '').trim(), m = /^(.{20,}?[.!?])(\s|$)/.exec(x); return cut(m ? m[1] : x, n) }
 function fillE(page, ctx) {
     const esc = ctx.md.esc, { AGENDA, itemsOn } = load(ctx)
     const fo = frontOrder(ctx), placed = fo.filter(a => a.meta.region || a.meta.town).sort((x, y) => (y.meta.front_lead ? 1 : 0) - (x.meta.front_lead ? 1 : 0) || String(y.meta.date).localeCompare(String(x.meta.date)))
@@ -267,11 +269,11 @@ function fillE(page, ctx) {
         // (assets/front-e/front-e.js). Only our own stories and counts: no outside headline, no IPMA value.
         // H2.6, "A plus freshness" (Dinis's choice via cl-6.homepage, 2 Dec 2026; cl-6.designer's mock): Today is the correspondent's top list after the lead, each story once, then our newest signed stories to make five
         // the correspondent's own "today" list in front-page.json when it has one; else our newest signed stories first, ties in the correspondent's top order (Dinis, 2 Dec: the 1 Dec story was last)
-        today: (() => { const own = FP && Array.isArray(FP.today) ? FP.today.map(t => t && bySlug.get(typeof t === 'string' ? t : t.article)).filter(Boolean) : []
+        todaylist: (() => { const own = FP && Array.isArray(FP.today) ? FP.today.map(t => t && bySlug.get(typeof t === 'string' ? t : t.article)).filter(Boolean) : []
             const pool = [...topList, ...recent.map(x => x.a)].filter((a, i, l) => a !== theLead && l.indexOf(a) === i), when = a => dayOf(dateOf(ctx, a) || a.meta.date)
             const list = [...(own.length ? own : pool.map((a, i) => [a, i]).sort((x, y) => when(y[0]).localeCompare(when(x[0])) || x[1] - y[1]).map(x => x[0]))].filter((a, i, l) => a !== theLead && l.indexOf(a) === i).slice(0, 5)
             const th = a => pic(a) ? put(item('photothumb'), { href: a.rel, src: esc(pic(a).path), alt: esc(pic(a).alt), w: pic(a).w, h: pic(a).h }) : imageFile(a, 'thumb') ? put(item('thumb'), { href: a.rel, picture: picture(esc, a, 'thumb', true) }) : ''
-            return list.length ? many('today', [{ n: String(list.length), rows: list.map(a => put(item('ti'), { href: a.rel, title: esc(String(a.meta.title || '')), date: nice(ctx, a.meta.date), thumb: th(a) })).join('') }]) : '' })(),
+            return list.length ? many('today', [{ n: String(list.length), rows: list.map(a => put(item('ti'), { href: a.rel, title: esc(String(a.meta.title || '')), sum: esc(oneSentence(a.meta.summary, 150)), date: nice(ctx, a.meta.date), thumb: th(a) })).join('') }]) : '' })(),
         figures: many('figures', [{ places: String(PR.length), signed: String(signed), news: String(PR.reduce((n, r) => n + r.news, 0)), map: String(PR.reduce((n, r) => n + r.map, 0)) }]),
         everything: put(item('everything'), {}),
         mytown: many('mytown', [{ json: JSON.stringify(PR.filter(r => r.p.path).map(r => ({ id: r.p.id, name: r.p.name, path: r.p.path + 'index.html', n: r.news, m: r.map, tz: zoneOf(ctx, r.p.id), a: r.a ? { href: r.a.rel, title: String(r.a.meta.title || ''), date: dayOf(dateOf(ctx, r.a) || r.a.meta.date) } : null }))).replace(/</g, '\\u003c') }]),
