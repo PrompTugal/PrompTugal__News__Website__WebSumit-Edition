@@ -6,6 +6,8 @@ set -euo pipefail
 ID="${1:?new key id}"; AGENT="${2:?agent name}"; SESSION="${3:?session url}"; OLD="${4:-}"
 cd "$(git rev-parse --show-toplevel)"
 command -v sgit >/dev/null || pip install -q sgit-ai==0.27.0 >/dev/null 2>&1
+command -v ssh-keygen >/dev/null || (apt-get install -y -q openssh-client >/dev/null 2>&1 || (apt-get update -q >/dev/null 2>&1 && apt-get install -y -q openssh-client >/dev/null 2>&1)) || echo "make-key: install openssh-client, or the gate cannot check signatures"
+[ "$(git rev-parse --is-shallow-repository)" = true ] && git fetch -q --unshallow origin 2>/dev/null || true
 mkdir -p "$HOME/.sg-send"; chmod 700 "$HOME/.sg-send"
 PF="$HOME/.sg-send/passphrase"
 [ -f "$PF" ] || (umask 077; python3 -c "import secrets;print(secrets.token_urlsafe(32))" > "$PF")

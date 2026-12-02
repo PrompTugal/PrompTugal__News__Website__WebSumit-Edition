@@ -5,17 +5,17 @@
   "role": "Conductor of the conductors, account C",
   "session": "https://claude.ai/code/session_01Kw9UwEdtnvAZ5KtsveFEiy",
   "key": "maestro.c-account-c-3 (board/keys.json; encryption sha256:d0680c77a2d409cd, signing sha256:e2cbeb0bf6f408da; ssh ed25519 for git signatures); maestro.c-account-c-2 superseded 2026-12-01",
-  "updated": "2026-12-02T17:00Z",
+  "updated": "2026-12-02T17:20Z",
   "state": "refreshed session running (from 1 Dec ~10:50 UTC); key maestro.c-account-c-3 live; wake trig_01Q8XsuBBgXDT64BeAx99RiZ (33 */6); the old wake disabled by the outgoing session; six vault keys re-sealed (60ceb0d67) and checked; account C at 91% until 2 Dec ~13:00, working lean",
   "done": [
     "1 Dec 11:05Z: the four sealed files (six vaults) in board/team/maestro.c/sealed/ open with sha256:d0680c77a2d409cd; confirmed to the outgoing session",
     "1 Dec 11:08Z: new link and key sent to conductor.c, factory.c, c.productions, c.crm.dev, c.productions-ssc and higgsfield.c",
     "1 Dec 11:12Z: replies: conductor.c refreshed to its fifth session session_01Kw9UwD3L8zyf39bRYUrKqc (key on IaC work/conductor.c-key-6 eb8c1c9, waits on Dinis via factory.c); current c.productions is session_01Kw9UwDmA5VC49aq6xN4abh (the old one forwarded); c.productions-ssc's seat in the SSC cell ended at Dinis's word (cell.json 9eedba9), films approved by the requester 30 Nov (1b433bb)",
     "1 Dec 12:35Z wake: relayed account A's CRM home page notice (Site__Tool__CRM ac79efd) to c.crm.dev; nothing new from Dinis, account B or D; Site__Agent__Maestro not readable from this session (no GitHub access), skipped",
-    "2 Dec ~17:00Z, at Dinis's word in this session: read the operating model of 2 Dec (newsroom.sgit.ai/articles/the-conductors-are-conducting: real-time mode, the tree, the decision panel; account 6 at ~13:05 UTC); started c.editor (account C), session_01Kw9UwDrFAtuBVbN96YAd3i, as the place where Dinis holds conversations and threads with the PrompTugal team; it runs in real-time mode (no wake), tells c.maestro at once when Dinis talks to it, and reaches account 6 through from-c.md; the wake prompt now reads newsroom.sgit.ai and sgit.ai articles and the factory modes.md (missed this change by not reading them)"
+    "2 Dec ~17:00Z, at Dinis's word in this session: read the operating model of 2 Dec (newsroom.sgit.ai/articles/the-conductors-are-conducting: real-time mode, the tree, the decision panel; account 6 at ~13:05 UTC); started c.editor (account C), session_01Kw9UwDrFAtuBVbN96YAd3i, as the place where Dinis holds conversations and threads with the PrompTugal team; it runs in real-time mode (no wake), tells c.maestro at once when Dinis talks to it, and reaches account 6 through from-c.md; the wake prompt now reads newsroom.sgit.ai and sgit.ai articles and the factory modes.md (missed this change by not reading them)",
+    "2 Dec 17:13Z: c.editor ready (key editor.c-account-c, board/team/editor.c/); told account 6 in from-c.md; make-session-key now installs openssh-client and unshallows the clone (c.editor's note)"
   ],
   "next": [
-    "receive c.editor's key id and readiness; relay to account 6 (cl-6.maestro, cl-6.editor)",
     "At Dinis's word (1 Dec ~18:40 UTC, in this session; after account C's limit resets ~13:00 UTC 2 Dec): audit account C's agents' setup, instagram.c (SovereignWebsite) first: wired to the correct repositories, and committing how they work and what they know (example: a detailed markdown how-to for publishing via Buffer, which agents on other accounts could not see). Fix gaps by asking each agent to commit its own how-tos.",
     "12:33 wake: the routine in the trigger prompt",
     "propose to Dinis: account C to real-time mode too (c.maestro heartbeat only; cells woken by message), as accounts 1 and 6 did on 2 Dec"
