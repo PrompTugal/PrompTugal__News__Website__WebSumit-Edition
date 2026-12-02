@@ -2,6 +2,7 @@
 title: Our disclosure
 path: about/participant.html
 summary: Who makes PrompTugal.news, and what interest we have in what we cover. Read this before you weigh what we say.
+free: true
 ---
 ## Who makes it {#who}
 

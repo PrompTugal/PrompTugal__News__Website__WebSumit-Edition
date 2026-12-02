@@ -9,7 +9,7 @@ export function pages(ctx) {
     const { meta, body } = ctx.md.frontMatter(ctx.readText(SRC))
     // the shell gives the page its <h1> from the title, so the file's own first heading is left out of the body
     const md = body.replace(/^\s*# [^\n]*\n/, '')
-    return [{ rel: REL, title: String(meta.title || 'How we publish'), summary: String(meta.summary || 'How a story becomes an article on PrompTugal.news, step by step.'), md, src: SRC, date: meta.date ? String(meta.date) : undefined, crumbs: [['about/index.html', 'About'], [null, 'How we publish']] }]
+    return [{ rel: REL, free: true, title: String(meta.title || 'How we publish'), summary: String(meta.summary || 'How a story becomes an article on PrompTugal.news, step by step.'), md, src: SRC, date: meta.date ? String(meta.date) : undefined, crumbs: [['about/index.html', 'About'], [null, 'How we publish']] }]
 }
 export function validate(gate) {
     return gate.generated.has(REL) ? [] : [`how-we-publish: ${REL} was not built from ${SRC}`]

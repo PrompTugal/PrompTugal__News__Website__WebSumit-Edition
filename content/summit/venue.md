@@ -2,6 +2,7 @@
 title: The venue map
 path: summit/venue/index.html
 summary: "The summit's buildings in Parque das Nações, from OpenStreetMap, and what our programme puts in each. No people on it."
+free: true
 ---
 Where the summit's buildings are in Parque das Nações, and what our programme puts in each. Shaded buildings hold sessions.
 

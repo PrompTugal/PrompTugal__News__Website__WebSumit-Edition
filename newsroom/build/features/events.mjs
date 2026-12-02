@@ -83,7 +83,7 @@ export function pages(ctx) {
     const rel = 'events/index.html'
     const pastMd = past.length ? `\n\n## Past editions {#past}\n\nWeb Summit before 2026: ${plural(past.length, 'edition')}, in Dublin until 2015 and in Lisbon since 2016, each with its source.\n\n${slotList(past.map(e => `${refLink(ctx, rel, `event:${e.id}`)}: ${ctx.DAY(e.date)} to ${ctx.DAY(e.end_date || e.date)}${YEAR(e.end_date || e.date)}${e.where ? `, ${ctx.md.cell(e.where)}` : ''}`))}` : ''
     const index = {
-        src: 'data/events/', rel, type: 'site', layout: 'wide', date: [...evs.map(e => day10(e.read_at))].sort().pop(),
+        src: 'data/events/', rel, type: 'site', free: true, layout: 'wide', date: [...evs.map(e => day10(e.read_at))].sort().pop(),
         title: 'Events', summary: `Every event we know of in the week of Web Summit Lisbon 2026: the summit's official programme (${official.length}) and, apart from it, the events others run (${other.length}). By day, each with its source.`,
         // the week first (board/briefs/2026-11-09-the-mockups-vs-the-live-site.md, sherpa@'s A1): the strip of the eight days, each
         // linking to its day page (five things, every session, by stage), then the two lists

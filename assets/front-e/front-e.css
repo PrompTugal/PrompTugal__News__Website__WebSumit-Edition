@@ -368,3 +368,5 @@
     html[data-design="e"] .fe > .fe-today { order: 11; } html[data-design="e"] .fe > .fe-town { order: 12; } html[data-design="e"] .fe > .fe-ev { order: 13; }
     html[data-design="e"] .fe > .fe-figs { order: 14; } html[data-design="e"] .fe > .fe-ask { order: 15; } html[data-design="e"] .fe > .fe-else { order: 16; }
 }
+
+@media (min-width: 761px) { .fe > .fe-town { box-sizing: border-box; max-width: calc(var(--page) - 2 * var(--gutter)); margin-left: auto; margin-right: auto; } }   /* the card ran from edge to edge on a wide screen while every other section was centred (1 Dec, measured at 1828 px) */

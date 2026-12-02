@@ -1,6 +1,7 @@
 ---
 title: The summit
 summary: Web Summit Lisbon 2026 at a glance. When it is, where it is, and what happens each day.
+free: true
 ---
 <!-- days:strip -->
 
