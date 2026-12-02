@@ -1,5 +1,5 @@
-// The aggregator home's map, swarm, week bar and Play (H4). Reads the build's own data from #agg-data; makes no network request, builds no frame
-// (the video is a link-out) and stores nothing. Text on the canvases is only our own labels. cl-6.dev@PrompTugal.dinis.
+// The aggregator home's map, swarm, week bar, Play and video (H4). Reads the build's own data from #agg-data; makes no network request and stores nothing,
+// except that a tap on "Play here" makes the one frame below. Text on the canvases is only our own labels. cl-6.dev@PrompTugal.dinis.
 (function () {
   'use strict'
   var root = document.getElementById('agg'), dEl = document.getElementById('agg-data'); if (!root || !dEl) return
@@ -152,6 +152,18 @@
   $('agg-range').oninput = function () { stop(); fresh = false; go(+this.value, 1) }
   // the folds start closed on a phone and open on a wide screen
   if (matchMedia('(min-width: 900px)').matches) [].forEach.call(root.querySelectorAll('details.agg-fold'), function (d) { d.open = true })
+  // the video: the poster and a link-out first, nothing requested. On a tap, one frame (cl-6.security's terms, 2 Dec): the youtube-nocookie host, a validated id, a sandbox that
+  // lets it keep YouTube's own origin (never ours: the frame is cross-origin, so it cannot reach this page or its storage; Dinis, 3 Dec: the player must run), the referrer as cl-6.rights asked, rel=0 only, and nothing else from this script: no API, no listener.
+  var vb = $('agg-vb'), vid = root.getAttribute('data-video') || ''
+  if (vb && /^[A-Za-z0-9_-]{11}$/.test(vid)) vb.onclick = function () {
+    var f = document.createElement('iframe')
+    f.src = 'https://www.youtube-nocookie.com/embed/' + vid + '?rel=0'
+    f.title = 'PrompTugal.news: Portugal, town by town (showreel)'
+    f.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-presentation allow-popups'); f.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin')
+    f.setAttribute('allow', 'encrypted-media; picture-in-picture; fullscreen'); f.setAttribute('allowfullscreen', '')
+    var p = $('agg-vp'); p.textContent = ''; p.className = 'agg-poster'; p.appendChild(f); vb.remove()
+  }
+  else if (vb) vb.remove()
   var rt = 0; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(function () { swarm(); draw() }, 120) })
   document.addEventListener('visibilitychange', function () { if (!document.hidden) draw() })
   stop(); ui()

@@ -95,7 +95,14 @@ export function validate(gate) {
     for (const t of M.towns) if (!TOWN_IDS.has(t.id)) out.push('aggregator: unknown place id ' + t.id)
     for (const p of PICKS.picks) { const h = HOST.test(p.source || '') ? p.source : '', u = h && safeUrl(p.url, h); if (!u) out.push(`aggregator: pick "${String(p.title).slice(0, 40)}" has no https link on its source host`); if (!LABEL[p.town]) out.push('aggregator: pick with an unknown place ' + p.town) }
     const home = gate.text('index.html')
-    if (/<iframe\b/i.test(home)) out.push('aggregator: the home carries an iframe (cl-6.security, 2 Dec: no embed on the metered home; a link-out only)')
-    if (/iframe|youtube-nocookie/i.test(fs.readFileSync(new URL('../../../assets/aggregator/aggregator.js', import.meta.url), 'utf8'))) out.push('aggregator: assets/aggregator/aggregator.js builds a frame; the home links out to YouTube, it does not embed')
+    if (/<iframe\b/i.test(home)) out.push('aggregator: the home carries an iframe in its HTML (the one frame is made on a tap, by the page script)')
+    if (!/data-player="youtube-nocookie"/.test(home) || !/<meta name="page-free"/.test(home)) out.push('aggregator: the home must carry the data-player marker and be a never-charged page (cl-6.security, 2 Dec)')
+    // the page script's one frame: cl-6.security's terms (28 Nov policy, applied 3 Dec at Dinis's word): a constant host, a validated id, YouTube's own origin (cross-origin to ours), no autoplay, no API, no listener
+    const js = fs.readFileSync(new URL('../../../assets/aggregator/aggregator.js', import.meta.url), 'utf8')
+    const once = (re, what) => { if ((js.match(re) || []).length !== 1) out.push(`aggregator.js: ${what} must appear exactly once`) }
+    once(/createElement\('iframe'\)/g, "the frame (createElement('iframe'))"); once(/https:\/\/www\.youtube-nocookie\.com\/embed\/' \+ vid \+ '\?rel=0'/g, 'the embed URL (youtube-nocookie, id, rel=0 only)')
+    once(/setAttribute\('sandbox', 'allow-scripts allow-same-origin allow-presentation allow-popups'\)/g, "sandbox 'allow-scripts allow-same-origin allow-presentation allow-popups' (youtube-nocookie's own origin, never ours)"); once(/setAttribute\('referrerpolicy', 'strict-origin-when-cross-origin'\)/g, 'the referrer policy')
+    once(/setAttribute\('allow', 'encrypted-media; picture-in-picture; fullscreen'\)/g, 'the allow list'); once(/\^\[A-Za-z0-9_-\]\{11\}\$/g, 'the id check')
+    for (const bad of [ 'allow-top-navigation', 'autoplay', 'postMessage', 'iframe_api', "addEventListener('message'", 'onmessage', 'localStorage', 'sessionStorage', 'document.cookie', 'fetch(', 'XMLHttpRequest']) if (js.includes(bad)) out.push(`aggregator.js must not contain ${bad}`)
     return out
 }

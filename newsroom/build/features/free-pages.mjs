@@ -20,6 +20,7 @@ export function validate(gate) {
     for (const f of gate.generated) {
         if (!f.endsWith('.html')) continue
         const t = gate.text(f), free = /<meta name="page-free"/.test(t), metered = /src="[^"]*assets\/meter\/meter\.js"/.test(t)
+        if (/data-player="youtube/.test(t) && !free) out.push(`${f}: a YouTube player marker (data-player) on a page that is not free (cl-6.security, 2 Dec)`)
         if (YT.test(t) && !free) out.push(`${f}: a YouTube player on a page that is not free (set free: true; YouTube's terms forbid charging to watch it)`)
         if (free && metered) out.push(`${f}: marked free but still loads the meter`)
         if (YT.test(t) && /<iframe\b[^>]*\bsrc="https?:\/\/(www\.)?youtube\.com\/embed/i.test(t)) out.push(`${f}: a YouTube player from youtube.com: use youtube-nocookie.com (rights@'s C3)`)
