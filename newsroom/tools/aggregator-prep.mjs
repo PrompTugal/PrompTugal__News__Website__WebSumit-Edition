@@ -46,7 +46,8 @@ for (const id of Object.keys(TOWNS)) {
   }
   const src = fs.existsSync(path.join(dir, id, 'sources.json')) ? rd(`${id}/sources.json`).sources : [], ca = k => src.filter(s => s.counted_as === k).length
   need(Number.isInteger(T.sources) && Number.isInteger(T.usable), 'sources')
-  const op = T.open || {}; for (const k of ['orgs', 'tech_orgs']) need(op[k] === undefined || (Number.isInteger(op[k]) && op[k] >= 0 && op[k] < 100000), 'open ' + k)
+  const op = /^HELD/.test((T.open || {}).status || '') ? {} : (T.open || {})   // an open block the Editor holds (3 Dec, Wikidata SPARQL outside robots: cl-6.rights 1f8e715) is not copied
+  for (const k of ['orgs', 'tech_orgs']) need(op[k] === undefined || (Number.isInteger(op[k]) && op[k] >= 0 && op[k] < 100000), 'open ' + k)
   towns.push({ id, name: TOWNS[id][0], x: TOWNS[id][1], y: TOWNS[id][2], inset: TOWNS[id][3] === 'inset', usable: T.usable, sources: T.sources, open_orgs: op.orgs || 0, open_tech: op.tech_orgs || 0, st, cnt, refused: ca('refused_us'), noroute: ca('no_route'), cf: T.coverage_from && WEEK.test(T.coverage_from) ? T.coverage_from : null, days })
 }
 const model = { editor_commit: commit, generated: String(idx.generated).slice(0, 16), weeks, current_week: idx.current_week, topics: TOPICS, towns,

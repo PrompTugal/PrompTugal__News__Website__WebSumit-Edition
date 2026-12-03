@@ -233,7 +233,8 @@
   },
   {
    "key": "companies",
-   "line": "The tech company map starts from Wikidata (CC0): 33 tech organisations in Lisbon, 4 in Porto, 5 in Coimbra, few elsewhere; incubator and university spin-off lists come next."
+   "line": "The tech company map starts from Wikidata (CC0): 33 tech organisations in Lisbon, 4 in Porto, 5 in Coimbra, few elsewhere; incubator and university spin-off lists come next.",
+   "status": "WITHDRAWN 3 Dec: drawn from query.wikidata.org/sparql, which robots.txt disallows (cl-6.rights 1f8e715)"
   }
  ]
 }

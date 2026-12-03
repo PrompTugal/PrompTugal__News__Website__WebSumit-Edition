@@ -11,7 +11,7 @@ export const order = 24
 const DIR = new URL('../aggregator/', import.meta.url)
 const rd = f => fs.readFileSync(new URL(f, DIR))
 const M = JSON.parse(rd('model.json')), PROV = JSON.parse(rd('PROVENANCE.json')), PICKS = JSON.parse(rd('home-picks.json'))
-const PICKS_SHA = '6c896de0d263121f0ae649d279ce95da63cecedb1a7e874b30c52760472b6889'   // the file cl-6.security passed (Editor 9007c6c, Security acea95c: the two NERA headlines held, 3 Dec)
+const PICKS_SHA = '708cbd8d7fec02cd3d6a235ac8927f2dd2f72c0db14c09e58fa8afa528061eca'   // the file cl-6.security passed (Editor 798dabc, 3 Dec: the picks as 9007c6c, the Wikidata finding withdrawn)
 const POSTER_SHA = '61404fbe078268aed2495c26082a6adc57bf3462a7299f07ad9cd3c516964cae'
 const VIDEO_ID = '7il8pK2gzaw'                                                          // a build-time constant, checked below
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]))
@@ -30,7 +30,7 @@ function compact() {
             n.push(t.st[i] === 'i' || past.length ? past.length : 0)
             if (past.length) d[i] = past.map(x => { const dd = new Date(x[0] + 'T00:00:00Z'); return ((dd.getUTCDay() + 6) % 7) * 2 + x[1] }).sort((a, b) => a - b)
         })
-        return { id: t.id, name: t.name, x: t.x, y: t.y, inset: t.inset ? 1 : 0, op: t.sources > 0 ? 1 : 0, o: t.open_orgs, ot: t.open_tech, u: t.usable, s: t.sources, st: t.st, rf: t.refused, nr: t.noroute, cf: t.cf, n, d }
+        return { id: t.id, name: t.name, x: t.x, y: t.y, inset: t.inset ? 1 : 0, op: t.sources > 0 ? 1 : 0, u: t.usable, s: t.sources, st: t.st, rf: t.refused, nr: t.noroute, cf: t.cf, n, d }
     })
     return { weeks: W.map(w => w.slice(5)), cur: W.indexOf(cur), today: TODAY, towns }
 }
@@ -69,7 +69,8 @@ function picksHtml() {
     }))
     return put(part('picks'), { count: PICKS.picks.length, rows })
 }
-const findingsHtml = () => put(part('findings'), { rows: many('found', PICKS.findings.map(f => ({ line: esc(f.line) }))) })
+const live = PICKS.findings.filter(f => !/^WITHDRAWN/.test(f.status || ''))   // a finding the Editor withdrew (it has a status) is not shown
+const findingsHtml = () => put(part('findings'), { rows: many('found', live.map(f => ({ line: esc(f.line) }))) })
 export function build() {
     const c = compact(), up = comingUp(), cur = c.cur
     const wkTot = i => c.towns.reduce((a, t) => a + t.n[i], 0)
@@ -79,7 +80,7 @@ export function build() {
         bars: many('bar', c.weeks.slice(-10).map(w => ({ w: esc(w) }))), max: cur, nojs: many('nojs', c.towns.map(t => ({ name: esc(t.name), what: what(t) }))),
         coming: up.shown.length || up.later ? many('cu', up.shown.map(([d, t, tp]) => ({ d: esc(d), ds: esc(dshort(d)), town: esc(LABEL[t]), topics: esc(tp.join(', ') || 'no topic') }))) + (up.later ? many('cunone', [{ what: `and ${up.later} later` }]) : '') : many('cunone', [{ what: 'nothing dated ahead in the data we hold' }]),
         newtowns: c.towns.filter(t => !t.op).map(t => esc(t.name)).join(', '), plannedtail: M.planned.length ? ` Planned, not yet tried: ${M.planned.map(esc).join(', ')}.` : '', refused: c.towns.reduce((a, t) => a + t.rf, 0), noroute: c.towns.reduce((a, t) => a + t.nr, 0), thin,
-        picks: PICKS.picks.length ? picksHtml() : '', findings: PICKS.findings.length ? findingsHtml() : '', json: JSON.stringify(c).replace(/</g, '\\u003c') })
+        picks: PICKS.picks.length ? picksHtml() : '', findings: live.length ? findingsHtml() : '', json: JSON.stringify(c).replace(/</g, '\\u003c') })
 }
 
 export function decorate(p) {
