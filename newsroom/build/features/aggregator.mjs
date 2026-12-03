@@ -11,7 +11,7 @@ export const order = 24
 const DIR = new URL('../aggregator/', import.meta.url)
 const rd = f => fs.readFileSync(new URL(f, DIR))
 const M = JSON.parse(rd('model.json')), PROV = JSON.parse(rd('PROVENANCE.json')), PICKS = JSON.parse(rd('home-picks.json'))
-const PICKS_SHA = '708cbd8d7fec02cd3d6a235ac8927f2dd2f72c0db14c09e58fa8afa528061eca'   // the file cl-6.security passed (Editor 798dabc, 3 Dec: the picks as 9007c6c, the Wikidata finding withdrawn)
+const PICKS_SHA = '9f2822980e6344cd612a894f3563b222f3c8c3a7529e405bab9a82042e62b068'   // the file for cl-6.security's byte check (Editor 47069f4, 3 Dec: Técnico out of the counts, findings recounted)
 const POSTER_SHA = '61404fbe078268aed2495c26082a6adc57bf3462a7299f07ad9cd3c516964cae'
 const VIDEO_ID = '7il8pK2gzaw'                                                          // a build-time constant, checked below
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]))
@@ -70,7 +70,9 @@ function picksHtml() {
     return put(part('picks'), { count: PICKS.picks.length, rows })
 }
 const live = PICKS.findings.filter(f => !/^WITHDRAWN/.test(f.status || ''))   // a finding the Editor withdrew (it has a status) is not shown
-const findingsHtml = () => put(part('findings'), { rows: many('found', live.map(f => ({ line: esc(f.line) }))) })
+const NUMW = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve']
+const findingsHtml = () => put(part('findings'), { n: NUMW[live.length] || String(live.length), rows: many('found', live.map(f => ({ line: esc(f.line) }))) })
+// the Editor ruled the 12 picks off the home (3 Dec): a title that is only a link out; they come back as links to our own pages
 export function build() {
     const c = compact(), up = comingUp(), cur = c.cur
     const wkTot = i => c.towns.reduce((a, t) => a + t.n[i], 0)
@@ -80,7 +82,7 @@ export function build() {
         bars: many('bar', c.weeks.slice(-10).map(w => ({ w: esc(w) }))), max: cur, nojs: many('nojs', c.towns.map(t => ({ name: esc(t.name), what: what(t) }))),
         coming: up.shown.length || up.later ? many('cu', up.shown.map(([d, t, tp]) => ({ d: esc(d), ds: esc(dshort(d)), town: esc(LABEL[t]), topics: esc(tp.join(', ') || 'no topic') }))) + (up.later ? many('cunone', [{ what: `and ${up.later} later` }]) : '') : many('cunone', [{ what: 'nothing dated ahead in the data we hold' }]),
         newtowns: c.towns.filter(t => !t.op).map(t => esc(t.name)).join(', '), plannedtail: M.planned.length ? ` Planned, not yet tried: ${M.planned.map(esc).join(', ')}.` : '', refused: c.towns.reduce((a, t) => a + t.rf, 0), noroute: c.towns.reduce((a, t) => a + t.nr, 0), thin,
-        picks: PICKS.picks.length ? picksHtml() : '', findings: live.length ? findingsHtml() : '', json: JSON.stringify(c).replace(/</g, '\\u003c') })
+        picks: '', findings: live.length ? findingsHtml() : '', json: JSON.stringify(c).replace(/</g, '\\u003c') })
 }
 
 export function decorate(p) {
@@ -90,7 +92,7 @@ export function decorate(p) {
 }
 export function validate(gate) {
     const out = [], sha = b => crypto.createHash('sha256').update(b).digest('hex')
-    if (sha(rd('home-picks.json')) !== PICKS_SHA || PROV.home_picks_sha256 !== PICKS_SHA) out.push('aggregator: home-picks.json is not the file cl-6.security passed (Editor a1fa398); a new file needs its byte check and this hash')
+    if (sha(rd('home-picks.json')) !== PICKS_SHA || PROV.home_picks_sha256 !== PICKS_SHA) out.push('aggregator: home-picks.json is not the file cl-6.security passed (Editor 47069f4); a new file needs its byte check and this hash')
     if (sha(fs.readFileSync(new URL('../../../assets/aggregator/poster.jpg', import.meta.url))) !== POSTER_SHA) out.push('aggregator: assets/aggregator/poster.jpg is not the poster whose sha256 was recorded')
     if (!/^[A-Za-z0-9_-]{11}$/.test(VIDEO_ID)) out.push('aggregator: the video id is not 11 characters of [A-Za-z0-9_-]')
     for (const t of M.towns) if (!TOWN_IDS.has(t.id)) out.push('aggregator: unknown place id ' + t.id)

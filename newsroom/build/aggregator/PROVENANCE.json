@@ -1,8 +1,8 @@
 {
  "about": "Where newsroom/build/aggregator/ comes from: the Editor's lets/ at the named commit, through newsroom/tools/aggregator-prep.mjs (counts, ISO dates, our own place ids and labels, topic indexes; no title, URL or source name). home-picks.json is a byte copy.",
  "editor_repository": "PrompTugal/PrompTugal__Agent__Editor",
- "editor_commit": "ea783b4",
- "home_picks_commit": "798dabc",
- "home_picks_sha256": "708cbd8d7fec02cd3d6a235ac8927f2dd2f72c0db14c09e58fa8afa528061eca",
+ "editor_commit": "47069f4",
+ "home_picks_commit": "47069f4",
+ "home_picks_sha256": "9f2822980e6344cd612a894f3563b222f3c8c3a7529e405bab9a82042e62b068",
  "index_generated": "2026-12-02T11:24:12.413Z"
 }

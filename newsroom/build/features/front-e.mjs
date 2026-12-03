@@ -194,8 +194,7 @@ function statsOf(ctx, PR, all) {
     for (const r of PR) { for (const x of r.d.ai_news || []) if (x.publisher) pubs.add(x.publisher); for (const x of r.d.ai_map || []) { const t = x.type || 'other'; types[t] = (types[t] || 0) + 1 } }
     const F = rd('data/by-place/now/faro.json'), signed = all.filter(a => fs.existsSync(path.join(ctx.ROOT, a.rel.replace(/\.html$/, '.md') + '.sig'))).length
     const rows = [[PR.length, 'places, an agent each'], [PR.filter(r => r.p.parent === 'algarve' || r.p.parent === 'loule').length, 'Algarve towns'], [PR.filter(r => r.p.parent === 'portugal').length, 'district capitals so far'],
-        [sum(d => (d.ai_news || []).length), 'local AI stories, sourced'], [pubs.size, 'publishers read'], [sum(d => (d.ai_map || []).length), 'organisations on the AI maps'],
-        ...Object.entries(types).sort((a, b) => b[1] - a[1]).slice(0, 5).map(([t, n]) => [n, `on the maps: ${t}`]),
+        [sum(d => (d.ai_news || []).length), 'local AI stories, sourced'], [pubs.size, 'publishers read'],
         [sum(d => (d.events || []).length), 'events'], [sum(d => (d.sources || []).length), 'sources the agents read'], [sum(d => (d.gaps || []).length), 'gaps: looked for, not found'],
         [all.filter(a => a.meta.region || a.meta.town).length, 'place stories written'], [signed, 'stories signed'],
         ...(F && F.airport ? [[F.airport.airline.length, `airline flight${F.airport.airline.length === 1 ? '' : 's'} near Faro at ${String(F.airport.at).slice(11, 16)} UTC`]] : [])]
@@ -276,7 +275,7 @@ function fillE(page, ctx) {
             const list = [...(own.length ? own : pool.map((a, i) => [a, i]).sort((x, y) => when(y[0]).localeCompare(when(x[0])) || x[1] - y[1]).map(x => x[0]))].filter((a, i, l) => a !== theLead && l.indexOf(a) === i).slice(0, 5)
             const th = a => pic(a) ? put(item('photothumb'), { href: a.rel, src: esc(pic(a).path), alt: esc(pic(a).alt), w: pic(a).w, h: pic(a).h }) : imageFile(a, 'thumb') ? put(item('thumb'), { href: a.rel, picture: picture(esc, a, 'thumb', true) }) : ''
             return list.length ? many('today', [{ n: String(list.length), rows: list.map(a => put(item('ti'), { href: a.rel, title: esc(String(a.meta.title || '')), sum: esc(oneSentence(a.meta.summary, 150)), date: nice(ctx, a.meta.date), thumb: th(a) })).join('') }]) : '' })(),
-        figures: many('figures', [{ places: String(PR.length), signed: String(signed), news: String(PR.reduce((n, r) => n + r.news, 0)), map: String(PR.reduce((n, r) => n + r.map, 0)) }]),
+        figures: many('figures', [{ places: String(PR.length), signed: String(signed), news: String(PR.reduce((n, r) => n + r.news, 0)) }]),
         everything: put(item('everything'), {}),
         mytown: many('mytown', [{ json: JSON.stringify(PR.filter(r => r.p.path).map(r => ({ id: r.p.id, name: r.p.name, path: r.p.path + 'index.html', n: r.news, m: r.map, tz: zoneOf(ctx, r.p.id), a: r.a ? { href: r.a.rel, title: String(r.a.meta.title || ''), date: dayOf(dateOf(ctx, r.a) || r.a.meta.date) } : null }))).replace(/</g, '\\u003c') }]),
         // the Running stories strip (homepage review item 11): the correspondent's front-page.json "running" (a name and the slugs on it, set by them, never inferred);

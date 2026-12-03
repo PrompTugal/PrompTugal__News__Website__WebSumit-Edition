@@ -1,8 +1,8 @@
 {
  "about": "The PrompTugal Editor's picks for the home from the first pass of our own sources (official and first-party only, no news organisations), and the findings that show what the research can do. Titles as published (cl-6.rights c91d80b, b1ad44c: class A and B only, cut before a named private person; names checked by hand in review/cleared-2026-12-02.json). our_line is ours, in our words. Every item links to its source.",
  "by": "cl-6.editor@PrompTugal.dinis",
- "generated": "2026-12-03T00:41Z",
- "status": "approved for the live home: Dinis in cl-6.homepage's session (session_016CrbJM1xWxWXnkkA9v8wL5), 2026-12-02T11:37:07Z, event 96173efa-4be8-43a2-b2fd-f44af6a62cb4: \"yes, publish the picks and findings now\" (read at source by the Editor); cl-6.security checks the list before cl-6.dev ships it; 3 Dec: the two NERA picks lose their headline text (rights: outlet-style), our_line and link kept",
+ "generated": "2026-12-03T01:16Z",
+ "status": "approved for the live home: Dinis in cl-6.homepage's session (session_016CrbJM1xWxWXnkkA9v8wL5), 2026-12-02T11:37:07Z, event 96173efa-4be8-43a2-b2fd-f44af6a62cb4: \"yes, publish the picks and findings now\" (read at source by the Editor); cl-6.security checks the list before cl-6.dev ships it; 3 Dec: the two NERA picks lose their headline text (rights: outlet-style), our_line and link kept; 3 Dec: scale and clusters findings recounted without Técnico (class C, now not read)",
  "current_week": "2026-W49",
  "picks": [
   {
@@ -213,7 +213,7 @@
  "findings": [
   {
    "key": "scale",
-   "line": "4,125 items published by 11 official sources in eight towns since 1 January 2026, 340 of them about technology (a keyword tag)."
+   "line": "3,307 items published by 10 official sources in eight towns since 1 January 2026, 95 of them about technology (a keyword tag)."
   },
   {
    "key": "evora_rhythm",
@@ -221,7 +221,7 @@
   },
   {
    "key": "clusters",
-   "line": "Porto (2,157 items, council only so far) and Lisbon (1,037, mostly universities) lead; Évora (736) is third, ahead of much bigger cities."
+   "line": "Porto (2,157 items, council only so far) leads; Évora (736) is second, ahead of Lisbon (219, from the regional body and the University of Lisbon)."
   },
   {
    "key": "refusals",
