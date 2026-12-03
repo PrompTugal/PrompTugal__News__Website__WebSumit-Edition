@@ -1,8 +1,8 @@
 {
  "about": "The PrompTugal Editor's picks for the home from the first pass of our own sources (official and first-party only, no news organisations), and the findings that show what the research can do. Titles as published (cl-6.rights c91d80b, b1ad44c: class A and B only, cut before a named private person; names checked by hand in review/cleared-2026-12-02.json). our_line is ours, in our words. Every item links to its source.",
  "by": "cl-6.editor@PrompTugal.dinis",
- "generated": "2026-12-02T11:24Z",
- "status": "ready; whether the live home shows first-pass data is Dinis's to confirm (cl-6.abp ruled the first pass outside the Editor's grant)",
+ "generated": "2026-12-03T00:41Z",
+ "status": "approved for the live home: Dinis in cl-6.homepage's session (session_016CrbJM1xWxWXnkkA9v8wL5), 2026-12-02T11:37:07Z, event 96173efa-4be8-43a2-b2fd-f44af6a62cb4: \"yes, publish the picks and findings now\" (read at source by the Editor); cl-6.security checks the list before cl-6.dev ships it; 3 Dec: the two NERA picks lose their headline text (rights: outlet-style), our_line and link kept",
  "current_week": "2026-W49",
  "picks": [
   {
@@ -161,7 +161,6 @@
    "rights": "class B"
   },
   {
-   "title": "PROJETO AGROBOTICS-DITWINS DISPONIBILIZA CATÁLOGO DE LIVING LABS",
    "our_line": "Loulé business association: a catalogue of agri-robotics living labs (digital twins)",
    "source_name": "NERA Associação Empresarial da Região do Algarve",
    "source": "www.nera.pt",
@@ -174,10 +173,10 @@
     "tech"
    ],
    "tech": true,
-   "rights": "class B"
+   "rights": "class B",
+   "title_held": "outlet-style source (cl-6.rights, 3 Dec): link, date and source name only"
   },
   {
-   "title": "INTREPIDA PRO PROMOVEU LUNCH & LEARN SOBRE FERRAMENTAS DE IA",
    "our_line": "Loulé business association: AI tools for local firms",
    "source_name": "NERA Associação Empresarial da Região do Algarve",
    "source": "www.nera.pt",
@@ -190,7 +189,8 @@
     "tech"
    ],
    "tech": true,
-   "rights": "class B"
+   "rights": "class B",
+   "title_held": "outlet-style source (cl-6.rights, 3 Dec): link, date and source name only"
   },
   {
    "title": "Projeto DigitAldeas",

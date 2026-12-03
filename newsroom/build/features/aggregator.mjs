@@ -11,7 +11,7 @@ export const order = 24
 const DIR = new URL('../aggregator/', import.meta.url)
 const rd = f => fs.readFileSync(new URL(f, DIR))
 const M = JSON.parse(rd('model.json')), PROV = JSON.parse(rd('PROVENANCE.json')), PICKS = JSON.parse(rd('home-picks.json'))
-const PICKS_SHA = '4d378586564b50dd872e62840405e9b3553f41b2c6653310c2e3ca84f5f3d040'   // the file cl-6.security passed (Editor a1fa398)
+const PICKS_SHA = '6c896de0d263121f0ae649d279ce95da63cecedb1a7e874b30c52760472b6889'   // the file cl-6.security passed (Editor 9007c6c, Security acea95c: the two NERA headlines held, 3 Dec)
 const POSTER_SHA = '61404fbe078268aed2495c26082a6adc57bf3462a7299f07ad9cd3c516964cae'
 const VIDEO_ID = '7il8pK2gzaw'                                                          // a build-time constant, checked below
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]))
@@ -62,7 +62,8 @@ const many = (n, list) => list.map(v => put(item(n), v)).join('')
 function picksHtml() {
     const rows = many('pick', PICKS.picks.map(p => {
         const host = HOST.test(p.source || '') ? p.source : '', href = host ? safeUrl(p.url, host) : null
-        return { title: href ? put(item('link'), { href: esc(href), text: esc(p.title) }) : esc(p.title), line: esc(p.our_line), source: esc(p.source_name),
+        const shown = p.title || p.our_line   // a pick without a title (an outlet-style source, cl-6.rights) shows our own line as the link text and nothing else
+        return { title: href ? put(item('link'), { href: esc(href), text: esc(shown) }) : esc(shown), line: p.title ? esc(p.our_line) : '', source: esc(p.source_name),
             d: /^\d{4}-\d\d-\d\d$/.test(p.date) ? esc(p.date) : '', ds: /^\d{4}-\d\d-\d\d$/.test(p.date) ? esc(dshort(p.date)) : '', town: esc(LABEL[p.town] || ''),
             credit: p.credit && HOST.test(p.credit) ? put(item('credit'), { c: esc(p.credit) }) : '' }
     }))
